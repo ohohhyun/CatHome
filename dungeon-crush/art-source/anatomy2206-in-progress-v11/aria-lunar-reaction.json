@@ -1,0 +1,18 @@
+{
+  "id": "aria-lunar-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "aria-lunar-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-53a35e3e-b78f-4ba1-84e8-fdc85ce97577.png",
+  "referenceFile": "art/key-art/aria-lunar.webp",
+  "referenceSha256": "a8d341c5a638ea39b6c2d28d79605e154cda8397177169cd8351d18d369e99ee",
+  "approved": false,
+  "rawSha256": "80ff288a1463b17c63aae7baf0df1b317b19481df2908baf5e4e7f797670efd1",
+  "rawBytes": 2713898
+}

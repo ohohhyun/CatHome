@@ -1,0 +1,18 @@
+{
+  "id": "bane-noel-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "bane-noel-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-23639643-67cd-41fa-b5de-f5f20bf595e8.png",
+  "referenceFile": "art/key-art/bane-noel.webp",
+  "referenceSha256": "4e471d4ea644058948e395faeddda502295ba55e022caf1bc46b1cee5ddf6272",
+  "approved": false,
+  "rawSha256": "531e4a2911c977e1aa7ab84984f253bf90c263ef56edadef78ff3db86678df13",
+  "rawBytes": 2746919
+}

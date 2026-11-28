@@ -1,0 +1,18 @@
+{
+  "id": "rin-aurora-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "rin-aurora-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-0cd5c0c0-aa99-4be7-8545-78868ac9931d.png",
+  "referenceFile": "art/key-art/rin-aurora.webp",
+  "referenceSha256": "bd3a551108517a4d7223247ab9932732b9bf6918d500cff7ed776b12414d3235",
+  "approved": false,
+  "rawSha256": "7a5ded586a6f4a5bd674f4833afaa2cf1f952fb5ea98b790dcccfad7ef76c6d7",
+  "rawBytes": 2503501
+}

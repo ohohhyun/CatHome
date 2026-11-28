@@ -1,0 +1,18 @@
+{
+  "id": "rin-noel-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "rin-noel-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-ec7fb522-cd9a-4b91-acdf-e87135542b71.png",
+  "referenceFile": "art/key-art/rin-noel.webp",
+  "referenceSha256": "677ed4b30f1abe79128b4713692bd778524b3c4e91fc84a5f63406bb309f3fc6",
+  "approved": false,
+  "rawSha256": "4e6ec2fb690a17c3ea4280ceffa4ac7223ae3724602235625db0182c480708f0",
+  "rawBytes": 3057292
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rin-combat-action1",
+  "kind": "combat-part",
+  "basic": true,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 170,
+  "targetAsset": "rin-combat",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-6c7f2e21-277a-47d6-902d-2175847b6c97.png",
+  "reference": "rin-neutral-reference-v11.png",
+  "replacesRejectedRawSha256": "e415e536b07008c3551a6eaff3f57c35b4acaefd0064b8278485141eb794271a",
+  "approved": false,
+  "rawSha256": "cddb0a2923f502495a42721d49e3474cd13ccb450ddadf72eab99f5b6a3ae678",
+  "rawBytes": 2689017
+}

@@ -1,0 +1,17 @@
+{
+  "id": "kael-combat-action0",
+  "kind": "combat-part",
+  "basic": true,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 150,
+  "targetAsset": "kael-combat",
+  "offset": 0,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-fe6ff651-bcdb-4a18-99d9-2070cc2357c1.png",
+  "reference": "kael-neutral-reference-v11.png",
+  "approved": false,
+  "rawSha256": "ab56907c2e703937d4c51a6a53071a2a1411b774dd51b1bc8d116a7e92c347c1",
+  "rawBytes": 2406806
+}

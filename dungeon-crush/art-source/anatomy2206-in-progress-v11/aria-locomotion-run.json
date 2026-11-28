@@ -1,0 +1,31 @@
+{
+  "id": "aria-locomotion-run",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 160,
+  "targetAsset": "aria-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-1253098f-51b4-465d-a2b6-3da94faf4cec.png",
+  "reference": "aria-neutral-reference-v11.png",
+  "guide": "locomotion-guide9-run-v11.png",
+  "approved": false,
+  "rawSha256": "9af9fa0ba6f246eb95a1818c8e02d949496417711e53edfe9987bbc3869bb672",
+  "rawBytes": 2747613
+}

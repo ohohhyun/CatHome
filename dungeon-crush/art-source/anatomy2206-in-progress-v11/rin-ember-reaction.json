@@ -1,0 +1,18 @@
+{
+  "id": "rin-ember-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "rin-ember-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-ddd9086d-adf0-43c1-8f6c-59f4958f2da5.png",
+  "referenceFile": "art/key-art/rin-ember.webp",
+  "referenceSha256": "002362c84494a1e3ccaef1bfb47a979b17fb8b8c4c27b094372e84550ffd8c6c",
+  "approved": false,
+  "rawSha256": "198b5f301ee3cdae82963b3e1aa0c4c0a3876e5dbc066527100621dc68690c85",
+  "rawBytes": 2504998
+}

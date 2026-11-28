@@ -1,0 +1,18 @@
+{
+  "id": "sera-lunar-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "sera-lunar-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-e91a0b62-f774-4c3d-bb12-d14f27f73656.png",
+  "referenceFile": "art/key-art/sera-lunar.webp",
+  "referenceSha256": "f72cebedba3d6689ec1c30410829d2a7ab1e4180f2250cbf45222ae6cf4c8b61",
+  "approved": false,
+  "rawSha256": "d08c95fc9e2959e9c6082b2975f428f455f34e6f465120f1cb64f3162ca8f1c3",
+  "rawBytes": 2275582
+}

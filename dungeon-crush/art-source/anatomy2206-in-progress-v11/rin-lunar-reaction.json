@@ -1,0 +1,18 @@
+{
+  "id": "rin-lunar-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "rin-lunar-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-b4f14871-9286-485b-9fcd-53c77bf2052b.png",
+  "referenceFile": "art/key-art/rin-lunar.webp",
+  "referenceSha256": "8df082f0fb0f0dbaaa28831d79a4eec2dec6458dd5170b652fda353812d733e8",
+  "approved": false,
+  "rawSha256": "7889b293e1491866f33a6f149ce575687341eaed69347e665ca8b8fec65eea05",
+  "rawBytes": 2705535
+}

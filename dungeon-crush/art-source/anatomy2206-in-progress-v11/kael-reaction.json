@@ -1,0 +1,18 @@
+{
+  "id": "kael-reaction",
+  "kind": "movement-part",
+  "basic": true,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "kael-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-62d4c60d-ffc2-4c92-8e62-bb87790fdc6a.png",
+  "referenceFile": "art/key-art/kael.webp",
+  "referenceSha256": "0879ba4c7c56fa14581ac9fe84ef902eae877a40cdde8220129b4d2235c2816a",
+  "approved": false,
+  "rawSha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2",
+  "rawBytes": 2481389
+}

@@ -1,0 +1,18 @@
+{
+  "id": "aria-reaction",
+  "kind": "movement-part",
+  "basic": true,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "aria-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-b14b82ca-9173-4003-878c-263a707124ab.png",
+  "referenceFile": "art/key-art/aria.webp",
+  "referenceSha256": "83b6bdea117be40c4f4ab9b09607221ac099499823386905ddbb3bbfea579dde",
+  "approved": false,
+  "rawSha256": "ad3df3646e517a081093692c5db61b5bece49b90a7b8533e37b9ad688bdf3b32",
+  "rawBytes": 2686572
+}

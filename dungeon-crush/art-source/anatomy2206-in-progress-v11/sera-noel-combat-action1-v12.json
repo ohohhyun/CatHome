@@ -1,0 +1,20 @@
+{
+  "id": "sera-noel-combat-action1",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 180,
+  "targetAsset": "sera-noel-combat",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-b5faa30c-0e23-4591-baaa-822fa80ba9d0.png",
+  "reference": "sera-noel-neutral-reference-v12.png",
+  "guide": "sera-combat-guide8-1-v11.png",
+  "weaponFamily": "paired-pistols",
+  "neutralSourceSha256": "4add6648ec0209e9387136312bbf8154e15afc0b679ba4d469967ff58a10dc84",
+  "approved": false,
+  "rawSha256": "c9f7013a778562a185ef8cbec8370b96d3bd0fa66b81a59ebef358e282db9e19",
+  "rawBytes": 2804006
+}

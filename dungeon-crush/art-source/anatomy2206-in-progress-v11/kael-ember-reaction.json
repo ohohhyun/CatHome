@@ -1,0 +1,18 @@
+{
+  "id": "kael-ember-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "kael-ember-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-650d6b9c-b42d-4a48-af8c-cfe30aed16da.png",
+  "referenceFile": "art/key-art/kael-ember.webp",
+  "referenceSha256": "66d8b74fef0d10b7e6298dfb9724cc4400c509a02bb19a0cf3831346237b096d",
+  "approved": false,
+  "rawSha256": "3f071cd8957dce05702c7e70ca6034eea1e7437a8b8ffa83500e76d2cbbe6825",
+  "rawBytes": 2295494
+}

@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "toolSha256": "69c062998d1023c7b367059960ad653a2c43eaf4cb5ebeca7c97f6671a2c980e",
+  "toolSha256": "1c77048f35952ce1599cee1c49da9e2fbe27ed04459851d0a975ba779c3c2d88",
   "cases": [
     {
       "id": "correct-head-despite-mouth-proxy",
@@ -18,8 +18,8 @@
         "estimatedAnchor": false,
         "reference": 268.284292,
         "match": [
-          130,
-          19,
+          179,
+          68,
           46,
           51
         ],
@@ -49,8 +49,8 @@
         "estimatedAnchor": false,
         "reference": 161.58892331090013,
         "match": [
-          320,
-          200,
+          369,
+          249,
           51,
           49
         ],
@@ -80,8 +80,8 @@
         "estimatedAnchor": false,
         "reference": 241.4558628,
         "match": [
-          144,
-          21,
+          193,
+          70,
           52,
           57
         ],
@@ -111,8 +111,8 @@
         "estimatedAnchor": false,
         "reference": 231.799508,
         "match": [
-          140,
-          20,
+          189,
+          69,
           48,
           53
         ],
@@ -125,6 +125,37 @@
       "bodyAccept": true,
       "accepted": false,
       "expectedAccepted": false
+    },
+    {
+      "id": "complete-head-near-crop-edge",
+      "sourceSha256": {
+        "movement": "8b51efccdf0e59bf81b98048ca6167ee97456d2eef7a9b5287ee00cf2b27cfd1",
+        "locomotion": "8b51efccdf0e59bf81b98048ca6167ee97456d2eef7a9b5287ee00cf2b27cfd1",
+        "combat": "d20a3179b3a309ff66aded239a781738cc7fb379a416eb0cb289879c93fe8dff"
+      },
+      "head": {
+        "bank": "combo0",
+        "frame": 0,
+        "score": 0.9976,
+        "scale": 1.0,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 269.673076,
+        "match": [
+          190,
+          66,
+          47,
+          52
+        ],
+        "anchorErrorWorld": 0.1087,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      "bodyRatio": 1.0,
+      "headAccept": true,
+      "bodyAccept": true,
+      "accepted": true,
+      "expectedAccepted": true
     }
   ]
 }

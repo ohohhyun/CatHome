@@ -176,6 +176,47 @@
       "expectedHeadAccept": false,
       "expectedBodyAccept": true,
       "expectedAccept": false
+    },
+    {
+      "id": "complete-head-near-crop-edge",
+      "canonical": {
+        "file": "tests/fixtures/anatomy2206/head-core-complete-head-at-crop-edge.png",
+        "sha256": "8b51efccdf0e59bf81b98048ca6167ee97456d2eef7a9b5287ee00cf2b27cfd1",
+        "eye": [
+          120.68501790364584,
+          18.208563486735027
+        ],
+        "mouth": [
+          121.61655680338541,
+          28.120234171549477
+        ],
+        "reference": 269.673076,
+        "sole": 243,
+        "sourceAtlas": "art-source/anatomy2206/kael-noel-movement.png",
+        "sourceAtlasSha256": "b976dec4cae0dad04398aaabc31179a6fb1cdbcae60a9321e28dbaabe89e5e83",
+        "sourceCell": 8
+      },
+      "candidate": {
+        "file": "tests/fixtures/anatomy2206/head-core-kael-noel-neutral.png",
+        "sha256": "d20a3179b3a309ff66aded239a781738cc7fb379a416eb0cb289879c93fe8dff",
+        "eye": [
+          120.68501790364584,
+          28.208563486735027
+        ],
+        "mouth": [
+          121.61655680338541,
+          38.12023417154948
+        ],
+        "reference": 269.673076,
+        "sole": 253,
+        "sourceAtlas": "art-source/anatomy2206/kael-noel-movement.png",
+        "sourceAtlasSha256": "b976dec4cae0dad04398aaabc31179a6fb1cdbcae60a9321e28dbaabe89e5e83",
+        "sourceCell": 8
+      },
+      "expectedHeadAccept": true,
+      "expectedBodyAccept": true,
+      "expectedAccept": true,
+      "note": "Only fully transparent rows were removed from the exact valid source PNG. All actual skull/body pixels and physical dimensions remain intact; the diagnostic must pad its normalized sampling canvas instead of indexing beyond its top edge."
     }
   ]
 }

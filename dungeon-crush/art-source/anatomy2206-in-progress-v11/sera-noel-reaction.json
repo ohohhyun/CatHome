@@ -1,0 +1,18 @@
+{
+  "id": "sera-noel-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "sera-noel-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-4c9ef7cf-4128-4457-80ba-eef7cd09aaac.png",
+  "referenceFile": "art/key-art/sera-noel.webp",
+  "referenceSha256": "63748fa44776b739e1cd911b199ab8a3045a97505d106ffce3198c7b781d31de",
+  "approved": false,
+  "rawSha256": "676ea6efedaab8c7ebf30b5a5b429abef0d51e182f4062d9bebc8362ebc22ffd",
+  "rawBytes": 2530494
+}

@@ -1,0 +1,18 @@
+{
+  "id": "elian-ember-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "elian-ember-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-433ec598-2df1-4c91-8b3b-3e13122e00a0.png",
+  "referenceFile": "art/key-art/elian-ember.webp",
+  "referenceSha256": "1bbb89904183da592c4534374af0e989b6d2fdeed3092cb085a2f0c233c76ffa",
+  "approved": false,
+  "rawSha256": "e39d33cc4ba9bef23a6926cae992d4f80ec5cf727f757d21f15b902192b79b24",
+  "rawBytes": 2525288
+}

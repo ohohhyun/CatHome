@@ -1,0 +1,19 @@
+{
+  "id": "elian-combat-action3",
+  "kind": "combat-part",
+  "basic": true,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 150,
+  "targetAsset": "elian-combat",
+  "offset": 24,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-9d3adabf-29a6-4cd3-96cd-ebc6733e0481.png",
+  "reference": "elian-neutral-reference-v11.png",
+  "guide": "elian-combat-guide8-3-v11.png",
+  "neutralSourceSha256": "76004e68c35f9a00a890c2c8957d9807d313f605edc048fecb094280ca74ff5f",
+  "approved": false,
+  "rawSha256": "d6a167714c7d40e940c05a6d9d750989d653e3c6ca6f58a3af9654d2e23a2d75",
+  "rawBytes": 2418061
+}

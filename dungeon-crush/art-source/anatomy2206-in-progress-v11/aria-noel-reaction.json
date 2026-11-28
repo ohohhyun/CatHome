@@ -1,0 +1,18 @@
+{
+  "id": "aria-noel-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "aria-noel-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-20641533-3d3c-49ea-afea-5400d24f5c18.png",
+  "referenceFile": "art/key-art/aria-noel.webp",
+  "referenceSha256": "e911dc0488644acb22cab54e5a3a914f01835c808a8ebfd1c9a5e480b921c417",
+  "approved": false,
+  "rawSha256": "b0a69596314421fbe7b866fadd2badfc78b1d22169b53c524e90aaf97ab1f246",
+  "rawBytes": 2868600
+}

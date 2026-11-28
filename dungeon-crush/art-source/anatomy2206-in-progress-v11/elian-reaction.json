@@ -1,0 +1,18 @@
+{
+  "id": "elian-reaction",
+  "kind": "movement-part",
+  "basic": true,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "elian-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-7f608e3c-d9d9-4529-9997-ea3ab0bca3b3.png",
+  "referenceFile": "art/key-art/elian.webp",
+  "referenceSha256": "51828ba59bef2e29271bca758c641c99e48c81ce934fbca69d65e51552e103b5",
+  "approved": false,
+  "rawSha256": "f63e4868f23d14bb9e522f708420acbb4f8de80bfe5630050e3272cde75544db",
+  "rawBytes": 2676395
+}

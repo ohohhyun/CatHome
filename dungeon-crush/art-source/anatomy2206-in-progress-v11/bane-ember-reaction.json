@@ -1,0 +1,18 @@
+{
+  "id": "bane-ember-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "bane-ember-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-b00f0cce-b39d-4686-9adb-4bb2cbe31396.png",
+  "referenceFile": "art/key-art/bane-ember.webp",
+  "referenceSha256": "e285c307e097e8a4bc6cf6f9c2903ed6726faa0b0a93a4220c0ae04ab64d47e6",
+  "approved": false,
+  "rawSha256": "7f81b383ae0927c646d69b559a4ac6df1da2854763f9db6b224879c2d40d6250",
+  "rawBytes": 2693608
+}

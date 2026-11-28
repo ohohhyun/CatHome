@@ -1,0 +1,31 @@
+{
+  "id": "elian-locomotion-walk",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 160,
+  "targetAsset": "elian-locomotion",
+  "offset": 0,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-fb41ba14-ce37-401e-b8b7-d0981cf48650.png",
+  "reference": "elian-neutral-reference-v11.png",
+  "guide": "locomotion-guide9-walk-v11.png",
+  "approved": false,
+  "rawSha256": "118fb1b50e8c2a7ae5b6187324ff852897c46f021dcbcf4a5946a1f180565059",
+  "rawBytes": 2501119
+}

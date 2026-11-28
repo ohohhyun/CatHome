@@ -1,0 +1,18 @@
+{
+  "id": "elian-noel-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "elian-noel-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-0d3686e9-b8ad-4b39-85fd-2ae07003e11e.png",
+  "referenceFile": "art/key-art/elian-noel.webp",
+  "referenceSha256": "9f984cafbfee2f64a58f57f2c3a37f334de49542c9fd88f2fcd823ad2a70adee",
+  "approved": false,
+  "rawSha256": "993ae199909aa3ca35a5e582fe09da8010d60a09982fb4ccea4be0237f7f864d",
+  "rawBytes": 3116733
+}

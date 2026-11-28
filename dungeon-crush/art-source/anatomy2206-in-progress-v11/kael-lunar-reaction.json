@@ -1,0 +1,18 @@
+{
+  "id": "kael-lunar-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "kael-lunar-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-1af38872-dca1-49f7-a72b-aed686fe44e4.png",
+  "referenceFile": "art/key-art/kael-lunar.webp",
+  "referenceSha256": "bfcc2eef7d13f43bed15022b7fb071d37b1723096c2cabb75fa1f0b15cca192d",
+  "approved": false,
+  "rawSha256": "7cf0ed559d4d0fcfa042384393023dfedfb0d11e5c93dc1a7fe38dea68a764be",
+  "rawBytes": 2607403
+}

@@ -1,0 +1,17 @@
+{
+  "id": "sera-combat-action0",
+  "kind": "combat-part",
+  "basic": true,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 150,
+  "targetAsset": "sera-combat",
+  "offset": 0,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-ad469209-4cca-4fad-9e06-e613726eee07.png",
+  "reference": "sera-neutral-reference-v11.png",
+  "approved": false,
+  "rawSha256": "7ff2b054ebf06416010fbd8fedf383c140875933c99c2bb07df6732ce9f62be0",
+  "rawBytes": 2640074
+}

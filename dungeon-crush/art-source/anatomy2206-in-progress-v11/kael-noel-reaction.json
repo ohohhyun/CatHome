@@ -1,0 +1,18 @@
+{
+  "id": "kael-noel-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "kael-noel-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-e610d0a9-d128-4704-9589-1eb81403ce79.png",
+  "referenceFile": "art/key-art/kael-noel.webp",
+  "referenceSha256": "1bb7cb96d83a2e8592fa20cee11d10371f9b1cfb0ad0f6d3259639f402f275d4",
+  "approved": false,
+  "rawSha256": "a6da8fe94207c8cc414588dc65e6e7500ab5da414bc5c78f51357fe4bfdb3b62",
+  "rawBytes": 2716149
+}

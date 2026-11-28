@@ -1,0 +1,18 @@
+{
+  "id": "bane-reaction",
+  "kind": "movement-part",
+  "basic": true,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "bane-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-a09b0966-df04-442d-b51a-306ce781e539.png",
+  "referenceFile": "art/key-art/bane.webp",
+  "referenceSha256": "ce248024eb7c8715091bab992469583f889def53cf290fea54661496ff79d1c7",
+  "approved": false,
+  "rawSha256": "0b3f972fde39448165d9ccfc59a393984c79e5c8d097c801770827aed18fc7ca",
+  "rawBytes": 2327951
+}

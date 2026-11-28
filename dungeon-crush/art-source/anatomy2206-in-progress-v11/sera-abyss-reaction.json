@@ -1,0 +1,18 @@
+{
+  "id": "sera-abyss-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "sera-abyss-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-3b9bb52b-0003-4484-b51a-897ef4512c31.png",
+  "referenceFile": "art/key-art/sera-abyss.webp",
+  "referenceSha256": "3696b57b0f7c3a9c7e15d270bf46b58ca4183ac266c038a646ea4576b00dc559",
+  "approved": false,
+  "rawSha256": "2139b2d0c0bc2f02271fd7be29d7f8eef8b162b2d92c08236723f05ad723d4e0",
+  "rawBytes": 2353941
+}

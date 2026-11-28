@@ -1,0 +1,18 @@
+{
+  "id": "sera-lunar-combat-action2",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 180,
+  "targetAsset": "sera-lunar-combat",
+  "offset": 16,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-f7911b43-8a72-4f9b-b5a6-b45cff8039be.png",
+  "reference": "sera-lunar-neutral-reference-v12.png",
+  "guide": "sera-combat-guide8-2-v11.png",
+  "weaponFamily": "paired-pistols",
+  "neutralSourceSha256": "f3f6605477c4d7884d47b1d6a20074b7ac8cfd9061be069aeb945d8c96a491bb",
+  "approved": false
+}

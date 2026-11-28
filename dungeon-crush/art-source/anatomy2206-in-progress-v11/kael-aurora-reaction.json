@@ -1,0 +1,18 @@
+{
+  "id": "kael-aurora-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "kael-aurora-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-994f9d2f-35b3-43d2-875d-9b7ed532c6ae.png",
+  "referenceFile": "art/key-art/kael-aurora.webp",
+  "referenceSha256": "f18e95b7134b19cc2a7a276cbfbaa684657d82a6c64a84a051b06c3cdae9017e",
+  "approved": false,
+  "rawSha256": "f8c4ee0344b226def200e21d573a91c2472c549b52726a45b155582a1c5d79a5",
+  "rawBytes": 2544446
+}

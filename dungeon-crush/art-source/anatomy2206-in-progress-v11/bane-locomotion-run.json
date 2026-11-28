@@ -1,0 +1,31 @@
+{
+  "id": "bane-locomotion-run",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 160,
+  "targetAsset": "bane-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-d44f4004-1913-451f-ab4f-4744775ce531.png",
+  "reference": "bane-neutral-reference-v11.png",
+  "guide": "locomotion-guide9-run-v11.png",
+  "approved": false,
+  "rawSha256": "40b14dd7d525e3670dd5ad50fb7f1a05f5a0f8c6b653b6f53d7be0e97817b7f0",
+  "rawBytes": 2225292
+}

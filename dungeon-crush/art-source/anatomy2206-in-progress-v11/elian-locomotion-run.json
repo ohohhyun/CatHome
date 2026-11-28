@@ -1,0 +1,31 @@
+{
+  "id": "elian-locomotion-run",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 160,
+  "targetAsset": "elian-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-b70f1c36-0291-4e87-9ae2-67da258c902e.png",
+  "reference": "elian-neutral-reference-v11.png",
+  "guide": "locomotion-guide9-run-v11.png",
+  "approved": false,
+  "rawSha256": "cbba1ae301909ffe342316e77d3e35707143dd42e23241044cdd1c764a49f0df",
+  "rawBytes": 2352088
+}

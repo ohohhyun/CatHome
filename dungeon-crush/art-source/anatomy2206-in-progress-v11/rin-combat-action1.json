@@ -1,0 +1,21 @@
+{
+  "id": "rin-combat-action1",
+  "kind": "combat-part",
+  "basic": true,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 150,
+  "targetAsset": "rin-combat",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-7bc874bd-f662-4ac7-adce-7501ece02f1e.png",
+  "reference": "rin-neutral-reference-v11.png",
+  "guide": "rin-combat-guide8-1-v11.png",
+  "neutralSourceSha256": "759a728cec6fa92c31c73dda2f45541ffb90eeb81f56b6b403ae070f84f08835",
+  "approved": false,
+  "rejected": true,
+  "rejectionReason": "Wrong weapon type: shared prompt accidentally included an unrelated hammer instruction. Visually confirmed in actual source frames0 and4; do not pack or integrate.",
+  "rawSha256": "e415e536b07008c3551a6eaff3f57c35b4acaefd0064b8278485141eb794271a",
+  "rawBytes": 2699962
+}

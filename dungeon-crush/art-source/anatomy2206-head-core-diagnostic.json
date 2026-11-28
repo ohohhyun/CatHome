@@ -15,7 +15,7 @@
         "locomotion": "cefd75995c66926d6b29e4522196637ec41a7a77362d5006acc94f5b001a2e14",
         "combat": "acae7da8cb215cd7b997ab59ab0cb775926f6db75ce1b16d8896633d5027462e"
       },
-      "fingerprint": "4b8361dca940185e5b52577fb3520faec928bc8f1cc2ad0bf4bbea38c53c4473",
+      "fingerprint": "7611b22bdd8894a471fe15180e351177c08c5b36f94d05903f39ff6661788edb",
       "poses": 68,
       "review": 32,
       "guardReview": 1,
@@ -29,8 +29,8 @@
           "estimatedAnchor": false,
           "reference": 231.799508,
           "match": [
-            140,
-            20,
+            189,
+            69,
             48,
             53
           ],
@@ -47,8 +47,8 @@
           "estimatedAnchor": false,
           "reference": 231.799508,
           "match": [
-            143,
-            20,
+            192,
+            69,
             46,
             51
           ],
@@ -65,8 +65,8 @@
           "estimatedAnchor": false,
           "reference": 230.561604,
           "match": [
-            141,
-            21,
+            190,
+            70,
             46,
             51
           ],
@@ -83,8 +83,8 @@
           "estimatedAnchor": false,
           "reference": 230.561604,
           "match": [
-            142,
-            19,
+            191,
+            68,
             47,
             52
           ],
@@ -101,8 +101,8 @@
           "estimatedAnchor": false,
           "reference": 228.210003,
           "match": [
-            142,
-            22,
+            191,
+            71,
             47,
             52
           ],
@@ -119,8 +119,8 @@
           "estimatedAnchor": false,
           "reference": 228.210003,
           "match": [
-            145,
-            22,
+            194,
+            71,
             46,
             51
           ],
@@ -137,8 +137,8 @@
           "estimatedAnchor": false,
           "reference": 231.08147,
           "match": [
-            141,
-            21,
+            190,
+            70,
             46,
             51
           ],
@@ -155,8 +155,8 @@
           "estimatedAnchor": false,
           "reference": 231.08147,
           "match": [
-            143,
-            19,
+            192,
+            68,
             46,
             51
           ],
@@ -173,7 +173,7 @@
         "locomotion": "92fa70ce97025dbd28a9508f77c63ccbb5b74a2e8bbbaab5107d9ecd30470ffe",
         "combat": "e0da107112c85a225dcfec97e6fb9a9678a9502c6d210b6751bdbbd5bbf2fe01"
       },
-      "fingerprint": "e4cf4e7b3fdf6da6bb263d95f068925a08ebb81bbe6c61fabbfe8180cfbd1d27",
+      "fingerprint": "b1b870e1b63774f3ebe8d9172967731db4542698d6f270b6dc0ee4f18caa88ed",
       "poses": 64,
       "review": 13,
       "guardReview": 0,
@@ -187,8 +187,8 @@
           "estimatedAnchor": false,
           "reference": 429.726745,
           "match": [
-            124,
-            12,
+            173,
+            61,
             46,
             51
           ],
@@ -205,8 +205,8 @@
           "estimatedAnchor": false,
           "reference": 429.726745,
           "match": [
-            121,
-            13,
+            170,
+            62,
             47,
             52
           ],
@@ -223,8 +223,8 @@
           "estimatedAnchor": false,
           "reference": 425.7253,
           "match": [
-            102,
-            12,
+            151,
+            61,
             46,
             51
           ],
@@ -241,8 +241,8 @@
           "estimatedAnchor": false,
           "reference": 425.7253,
           "match": [
-            97,
-            12,
+            146,
+            61,
             46,
             51
           ],
@@ -259,8 +259,8 @@
           "estimatedAnchor": false,
           "reference": 389.20615,
           "match": [
-            120,
-            14,
+            169,
+            63,
             48,
             53
           ],
@@ -277,8 +277,8 @@
           "estimatedAnchor": false,
           "reference": 389.20615,
           "match": [
-            120,
-            14,
+            169,
+            63,
             48,
             53
           ],
@@ -295,8 +295,8 @@
           "estimatedAnchor": false,
           "reference": 437.40482,
           "match": [
-            106,
-            12,
+            155,
+            61,
             47,
             52
           ],
@@ -313,8 +313,8 @@
           "estimatedAnchor": false,
           "reference": 437.40482,
           "match": [
-            107,
-            12,
+            156,
+            61,
             48,
             53
           ],
@@ -331,7 +331,7 @@
         "locomotion": "5794d252fe892cc79bb59d9bef99dadad4c48323b19ef6e9c75a0e456a0392a4",
         "combat": "cbe1a390d538c39942b874b3d4e89c133f5f318dd109eda11eb763c185ec861d"
       },
-      "fingerprint": "c0b96822318833dfc20e687f393794135b7daa10b4064c32e3cf1f69796a51c9",
+      "fingerprint": "d5c71570602f7a7d4cb0bcdd6bb1a574fccd334852e2c70a89d86d0d43fba250",
       "poses": 64,
       "review": 7,
       "guardReview": 0,
@@ -345,8 +345,8 @@
           "estimatedAnchor": false,
           "reference": 408.178426,
           "match": [
-            119,
-            23,
+            168,
+            72,
             50,
             56
           ],
@@ -363,8 +363,8 @@
           "estimatedAnchor": false,
           "reference": 408.178426,
           "match": [
-            115,
-            24,
+            164,
+            73,
             49,
             55
           ],
@@ -381,8 +381,8 @@
           "estimatedAnchor": false,
           "reference": 435.337354,
           "match": [
-            104,
-            29,
+            153,
+            78,
             51,
             58
           ],
@@ -399,8 +399,8 @@
           "estimatedAnchor": false,
           "reference": 435.337354,
           "match": [
-            103,
-            31,
+            152,
+            80,
             49,
             55
           ],
@@ -417,8 +417,8 @@
           "estimatedAnchor": false,
           "reference": 415.932908,
           "match": [
-            112,
-            27,
+            161,
+            76,
             50,
             56
           ],
@@ -435,8 +435,8 @@
           "estimatedAnchor": false,
           "reference": 415.932908,
           "match": [
-            115,
-            27,
+            164,
+            76,
             50,
             56
           ],
@@ -453,8 +453,8 @@
           "estimatedAnchor": false,
           "reference": 436.343744,
           "match": [
-            104,
-            26,
+            153,
+            75,
             49,
             55
           ],
@@ -471,8 +471,8 @@
           "estimatedAnchor": false,
           "reference": 436.343744,
           "match": [
-            102,
-            24,
+            151,
+            73,
             49,
             55
           ],
@@ -489,7 +489,7 @@
         "locomotion": "36f423b12217599f0e2ae847fc949db6d131787cacd3941d5a213bb5a34fbe8d",
         "combat": "beb177ef2f5aa001d45a3f41a5c5f7e36ada782ee2e2d27862e61ee836f316ec"
       },
-      "fingerprint": "b2d8bf620e1b1dfc033541733d041c04e8726b84c9d9a43ad49246731485fb62",
+      "fingerprint": "30df5c22758438ff46c8f8a322f63c9be7dfbe7eddcd0b16ce798bbd7a8a50b7",
       "poses": 64,
       "review": 25,
       "guardReview": 0,
@@ -503,8 +503,8 @@
           "estimatedAnchor": false,
           "reference": 433.525591,
           "match": [
-            116,
-            56,
+            165,
+            105,
             47,
             52
           ],
@@ -521,8 +521,8 @@
           "estimatedAnchor": false,
           "reference": 433.525591,
           "match": [
-            115,
-            54,
+            164,
+            103,
             48,
             54
           ],
@@ -539,8 +539,8 @@
           "estimatedAnchor": false,
           "reference": 438.04261,
           "match": [
-            118,
-            52,
+            167,
+            101,
             48,
             54
           ],
@@ -557,8 +557,8 @@
           "estimatedAnchor": false,
           "reference": 438.04261,
           "match": [
-            118,
-            53,
+            167,
+            102,
             45,
             51
           ],
@@ -575,8 +575,8 @@
           "estimatedAnchor": false,
           "reference": 409.688598,
           "match": [
-            113,
-            53,
+            162,
+            102,
             49,
             55
           ],
@@ -593,8 +593,8 @@
           "estimatedAnchor": false,
           "reference": 409.688598,
           "match": [
-            116,
-            52,
+            165,
+            101,
             49,
             55
           ],
@@ -611,8 +611,8 @@
           "estimatedAnchor": false,
           "reference": 422.419448,
           "match": [
-            126,
-            56,
+            175,
+            105,
             49,
             55
           ],
@@ -629,8 +629,8 @@
           "estimatedAnchor": false,
           "reference": 422.419448,
           "match": [
-            122,
-            55,
+            171,
+            104,
             48,
             54
           ],
@@ -647,7 +647,7 @@
         "locomotion": "d4c158bc0e6910c70d0fe467390ecdfd88a7d0df32db1e1b5146efa852ccc70d",
         "combat": "ec89ce4c2eb1d75253b702b9e63d4abd41c9518ecfb8a9a9109328faa7d6de4b"
       },
-      "fingerprint": "6b9fda979ccbb0eb1b73b4ca4b53ae9a72bc655688dfc2fd5900057ba1b11bcc",
+      "fingerprint": "1ab0478f6e6417edd7d4b7f4bb9e410572e79331fc88444a7a40377a671622a0",
       "poses": 64,
       "review": 43,
       "guardReview": 8,
@@ -661,8 +661,8 @@
           "estimatedAnchor": false,
           "reference": 163.600335,
           "match": [
-            164,
-            71,
+            213,
+            120,
             53,
             56
           ],
@@ -679,8 +679,8 @@
           "estimatedAnchor": false,
           "reference": 163.600335,
           "match": [
-            159,
-            65,
+            208,
+            114,
             52,
             55
           ],
@@ -697,8 +697,8 @@
           "estimatedAnchor": false,
           "reference": 164.891811,
           "match": [
-            161,
-            67,
+            210,
+            116,
             53,
             54
           ],
@@ -715,8 +715,8 @@
           "estimatedAnchor": false,
           "reference": 164.891811,
           "match": [
-            157,
-            64,
+            206,
+            113,
             52,
             55
           ],
@@ -733,8 +733,8 @@
           "estimatedAnchor": false,
           "reference": 165.017913,
           "match": [
-            159,
-            62,
+            208,
+            111,
             52,
             55
           ],
@@ -751,8 +751,8 @@
           "estimatedAnchor": false,
           "reference": 165.017913,
           "match": [
-            158,
-            64,
+            207,
+            113,
             51,
             54
           ],
@@ -769,8 +769,8 @@
           "estimatedAnchor": false,
           "reference": 161.510736,
           "match": [
-            171,
-            77,
+            220,
+            126,
             42,
             43
           ],
@@ -787,8 +787,8 @@
           "estimatedAnchor": false,
           "reference": 161.510736,
           "match": [
-            160,
-            67,
+            209,
+            116,
             53,
             56
           ],
@@ -805,7 +805,7 @@
         "locomotion": "b606ee6566304c4f70c08d327370f3a33192f879c019791f5057b133e2e172b5",
         "combat": "b7783246179b3f33749bc861509e8781d01aeff12fe28477ca420ffcf20bb733"
       },
-      "fingerprint": "4ff583e031d3e2c0e6cd8554f91c0e3b1956b21fbf8c5c886904c6044cc2ed50",
+      "fingerprint": "542c6994738b924317964124718e62d0ca74321a02cf784098590355f4c1d61f",
       "poses": 64,
       "review": 3,
       "guardReview": 0,
@@ -819,8 +819,8 @@
           "estimatedAnchor": false,
           "reference": 436.907972,
           "match": [
-            121,
-            29,
+            170,
+            78,
             54,
             52
           ],
@@ -837,8 +837,8 @@
           "estimatedAnchor": false,
           "reference": 436.907972,
           "match": [
-            120,
-            31,
+            169,
+            80,
             53,
             51
           ],
@@ -855,8 +855,8 @@
           "estimatedAnchor": false,
           "reference": 389.714085,
           "match": [
-            140,
-            38,
+            189,
+            87,
             56,
             54
           ],
@@ -873,8 +873,8 @@
           "estimatedAnchor": false,
           "reference": 389.714085,
           "match": [
-            138,
-            40,
+            187,
+            89,
             56,
             54
           ],
@@ -891,8 +891,8 @@
           "estimatedAnchor": false,
           "reference": 436.960435,
           "match": [
-            116,
-            38,
+            165,
+            87,
             54,
             52
           ],
@@ -909,8 +909,8 @@
           "estimatedAnchor": false,
           "reference": 436.960435,
           "match": [
-            117,
-            37,
+            166,
+            86,
             54,
             52
           ],
@@ -927,8 +927,8 @@
           "estimatedAnchor": false,
           "reference": 463.566118,
           "match": [
-            118,
-            32,
+            167,
+            81,
             53,
             51
           ],
@@ -945,8 +945,8 @@
           "estimatedAnchor": false,
           "reference": 463.566118,
           "match": [
-            119,
-            33,
+            168,
+            82,
             54,
             52
           ],
@@ -963,7 +963,7 @@
         "locomotion": "cbb8fbc5be0ed250072923b1977b112a4824c83aafe93dfc23a46663f4e9f029",
         "combat": "fa279ca1efcf3c3e6f8ad466e21f672c7058e4490d119d54773d54f3450b6f8e"
       },
-      "fingerprint": "692a3be71e9400e9708104a72c3fbfaa657a51ae6b2392c7ef7d7cb070c3ce6a",
+      "fingerprint": "2a1febf50ff4685c59291f4364add2973c755dd09e18080e4b68d96bba8be625",
       "poses": 68,
       "review": 6,
       "guardReview": 1,
@@ -977,8 +977,8 @@
           "estimatedAnchor": false,
           "reference": 250.197884,
           "match": [
-            169,
-            39,
+            218,
+            88,
             48,
             56
           ],
@@ -995,8 +995,8 @@
           "estimatedAnchor": false,
           "reference": 250.197884,
           "match": [
-            170,
-            36,
+            219,
+            85,
             48,
             56
           ],
@@ -1013,8 +1013,8 @@
           "estimatedAnchor": false,
           "reference": 250.008099,
           "match": [
-            170,
-            37,
+            219,
+            86,
             48,
             56
           ],
@@ -1031,8 +1031,8 @@
           "estimatedAnchor": false,
           "reference": 250.008099,
           "match": [
-            171,
-            36,
+            220,
+            85,
             48,
             56
           ],
@@ -1049,8 +1049,8 @@
           "estimatedAnchor": false,
           "reference": 244.120984,
           "match": [
-            162,
-            30,
+            211,
+            79,
             42,
             50
           ],
@@ -1067,8 +1067,8 @@
           "estimatedAnchor": false,
           "reference": 244.120984,
           "match": [
-            162,
-            29,
+            211,
+            78,
             42,
             50
           ],
@@ -1085,8 +1085,8 @@
           "estimatedAnchor": false,
           "reference": 243.483879,
           "match": [
-            165,
-            30,
+            214,
+            79,
             42,
             50
           ],
@@ -1103,8 +1103,8 @@
           "estimatedAnchor": false,
           "reference": 243.483879,
           "match": [
-            162,
-            29,
+            211,
+            78,
             42,
             50
           ],
@@ -1121,7 +1121,7 @@
         "locomotion": "eb62d24f8fb7b306aa40789209746b617fe0961e1c8e920c4cc5b60993b973b4",
         "combat": "a8d45ec28491388b29c037332979686f6617e64dcddd38a97142a7ec4f1d8031"
       },
-      "fingerprint": "c2a36e23101fa4f82ac1c3907a616e6128056c4732dfd5f684f478fbc81ec80b",
+      "fingerprint": "6ba748fa0c9587e5e471c4e1b17cc2ec7f666a45c25c83b445c8162795638a90",
       "poses": 64,
       "review": 10,
       "guardReview": 2,
@@ -1135,8 +1135,8 @@
           "estimatedAnchor": false,
           "reference": 433.542393,
           "match": [
-            117,
-            33,
+            166,
+            82,
             43,
             48
           ],
@@ -1153,8 +1153,8 @@
           "estimatedAnchor": false,
           "reference": 433.542393,
           "match": [
-            116,
-            32,
+            165,
+            81,
             43,
             48
           ],
@@ -1171,8 +1171,8 @@
           "estimatedAnchor": false,
           "reference": 413.529018,
           "match": [
-            132,
-            26,
+            181,
+            75,
             45,
             51
           ],
@@ -1189,8 +1189,8 @@
           "estimatedAnchor": false,
           "reference": 413.529018,
           "match": [
-            125,
-            25,
+            174,
+            74,
             45,
             51
           ],
@@ -1207,8 +1207,8 @@
           "estimatedAnchor": false,
           "reference": 425.76338,
           "match": [
-            128,
-            24,
+            177,
+            73,
             47,
             52
           ],
@@ -1225,8 +1225,8 @@
           "estimatedAnchor": false,
           "reference": 425.76338,
           "match": [
-            138,
-            24,
+            187,
+            73,
             47,
             52
           ],
@@ -1243,8 +1243,8 @@
           "estimatedAnchor": false,
           "reference": 443.157357,
           "match": [
-            116,
-            25,
+            165,
+            74,
             45,
             51
           ],
@@ -1261,8 +1261,8 @@
           "estimatedAnchor": false,
           "reference": 443.157357,
           "match": [
-            111,
-            25,
+            160,
+            74,
             47,
             52
           ],
@@ -1279,7 +1279,7 @@
         "locomotion": "f0ccb61d57750603dd1247939815d575ac10a66963d7acd4bfd2d83cbb195ae7",
         "combat": "f8baa42e6b849cc6b4d4e869ea4a438c93bed09d8cce6906af144bfb5a7925eb"
       },
-      "fingerprint": "f1b178e7301cd7f2a94039a71b727fd8cc11fa7d809c0206a114e052feb5c0a6",
+      "fingerprint": "a17a63cc7707b33a4235f28363716ac2c3d47bb13ddb1db413c601a5554d4430",
       "poses": 64,
       "review": 30,
       "guardReview": 7,
@@ -1293,8 +1293,8 @@
           "estimatedAnchor": true,
           "reference": 170.000423,
           "match": [
-            167,
-            44,
+            216,
+            93,
             50,
             61
           ],
@@ -1311,8 +1311,8 @@
           "estimatedAnchor": true,
           "reference": 170.000423,
           "match": [
-            163,
-            40,
+            212,
+            89,
             52,
             63
           ],
@@ -1329,8 +1329,8 @@
           "estimatedAnchor": true,
           "reference": 170.000481,
           "match": [
-            178,
-            105,
+            227,
+            154,
             38,
             34
           ],
@@ -1347,8 +1347,8 @@
           "estimatedAnchor": false,
           "reference": 170.000481,
           "match": [
-            165,
-            44,
+            214,
+            93,
             50,
             61
           ],
@@ -1365,8 +1365,8 @@
           "estimatedAnchor": true,
           "reference": 170.000423,
           "match": [
-            164,
-            42,
+            213,
+            91,
             50,
             61
           ],
@@ -1383,8 +1383,8 @@
           "estimatedAnchor": true,
           "reference": 170.000423,
           "match": [
-            164,
-            36,
+            213,
+            85,
             51,
             62
           ],
@@ -1401,8 +1401,8 @@
           "estimatedAnchor": true,
           "reference": 170.000423,
           "match": [
-            164,
-            45,
+            213,
+            94,
             50,
             61
           ],
@@ -1419,8 +1419,8 @@
           "estimatedAnchor": true,
           "reference": 170.000423,
           "match": [
-            164,
-            39,
+            213,
+            88,
             50,
             61
           ],
@@ -1437,7 +1437,7 @@
         "locomotion": "e36ea158b76afb466d5073c544d5032b49ff19e2eb9acc3afb371d15b52937d0",
         "combat": "b99782747ecd15ba905c16a6d7630b5c2e54378d5303749c9d4a9a702cc5a7a8"
       },
-      "fingerprint": "e1980175da532b67d0431db465b8ba71e5bc9a42d9e9a567eaa3ff93d67b85d6",
+      "fingerprint": "e8dbddf2ee81629ede726331dbb3aedd37fb506dc8367a31d1e785708b2534e5",
       "poses": 64,
       "review": 25,
       "guardReview": 7,
@@ -1451,8 +1451,8 @@
           "estimatedAnchor": false,
           "reference": 164.359294,
           "match": [
-            166,
-            62,
+            215,
+            111,
             52,
             63
           ],
@@ -1469,8 +1469,8 @@
           "estimatedAnchor": false,
           "reference": 164.359294,
           "match": [
-            150,
-            61,
+            199,
+            110,
             51,
             62
           ],
@@ -1487,8 +1487,8 @@
           "estimatedAnchor": false,
           "reference": 161.690952,
           "match": [
-            172,
-            62,
+            221,
+            111,
             53,
             65
           ],
@@ -1505,8 +1505,8 @@
           "estimatedAnchor": false,
           "reference": 161.690952,
           "match": [
-            150,
-            64,
+            199,
+            113,
             51,
             62
           ],
@@ -1523,8 +1523,8 @@
           "estimatedAnchor": false,
           "reference": 159.531776,
           "match": [
-            172,
-            64,
+            221,
+            113,
             53,
             65
           ],
@@ -1541,8 +1541,8 @@
           "estimatedAnchor": false,
           "reference": 159.531776,
           "match": [
-            159,
-            65,
+            208,
+            114,
             51,
             62
           ],
@@ -1559,8 +1559,8 @@
           "estimatedAnchor": false,
           "reference": 160.043996,
           "match": [
-            173,
-            64,
+            222,
+            113,
             53,
             65
           ],
@@ -1577,8 +1577,8 @@
           "estimatedAnchor": false,
           "reference": 160.043996,
           "match": [
-            160,
-            63,
+            209,
+            112,
             50,
             61
           ],
@@ -1595,7 +1595,7 @@
         "locomotion": "34ba689da4b2d70631e6764c534c836432893cc1bb44bcef8ddbc68514a5a986",
         "combat": "de4b4ca82a65f3de7902a22613be1de94ecccc69286f9c7f29fd1f7bfebc256d"
       },
-      "fingerprint": "37504faa7e762d317e9a9035cbf5b49042f28d3ba4537ea419c3cf151e26d657",
+      "fingerprint": "9f4300c7ebabd54dd80b82659ba2b960e0f21c4ec7fe8f7cb6c936d0111fb821",
       "poses": 64,
       "review": 10,
       "guardReview": 0,
@@ -1609,8 +1609,8 @@
           "estimatedAnchor": false,
           "reference": 174.795475,
           "match": [
-            184,
-            43,
+            233,
+            92,
             46,
             58
           ],
@@ -1627,8 +1627,8 @@
           "estimatedAnchor": false,
           "reference": 174.795475,
           "match": [
-            174,
-            44,
+            223,
+            93,
             46,
             58
           ],
@@ -1645,8 +1645,8 @@
           "estimatedAnchor": false,
           "reference": 173.916505,
           "match": [
-            175,
-            45,
+            224,
+            94,
             46,
             58
           ],
@@ -1663,8 +1663,8 @@
           "estimatedAnchor": false,
           "reference": 173.916505,
           "match": [
-            181,
-            47,
+            230,
+            96,
             47,
             59
           ],
@@ -1681,8 +1681,8 @@
           "estimatedAnchor": false,
           "reference": 172.930899,
           "match": [
-            183,
-            46,
+            232,
+            95,
             46,
             58
           ],
@@ -1699,8 +1699,8 @@
           "estimatedAnchor": false,
           "reference": 172.930899,
           "match": [
-            179,
-            44,
+            228,
+            93,
             46,
             58
           ],
@@ -1717,8 +1717,8 @@
           "estimatedAnchor": false,
           "reference": 174.784468,
           "match": [
-            178,
-            44,
+            227,
+            93,
             47,
             59
           ],
@@ -1735,8 +1735,8 @@
           "estimatedAnchor": false,
           "reference": 174.784468,
           "match": [
-            181,
-            48,
+            230,
+            97,
             46,
             58
           ],
@@ -1753,7 +1753,7 @@
         "locomotion": "f2ad6d9a2c29be6d7a1c241c6d1e3c6d2839ce2b355c1c833c9a584bc42f581a",
         "combat": "016afaac116d6d8c5c862cf3550e72e41ea430a24c323a541e1526c5b09c7f1e"
       },
-      "fingerprint": "0bcf8f7ae273fe3003e54ade41f9047585e48daa96fe07ba31fbf006a0a49a30",
+      "fingerprint": "adf96175f13e35f985abd9f215a07ae1b384a357eee6bd4cb7418c731a7415f4",
       "poses": 64,
       "review": 16,
       "guardReview": 5,
@@ -1767,8 +1767,8 @@
           "estimatedAnchor": false,
           "reference": 165.568907,
           "match": [
-            161,
-            62,
+            210,
+            111,
             62,
             62
           ],
@@ -1785,8 +1785,8 @@
           "estimatedAnchor": false,
           "reference": 165.568907,
           "match": [
-            164,
-            60,
+            213,
+            109,
             61,
             61
           ],
@@ -1803,8 +1803,8 @@
           "estimatedAnchor": false,
           "reference": 165.93482,
           "match": [
-            159,
-            61,
+            208,
+            110,
             62,
             62
           ],
@@ -1821,8 +1821,8 @@
           "estimatedAnchor": false,
           "reference": 165.93482,
           "match": [
-            161,
-            60,
+            210,
+            109,
             63,
             63
           ],
@@ -1839,8 +1839,8 @@
           "estimatedAnchor": false,
           "reference": 166.007165,
           "match": [
-            166,
-            62,
+            215,
+            111,
             61,
             61
           ],
@@ -1857,8 +1857,8 @@
           "estimatedAnchor": false,
           "reference": 166.007165,
           "match": [
-            160,
-            60,
+            209,
+            109,
             61,
             61
           ],
@@ -1875,8 +1875,8 @@
           "estimatedAnchor": false,
           "reference": 165.924251,
           "match": [
-            163,
-            61,
+            212,
+            110,
             62,
             62
           ],
@@ -1893,8 +1893,8 @@
           "estimatedAnchor": false,
           "reference": 165.924251,
           "match": [
-            162,
-            62,
+            211,
+            111,
             62,
             62
           ],
@@ -1911,7 +1911,7 @@
         "locomotion": "9e2bdfc15485202f6c75108e6ecd90e0d13460999dd1dd29a7b1dc72eeae95a6",
         "combat": "5b6c06e81ba5fd34842a7d3b786104b19a70f5bbc43b6fc72edb9236bd267de5"
       },
-      "fingerprint": "90bc8176bf65a512589285d5b58d36216b346e3a42d9a53f12cfbff4675f6e5c",
+      "fingerprint": "7337d904a0ba8652dfbd6745c9a4600b15a7fb4638cd1c85181cb7354e82974d",
       "poses": 68,
       "review": 15,
       "guardReview": 0,
@@ -1925,8 +1925,8 @@
           "estimatedAnchor": false,
           "reference": 229.68566,
           "match": [
-            107,
-            18,
+            156,
+            67,
             46,
             53
           ],
@@ -1943,8 +1943,8 @@
           "estimatedAnchor": false,
           "reference": 229.68566,
           "match": [
-            106,
-            21,
+            155,
+            70,
             45,
             52
           ],
@@ -1961,8 +1961,8 @@
           "estimatedAnchor": false,
           "reference": 230.137952,
           "match": [
-            106,
-            20,
+            155,
+            69,
             45,
             52
           ],
@@ -1979,8 +1979,8 @@
           "estimatedAnchor": false,
           "reference": 230.137952,
           "match": [
-            106,
-            20,
+            155,
+            69,
             44,
             50
           ],
@@ -1997,8 +1997,8 @@
           "estimatedAnchor": false,
           "reference": 231.374466,
           "match": [
-            105,
-            19,
+            154,
+            68,
             45,
             52
           ],
@@ -2015,8 +2015,8 @@
           "estimatedAnchor": false,
           "reference": 231.374466,
           "match": [
-            105,
-            19,
+            154,
+            68,
             45,
             52
           ],
@@ -2033,8 +2033,8 @@
           "estimatedAnchor": false,
           "reference": 229.561646,
           "match": [
-            106,
-            20,
+            155,
+            69,
             45,
             52
           ],
@@ -2051,8 +2051,8 @@
           "estimatedAnchor": false,
           "reference": 229.561646,
           "match": [
-            107,
-            21,
+            156,
+            70,
             43,
             49
           ],
@@ -2069,7 +2069,7 @@
         "locomotion": "68b292e8f85dc7200e48b3dc14cb204f72acb3d4c5e524ae904ed96b52064b0b",
         "combat": "3b8e2ecaa400d0e648b6968b0dd5422d7ef5abb3a3f79f2bb0189c03d21d6f28"
       },
-      "fingerprint": "ca7b8268dc245037bf2b6f3831c363e873af9b1f23ebe6a4fa1bd26648acd5c8",
+      "fingerprint": "688fde0b8fe20c22c370108b54164d7204703ee2f0a9d372c43a77c92fac7d3f",
       "poses": 64,
       "review": 28,
       "guardReview": 8,
@@ -2083,8 +2083,8 @@
           "estimatedAnchor": false,
           "reference": 179.361287,
           "match": [
-            157,
-            36,
+            206,
+            85,
             55,
             62
           ],
@@ -2101,8 +2101,8 @@
           "estimatedAnchor": false,
           "reference": 179.361287,
           "match": [
-            159,
-            36,
+            208,
+            85,
             58,
             65
           ],
@@ -2119,8 +2119,8 @@
           "estimatedAnchor": false,
           "reference": 179.628886,
           "match": [
-            153,
-            35,
+            202,
+            84,
             56,
             63
           ],
@@ -2137,8 +2137,8 @@
           "estimatedAnchor": false,
           "reference": 179.628886,
           "match": [
-            155,
-            36,
+            204,
+            85,
             58,
             65
           ],
@@ -2155,8 +2155,8 @@
           "estimatedAnchor": false,
           "reference": 178.41895,
           "match": [
-            153,
-            36,
+            202,
+            85,
             58,
             65
           ],
@@ -2173,8 +2173,8 @@
           "estimatedAnchor": false,
           "reference": 178.41895,
           "match": [
-            158,
-            37,
+            207,
+            86,
             58,
             65
           ],
@@ -2191,8 +2191,8 @@
           "estimatedAnchor": false,
           "reference": 179.661693,
           "match": [
-            152,
-            34,
+            201,
+            83,
             58,
             65
           ],
@@ -2209,8 +2209,8 @@
           "estimatedAnchor": false,
           "reference": 179.661693,
           "match": [
-            159,
-            36,
+            208,
+            85,
             58,
             65
           ],
@@ -2227,7 +2227,7 @@
         "locomotion": "0d482d4d3da66d692a6c68bce5c092e72122f833f6805c1ae422ed0b43ca99a1",
         "combat": "f13b98ea041b092d887e85e98dec26092c50ec879771af9404de14df5a572d63"
       },
-      "fingerprint": "f97c1cbf5bdd8242aca05a47c1444b56a30f1b5b5676c5306fbbb4a56fe8139d",
+      "fingerprint": "4267928a4902299b34e32754601387d3c6f22e27c208326042016e606e9ed420",
       "poses": 64,
       "review": 35,
       "guardReview": 8,
@@ -2241,8 +2241,8 @@
           "estimatedAnchor": false,
           "reference": 164.538286,
           "match": [
-            129,
-            46,
+            178,
+            95,
             66,
             76
           ],
@@ -2259,8 +2259,8 @@
           "estimatedAnchor": false,
           "reference": 164.538286,
           "match": [
-            127,
-            42,
+            176,
+            91,
             65,
             74
           ],
@@ -2277,8 +2277,8 @@
           "estimatedAnchor": false,
           "reference": 163.913543,
           "match": [
-            126,
-            46,
+            175,
+            95,
             67,
             77
           ],
@@ -2295,8 +2295,8 @@
           "estimatedAnchor": false,
           "reference": 163.913543,
           "match": [
-            127,
-            41,
+            176,
+            90,
             64,
             73
           ],
@@ -2313,8 +2313,8 @@
           "estimatedAnchor": false,
           "reference": 163.469325,
           "match": [
-            127,
-            45,
+            176,
+            94,
             67,
             77
           ],
@@ -2331,8 +2331,8 @@
           "estimatedAnchor": false,
           "reference": 163.469325,
           "match": [
-            121,
-            41,
+            170,
+            90,
             66,
             76
           ],
@@ -2349,8 +2349,8 @@
           "estimatedAnchor": false,
           "reference": 163.323836,
           "match": [
-            130,
-            47,
+            179,
+            96,
             67,
             77
           ],
@@ -2367,8 +2367,8 @@
           "estimatedAnchor": false,
           "reference": 163.323836,
           "match": [
-            124,
-            40,
+            173,
+            89,
             64,
             73
           ],
@@ -2385,7 +2385,7 @@
         "locomotion": "1a8cdbc03e215bce4c43cd0c058ee115c446a5232496d4dca76e4895371f7859",
         "combat": "8a5cca8384a952b9f0fc28fa4b164217b71215f3aac88d59e7ea98be3707eac0"
       },
-      "fingerprint": "1a13b6742adf81d8e8e1b6f90a81bf774b430bc805224702412b69f55247a907",
+      "fingerprint": "80e9558bb41b86a551277f4a496c125b7bb2dd4f0dd084583818049886b7facb",
       "poses": 64,
       "review": 28,
       "guardReview": 5,
@@ -2399,8 +2399,8 @@
           "estimatedAnchor": false,
           "reference": 186.32485,
           "match": [
-            152,
-            25,
+            201,
+            74,
             46,
             54
           ],
@@ -2417,8 +2417,8 @@
           "estimatedAnchor": false,
           "reference": 186.32485,
           "match": [
-            151,
-            24,
+            200,
+            73,
             47,
             55
           ],
@@ -2435,8 +2435,8 @@
           "estimatedAnchor": false,
           "reference": 185.125718,
           "match": [
-            149,
-            25,
+            198,
+            74,
             48,
             56
           ],
@@ -2453,8 +2453,8 @@
           "estimatedAnchor": false,
           "reference": 185.125718,
           "match": [
-            154,
-            25,
+            203,
+            74,
             48,
             56
           ],
@@ -2471,8 +2471,8 @@
           "estimatedAnchor": false,
           "reference": 184.698147,
           "match": [
-            150,
-            25,
+            199,
+            74,
             49,
             58
           ],
@@ -2489,8 +2489,8 @@
           "estimatedAnchor": false,
           "reference": 184.698147,
           "match": [
-            154,
-            25,
+            203,
+            74,
             47,
             55
           ],
@@ -2507,8 +2507,8 @@
           "estimatedAnchor": false,
           "reference": 184.204452,
           "match": [
-            150,
-            25,
+            199,
+            74,
             48,
             56
           ],
@@ -2525,8 +2525,8 @@
           "estimatedAnchor": false,
           "reference": 184.204452,
           "match": [
-            152,
-            24,
+            201,
+            73,
             48,
             56
           ],
@@ -2543,7 +2543,7 @@
         "locomotion": "53bd8c84bd5db252b3dc1c1084bb8e3c7fa5ef271ec21aba50aafea36a150392",
         "combat": "09d1a92f6dbb47aca18a02958ad5ae8cc0385c33160e867de0af53ccdfd0a4a5"
       },
-      "fingerprint": "412ac799585b266dbe720b26392720f6d3cbf1dd95fdfa412d5257825d51296b",
+      "fingerprint": "964e1b8bc4d1f3ac974253640799557a5954938557136d3db98582fffc4bd492",
       "poses": 64,
       "review": 35,
       "guardReview": 8,
@@ -2557,8 +2557,8 @@
           "estimatedAnchor": false,
           "reference": 162.622416,
           "match": [
-            143,
-            62,
+            192,
+            111,
             58,
             67
           ],
@@ -2575,8 +2575,8 @@
           "estimatedAnchor": false,
           "reference": 162.622416,
           "match": [
-            139,
-            62,
+            188,
+            111,
             58,
             67
           ],
@@ -2593,8 +2593,8 @@
           "estimatedAnchor": false,
           "reference": 164.784804,
           "match": [
-            137,
-            62,
+            186,
+            111,
             56,
             66
           ],
@@ -2611,8 +2611,8 @@
           "estimatedAnchor": false,
           "reference": 164.784804,
           "match": [
-            136,
-            59,
+            185,
+            108,
             56,
             66
           ],
@@ -2629,8 +2629,8 @@
           "estimatedAnchor": false,
           "reference": 165.069244,
           "match": [
-            140,
-            61,
+            189,
+            110,
             56,
             66
           ],
@@ -2647,8 +2647,8 @@
           "estimatedAnchor": false,
           "reference": 165.069244,
           "match": [
-            138,
-            60,
+            187,
+            109,
             55,
             65
           ],
@@ -2665,8 +2665,8 @@
           "estimatedAnchor": false,
           "reference": 164.492727,
           "match": [
-            138,
-            59,
+            187,
+            108,
             56,
             66
           ],
@@ -2683,8 +2683,8 @@
           "estimatedAnchor": false,
           "reference": 164.492727,
           "match": [
-            138,
-            59,
+            187,
+            108,
             56,
             66
           ],
@@ -2701,7 +2701,7 @@
         "locomotion": "ed1d006fc533510806bf5c3c96517c24a4fc68a06829886d2fa9e7c922600805",
         "combat": "ab56e3e60cc8bf883093237d9d0bd4cd079656160b1df534e1862e7b05014ba6"
       },
-      "fingerprint": "4506bab972027446041a68951540054d336658c357711cbafcda1d73767b0735",
+      "fingerprint": "d984a4e78754a3546196c9f26853d8b6bd3bd7591351d69a83a6c023e673d594",
       "poses": 64,
       "review": 31,
       "guardReview": 8,
@@ -2715,8 +2715,8 @@
           "estimatedAnchor": false,
           "reference": 169.69475,
           "match": [
-            115,
-            54,
+            164,
+            103,
             66,
             63
           ],
@@ -2733,8 +2733,8 @@
           "estimatedAnchor": false,
           "reference": 169.69475,
           "match": [
-            110,
-            51,
+            159,
+            100,
             66,
             63
           ],
@@ -2751,8 +2751,8 @@
           "estimatedAnchor": false,
           "reference": 167.932353,
           "match": [
-            114,
-            52,
+            163,
+            101,
             67,
             65
           ],
@@ -2769,8 +2769,8 @@
           "estimatedAnchor": false,
           "reference": 167.932353,
           "match": [
-            110,
-            53,
+            159,
+            102,
             66,
             63
           ],
@@ -2787,8 +2787,8 @@
           "estimatedAnchor": false,
           "reference": 168.462656,
           "match": [
-            115,
-            54,
+            164,
+            103,
             66,
             63
           ],
@@ -2805,8 +2805,8 @@
           "estimatedAnchor": false,
           "reference": 168.462656,
           "match": [
-            115,
-            53,
+            164,
+            102,
             66,
             63
           ],
@@ -2823,8 +2823,8 @@
           "estimatedAnchor": false,
           "reference": 167.923267,
           "match": [
-            116,
-            52,
+            165,
+            101,
             67,
             65
           ],
@@ -2841,8 +2841,8 @@
           "estimatedAnchor": false,
           "reference": 167.923267,
           "match": [
-            116,
-            53,
+            165,
+            102,
             66,
             63
           ],
@@ -2859,7 +2859,7 @@
         "locomotion": "739d751c044779fa51e77536347fa95f44b66dde26f629902a52a60e1110852e",
         "combat": "c5286d135ea58cd51a51d0f5d0a798408a83e8df3becec05d510c2dfa2201dc9"
       },
-      "fingerprint": "12d4cade23b7725295a9c715d00d335146710a2999166567550321b76975fc2c",
+      "fingerprint": "5d0607cdb2f94019f5d838ef5fcbba1b927a155745232fd4dc94acbdc42c1a2b",
       "poses": 68,
       "review": 3,
       "guardReview": 0,
@@ -2873,8 +2873,8 @@
           "estimatedAnchor": false,
           "reference": 225.902937,
           "match": [
-            149,
-            19,
+            198,
+            68,
             54,
             51
           ],
@@ -2891,8 +2891,8 @@
           "estimatedAnchor": false,
           "reference": 225.902937,
           "match": [
-            144,
-            19,
+            193,
+            68,
             54,
             51
           ],
@@ -2909,8 +2909,8 @@
           "estimatedAnchor": false,
           "reference": 225.877229,
           "match": [
-            146,
-            19,
+            195,
+            68,
             54,
             51
           ],
@@ -2927,8 +2927,8 @@
           "estimatedAnchor": false,
           "reference": 225.877229,
           "match": [
-            144,
-            20,
+            193,
+            69,
             54,
             51
           ],
@@ -2945,8 +2945,8 @@
           "estimatedAnchor": false,
           "reference": 222.787691,
           "match": [
-            147,
-            19,
+            196,
+            68,
             54,
             51
           ],
@@ -2963,8 +2963,8 @@
           "estimatedAnchor": false,
           "reference": 222.787691,
           "match": [
-            149,
-            21,
+            198,
+            70,
             54,
             51
           ],
@@ -2981,8 +2981,8 @@
           "estimatedAnchor": false,
           "reference": 226.600288,
           "match": [
-            144,
-            20,
+            193,
+            69,
             54,
             51
           ],
@@ -2999,8 +2999,8 @@
           "estimatedAnchor": false,
           "reference": 226.600288,
           "match": [
-            145,
-            20,
+            194,
+            69,
             54,
             51
           ],
@@ -3017,7 +3017,7 @@
         "locomotion": "2b0f31cd117224c9131ff2d365427273bfca6bee7e5085e6ea67472aca46dd88",
         "combat": "d5dd04871df0dd397d6c4186d9128f2319c83a1b6c32cd5464a951698c7cf8e1"
       },
-      "fingerprint": "0bb639d455867203f00132221d81d7bc64309d195dedd2f9ad15796a9e068bd0",
+      "fingerprint": "982de78cabf6a37300538fccfd50259a65b2878ebb398fbaec32dd298a550330",
       "poses": 64,
       "review": 50,
       "guardReview": 8,
@@ -3031,8 +3031,8 @@
           "estimatedAnchor": false,
           "reference": 180.987848,
           "match": [
-            137,
-            34,
+            186,
+            83,
             63,
             69
           ],
@@ -3049,8 +3049,8 @@
           "estimatedAnchor": false,
           "reference": 180.987848,
           "match": [
-            137,
-            35,
+            186,
+            84,
             60,
             66
           ],
@@ -3067,8 +3067,8 @@
           "estimatedAnchor": false,
           "reference": 179.92915,
           "match": [
-            130,
-            34,
+            179,
+            83,
             61,
             67
           ],
@@ -3085,8 +3085,8 @@
           "estimatedAnchor": false,
           "reference": 179.92915,
           "match": [
-            134,
-            35,
+            183,
+            84,
             61,
             67
           ],
@@ -3103,8 +3103,8 @@
           "estimatedAnchor": false,
           "reference": 179.224,
           "match": [
-            130,
-            35,
+            179,
+            84,
             63,
             69
           ],
@@ -3121,8 +3121,8 @@
           "estimatedAnchor": false,
           "reference": 179.224,
           "match": [
-            133,
-            34,
+            182,
+            83,
             61,
             67
           ],
@@ -3139,8 +3139,8 @@
           "estimatedAnchor": false,
           "reference": 180.005685,
           "match": [
-            132,
-            33,
+            181,
+            82,
             61,
             67
           ],
@@ -3157,8 +3157,8 @@
           "estimatedAnchor": false,
           "reference": 180.005685,
           "match": [
-            134,
-            35,
+            183,
+            84,
             61,
             67
           ],
@@ -3175,7 +3175,7 @@
         "locomotion": "9212f222d16d3696d6a3fa48ae58385240a98df2f296b6db235a019b692bf869",
         "combat": "0a82066fdba1b2bb762fb368da0c8dd6de2645f04f917618243d92c215a69ec6"
       },
-      "fingerprint": "36344b3581d429986c5f154d2528455849d04161b191ffbfc004b85b303cf2e5",
+      "fingerprint": "7d8b0e5e9731bf4c3621f52d04efa0817b1a31c1bdac776a1a7a0efba77292cd",
       "poses": 64,
       "review": 52,
       "guardReview": 8,
@@ -3189,8 +3189,8 @@
           "estimatedAnchor": false,
           "reference": 181.044127,
           "match": [
-            132,
-            32,
+            181,
+            81,
             56,
             66
           ],
@@ -3207,8 +3207,8 @@
           "estimatedAnchor": false,
           "reference": 181.044127,
           "match": [
-            135,
-            32,
+            184,
+            81,
             56,
             66
           ],
@@ -3225,8 +3225,8 @@
           "estimatedAnchor": false,
           "reference": 180.417708,
           "match": [
-            131,
-            32,
+            180,
+            81,
             55,
             65
           ],
@@ -3243,8 +3243,8 @@
           "estimatedAnchor": false,
           "reference": 180.417708,
           "match": [
-            140,
-            32,
+            189,
+            81,
             55,
             65
           ],
@@ -3261,8 +3261,8 @@
           "estimatedAnchor": false,
           "reference": 180.364394,
           "match": [
-            133,
-            34,
+            182,
+            83,
             56,
             66
           ],
@@ -3279,8 +3279,8 @@
           "estimatedAnchor": false,
           "reference": 180.364394,
           "match": [
-            136,
-            31,
+            185,
+            80,
             55,
             65
           ],
@@ -3297,8 +3297,8 @@
           "estimatedAnchor": false,
           "reference": 180.452991,
           "match": [
-            135,
-            30,
+            184,
+            79,
             56,
             66
           ],
@@ -3315,8 +3315,8 @@
           "estimatedAnchor": false,
           "reference": 180.452991,
           "match": [
-            136,
-            31,
+            185,
+            80,
             56,
             66
           ],
@@ -3333,7 +3333,7 @@
         "locomotion": "c6c29ab9a16f7434c92f370470ea94027feb44fc554098cae90d991c49843c1a",
         "combat": "e9c477be7f979f14af802e2d0cd7cbbe109b6ec245e06145f1982388cf33d299"
       },
-      "fingerprint": "1134de6c27b96e055714c88e1bfae70a06a914495f2e8d61f80f091233f01e7c",
+      "fingerprint": "0b91e59764a9c116c0350c90b370e8673c9fa97ffa084857f08b25319613fc60",
       "poses": 64,
       "review": 50,
       "guardReview": 8,
@@ -3347,8 +3347,8 @@
           "estimatedAnchor": false,
           "reference": 175.253015,
           "match": [
-            148,
-            39,
+            197,
+            88,
             62,
             64
           ],
@@ -3365,8 +3365,8 @@
           "estimatedAnchor": false,
           "reference": 175.253015,
           "match": [
-            156,
-            39,
+            205,
+            88,
             61,
             62
           ],
@@ -3383,8 +3383,8 @@
           "estimatedAnchor": false,
           "reference": 176.321492,
           "match": [
-            150,
-            40,
+            199,
+            89,
             61,
             62
           ],
@@ -3401,8 +3401,8 @@
           "estimatedAnchor": false,
           "reference": 176.321492,
           "match": [
-            151,
-            39,
+            200,
+            88,
             61,
             62
           ],
@@ -3419,8 +3419,8 @@
           "estimatedAnchor": false,
           "reference": 175.910597,
           "match": [
-            153,
-            40,
+            202,
+            89,
             61,
             62
           ],
@@ -3437,8 +3437,8 @@
           "estimatedAnchor": false,
           "reference": 175.910597,
           "match": [
-            150,
-            40,
+            199,
+            89,
             61,
             62
           ],
@@ -3455,8 +3455,8 @@
           "estimatedAnchor": false,
           "reference": 175.518928,
           "match": [
-            155,
-            40,
+            204,
+            89,
             61,
             62
           ],
@@ -3473,8 +3473,8 @@
           "estimatedAnchor": false,
           "reference": 175.518928,
           "match": [
-            159,
-            39,
+            208,
+            88,
             60,
             61
           ],
@@ -3491,7 +3491,7 @@
         "locomotion": "788d63468214ccb7fa39019867d098f894db256990e26cdcfaa7ceac3e97de6f",
         "combat": "07351d478225e0610c934455166fcf363391d398c6d7f515705c7cc75161a280"
       },
-      "fingerprint": "081b506e6884643229b6b7956ca6bc22d0bff0cc0d909365ff852ac38a52ce6d",
+      "fingerprint": "8a4a337e1c96b7d897e6fd4dd34c5ae9479f9c9ba17e464b1f745cd0b2826856",
       "poses": 64,
       "review": 26,
       "guardReview": 1,
@@ -3505,8 +3505,8 @@
           "estimatedAnchor": false,
           "reference": 166.663824,
           "match": [
-            120,
-            60,
+            169,
+            109,
             61,
             58
           ],
@@ -3523,8 +3523,8 @@
           "estimatedAnchor": false,
           "reference": 166.663824,
           "match": [
-            118,
-            60,
+            167,
+            109,
             61,
             58
           ],
@@ -3541,8 +3541,8 @@
           "estimatedAnchor": false,
           "reference": 166.826882,
           "match": [
-            119,
-            59,
+            168,
+            108,
             64,
             61
           ],
@@ -3559,8 +3559,8 @@
           "estimatedAnchor": false,
           "reference": 166.826882,
           "match": [
-            115,
-            59,
+            164,
+            108,
             60,
             57
           ],
@@ -3577,8 +3577,8 @@
           "estimatedAnchor": false,
           "reference": 167.299914,
           "match": [
-            114,
-            60,
+            163,
+            109,
             61,
             58
           ],
@@ -3595,8 +3595,8 @@
           "estimatedAnchor": false,
           "reference": 167.299914,
           "match": [
-            117,
-            59,
+            166,
+            108,
             61,
             58
           ],
@@ -3613,8 +3613,8 @@
           "estimatedAnchor": false,
           "reference": 167.292399,
           "match": [
-            118,
-            59,
+            167,
+            108,
             61,
             58
           ],
@@ -3631,8 +3631,8 @@
           "estimatedAnchor": false,
           "reference": 167.292399,
           "match": [
-            115,
-            60,
+            164,
+            109,
             58,
             55
           ],
@@ -3649,7 +3649,7 @@
         "locomotion": "955f31749e0e11de6f8b3b950b1c1a6fe506d4684b940ebf0f339e25cc216494",
         "combat": "b5ab339414f6bbeba56e6964f4bd0187546db0cf8f67c022842f4350de4b38c3"
       },
-      "fingerprint": "5ba71348153df8c607404433e51bdbaeb31c515ca316ec68481c0def586901cc",
+      "fingerprint": "52371421a7bfc00d315ad0abc3d759c237b9eed9670de7996112728fd8b1dc34",
       "poses": 64,
       "review": 31,
       "guardReview": 8,
@@ -3663,8 +3663,8 @@
           "estimatedAnchor": false,
           "reference": 172.769001,
           "match": [
-            136,
-            58,
+            185,
+            107,
             67,
             65
           ],
@@ -3681,8 +3681,8 @@
           "estimatedAnchor": false,
           "reference": 172.769001,
           "match": [
-            136,
-            58,
+            185,
+            107,
             66,
             63
           ],
@@ -3699,8 +3699,8 @@
           "estimatedAnchor": false,
           "reference": 172.055616,
           "match": [
-            137,
-            57,
+            186,
+            106,
             66,
             63
           ],
@@ -3717,8 +3717,8 @@
           "estimatedAnchor": false,
           "reference": 172.055616,
           "match": [
-            135,
-            59,
+            184,
+            108,
             64,
             62
           ],
@@ -3735,8 +3735,8 @@
           "estimatedAnchor": false,
           "reference": 172.016507,
           "match": [
-            137,
-            55,
+            186,
+            104,
             67,
             65
           ],
@@ -3753,8 +3753,8 @@
           "estimatedAnchor": false,
           "reference": 172.016507,
           "match": [
-            134,
-            58,
+            183,
+            107,
             67,
             65
           ],
@@ -3771,8 +3771,8 @@
           "estimatedAnchor": false,
           "reference": 173.765589,
           "match": [
-            133,
-            57,
+            182,
+            106,
             66,
             63
           ],
@@ -3789,8 +3789,8 @@
           "estimatedAnchor": false,
           "reference": 173.765589,
           "match": [
-            133,
-            56,
+            182,
+            105,
             67,
             65
           ],
@@ -3807,7 +3807,7 @@
         "locomotion": "3d5fa36b9256563e08976f51ba246ecbea1fcb4d339bfdfb0d2f38921b3c12f1",
         "combat": "ce22fb2bfff5b467093ecdd4122c17f4eba9a4718f64ea5c36a93cc993b88ab7"
       },
-      "fingerprint": "d10665b288305b9354f8b64e5c0cc364885586d133c54b8946afc88c758e56a3",
+      "fingerprint": "b6cddb6d501989cc7542332c1691e5d835f18e8e68f54893acd02e417b097ae5",
       "poses": 68,
       "review": 8,
       "guardReview": 1,
@@ -3821,8 +3821,8 @@
           "estimatedAnchor": false,
           "reference": 213.415856,
           "match": [
-            167,
-            55,
+            216,
+            104,
             56,
             54
           ],
@@ -3839,8 +3839,8 @@
           "estimatedAnchor": false,
           "reference": 213.415856,
           "match": [
-            157,
-            50,
+            206,
+            99,
             56,
             54
           ],
@@ -3857,8 +3857,8 @@
           "estimatedAnchor": false,
           "reference": 213.421643,
           "match": [
-            164,
-            52,
+            213,
+            101,
             58,
             56
           ],
@@ -3875,8 +3875,8 @@
           "estimatedAnchor": false,
           "reference": 213.421643,
           "match": [
-            161,
-            51,
+            210,
+            100,
             58,
             56
           ],
@@ -3893,8 +3893,8 @@
           "estimatedAnchor": false,
           "reference": 212.375473,
           "match": [
-            163,
-            53,
+            212,
+            102,
             58,
             56
           ],
@@ -3911,8 +3911,8 @@
           "estimatedAnchor": false,
           "reference": 212.375473,
           "match": [
-            158,
-            51,
+            207,
+            100,
             58,
             56
           ],
@@ -3929,8 +3929,8 @@
           "estimatedAnchor": false,
           "reference": 210.221368,
           "match": [
-            166,
-            50,
+            215,
+            99,
             58,
             56
           ],
@@ -3947,8 +3947,8 @@
           "estimatedAnchor": false,
           "reference": 210.221368,
           "match": [
-            154,
-            62,
+            203,
+            111,
             49,
             47
           ],
@@ -3965,7 +3965,7 @@
         "locomotion": "84ae23d943c66b95d5dae2c91f2cb5477660971b70ce799b390068441faef7bb",
         "combat": "28012883f1926ca9ea4a70b28cbcd536f0a57e3056c13710b5c4769d7bc2bbaa"
       },
-      "fingerprint": "fc0f3d3d47fcdc6852aed2cf7c7d45453594c935b094ce1498335f68818d75a9",
+      "fingerprint": "b6556cc1c8bc33a292eab8dc0d63276bae49220562965a171a2cd00a7bbbce04",
       "poses": 64,
       "review": 38,
       "guardReview": 8,
@@ -3979,8 +3979,8 @@
           "estimatedAnchor": false,
           "reference": 176.667964,
           "match": [
-            160,
-            42,
+            209,
+            91,
             65,
             67
           ],
@@ -3997,8 +3997,8 @@
           "estimatedAnchor": false,
           "reference": 176.667964,
           "match": [
-            153,
-            42,
+            202,
+            91,
             62,
             65
           ],
@@ -4015,8 +4015,8 @@
           "estimatedAnchor": false,
           "reference": 176.616341,
           "match": [
-            158,
-            42,
+            207,
+            91,
             62,
             65
           ],
@@ -4033,8 +4033,8 @@
           "estimatedAnchor": false,
           "reference": 176.616341,
           "match": [
-            155,
-            40,
+            204,
+            89,
             62,
             65
           ],
@@ -4051,8 +4051,8 @@
           "estimatedAnchor": false,
           "reference": 174.656452,
           "match": [
-            159,
-            42,
+            208,
+            91,
             65,
             67
           ],
@@ -4069,8 +4069,8 @@
           "estimatedAnchor": false,
           "reference": 174.656452,
           "match": [
-            155,
-            43,
+            204,
+            92,
             61,
             63
           ],
@@ -4087,8 +4087,8 @@
           "estimatedAnchor": false,
           "reference": 174.536712,
           "match": [
-            157,
-            43,
+            206,
+            92,
             64,
             66
           ],
@@ -4105,8 +4105,8 @@
           "estimatedAnchor": false,
           "reference": 174.536712,
           "match": [
-            157,
-            42,
+            206,
+            91,
             62,
             65
           ],
@@ -4123,7 +4123,7 @@
         "locomotion": "894e449a1ec2af8865b104d09087483c08abdaed2a9540092128d30292f7fd65",
         "combat": "81dabd18ff7e2e6ef75bce9ddb893593222331dc8b76f0411c18f818e9512ea1"
       },
-      "fingerprint": "8c7b14eb28e6577e527436cf928295603417fe44e38b747a4c82003baa8ff393",
+      "fingerprint": "28fff72fec9908ae0f785bfe672b8cfba3da10ed736377348d280af6706277ad",
       "poses": 64,
       "review": 8,
       "guardReview": 0,
@@ -4137,8 +4137,8 @@
           "estimatedAnchor": false,
           "reference": 170.705632,
           "match": [
-            166,
-            62,
+            215,
+            111,
             48,
             56
           ],
@@ -4155,8 +4155,8 @@
           "estimatedAnchor": false,
           "reference": 170.705632,
           "match": [
-            157,
-            60,
+            206,
+            109,
             48,
             56
           ],
@@ -4173,8 +4173,8 @@
           "estimatedAnchor": false,
           "reference": 167.738807,
           "match": [
-            170,
-            63,
+            219,
+            112,
             48,
             56
           ],
@@ -4191,8 +4191,8 @@
           "estimatedAnchor": false,
           "reference": 167.738807,
           "match": [
-            155,
-            59,
+            204,
+            108,
             51,
             59
           ],
@@ -4209,8 +4209,8 @@
           "estimatedAnchor": false,
           "reference": 169.03192,
           "match": [
-            169,
-            62,
+            218,
+            111,
             48,
             56
           ],
@@ -4227,8 +4227,8 @@
           "estimatedAnchor": false,
           "reference": 169.03192,
           "match": [
-            161,
-            58,
+            210,
+            107,
             48,
             56
           ],
@@ -4245,8 +4245,8 @@
           "estimatedAnchor": false,
           "reference": 170.935712,
           "match": [
-            164,
-            61,
+            213,
+            110,
             48,
             56
           ],
@@ -4263,8 +4263,8 @@
           "estimatedAnchor": false,
           "reference": 170.935712,
           "match": [
-            153,
-            62,
+            202,
+            111,
             48,
             56
           ],
@@ -4281,7 +4281,7 @@
         "locomotion": "fcc1d1b288de90c3692b1ae87ffc51f121122673dccb06f1258a4d1e2111ec50",
         "combat": "3beb6d346c04f7537f96323353fc7ed70c7f68e9c37ae69bb342bd372b6f1749"
       },
-      "fingerprint": "ea4694474c81c577ef49ade09200c824c9e6d6ac9c5aca8469e0e41266b70a44",
+      "fingerprint": "27c689f77c31d975c6be51631c053daf2abe7312c39af81da4cdc0017ed3e8ae",
       "poses": 64,
       "review": 33,
       "guardReview": 8,
@@ -4295,8 +4295,8 @@
           "estimatedAnchor": false,
           "reference": 167.186586,
           "match": [
-            165,
-            52,
+            214,
+            101,
             38,
             48
           ],
@@ -4313,8 +4313,8 @@
           "estimatedAnchor": false,
           "reference": 167.186586,
           "match": [
-            149,
-            66,
+            198,
+            115,
             47,
             56
           ],
@@ -4331,8 +4331,8 @@
           "estimatedAnchor": true,
           "reference": 164.582689,
           "match": [
-            143,
-            79,
+            192,
+            128,
             38,
             38
           ],
@@ -4349,8 +4349,8 @@
           "estimatedAnchor": false,
           "reference": 164.582689,
           "match": [
-            152,
-            70,
+            201,
+            119,
             44,
             52
           ],
@@ -4367,8 +4367,8 @@
           "estimatedAnchor": true,
           "reference": 164.083792,
           "match": [
-            145,
-            57,
+            194,
+            106,
             40,
             48
           ],
@@ -4385,8 +4385,8 @@
           "estimatedAnchor": false,
           "reference": 164.083792,
           "match": [
-            152,
-            71,
+            201,
+            120,
             47,
             56
           ],
@@ -4403,8 +4403,8 @@
           "estimatedAnchor": true,
           "reference": 165.843784,
           "match": [
-            142,
-            77,
+            191,
+            126,
             36,
             36
           ],
@@ -4421,8 +4421,8 @@
           "estimatedAnchor": false,
           "reference": 165.843784,
           "match": [
-            149,
-            67,
+            198,
+            116,
             47,
             56
           ],
@@ -4439,7 +4439,7 @@
         "locomotion": "69a70e20e83b6494756162a0b2d8985af809c48fde8420ff22e946cfe3b17b96",
         "combat": "6d7dccb71af0056c1cadbdeb74f801ac6ccf1d74515150281f2c326f05fe1ada"
       },
-      "fingerprint": "662b0728f7f240bd7f7b7708ffaf6af3009bad13369f4d08553c0ebeafc10d48",
+      "fingerprint": "8d5b32fd9eefae4a889da8feede5eaaa507685f48cc3f0aa62bede46a1e7ba71",
       "poses": 64,
       "review": 43,
       "guardReview": 7,
@@ -4453,8 +4453,8 @@
           "estimatedAnchor": false,
           "reference": 168.305079,
           "match": [
-            154,
-            57,
+            203,
+            106,
             51,
             61
           ],
@@ -4471,8 +4471,8 @@
           "estimatedAnchor": false,
           "reference": 168.305079,
           "match": [
-            137,
-            49,
+            186,
+            98,
             54,
             65
           ],
@@ -4489,8 +4489,8 @@
           "estimatedAnchor": false,
           "reference": 166.287777,
           "match": [
-            158,
-            55,
+            207,
+            104,
             53,
             63
           ],
@@ -4507,8 +4507,8 @@
           "estimatedAnchor": false,
           "reference": 166.287777,
           "match": [
-            153,
-            55,
+            202,
+            104,
             54,
             65
           ],
@@ -4525,8 +4525,8 @@
           "estimatedAnchor": false,
           "reference": 165.570561,
           "match": [
-            160,
-            55,
+            209,
+            104,
             53,
             63
           ],
@@ -4543,8 +4543,8 @@
           "estimatedAnchor": false,
           "reference": 165.570561,
           "match": [
-            163,
-            47,
+            212,
+            96,
             54,
             65
           ],
@@ -4561,8 +4561,8 @@
           "estimatedAnchor": false,
           "reference": 165.678825,
           "match": [
-            156,
-            54,
+            205,
+            103,
             54,
             65
           ],
@@ -4579,8 +4579,8 @@
           "estimatedAnchor": false,
           "reference": 165.678825,
           "match": [
-            156,
-            55,
+            205,
+            104,
             53,
             63
           ],
@@ -4597,7 +4597,7 @@
         "locomotion": "8a50fab2bd03bf2caca380a18e764f975ac2bdf43b7bcd0b84323523d7f2cf24",
         "combat": "9f49483501d260845f108d6843dce8a1938d0ea909a68cb077f6182d67c0e751"
       },
-      "fingerprint": "543c972bceceb0f3c037c4109cca0784071b43299f031f8011e1c0d0893a1af7",
+      "fingerprint": "8c3e54e06797852ff5eb5f78cfcb81dfa90deb5bae315ae67644e5c9ed2e5a0f",
       "poses": 64,
       "review": 25,
       "guardReview": 7,
@@ -4611,8 +4611,8 @@
           "estimatedAnchor": false,
           "reference": 166.473341,
           "match": [
-            178,
-            60,
+            227,
+            109,
             55,
             65
           ],
@@ -4629,8 +4629,8 @@
           "estimatedAnchor": false,
           "reference": 166.473341,
           "match": [
-            190,
-            61,
+            239,
+            110,
             52,
             61
           ],
@@ -4647,8 +4647,8 @@
           "estimatedAnchor": false,
           "reference": 167.923891,
           "match": [
-            181,
-            57,
+            230,
+            106,
             54,
             63
           ],
@@ -4665,8 +4665,8 @@
           "estimatedAnchor": false,
           "reference": 167.923891,
           "match": [
-            171,
-            57,
+            220,
+            106,
             53,
             62
           ],
@@ -4683,8 +4683,8 @@
           "estimatedAnchor": false,
           "reference": 167.409123,
           "match": [
-            180,
-            64,
+            229,
+            113,
             53,
             62
           ],
@@ -4701,8 +4701,8 @@
           "estimatedAnchor": false,
           "reference": 167.409123,
           "match": [
-            179,
-            61,
+            228,
+            110,
             53,
             62
           ],
@@ -4719,8 +4719,8 @@
           "estimatedAnchor": false,
           "reference": 167.070472,
           "match": [
-            184,
-            60,
+            233,
+            109,
             53,
             62
           ],
@@ -4737,8 +4737,8 @@
           "estimatedAnchor": false,
           "reference": 167.070472,
           "match": [
-            184,
-            57,
+            233,
+            106,
             53,
             62
           ],
@@ -4755,7 +4755,7 @@
         "locomotion": "22807ac210c1187ea0c83bac52eb18d6886cb36bf5619b7eda577104fa9c176f",
         "combat": "2e64b0239ada3c2914f67c7deb043c186c78d92d387f30dd823f68aa321e0b7a"
       },
-      "fingerprint": "84cb6343a67ac617d5b7d8a2dfad253429a62942dfd82d154771d9d58fd77ad7",
+      "fingerprint": "8f1ce702d7914baeeab0e36cece9a336084860105645314dfb4d3d4a73d11afb",
       "poses": 68,
       "review": 27,
       "guardReview": 0,
@@ -4769,8 +4769,8 @@
           "estimatedAnchor": false,
           "reference": 358.172997,
           "match": [
-            150,
-            17,
+            199,
+            66,
             47,
             49
           ],
@@ -4787,8 +4787,8 @@
           "estimatedAnchor": false,
           "reference": 358.172997,
           "match": [
-            148,
-            15,
+            197,
+            64,
             49,
             51
           ],
@@ -4805,8 +4805,8 @@
           "estimatedAnchor": false,
           "reference": 226.944874,
           "match": [
-            154,
-            21,
+            203,
+            70,
             47,
             49
           ],
@@ -4823,8 +4823,8 @@
           "estimatedAnchor": false,
           "reference": 226.944874,
           "match": [
-            152,
-            21,
+            201,
+            70,
             47,
             49
           ],
@@ -4841,8 +4841,8 @@
           "estimatedAnchor": false,
           "reference": 226.746503,
           "match": [
-            154,
-            23,
+            203,
+            72,
             47,
             49
           ],
@@ -4859,8 +4859,8 @@
           "estimatedAnchor": false,
           "reference": 226.746503,
           "match": [
-            152,
-            22,
+            201,
+            71,
             47,
             49
           ],
@@ -4877,8 +4877,8 @@
           "estimatedAnchor": false,
           "reference": 227.686868,
           "match": [
-            150,
-            21,
+            199,
+            70,
             48,
             50
           ],
@@ -4895,8 +4895,8 @@
           "estimatedAnchor": false,
           "reference": 227.686868,
           "match": [
-            151,
-            20,
+            200,
+            69,
             47,
             49
           ],
@@ -4913,7 +4913,7 @@
         "locomotion": "f3288d5d532b4ff0a1b91f3c135a002a279e0d28e882f1d476df1612326359a3",
         "combat": "473e883306fd37131bef19f5096368a0b70737137170156e1c2edd9468a68691"
       },
-      "fingerprint": "ded88ca3472deddf0e39e47f0de1a7db595286dac426581592cb5943efda5cd0",
+      "fingerprint": "67c98d1357a274631a7a7d48a1c1cbb86cbf0822e8561fd23951ff32e1246ab1",
       "poses": 64,
       "review": 37,
       "guardReview": 7,
@@ -4927,8 +4927,8 @@
           "estimatedAnchor": false,
           "reference": 177.954156,
           "match": [
-            170,
-            34,
+            219,
+            83,
             58,
             67
           ],
@@ -4945,8 +4945,8 @@
           "estimatedAnchor": false,
           "reference": 177.954156,
           "match": [
-            170,
-            34,
+            219,
+            83,
             53,
             62
           ],
@@ -4963,8 +4963,8 @@
           "estimatedAnchor": false,
           "reference": 180.85045,
           "match": [
-            165,
-            33,
+            214,
+            82,
             54,
             63
           ],
@@ -4981,8 +4981,8 @@
           "estimatedAnchor": false,
           "reference": 180.85045,
           "match": [
-            164,
-            32,
+            213,
+            81,
             53,
             62
           ],
@@ -4999,8 +4999,8 @@
           "estimatedAnchor": false,
           "reference": 179.098548,
           "match": [
-            170,
-            30,
+            219,
+            79,
             53,
             62
           ],
@@ -5017,8 +5017,8 @@
           "estimatedAnchor": false,
           "reference": 179.098548,
           "match": [
-            170,
-            31,
+            219,
+            80,
             53,
             62
           ],
@@ -5035,8 +5035,8 @@
           "estimatedAnchor": false,
           "reference": 179.26257,
           "match": [
-            169,
-            31,
+            218,
+            80,
             53,
             62
           ],
@@ -5053,8 +5053,8 @@
           "estimatedAnchor": false,
           "reference": 179.26257,
           "match": [
-            171,
-            32,
+            220,
+            81,
             52,
             61
           ],
@@ -5071,7 +5071,7 @@
         "locomotion": "36b1e6c93332ac807a7e4095e9c6bedf771b8d9d9e434bc6bc9b4eb8414d9663",
         "combat": "e6a7c15e05ed64319aa47ec192b9749d6ee6ae048c25687b3d6ad4f64beb5185"
       },
-      "fingerprint": "82618d7a74fea33afb1492860c7dbcd87576ce5adb0334a528ac520d64763cca",
+      "fingerprint": "47231d3cb0c4dc1fda7ddaa5d65e7bed12d6ecb8d8e57de10ba5d8256b7af4f2",
       "poses": 64,
       "review": 13,
       "guardReview": 2,
@@ -5085,8 +5085,8 @@
           "estimatedAnchor": false,
           "reference": 173.56528,
           "match": [
-            178,
-            42,
+            227,
+            91,
             50,
             61
           ],
@@ -5103,8 +5103,8 @@
           "estimatedAnchor": false,
           "reference": 173.56528,
           "match": [
-            165,
-            39,
+            214,
+            88,
             56,
             66
           ],
@@ -5121,8 +5121,8 @@
           "estimatedAnchor": false,
           "reference": 170.597718,
           "match": [
-            183,
-            43,
+            232,
+            92,
             51,
             62
           ],
@@ -5139,8 +5139,8 @@
           "estimatedAnchor": false,
           "reference": 170.597718,
           "match": [
-            182,
-            42,
+            231,
+            91,
             50,
             61
           ],
@@ -5157,8 +5157,8 @@
           "estimatedAnchor": false,
           "reference": 173.178838,
           "match": [
-            179,
-            40,
+            228,
+            89,
             50,
             61
           ],
@@ -5175,8 +5175,8 @@
           "estimatedAnchor": false,
           "reference": 173.178838,
           "match": [
-            178,
-            43,
+            227,
+            92,
             48,
             59
           ],
@@ -5193,8 +5193,8 @@
           "estimatedAnchor": false,
           "reference": 174.252659,
           "match": [
-            178,
-            43,
+            227,
+            92,
             48,
             59
           ],
@@ -5211,8 +5211,8 @@
           "estimatedAnchor": false,
           "reference": 174.252659,
           "match": [
-            176,
-            41,
+            225,
+            90,
             47,
             58
           ],
@@ -5229,7 +5229,7 @@
         "locomotion": "3230249b98214d5e624f49662a799fa882fde8271f4cec0fb73f6e70949e930b",
         "combat": "06c0028dffe52c471ba7916863ddc534caf632f22d16880172b3a11a3e3e4f4e"
       },
-      "fingerprint": "8a8a802d3aa3fa677828f285c157c7eddc17d537552c8c0937765a526965231b",
+      "fingerprint": "9fe80414657d61ac4936ee3b9dfee486024f780c3dcf61bb984b4c043cacb671",
       "poses": 64,
       "review": 29,
       "guardReview": 4,
@@ -5243,8 +5243,8 @@
           "estimatedAnchor": false,
           "reference": 173.509218,
           "match": [
-            156,
-            40,
+            205,
+            89,
             49,
             63
           ],
@@ -5261,8 +5261,8 @@
           "estimatedAnchor": false,
           "reference": 173.509218,
           "match": [
-            152,
-            39,
+            201,
+            88,
             47,
             61
           ],
@@ -5279,8 +5279,8 @@
           "estimatedAnchor": false,
           "reference": 172.419579,
           "match": [
-            155,
-            41,
+            204,
+            90,
             48,
             62
           ],
@@ -5297,8 +5297,8 @@
           "estimatedAnchor": false,
           "reference": 172.419579,
           "match": [
-            153,
-            40,
+            202,
+            89,
             48,
             62
           ],
@@ -5315,8 +5315,8 @@
           "estimatedAnchor": false,
           "reference": 173.845787,
           "match": [
-            152,
-            40,
+            201,
+            89,
             47,
             61
           ],
@@ -5333,8 +5333,8 @@
           "estimatedAnchor": false,
           "reference": 173.845787,
           "match": [
-            152,
-            38,
+            201,
+            87,
             47,
             61
           ],
@@ -5351,8 +5351,8 @@
           "estimatedAnchor": false,
           "reference": 172.634293,
           "match": [
-            153,
-            39,
+            202,
+            88,
             48,
             62
           ],
@@ -5369,8 +5369,8 @@
           "estimatedAnchor": false,
           "reference": 172.634293,
           "match": [
-            153,
-            38,
+            202,
+            87,
             47,
             61
           ],
@@ -5387,7 +5387,7 @@
         "locomotion": "7baa46b63612e1f3598bd0e77757b397ce2429f4d29bf4dd4a8f5110678d1cf4",
         "combat": "2d433c031cca3bf5fd4d865e5594cd7f7ca7b0c429ccb8ca720a82c786b1119d"
       },
-      "fingerprint": "0f01cf2377ec10317a29a1defbe46a9319e5eb5e748977de3728b469ba670e98",
+      "fingerprint": "b064992cc27ef2b4f74729ebfac97f71215028e735c81aef6857208a958a5d2b",
       "poses": 64,
       "review": 43,
       "guardReview": 8,
@@ -5401,8 +5401,8 @@
           "estimatedAnchor": false,
           "reference": 167.879187,
           "match": [
-            163,
-            64,
+            212,
+            113,
             52,
             65
           ],
@@ -5419,8 +5419,8 @@
           "estimatedAnchor": false,
           "reference": 167.879187,
           "match": [
-            177,
-            64,
+            226,
+            113,
             51,
             63
           ],
@@ -5437,8 +5437,8 @@
           "estimatedAnchor": false,
           "reference": 168.035684,
           "match": [
-            162,
-            63,
+            211,
+            112,
             51,
             63
           ],
@@ -5455,8 +5455,8 @@
           "estimatedAnchor": false,
           "reference": 168.035684,
           "match": [
-            166,
-            60,
+            215,
+            109,
             52,
             65
           ],
@@ -5473,8 +5473,8 @@
           "estimatedAnchor": false,
           "reference": 166.656942,
           "match": [
-            163,
-            63,
+            212,
+            112,
             51,
             63
           ],
@@ -5491,8 +5491,8 @@
           "estimatedAnchor": false,
           "reference": 166.656942,
           "match": [
-            171,
-            63,
+            220,
+            112,
             51,
             63
           ],
@@ -5509,8 +5509,8 @@
           "estimatedAnchor": false,
           "reference": 168.885257,
           "match": [
-            160,
-            60,
+            209,
+            109,
             52,
             65
           ],
@@ -5527,8 +5527,8 @@
           "estimatedAnchor": false,
           "reference": 168.885257,
           "match": [
-            166,
-            60,
+            215,
+            109,
             50,
             62
           ],
@@ -5545,7 +5545,7 @@
         "locomotion": "d31153f6273b2599002c97d21890d893acc4a2e8975d251d9470e3837cb5ea11",
         "combat": "b5053891adf833bc2e23dd8ad5aefe161b8fbbfd92da1d3c640f059c3930ea1a"
       },
-      "fingerprint": "ed26b3b55578f9d8554caf50b0dabf39338e75dc1958de63ad03479800babe63",
+      "fingerprint": "85f390dec77708f56b30fb87980a9514ecce7c6ae74fdb0df23f3c7f39f5d483",
       "poses": 64,
       "review": 17,
       "guardReview": 2,
@@ -5559,8 +5559,8 @@
           "estimatedAnchor": false,
           "reference": 171.65633,
           "match": [
-            165,
-            57,
+            214,
+            106,
             50,
             61
           ],
@@ -5577,8 +5577,8 @@
           "estimatedAnchor": false,
           "reference": 171.65633,
           "match": [
-            155,
-            52,
+            204,
+            101,
             51,
             62
           ],
@@ -5595,8 +5595,8 @@
           "estimatedAnchor": false,
           "reference": 171.453218,
           "match": [
-            163,
-            58,
+            212,
+            107,
             48,
             59
           ],
@@ -5613,8 +5613,8 @@
           "estimatedAnchor": false,
           "reference": 171.453218,
           "match": [
-            159,
-            57,
+            208,
+            106,
             45,
             55
           ],
@@ -5631,8 +5631,8 @@
           "estimatedAnchor": false,
           "reference": 172.584507,
           "match": [
-            158,
-            58,
+            207,
+            107,
             48,
             59
           ],
@@ -5649,8 +5649,8 @@
           "estimatedAnchor": false,
           "reference": 172.584507,
           "match": [
-            151,
-            53,
+            200,
+            102,
             50,
             61
           ],
@@ -5667,8 +5667,8 @@
           "estimatedAnchor": false,
           "reference": 170.124146,
           "match": [
-            163,
-            57,
+            212,
+            106,
             48,
             59
           ],
@@ -5685,8 +5685,8 @@
           "estimatedAnchor": false,
           "reference": 170.124146,
           "match": [
-            160,
-            58,
+            209,
+            107,
             48,
             59
           ],
@@ -5696,5 +5696,7 @@
         }
       ]
     }
-  ]
+  ],
+  "toolSha256": "1c77048f35952ce1599cee1c49da9e2fbe27ed04459851d0a975ba779c3c2d88",
+  "normalizedPaddingWorld": 32
 }

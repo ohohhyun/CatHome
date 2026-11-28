@@ -1,0 +1,18 @@
+{
+  "id": "bane-lunar-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "bane-lunar-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-c77afd8b-2b46-4f52-9b4e-a05482f8450f.png",
+  "referenceFile": "art/key-art/bane-lunar.webp",
+  "referenceSha256": "8b73dc48c8df7bd4044270a9a01e82678c894330242572e085b44e9d67729533",
+  "approved": false,
+  "rawSha256": "6aeda2ecc9dd8970295c86ba0fa2edf159fc6ed6f65b973e4af3259e5702227d",
+  "rawBytes": 2790665
+}

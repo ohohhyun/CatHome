@@ -1,0 +1,18 @@
+{
+  "id": "aria-combat-action2",
+  "kind": "combat-part",
+  "basic": true,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 170,
+  "targetAsset": "aria-combat",
+  "offset": 16,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-49ef4e49-675e-4dc2-b85a-8f88509f030f.png",
+  "reference": "aria-neutral-reference-v11.png",
+  "replacesRejectedRawSha256": "e2aec489b94add0bc4b5251ffcfaecedc91bbd798e4fe01dfef952001fc916b5",
+  "approved": false,
+  "rawSha256": "6695299ea1961aadffc91bf7834897bf9807f3c0ed75c5588e57b63f6965971e",
+  "rawBytes": 2428265
+}

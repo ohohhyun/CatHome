@@ -1,0 +1,18 @@
+{
+  "id": "sera-ember-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "sera-ember-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-b409f760-9b5d-4c60-a0d9-54c53429bacf.png",
+  "referenceFile": "art/key-art/sera-ember.webp",
+  "referenceSha256": "44b54db450cdb8f1095b7fd47edcb4d0764e5bddc80441399db57d1dfb1c0568",
+  "approved": false,
+  "rawSha256": "9307c44019202409cb01f17351a345912ab97ce13b18bf415791455fffa91f3f",
+  "rawBytes": 2355785
+}

@@ -1,0 +1,20 @@
+{
+  "id": "sera-ember-combat-action0",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 180,
+  "targetAsset": "sera-ember-combat",
+  "offset": 0,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-33a8a01d-91d5-4bc8-bade-932ac2638861.png",
+  "reference": "sera-ember-neutral-reference-v12.png",
+  "guide": "sera-combat-guide8-0-v11.png",
+  "weaponFamily": "paired-pistols",
+  "neutralSourceSha256": "ebc326c3ca308e79fc7f203d3c6abce0559c3e3f239e9f4419c133304caffec3",
+  "approved": false,
+  "rawSha256": "456638d535d742b963dab700e842650263e3f8e5e1919ee882d016cfaea77ae5",
+  "rawBytes": 2231859
+}

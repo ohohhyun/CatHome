@@ -4,7 +4,10 @@ import json,statistics,math
 R=Path(__file__).resolve().parents[1];A=R/'app/src/main/assets'
 def read(p):return json.loads(p.read_text())
 def write(p,d):p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
-review=read(R/'art-source/anatomy2206-review.json');records={q['id']:q for q in read(R/'art-source/anatomy2206-head-pixels.json')};file=A/'actors.js';text=file.read_text();start=text.index('const DATA=')+len('const DATA=');D,consumed=json.JSONDecoder().raw_decode(text[start:]);pf=A/'premium-art-data.js';prefix,payload=pf.read_text().split('window.DungeonPremiumArtData=',1);P=json.loads(payload.strip().removesuffix(';'));results=[]
+review=read(R/'art-source/anatomy2206-review.json')
+if review.get('physicalDensityVersion',0)>=3:
+ raise SystemExit('This source uses physical-density version 3. Use tools/normalize-anatomy-density.py; facial template fitting must not resize unchanged motion sources.')
+records={q['id']:q for q in read(R/'art-source/anatomy2206-head-pixels.json')};file=A/'actors.js';text=file.read_text();start=text.index('const DATA=')+len('const DATA=');D,consumed=json.JSONDecoder().raw_decode(text[start:]);pf=A/'premium-art-data.js';prefix,payload=pf.read_text().split('window.DungeonPremiumArtData=',1);P=json.loads(payload.strip().removesuffix(';'));results=[]
 for id,look in review['looks'].items():
  basic='-'not in id;banks=D['heroes'][look['cls']]if basic else P['costumes'][id]['banks'];raw=records[id]['rows'];out=[]
  for name,points in look['banks'].items():

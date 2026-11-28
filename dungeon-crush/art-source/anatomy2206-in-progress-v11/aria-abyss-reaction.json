@@ -1,0 +1,18 @@
+{
+  "id": "aria-abyss-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "aria-abyss-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-f7c48de0-d03d-4b92-b2ef-93e66cb5a66f.png",
+  "referenceFile": "art/key-art/aria-abyss.webp",
+  "referenceSha256": "2244b6ac65c4fd810ff16004dab8acea8edd0795739d9ebac3394a88b331661a",
+  "approved": false,
+  "rawSha256": "a5205a7e3595bfc0189b2ec875294af925c908dbb1d40713304903eb074ed1f2",
+  "rawBytes": 2914505
+}

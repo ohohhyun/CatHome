@@ -1,0 +1,18 @@
+{
+  "id": "elian-aurora-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "elian-aurora-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-42df86e2-f5c0-43bf-af64-483463452c39.png",
+  "referenceFile": "art/key-art/elian-aurora.webp",
+  "referenceSha256": "9f52e5791d290c39ec599f05d812663a49305e66cb8ef7666fc888f31127d22b",
+  "approved": false,
+  "rawSha256": "ee8de80882190abff955d7eddba11077bbd13a337a5d3a164bf8ca3c60ce22c7",
+  "rawBytes": 2717071
+}

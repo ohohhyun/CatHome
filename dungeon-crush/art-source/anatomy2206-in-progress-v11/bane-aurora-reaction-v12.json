@@ -1,0 +1,17 @@
+{
+  "id": "bane-aurora-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 140,
+  "targetAsset": "bane-aurora-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-b5a5c07f-a04f-446a-9d11-c1d5db234291.png",
+  "repairedSource": "exec-d636bf1b-91b2-403e-a7a9-434c0dc7ec08.png",
+  "approved": false,
+  "rawSha256": "fcd95eeb26c90df4690d498dc223dff57c256a6bbd3e566a0b260c951d6fa117",
+  "rawBytes": 2299839
+}

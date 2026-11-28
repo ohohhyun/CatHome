@@ -1,0 +1,17 @@
+{
+  "id": "kael-abyss-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 140,
+  "targetAsset": "kael-abyss-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-87a04372-02b3-49b4-9a1f-aa5287476e03.png",
+  "repairedSource": "exec-0271d5e2-d54a-432e-9ac7-6d0315f15759.png",
+  "approved": false,
+  "rawSha256": "3cdc9f51206d6c0d238c7305125973553c35df2328c3b3f53afaa5a444a1724c",
+  "rawBytes": 2639320
+}

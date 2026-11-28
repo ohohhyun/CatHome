@@ -1,0 +1,18 @@
+{
+  "id": "elian-abyss-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "elian-abyss-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-56072bdd-9507-47d3-abf5-43ed1940b50e.png",
+  "referenceFile": "art/key-art/elian-abyss.webp",
+  "referenceSha256": "129152c110eaa113a2848e23d7bb94f88a72f0c3693eaa296ec813d7c5d2f5e9",
+  "approved": false,
+  "rawSha256": "599588215aa694c7865b22b4003bf70d96d442e10b337f1297c408c7fe709d2e",
+  "rawBytes": 2579737
+}

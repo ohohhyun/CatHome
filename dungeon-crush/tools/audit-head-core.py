@@ -15,12 +15,12 @@ MODE='all'
 POLY=[[-18,-18],[-4,-18],[8,-12],[12,-2],[9,9],[1,17],[-9,18],[-20,11],[-25,0],[-24,-10]]
 def check(id):
  l=V['looks'][id];ims={};sources={}
- fingerprint=hashlib.sha256(json.dumps(dict(mode=MODE,polygon=POLY,poses=[(name,[(q['sourceFrame'],q['reference'],q.get('eye'),q.get('face',{}).get('mouth')if q.get('face')else None)for q in ps])for name,ps in l['banks'].items()]),sort_keys=True).encode()).hexdigest()
+ fingerprint=hashlib.sha256(json.dumps(dict(mode=MODE,polygon=POLY,normalizedPaddingWorld=32,poses=[(name,[(q['sourceFrame'],q['reference'],q.get('eye'),q.get('face',{}).get('mouth')if q.get('face')else None)for q in ps])for name,ps in l['banks'].items()]),sort_keys=True).encode()).hexdigest()
  for kind in ['movement','locomotion','combat']:
   m=M[id+'-'+kind];p=R/m['originalFile'];assert hashlib.sha256(p.read_bytes()).hexdigest()==m['originalSha256'];ims[kind]=Image.open(p).convert('RGBA');sources[kind]=m['originalSha256']
  def cel(kind,q):
-  x,y,w,h=M[id+'-'+kind]['cells'][q['sourceFrame']];im=ims[kind].crop((x,y,x+w,y+h));k=400/q['reference'];a=np.array(im.resize((round(w*k),round(h*k)),Image.Resampling.LANCZOS));rgb=a[:,:,:3].copy();rgb[a[:,:,3]<180]=96;return cv2.cvtColor(rgb,cv2.COLOR_RGB2GRAY),a,rgb,k
- q=l['banks']['reaction'][0];g,a,rgb,k=cel('movement',q);eye=np.array(q['eye'])*k;world=400/260;left=int(round(eye[0]-25*world));top=int(round(eye[1]-18*world));ww=round(37*world);hh=round(36*world);template=g[top:top+hh,left:left+ww];mask=np.zeros((hh,ww),np.uint8);points=np.round((np.array(POLY)+[25,18])*world).astype(np.int32);cv2.fillPoly(mask,[points],255);mask[a[top:top+hh,left:left+ww,3]<200]=0
+  x,y,w,h=M[id+'-'+kind]['cells'][q['sourceFrame']];im=ims[kind].crop((x,y,x+w,y+h));k=400/q['reference'];raw=np.array(im.resize((round(w*k),round(h*k)),Image.Resampling.LANCZOS));border=round(32*400/260);a=np.zeros((raw.shape[0]+border*2,raw.shape[1]+border*2,4),np.uint8);a[border:border+raw.shape[0],border:border+raw.shape[1]]=raw;rgb=a[:,:,:3].copy();rgb[a[:,:,3]<180]=96;return cv2.cvtColor(rgb,cv2.COLOR_RGB2GRAY),a,rgb,k,border
+ q=l['banks']['reaction'][0];g,a,rgb,k,border=cel('movement',q);eye=np.array(q['eye'])*k+border;world=400/260;left=int(round(eye[0]-25*world));top=int(round(eye[1]-18*world));ww=round(37*world);hh=round(36*world);template=g[top:top+hh,left:left+ww];mask=np.zeros((hh,ww),np.uint8);points=np.round((np.array(POLY)+[25,18])*world).astype(np.int32);cv2.fillPoly(mask,[points],255);mask[a[top:top+hh,left:left+ww,3]<200]=0
  preview=rgb[top:top+hh,left:left+ww].copy();preview[mask==0]=[34,52,65];Image.fromarray(preview).resize((ww*6,hh*6)).save(O/(id+'-template.png'))
  eyeInTemplate=eye-np.array([left,top]);templates={};neutralFace=q['face'];nv=np.array(neutralFace['mouth'])-neutralFace['eye'];neutralAngle=math.degrees(math.atan2(nv[0],nv[1]));pad=max(ww,hh);padded=np.full((hh+pad*2,ww+pad*2),96,np.uint8);padded[pad:pad+hh,pad:pad+ww]=template;mp=np.zeros_like(padded);mp[pad:pad+hh,pad:pad+ww]=mask
  for angle in range(-180,180,15):
@@ -33,12 +33,12 @@ def check(id):
  for name,points in l['banks'].items():
   if MODE=='guards'and name not in ['combo0','combo1','combo2','cast']:continue
   for n in ([0,7]if MODE=='guards'else range(len(points))):
-   q=l['banks'][name][n];kind='movement'if name in ['reaction','jump','dash']else'locomotion'if name in ['walk','run']else'combat';g,a,rgb,k=cel(kind,q);best=(-1,None,None,None,None);estimated=False;eye=q.get('eye')
+   q=l['banks'][name][n];kind='movement'if name in ['reaction','jump','dash']else'locomotion'if name in ['walk','run']else'combat';g,a,rgb,k,border=cel(kind,q);best=(-1,None,None,None,None);estimated=False;eye=q.get('eye')
    if not eye:
     estimated=True;h,w=a.shape[:2]
-    if q.get('pose')and q['pose'][0][1]*k<h*.4:eye=q['pose'][0][:2]
-    else:eye=[a.shape[1]/k*.5,a.shape[0]/k*.18]
-   e=np.array(eye)*k;tolerance=(12 if estimated else 4)*world
+    if q.get('pose')and q['pose'][0][1]*k<(h-border*2)*.4:eye=q['pose'][0][:2]
+    else:eye=[(a.shape[1]-border*2)/k*.5,(a.shape[0]-border*2)/k*.18]
+   e=np.array(eye)*k+border;tolerance=(12 if estimated else 4)*world
    if q.get('face'):
     fv=np.array(q['face']['mouth'])-q['face']['eye'];angle=math.degrees(math.atan2(fv[0],fv[1]))-neutralAngle;center=round(angle/15)*15;angles=[int((center+delta+180)%360-180)for delta in [-45,-30,-15,0,15,30,45]]
    else:angles=[-45,-30,-15,0,15,30,45]
@@ -51,7 +51,7 @@ def check(id):
     if score>best[0]:
      yy,xx=np.unravel_index(values.argmax(),values.shape);best=(score,scale,angle,[int(xx+x0),int(yy+y0),int(tt.shape[1]),int(tt.shape[0])],float(errors[yy,xx]/world))
    rows.append(dict(bank=name,frame=n,score=round(best[0],4),scale=round(best[1],4)if best[1]else None,angle=best[2],estimatedAnchor=estimated,reference=q['reference'],match=best[3],anchorErrorWorld=round(best[4],4)if best[4]is not None else None,maxAnchorErrorWorld=12 if estimated else 4,needsReview=estimated or best[0]<.75 or best[1]is None or not(.9<=round(best[1],4)<=1.1)))
- out=dict(id=id,version=3,mode=MODE,fingerprint=fingerprint,sourceSha256=sources,headCorePolygonWorld=POLY,method='Physical body stature held fixed; masked opaque head-core pixel comparison including close hair/helmet and face, excluding floating ornaments, 24 available rotations and 29 sizes; matching eye anchors must agree within four physical world pixels; estimated anchors require manual review. Eye-to-mouth distance is not a skull-size metric.',rows=rows);(O/(id+'.json')).write_text(json.dumps(out,indent=2));print(id,'review',sum(q['needsReview']for q in rows),'of',len(rows),'guards',[(q['bank'],q['frame'],q['scale'],q['score'])for q in rows if q['bank'].startswith('combo')or q['bank']=='cast'if q['frame']in [0,7]],flush=True);return out
+ out=dict(id=id,version=3,mode=MODE,normalizedPaddingWorld=32,fingerprint=fingerprint,sourceSha256=sources,headCorePolygonWorld=POLY,method='Physical body stature held fixed; masked opaque head-core pixel comparison including close hair/helmet and face, excluding floating ornaments, 24 available rotations and 29 sizes; matching eye anchors must agree within four physical world pixels; estimated anchors require manual review. Eye-to-mouth distance is not a skull-size metric.',rows=rows);(O/(id+'.json')).write_text(json.dumps(out,indent=2));print(id,'review',sum(q['needsReview']for q in rows),'of',len(rows),'guards',[(q['bank'],q['frame'],q['scale'],q['score'])for q in rows if q['bank'].startswith('combo')or q['bank']=='cast'if q['frame']in [0,7]],flush=True);return out
 def controls():
  cases=json.load(open(R/'tests/fixtures/anatomy2206/head-core-controls.json'))['controls'];results=[]
  for case in cases:
@@ -61,7 +61,7 @@ def controls():
   def point(q):return dict(sourceFrame=0,reference=q['reference'],eye=q['eye'],face=dict(eye=q['eye'],mouth=q['mouth']))
   V['looks'][id]=dict(banks=dict(reaction=[point(canon)],combo0=[point(candidate)]));report=check(id);row=next(q for q in report['rows']if q['bank']=='combo0');headAccept=not row['needsReview'];bodyRatio=((candidate['sole']-candidate['eye'][1])/candidate['reference'])/((canon['sole']-canon['eye'][1])/canon['reference']);bodyAccept=.97<=bodyRatio<=1.03;accepted=headAccept and bodyAccept
   result=dict(id=case['id'],sourceSha256=report['sourceSha256'],head=row,bodyRatio=bodyRatio,headAccept=headAccept,bodyAccept=bodyAccept,accepted=accepted,expectedAccepted=case['expectedAccept']);results.append(result);assert headAccept==case['expectedHeadAccept'],result;assert bodyAccept==case['expectedBodyAccept'],result;assert accepted==case['expectedAccept'],result
- (O/'control-results.json').write_text(json.dumps(dict(passed=True,toolSha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),cases=results),indent=2));print('PASS:',len(cases),'real source-pixel controls: valid head, reported big-head, whole-body growth, and measured guard head growth')
+ (O/'control-results.json').write_text(json.dumps(dict(passed=True,toolSha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),cases=results),indent=2));print('PASS:',len(cases),'real source-pixel controls: valid head, reported big-head, whole-body growth, measured guard head growth, and complete heads near crop edges')
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('looks',nargs='*');p.add_argument('--guards-only',action='store_true');p.add_argument('--controls',action='store_true');p.add_argument('--output',type=Path,default=O);args=p.parse_args();O=args.output;O.mkdir(parents=True,exist_ok=True);MODE='guards'if args.guards_only else'all'
  if args.controls:

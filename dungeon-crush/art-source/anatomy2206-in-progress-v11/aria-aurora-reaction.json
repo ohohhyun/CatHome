@@ -1,0 +1,18 @@
+{
+  "id": "aria-aurora-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "aria-aurora-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-83876dd5-dbc5-4a02-b7da-00770033f6fd.png",
+  "referenceFile": "art/key-art/aria-aurora.webp",
+  "referenceSha256": "d7e2743c87d319639fa814ee8b11ab17e383153e5253613de275f84ac25daea4",
+  "approved": false,
+  "rawSha256": "5d982d5749e78f86d8a918ee60caa55edb22f0fdbee21248965935bf186544b0",
+  "rawBytes": 2784235
+}

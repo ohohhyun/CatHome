@@ -1,18 +1,26 @@
 /* Independent source-pixel/scale regression check for the reported big-head defect. */
 const fs=require('node:fs'),crypto=require('node:crypto'),vm=require('node:vm'),assert=require('node:assert/strict'),pixels=require('./png-pixels.cjs');
+require('node:child_process').execFileSync('python3',['tests/physical-density.test.py'],{stdio:'inherit'});
 const read=p=>JSON.parse(fs.readFileSync(p)),sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex'),root='app/src/main/assets/';
 const M=read('generated-art-sources.json'),V=read('art-source/anatomy2206-review.json'),C=read('art-source/anatomy2206-head-calibration.json'),N=read('art-source/anatomy2206-head-pixels.json'),entries=new Map(M.assets.map(q=>[q.file,q])),head=new Map(N.map(q=>[q.id,q]));
 assert.deepEqual(Object.values(V.heightCm),[185,170,200,165,160,190]);assert.equal(Object.keys(V.looks).length,36);assert.equal(C.looks.length,36);assert.equal(N.length,36);
-const coreData=read('art-source/anatomy2206-head-core-diagnostic.json'),core=new Map(coreData.records.map(q=>[q.id,q]));assert.equal(core.size,36);assert.equal(coreData.version,3);
+// A source explicitly rejected during visual identity review must never be packaged.
+const sourceReviewDir='art-source/anatomy2206-in-progress-v11',rejectedSources=new Map();
+if(fs.existsSync(sourceReviewDir))for(const file of fs.readdirSync(sourceReviewDir).filter(q=>q.endsWith('.json'))){const q=read(sourceReviewDir+'/'+file);if(q.rejected){assert(q.rawSha256&&q.path&&q.rejectionReason);assert.equal(sha(q.path),q.rawSha256,'rejected source record is bound to the actual wrong-weapon PNG');rejectedSources.set(q.rawSha256,q);}}
+function requireUnrejectedSource(entry){for(const raw of entry.rawGeneratorSources||[])assert(!rejectedSources.has(raw.sha256),entry.id+' must not package an explicitly rejected source: '+raw.sha256);}
+for(const entry of M.assets)requireUnrejectedSource(entry);
+for(const[rawSha,q]of rejectedSources)assert.throws(()=>requireUnrejectedSource({id:q.id,rawGeneratorSources:[{sha256:rawSha}]}),/explicitly rejected/);
+console.log('PASS: '+rejectedSources.size+' exact rejected source PNGs are excluded from packaged artwork.');
+const coreData=read('art-source/anatomy2206-head-core-diagnostic.json'),core=new Map(coreData.records.map(q=>[q.id,q]));assert.equal(core.size,36);assert.equal(coreData.version,3);assert.equal(coreData.toolSha256,sha('tools/audit-head-core.py'),'main head measurements use this exact diagnostic algorithm');
 function validHead(q){return !!q&&!q.estimatedAnchor&&q.score>=.75&&q.anchorErrorWorld<=4&&q.scale>=.9&&q.scale<=1.1;}
 function validBody(ratio){return ratio>=.97&&ratio<=1.03;}
-const actualControls=read('art-source/anatomy2206-head-core-controls.json'),controlSpec=read('tests/fixtures/anatomy2206/head-core-controls.json');assert.equal(actualControls.toolSha256,sha('tools/audit-head-core.py'));assert.equal(actualControls.cases.length,4);
+const actualControls=read('art-source/anatomy2206-head-core-controls.json'),controlSpec=read('tests/fixtures/anatomy2206/head-core-controls.json');assert.equal(actualControls.toolSha256,sha('tools/audit-head-core.py'));assert.equal(actualControls.cases.length,5);
 for(const spec of controlSpec.controls){
  for(const q of [spec.canonical,spec.candidate])assert.equal(sha(q.file),q.sha256,'real control PNG pixels');
  const actual=actualControls.cases.find(q=>q.id===spec.id);assert(actual);assert.equal(actual.sourceSha256.movement,spec.canonical.sha256);assert.equal(actual.sourceSha256.combat,spec.candidate.sha256);
  const ratio=((spec.candidate.sole-spec.candidate.eye[1])/spec.candidate.reference)/((spec.canonical.sole-spec.canonical.eye[1])/spec.canonical.reference);assert(Math.abs(ratio-actual.bodyRatio)<1e-9);assert.equal(validHead(actual.head),spec.expectedHeadAccept,spec.id);assert.equal(validBody(ratio),spec.expectedBodyAccept,spec.id);assert.equal(validHead(actual.head)&&validBody(ratio),spec.expectedAccept,spec.id);
 }
-console.log('PASS: same head/stature policy on four actual positive and negative source-pixel controls.');
+console.log('PASS: same head/stature policy on five actual source-pixel controls, including complete heads near crop edges.');
 const context={Image:class{set src(v){}}};context.window=context;vm.createContext(context);for(const file of ['actors','premium-art-data'])vm.runInContext(fs.readFileSync(root+file+'.js','utf8'),context);
 let sourceFrames=0,bodyFrames=0,headSamples=0;const sourceImages=new Map();
 for(const entry of M.assets.filter(q=>q.originalFile?.startsWith('art-source/anatomy2206/')&&q.cells)){

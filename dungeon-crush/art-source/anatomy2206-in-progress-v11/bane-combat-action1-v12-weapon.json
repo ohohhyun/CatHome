@@ -1,0 +1,18 @@
+{
+  "id": "bane-combat-action1",
+  "kind": "combat-part",
+  "basic": true,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 170,
+  "targetAsset": "bane-combat",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-d1ac2afd-a4f6-46f9-bd52-a53221dae271.png",
+  "reference": "bane-neutral-reference-v11.png",
+  "replacesRejectedRawSha256": "343e606b97c415a3f9de9163b021ca7c5142d61ba234511089ba109036077b4b",
+  "approved": false,
+  "rawSha256": "7d3f75eae49bea9a6a478bf3be8bb9919e63bb5c0ca89271015527e7fe2c2a33",
+  "rawBytes": 2228756
+}

@@ -1,0 +1,18 @@
+{
+  "id": "bane-abyss-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "bane-abyss-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-4a805892-e47f-4018-a492-08905707bc39.png",
+  "referenceFile": "art/key-art/bane-abyss.webp",
+  "referenceSha256": "aa00956807f22aa38e87715366ac0c5a36db628482392f93542d3636167893c3",
+  "approved": false,
+  "rawSha256": "f7666e82c86bef669cbddab8d8ccae73dd62fa85b169b250f1162aa61b71e43c",
+  "rawBytes": 2498520
+}

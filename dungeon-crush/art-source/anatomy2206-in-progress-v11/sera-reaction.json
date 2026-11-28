@@ -1,0 +1,18 @@
+{
+  "id": "sera-reaction",
+  "kind": "movement-part",
+  "basic": true,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "sera-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-4a8ffbb6-6ab9-4dab-aef0-9904bfee3d7e.png",
+  "referenceFile": "art/key-art/sera.webp",
+  "referenceSha256": "0eac0ea2f903cfd755346b68c03dd99559860dae231f192bd166e354ce82b24c",
+  "approved": false,
+  "rawSha256": "feaac45d33bae124130f60718c1e11c48f8a4d39496cbc47ccddec3869c42df2",
+  "rawBytes": 2581649
+}

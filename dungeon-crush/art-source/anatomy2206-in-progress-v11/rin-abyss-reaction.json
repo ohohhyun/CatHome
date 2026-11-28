@@ -1,0 +1,18 @@
+{
+  "id": "rin-abyss-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 130,
+  "targetAsset": "rin-abyss-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-2f2ff772-83c7-4961-8dd2-b2053f5d16af.png",
+  "referenceFile": "art/key-art/rin-abyss.webp",
+  "referenceSha256": "7c9e7140a98ca1528bfd95bd66cecfeb12152cb5f54738449db85fc77799867e",
+  "approved": false,
+  "rawSha256": "485f26a22f3bdb8890fe7005293a9a79d709b1fdfc92b0c90cc82156204bee56",
+  "rawBytes": 2939898
+}
