@@ -194,6 +194,12 @@ jobs:
         run: node tests/coherent-motion-presentation.test.cjs
         env:
           NODE_PATH: ${{ runner.temp }}/cathome-ui/node_modules
+      - name: Verify desktop and tablet device-pixel detail without geometry changes
+        run: |
+          python tools/audit-raster-density.py
+          node tests/display-quality.test.cjs
+        env:
+          NODE_PATH: ${{ runner.temp }}/cathome-ui/node_modules
       - name: Verify equal anatomical size across action changes
         run: node tests/actor-size-presentation.test.cjs
         env:
@@ -242,6 +248,14 @@ jobs:
           path: |
             dungeon-crush/build/previews/ranged-*.png
             dungeon-crush/build/previews/enemy-slow-orb.png
+          if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: DungeonCrush-Display-Quality
+          path: |
+            dungeon-crush/build/previews/display-density-*
+            dungeon-crush/build/previews/raster-density-audit.json
           if-no-files-found: ignore
       - uses: actions/upload-artifact@v4
         if: always()

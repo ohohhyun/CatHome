@@ -866,59 +866,59 @@
         },
         "combo0": {
           "src": "art/premium/kael-noel-combat.webp",
-          "sha256": "67f3b931361080fa2913b6772f4eeae8ca008f3b3b89beef5e4f6762fe3ad92c",
+          "sha256": "67d5ef3a4b0589db659763cbeb1760d1a8f1032da565fb46a3f63b28820ec4ad",
           "frame": 7,
           "rect": [
-            804,
-            298,
-            195,
-            267
+            1251,
+            466,
+            300,
+            414
           ],
-          "eyeY": 32.1056645711263,
-          "soleY": 256,
-          "reference": 268.284292
+          "eyeY": 44.29344367980957,
+          "soleY": 403,
+          "reference": 429.726745
         },
         "combo1": {
           "src": "art/premium/kael-noel-combat.webp",
-          "sha256": "67f3b931361080fa2913b6772f4eeae8ca008f3b3b89beef5e4f6762fe3ad92c",
+          "sha256": "67d5ef3a4b0589db659763cbeb1760d1a8f1032da565fb46a3f63b28820ec4ad",
           "frame": 7,
           "rect": [
-            804,
-            894,
-            174,
-            262
+            1251,
+            1398,
+            267,
+            408
           ],
-          "eyeY": 29.383132934570312,
-          "soleY": 251,
-          "reference": 265.887725
+          "eyeY": 41.96485137939453,
+          "soleY": 397,
+          "reference": 425.7253
         },
         "combo2": {
           "src": "art/premium/kael-noel-combat.webp",
-          "sha256": "67f3b931361080fa2913b6772f4eeae8ca008f3b3b89beef5e4f6762fe3ad92c",
+          "sha256": "67d5ef3a4b0589db659763cbeb1760d1a8f1032da565fb46a3f63b28820ec4ad",
           "frame": 7,
           "rect": [
-            804,
-            1490,
-            178,
-            245
+            1251,
+            2330,
+            273,
+            380
           ],
-          "eyeY": 30.725569407145183,
-          "soleY": 233,
-          "reference": 243.03054
+          "eyeY": 42.746774673461914,
+          "soleY": 368,
+          "reference": 389.20615
         },
         "cast": {
           "src": "art/premium/kael-noel-combat.webp",
-          "sha256": "67f3b931361080fa2913b6772f4eeae8ca008f3b3b89beef5e4f6762fe3ad92c",
+          "sha256": "67d5ef3a4b0589db659763cbeb1760d1a8f1032da565fb46a3f63b28820ec4ad",
           "frame": 7,
           "rect": [
-            804,
-            2086,
-            184,
-            272
+            1251,
+            3262,
+            282,
+            422
           ],
-          "eyeY": 32.6785774230957,
-          "soleY": 260,
-          "reference": 272.333575
+          "eyeY": 46.09134483337402,
+          "soleY": 411,
+          "reference": 437.40482
         }
       }
     },
@@ -998,59 +998,59 @@
         },
         "combo0": {
           "src": "art/premium/kael-ember-combat.webp",
-          "sha256": "316b3b0f0e52d0733af42f1efaabe07897c5fe8cde6186a04bbd4565e8219ca7",
+          "sha256": "9ef6f5b91f1db345e9fddd1762ca80184ae2c1d4decd6b026fec0f1a87d8400a",
           "frame": 7,
           "rect": [
-            786,
-            309,
-            181,
-            259
+            1224,
+            482,
+            278,
+            403
           ],
-          "eyeY": 35.75837961832683,
-          "soleY": 247,
-          "reference": 253.838273
+          "eyeY": 51.570465087890625,
+          "soleY": 391,
+          "reference": 408.178426
         },
         "combo1": {
           "src": "art/premium/kael-ember-combat.webp",
-          "sha256": "316b3b0f0e52d0733af42f1efaabe07897c5fe8cde6186a04bbd4565e8219ca7",
+          "sha256": "9ef6f5b91f1db345e9fddd1762ca80184ae2c1d4decd6b026fec0f1a87d8400a",
           "frame": 7,
           "rect": [
-            786,
-            927,
-            185,
-            282
+            1224,
+            1446,
+            285,
+            438
           ],
-          "eyeY": 43.34576670328776,
-          "soleY": 270,
-          "reference": 271.657137
+          "eyeY": 63.564456939697266,
+          "soleY": 427,
+          "reference": 435.337354
         },
         "combo2": {
           "src": "art/premium/kael-ember-combat.webp",
-          "sha256": "316b3b0f0e52d0733af42f1efaabe07897c5fe8cde6186a04bbd4565e8219ca7",
+          "sha256": "9ef6f5b91f1db345e9fddd1762ca80184ae2c1d4decd6b026fec0f1a87d8400a",
           "frame": 7,
           "rect": [
-            786,
-            1545,
-            183,
-            270
+            1224,
+            2410,
+            280,
+            419
           ],
-          "eyeY": 39.175146738688156,
-          "soleY": 258,
-          "reference": 261.640649
+          "eyeY": 57.17747688293457,
+          "soleY": 407,
+          "reference": 415.932908
         },
         "cast": {
           "src": "art/premium/kael-ember-combat.webp",
-          "sha256": "316b3b0f0e52d0733af42f1efaabe07897c5fe8cde6186a04bbd4565e8219ca7",
+          "sha256": "9ef6f5b91f1db345e9fddd1762ca80184ae2c1d4decd6b026fec0f1a87d8400a",
           "frame": 7,
           "rect": [
-            786,
-            2163,
-            183,
-            276
+            1224,
+            3374,
+            280,
+            429
           ],
-          "eyeY": 38.95478312174479,
-          "soleY": 265,
-          "reference": 271.256403
+          "eyeY": 55.0151481628418,
+          "soleY": 418,
+          "reference": 436.343744
         }
       }
     },
@@ -1130,59 +1130,59 @@
         },
         "combo0": {
           "src": "art/premium/kael-lunar-combat.webp",
-          "sha256": "9f46b5e0e47e7bf15de444d6159b327c06f0620d14da40175ac525e6884c90a6",
+          "sha256": "12ef5c46d219687669c57129a10aa71ab91ea3d21d4c6bc874b50eea495e74f6",
           "frame": 7,
           "rect": [
-            822,
-            307,
-            180,
-            297
+            1275,
+            479,
+            276,
+            463
           ],
-          "eyeY": 60.097450256347656,
-          "soleY": 285,
-          "reference": 268.959799
+          "eyeY": 88.47026443481445,
+          "soleY": 452,
+          "reference": 433.525591
         },
         "combo1": {
           "src": "art/premium/kael-lunar-combat.webp",
-          "sha256": "9f46b5e0e47e7bf15de444d6159b327c06f0620d14da40175ac525e6884c90a6",
+          "sha256": "12ef5c46d219687669c57129a10aa71ab91ea3d21d4c6bc874b50eea495e74f6",
           "frame": 7,
           "rect": [
-            822,
-            921,
-            178,
-            296
+            1275,
+            1437,
+            273,
+            462
           ],
-          "eyeY": 56.71658579508463,
-          "soleY": 284,
-          "reference": 272.934815
+          "eyeY": 85.09733963012695,
+          "soleY": 450,
+          "reference": 438.04261
         },
         "combo2": {
           "src": "art/premium/kael-lunar-combat.webp",
-          "sha256": "9f46b5e0e47e7bf15de444d6159b327c06f0620d14da40175ac525e6884c90a6",
+          "sha256": "12ef5c46d219687669c57129a10aa71ab91ea3d21d4c6bc874b50eea495e74f6",
           "frame": 7,
           "rect": [
-            822,
-            1535,
-            178,
-            280
+            1275,
+            2395,
+            273,
+            435
           ],
-          "eyeY": 55.666074117024735,
-          "soleY": 268,
-          "reference": 254.832312
+          "eyeY": 82.15425109863281,
+          "soleY": 424,
+          "reference": 409.688598
         },
         "cast": {
           "src": "art/premium/kael-lunar-combat.webp",
-          "sha256": "9f46b5e0e47e7bf15de444d6159b327c06f0620d14da40175ac525e6884c90a6",
+          "sha256": "12ef5c46d219687669c57129a10aa71ab91ea3d21d4c6bc874b50eea495e74f6",
           "frame": 7,
           "rect": [
-            822,
-            2149,
-            174,
-            288
+            1275,
+            3353,
+            266,
+            450
           ],
-          "eyeY": 58.21450297037761,
-          "soleY": 277,
-          "reference": 262.37103
+          "eyeY": 86.20538330078125,
+          "soleY": 438,
+          "reference": 422.419448
         }
       }
     },
@@ -1394,59 +1394,59 @@
         },
         "combo0": {
           "src": "art/premium/kael-abyss-combat.webp",
-          "sha256": "259abd52c834ee435383795d09dde51ce097a49db8b92a9e24a57668ac45dd90",
+          "sha256": "41bf327a8f14f7cd60dde4030fb9eb9ae7870eb4e76e82df3b59acac1018d99a",
           "frame": 7,
           "rect": [
-            786,
-            307,
-            181,
-            282
+            1221,
+            477,
+            279,
+            438
           ],
-          "eyeY": 42.47561391194661,
-          "soleY": 270,
-          "reference": 273.208507
+          "eyeY": 60.63808631896973,
+          "soleY": 421,
+          "reference": 436.907972
         },
         "combo1": {
           "src": "art/premium/kael-abyss-combat.webp",
-          "sha256": "259abd52c834ee435383795d09dde51ce097a49db8b92a9e24a57668ac45dd90",
+          "sha256": "41bf327a8f14f7cd60dde4030fb9eb9ae7870eb4e76e82df3b59acac1018d99a",
           "frame": 7,
           "rect": [
-            786,
-            921,
-            177,
-            258
+            1221,
+            1431,
+            275,
+            401
           ],
-          "eyeY": 43.7333246866862,
-          "soleY": 247,
-          "reference": 244.088489
+          "eyeY": 64.64574813842773,
+          "soleY": 390,
+          "reference": 389.714085
         },
         "combo2": {
           "src": "art/premium/kael-abyss-combat.webp",
-          "sha256": "259abd52c834ee435383795d09dde51ce097a49db8b92a9e24a57668ac45dd90",
+          "sha256": "41bf327a8f14f7cd60dde4030fb9eb9ae7870eb4e76e82df3b59acac1018d99a",
           "frame": 7,
           "rect": [
-            786,
-            1535,
-            180,
-            285
+            1221,
+            2385,
+            276,
+            445
           ],
-          "eyeY": 46.16191609700521,
-          "soleY": 273,
-          "reference": 273.112307
+          "eyeY": 69.15116882324219,
+          "soleY": 433,
+          "reference": 436.960435
         },
         "cast": {
           "src": "art/premium/kael-abyss-combat.webp",
-          "sha256": "259abd52c834ee435383795d09dde51ce097a49db8b92a9e24a57668ac45dd90",
+          "sha256": "41bf327a8f14f7cd60dde4030fb9eb9ae7870eb4e76e82df3b59acac1018d99a",
           "frame": 7,
           "rect": [
-            786,
-            2149,
-            183,
-            300
+            1221,
+            3339,
+            281,
+            468
           ],
-          "eyeY": 47.61175537109375,
-          "soleY": 289,
-          "reference": 290.785976
+          "eyeY": 68.71602249145508,
+          "soleY": 457,
+          "reference": 463.566118
         }
       }
     },
@@ -1526,59 +1526,59 @@
         },
         "combo0": {
           "src": "art/premium/rin-noel-combat.webp",
-          "sha256": "a1b9aab6ef551dee5cec6d776bd5aa213496e95e8d123a9067a1d4145c362a42",
+          "sha256": "ab9f2405546ef03e81a54f86e07401530c69d1ef1027c432cd5e5a33e43815be",
           "frame": 7,
           "rect": [
-            777,
-            281,
-            205,
-            277
+            1209,
+            438,
+            315,
+            432
           ],
-          "eyeY": 40.422125498453774,
-          "soleY": 266,
-          "reference": 270.788077
+          "eyeY": 59.175086975097656,
+          "soleY": 420,
+          "reference": 433.542393
         },
         "combo1": {
           "src": "art/premium/rin-noel-combat.webp",
-          "sha256": "a1b9aab6ef551dee5cec6d776bd5aa213496e95e8d123a9067a1d4145c362a42",
+          "sha256": "ab9f2405546ef03e81a54f86e07401530c69d1ef1027c432cd5e5a33e43815be",
           "frame": 7,
           "rect": [
-            777,
-            843,
-            184,
-            262
+            1209,
+            1314,
+            282,
+            407
           ],
-          "eyeY": 35.83606084187825,
-          "soleY": 251,
-          "reference": 258.090938
+          "eyeY": 51.38811492919922,
+          "soleY": 396,
+          "reference": 413.529018
         },
         "combo2": {
           "src": "art/premium/rin-noel-combat.webp",
-          "sha256": "a1b9aab6ef551dee5cec6d776bd5aa213496e95e8d123a9067a1d4145c362a42",
+          "sha256": "ab9f2405546ef03e81a54f86e07401530c69d1ef1027c432cd5e5a33e43815be",
           "frame": 7,
           "rect": [
-            777,
-            1405,
-            213,
-            269
+            1209,
+            2190,
+            330,
+            418
           ],
-          "eyeY": 36.06146494547526,
-          "soleY": 257,
-          "reference": 265.767031
+          "eyeY": 52.39053153991699,
+          "soleY": 407,
+          "reference": 425.76338
         },
         "cast": {
           "src": "art/premium/rin-noel-combat.webp",
-          "sha256": "a1b9aab6ef551dee5cec6d776bd5aa213496e95e8d123a9067a1d4145c362a42",
+          "sha256": "ab9f2405546ef03e81a54f86e07401530c69d1ef1027c432cd5e5a33e43815be",
           "frame": 7,
           "rect": [
-            777,
-            1967,
-            195,
-            280
+            1209,
+            3066,
+            301,
+            436
           ],
-          "eyeY": 38.21801884969076,
-          "soleY": 269,
-          "reference": 277.285461
+          "eyeY": 55.53002738952637,
+          "soleY": 425,
+          "reference": 443.157357
         }
       }
     },

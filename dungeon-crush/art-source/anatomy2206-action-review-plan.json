@@ -1,0 +1,3685 @@
+{
+  "releaseApproved": false,
+  "automaticApproval": false,
+  "sourceGenerationBlockedUntilKST": "2026-11-28T08:08:39+09:00",
+  "measuredGuardSizeGroups": [
+    {
+      "look": "kael",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/kael-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/kael-combat.png",
+      "heightCm": 185,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.8503,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 231.799508,
+          "match": [
+            140,
+            20,
+            48,
+            53
+          ],
+          "anchorErrorWorld": 1.9748,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "kael-aurora",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/kael-aurora-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/kael-aurora-combat.png",
+      "heightCm": 185,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.7832,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 163.600335,
+          "match": [
+            164,
+            71,
+            53,
+            56
+          ],
+          "anchorErrorWorld": 3.8596,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo0",
+          "frame": 7,
+          "score": 0.7899,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 163.600335,
+          "match": [
+            159,
+            65,
+            52,
+            55
+          ],
+          "anchorErrorWorld": 0.7351,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "kael-aurora",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/kael-aurora-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/kael-aurora-combat.png",
+      "heightCm": 185,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 7,
+          "score": 0.7926,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 164.891811,
+          "match": [
+            157,
+            64,
+            52,
+            55
+          ],
+          "anchorErrorWorld": 1.4029,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "kael-aurora",
+      "bank": "combo2",
+      "referenceAtlas": "art-source/anatomy2206/kael-aurora-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/kael-aurora-combat.png",
+      "heightCm": 185,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo2",
+          "frame": 0,
+          "score": 0.7912,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 165.017913,
+          "match": [
+            159,
+            62,
+            52,
+            55
+          ],
+          "anchorErrorWorld": 2.12,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo2",
+          "frame": 7,
+          "score": 0.8092,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 165.017913,
+          "match": [
+            158,
+            64,
+            51,
+            54
+          ],
+          "anchorErrorWorld": 1.4939,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "kael-aurora",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/kael-aurora-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/kael-aurora-combat.png",
+      "heightCm": 185,
+      "actualGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 7,
+          "score": 0.782,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 161.510736,
+          "match": [
+            160,
+            67,
+            53,
+            56
+          ],
+          "anchorErrorWorld": 2.599,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "rin-noel",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/rin-noel-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/rin-noel-combat.png",
+      "heightCm": 170,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.9443,
+          "scale": 0.875,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 433.542393,
+          "match": [
+            117,
+            33,
+            43,
+            48
+          ],
+          "anchorErrorWorld": 0.7713,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo0",
+          "frame": 7,
+          "score": 0.933,
+          "scale": 0.875,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 433.542393,
+          "match": [
+            116,
+            32,
+            43,
+            48
+          ],
+          "anchorErrorWorld": 1.0648,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "rin-lunar",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/rin-lunar-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/rin-lunar-combat.png",
+      "heightCm": 170,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.9347,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 164.359294,
+          "match": [
+            166,
+            62,
+            52,
+            63
+          ],
+          "anchorErrorWorld": 2.4859,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo0",
+          "frame": 7,
+          "score": 0.9416,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 164.359294,
+          "match": [
+            150,
+            61,
+            51,
+            62
+          ],
+          "anchorErrorWorld": 1.9524,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "rin-lunar",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/rin-lunar-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/rin-lunar-combat.png",
+      "heightCm": 170,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.9434,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 161.690952,
+          "match": [
+            172,
+            62,
+            53,
+            65
+          ],
+          "anchorErrorWorld": 1.9369,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo1",
+          "frame": 7,
+          "score": 0.9363,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 161.690952,
+          "match": [
+            150,
+            64,
+            51,
+            62
+          ],
+          "anchorErrorWorld": 2.0167,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "rin-lunar",
+      "bank": "combo2",
+      "referenceAtlas": "art-source/anatomy2206/rin-lunar-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/rin-lunar-combat.png",
+      "heightCm": 170,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo2",
+          "frame": 0,
+          "score": 0.9386,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 159.531776,
+          "match": [
+            172,
+            64,
+            53,
+            65
+          ],
+          "anchorErrorWorld": 2.7102,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo2",
+          "frame": 7,
+          "score": 0.91,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 159.531776,
+          "match": [
+            159,
+            65,
+            51,
+            62
+          ],
+          "anchorErrorWorld": 3.1421,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "rin-lunar",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/rin-lunar-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/rin-lunar-combat.png",
+      "heightCm": 170,
+      "actualGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 0,
+          "score": 0.9351,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 160.043996,
+          "match": [
+            173,
+            64,
+            53,
+            65
+          ],
+          "anchorErrorWorld": 2.5341,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "rin-abyss",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/rin-abyss-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/rin-abyss-combat.png",
+      "heightCm": 170,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.9058,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 165.568907,
+          "match": [
+            161,
+            62,
+            62,
+            62
+          ],
+          "anchorErrorWorld": 2.011,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "rin-abyss",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/rin-abyss-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/rin-abyss-combat.png",
+      "heightCm": 170,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.881,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 165.93482,
+          "match": [
+            159,
+            61,
+            62,
+            62
+          ],
+          "anchorErrorWorld": 1.5167,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo1",
+          "frame": 7,
+          "score": 0.8983,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 165.93482,
+          "match": [
+            161,
+            60,
+            63,
+            63
+          ],
+          "anchorErrorWorld": 2.3513,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "rin-abyss",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/rin-abyss-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/rin-abyss-combat.png",
+      "heightCm": 170,
+      "actualGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 0,
+          "score": 0.8887,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 165.924251,
+          "match": [
+            163,
+            61,
+            62,
+            62
+          ],
+          "anchorErrorWorld": 2.1879,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "cast",
+          "frame": 7,
+          "score": 0.8982,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 165.924251,
+          "match": [
+            162,
+            62,
+            62,
+            62
+          ],
+          "anchorErrorWorld": 2.5082,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "bane-noel",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/bane-noel-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/bane-noel-combat.png",
+      "heightCm": 200,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.8992,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 179.361287,
+          "match": [
+            157,
+            36,
+            55,
+            62
+          ],
+          "anchorErrorWorld": 0.3519,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo0",
+          "frame": 7,
+          "score": 0.9173,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 179.361287,
+          "match": [
+            159,
+            36,
+            58,
+            65
+          ],
+          "anchorErrorWorld": 1.6016,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "bane-noel",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/bane-noel-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/bane-noel-combat.png",
+      "heightCm": 200,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.9102,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 179.628886,
+          "match": [
+            153,
+            35,
+            56,
+            63
+          ],
+          "anchorErrorWorld": 2.0262,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo1",
+          "frame": 7,
+          "score": 0.9036,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 179.628886,
+          "match": [
+            155,
+            36,
+            58,
+            65
+          ],
+          "anchorErrorWorld": 1.779,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "bane-noel",
+      "bank": "combo2",
+      "referenceAtlas": "art-source/anatomy2206/bane-noel-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/bane-noel-combat.png",
+      "heightCm": 200,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo2",
+          "frame": 0,
+          "score": 0.8928,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 178.41895,
+          "match": [
+            153,
+            36,
+            58,
+            65
+          ],
+          "anchorErrorWorld": 0.6987,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo2",
+          "frame": 7,
+          "score": 0.8675,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 178.41895,
+          "match": [
+            158,
+            37,
+            58,
+            65
+          ],
+          "anchorErrorWorld": 1.7902,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "bane-noel",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/bane-noel-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/bane-noel-combat.png",
+      "heightCm": 200,
+      "actualGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 0,
+          "score": 0.9088,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 179.661693,
+          "match": [
+            152,
+            34,
+            58,
+            65
+          ],
+          "anchorErrorWorld": 0.9844,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "cast",
+          "frame": 7,
+          "score": 0.8714,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 179.661693,
+          "match": [
+            159,
+            36,
+            58,
+            65
+          ],
+          "anchorErrorWorld": 2.3213,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "bane-ember",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/bane-ember-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/bane-ember-combat.png",
+      "heightCm": 200,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.8567,
+          "scale": 1.375,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 164.538286,
+          "match": [
+            129,
+            46,
+            66,
+            76
+          ],
+          "anchorErrorWorld": 2.1816,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo0",
+          "frame": 7,
+          "score": 0.8427,
+          "scale": 1.35,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 164.538286,
+          "match": [
+            127,
+            42,
+            65,
+            74
+          ],
+          "anchorErrorWorld": 1.5561,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "bane-ember",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/bane-ember-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/bane-ember-combat.png",
+      "heightCm": 200,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.8814,
+          "scale": 1.4,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 163.913543,
+          "match": [
+            126,
+            46,
+            67,
+            77
+          ],
+          "anchorErrorWorld": 1.1378,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo1",
+          "frame": 7,
+          "score": 0.859,
+          "scale": 1.325,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 163.913543,
+          "match": [
+            127,
+            41,
+            64,
+            73
+          ],
+          "anchorErrorWorld": 1.2264,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "bane-ember",
+      "bank": "combo2",
+      "referenceAtlas": "art-source/anatomy2206/bane-ember-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/bane-ember-combat.png",
+      "heightCm": 200,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo2",
+          "frame": 0,
+          "score": 0.8793,
+          "scale": 1.4,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 163.469325,
+          "match": [
+            127,
+            45,
+            67,
+            77
+          ],
+          "anchorErrorWorld": 1.1861,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo2",
+          "frame": 7,
+          "score": 0.8398,
+          "scale": 1.375,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 163.469325,
+          "match": [
+            121,
+            41,
+            66,
+            76
+          ],
+          "anchorErrorWorld": 3.0248,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "bane-ember",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/bane-ember-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/bane-ember-combat.png",
+      "heightCm": 200,
+      "actualGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 0,
+          "score": 0.8813,
+          "scale": 1.4,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 163.323836,
+          "match": [
+            130,
+            47,
+            67,
+            77
+          ],
+          "anchorErrorWorld": 2.6599,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "cast",
+          "frame": 7,
+          "score": 0.8473,
+          "scale": 1.325,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 163.323836,
+          "match": [
+            124,
+            40,
+            64,
+            73
+          ],
+          "anchorErrorWorld": 3.7095,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "bane-lunar",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/bane-lunar-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/bane-lunar-combat.png",
+      "heightCm": 200,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.9281,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 185.125718,
+          "match": [
+            149,
+            25,
+            48,
+            56
+          ],
+          "anchorErrorWorld": 2.2012,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo1",
+          "frame": 7,
+          "score": 0.9216,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 185.125718,
+          "match": [
+            154,
+            25,
+            48,
+            56
+          ],
+          "anchorErrorWorld": 1.3963,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "bane-lunar",
+      "bank": "combo2",
+      "referenceAtlas": "art-source/anatomy2206/bane-lunar-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/bane-lunar-combat.png",
+      "heightCm": 200,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo2",
+          "frame": 0,
+          "score": 0.926,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 184.698147,
+          "match": [
+            150,
+            25,
+            49,
+            58
+          ],
+          "anchorErrorWorld": 1.7919,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "bane-lunar",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/bane-lunar-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/bane-lunar-combat.png",
+      "heightCm": 200,
+      "actualGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 0,
+          "score": 0.9335,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 184.204452,
+          "match": [
+            150,
+            25,
+            48,
+            56
+          ],
+          "anchorErrorWorld": 2.2604,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "cast",
+          "frame": 7,
+          "score": 0.915,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 184.204452,
+          "match": [
+            152,
+            24,
+            48,
+            56
+          ],
+          "anchorErrorWorld": 1.6403,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "bane-aurora",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/bane-aurora-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/bane-aurora-combat.png",
+      "heightCm": 200,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.908,
+          "scale": 1.225,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 162.622416,
+          "match": [
+            143,
+            62,
+            58,
+            67
+          ],
+          "anchorErrorWorld": 1.2264,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo0",
+          "frame": 7,
+          "score": 0.8966,
+          "scale": 1.225,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 162.622416,
+          "match": [
+            139,
+            62,
+            58,
+            67
+          ],
+          "anchorErrorWorld": 1.0106,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "bane-aurora",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/bane-aurora-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/bane-aurora-combat.png",
+      "heightCm": 200,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.8809,
+          "scale": 1.2,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 164.784804,
+          "match": [
+            137,
+            62,
+            56,
+            66
+          ],
+          "anchorErrorWorld": 1.2094,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo1",
+          "frame": 7,
+          "score": 0.9046,
+          "scale": 1.2,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 164.784804,
+          "match": [
+            136,
+            59,
+            56,
+            66
+          ],
+          "anchorErrorWorld": 0.3104,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "bane-aurora",
+      "bank": "combo2",
+      "referenceAtlas": "art-source/anatomy2206/bane-aurora-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/bane-aurora-combat.png",
+      "heightCm": 200,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo2",
+          "frame": 0,
+          "score": 0.9039,
+          "scale": 1.2,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 165.069244,
+          "match": [
+            140,
+            61,
+            56,
+            66
+          ],
+          "anchorErrorWorld": 0.9498,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo2",
+          "frame": 7,
+          "score": 0.9058,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 165.069244,
+          "match": [
+            138,
+            60,
+            55,
+            65
+          ],
+          "anchorErrorWorld": 0.605,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "bane-aurora",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/bane-aurora-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/bane-aurora-combat.png",
+      "heightCm": 200,
+      "actualGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 0,
+          "score": 0.8828,
+          "scale": 1.2,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 164.492727,
+          "match": [
+            138,
+            59,
+            56,
+            66
+          ],
+          "anchorErrorWorld": 1.013,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "cast",
+          "frame": 7,
+          "score": 0.9123,
+          "scale": 1.2,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 164.492727,
+          "match": [
+            138,
+            59,
+            56,
+            66
+          ],
+          "anchorErrorWorld": 0.9159,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "bane-abyss",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/bane-abyss-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/bane-abyss-combat.png",
+      "heightCm": 200,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.9189,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 169.69475,
+          "match": [
+            115,
+            54,
+            66,
+            63
+          ],
+          "anchorErrorWorld": 1.2631,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo0",
+          "frame": 7,
+          "score": 0.8874,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 169.69475,
+          "match": [
+            110,
+            51,
+            66,
+            63
+          ],
+          "anchorErrorWorld": 1.4575,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "bane-abyss",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/bane-abyss-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/bane-abyss-combat.png",
+      "heightCm": 200,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.905,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 167.932353,
+          "match": [
+            114,
+            52,
+            67,
+            65
+          ],
+          "anchorErrorWorld": 2.3506,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo1",
+          "frame": 7,
+          "score": 0.8553,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 167.932353,
+          "match": [
+            110,
+            53,
+            66,
+            63
+          ],
+          "anchorErrorWorld": 3.906,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "bane-abyss",
+      "bank": "combo2",
+      "referenceAtlas": "art-source/anatomy2206/bane-abyss-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/bane-abyss-combat.png",
+      "heightCm": 200,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo2",
+          "frame": 0,
+          "score": 0.9046,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 168.462656,
+          "match": [
+            115,
+            54,
+            66,
+            63
+          ],
+          "anchorErrorWorld": 2.0998,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo2",
+          "frame": 7,
+          "score": 0.8936,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 168.462656,
+          "match": [
+            115,
+            53,
+            66,
+            63
+          ],
+          "anchorErrorWorld": 2.8633,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "bane-abyss",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/bane-abyss-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/bane-abyss-combat.png",
+      "heightCm": 200,
+      "actualGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 0,
+          "score": 0.9127,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 167.923267,
+          "match": [
+            116,
+            52,
+            67,
+            65
+          ],
+          "anchorErrorWorld": 1.5656,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "cast",
+          "frame": 7,
+          "score": 0.9112,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 167.923267,
+          "match": [
+            116,
+            53,
+            66,
+            63
+          ],
+          "anchorErrorWorld": 2.5803,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "sera-noel",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/sera-noel-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/sera-noel-combat.png",
+      "heightCm": 165,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.8961,
+          "scale": 1.25,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 180.987848,
+          "match": [
+            137,
+            34,
+            63,
+            69
+          ],
+          "anchorErrorWorld": 1.125,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo0",
+          "frame": 7,
+          "score": 0.8898,
+          "scale": 1.2,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 180.987848,
+          "match": [
+            137,
+            35,
+            60,
+            66
+          ],
+          "anchorErrorWorld": 0.4358,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "sera-noel",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/sera-noel-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/sera-noel-combat.png",
+      "heightCm": 165,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.9018,
+          "scale": 1.225,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 179.92915,
+          "match": [
+            130,
+            34,
+            61,
+            67
+          ],
+          "anchorErrorWorld": 0.2737,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo1",
+          "frame": 7,
+          "score": 0.8913,
+          "scale": 1.225,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 179.92915,
+          "match": [
+            134,
+            35,
+            61,
+            67
+          ],
+          "anchorErrorWorld": 0.4103,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "sera-noel",
+      "bank": "combo2",
+      "referenceAtlas": "art-source/anatomy2206/sera-noel-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/sera-noel-combat.png",
+      "heightCm": 165,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo2",
+          "frame": 0,
+          "score": 0.8953,
+          "scale": 1.25,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 179.224,
+          "match": [
+            130,
+            35,
+            63,
+            69
+          ],
+          "anchorErrorWorld": 1.3564,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo2",
+          "frame": 7,
+          "score": 0.9006,
+          "scale": 1.225,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 179.224,
+          "match": [
+            133,
+            34,
+            61,
+            67
+          ],
+          "anchorErrorWorld": 0.648,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "sera-noel",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/sera-noel-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/sera-noel-combat.png",
+      "heightCm": 165,
+      "actualGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 0,
+          "score": 0.9186,
+          "scale": 1.225,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 180.005685,
+          "match": [
+            132,
+            33,
+            61,
+            67
+          ],
+          "anchorErrorWorld": 1.0669,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "cast",
+          "frame": 7,
+          "score": 0.8873,
+          "scale": 1.225,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 180.005685,
+          "match": [
+            134,
+            35,
+            61,
+            67
+          ],
+          "anchorErrorWorld": 0.306,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "sera-ember",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/sera-ember-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/sera-ember-combat.png",
+      "heightCm": 165,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.8977,
+          "scale": 1.2,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 181.044127,
+          "match": [
+            132,
+            32,
+            56,
+            66
+          ],
+          "anchorErrorWorld": 1.1635,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo0",
+          "frame": 7,
+          "score": 0.9012,
+          "scale": 1.2,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 181.044127,
+          "match": [
+            135,
+            32,
+            56,
+            66
+          ],
+          "anchorErrorWorld": 0.9793,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "sera-ember",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/sera-ember-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/sera-ember-combat.png",
+      "heightCm": 165,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.8973,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 180.417708,
+          "match": [
+            131,
+            32,
+            55,
+            65
+          ],
+          "anchorErrorWorld": 1.0001,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo1",
+          "frame": 7,
+          "score": 0.8967,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 180.417708,
+          "match": [
+            140,
+            32,
+            55,
+            65
+          ],
+          "anchorErrorWorld": 0.5326,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "sera-ember",
+      "bank": "combo2",
+      "referenceAtlas": "art-source/anatomy2206/sera-ember-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/sera-ember-combat.png",
+      "heightCm": 165,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo2",
+          "frame": 0,
+          "score": 0.887,
+          "scale": 1.2,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 180.364394,
+          "match": [
+            133,
+            34,
+            56,
+            66
+          ],
+          "anchorErrorWorld": 1.252,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo2",
+          "frame": 7,
+          "score": 0.8908,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 180.364394,
+          "match": [
+            136,
+            31,
+            55,
+            65
+          ],
+          "anchorErrorWorld": 1.5313,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "sera-ember",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/sera-ember-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/sera-ember-combat.png",
+      "heightCm": 165,
+      "actualGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 0,
+          "score": 0.8975,
+          "scale": 1.2,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 180.452991,
+          "match": [
+            135,
+            30,
+            56,
+            66
+          ],
+          "anchorErrorWorld": 1.7629,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "cast",
+          "frame": 7,
+          "score": 0.8879,
+          "scale": 1.2,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 180.452991,
+          "match": [
+            136,
+            31,
+            56,
+            66
+          ],
+          "anchorErrorWorld": 1.7865,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "sera-lunar",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/sera-lunar-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/sera-lunar-combat.png",
+      "heightCm": 165,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.9181,
+          "scale": 1.2,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 175.253015,
+          "match": [
+            148,
+            39,
+            62,
+            64
+          ],
+          "anchorErrorWorld": 1.8977,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo0",
+          "frame": 7,
+          "score": 0.9135,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 175.253015,
+          "match": [
+            156,
+            39,
+            61,
+            62
+          ],
+          "anchorErrorWorld": 0.6795,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "sera-lunar",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/sera-lunar-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/sera-lunar-combat.png",
+      "heightCm": 165,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.8977,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 176.321492,
+          "match": [
+            150,
+            40,
+            61,
+            62
+          ],
+          "anchorErrorWorld": 1.0135,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo1",
+          "frame": 7,
+          "score": 0.91,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 176.321492,
+          "match": [
+            151,
+            39,
+            61,
+            62
+          ],
+          "anchorErrorWorld": 1.0266,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "sera-lunar",
+      "bank": "combo2",
+      "referenceAtlas": "art-source/anatomy2206/sera-lunar-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/sera-lunar-combat.png",
+      "heightCm": 165,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo2",
+          "frame": 0,
+          "score": 0.9013,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 175.910597,
+          "match": [
+            153,
+            40,
+            61,
+            62
+          ],
+          "anchorErrorWorld": 0.8474,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo2",
+          "frame": 7,
+          "score": 0.9135,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 175.910597,
+          "match": [
+            150,
+            40,
+            61,
+            62
+          ],
+          "anchorErrorWorld": 0.3196,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "sera-lunar",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/sera-lunar-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/sera-lunar-combat.png",
+      "heightCm": 165,
+      "actualGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 0,
+          "score": 0.9071,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 175.518928,
+          "match": [
+            155,
+            40,
+            61,
+            62
+          ],
+          "anchorErrorWorld": 0.6988,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "cast",
+          "frame": 7,
+          "score": 0.9048,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 175.518928,
+          "match": [
+            159,
+            39,
+            60,
+            61
+          ],
+          "anchorErrorWorld": 1.3265,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "sera-aurora",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/sera-aurora-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/sera-aurora-combat.png",
+      "heightCm": 165,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.8527,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 166.826882,
+          "match": [
+            119,
+            59,
+            64,
+            61
+          ],
+          "anchorErrorWorld": 0.6031,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "sera-abyss",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/sera-abyss-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/sera-abyss-combat.png",
+      "heightCm": 165,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.9151,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 172.769001,
+          "match": [
+            136,
+            58,
+            67,
+            65
+          ],
+          "anchorErrorWorld": 1.0061,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo0",
+          "frame": 7,
+          "score": 0.9305,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 172.769001,
+          "match": [
+            136,
+            58,
+            66,
+            63
+          ],
+          "anchorErrorWorld": 1.3266,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "sera-abyss",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/sera-abyss-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/sera-abyss-combat.png",
+      "heightCm": 165,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.9204,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 172.055616,
+          "match": [
+            137,
+            57,
+            66,
+            63
+          ],
+          "anchorErrorWorld": 1.5856,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo1",
+          "frame": 7,
+          "score": 0.9307,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 172.055616,
+          "match": [
+            135,
+            59,
+            64,
+            62
+          ],
+          "anchorErrorWorld": 0.541,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "sera-abyss",
+      "bank": "combo2",
+      "referenceAtlas": "art-source/anatomy2206/sera-abyss-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/sera-abyss-combat.png",
+      "heightCm": 165,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo2",
+          "frame": 0,
+          "score": 0.9138,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 172.016507,
+          "match": [
+            137,
+            55,
+            67,
+            65
+          ],
+          "anchorErrorWorld": 1.8541,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo2",
+          "frame": 7,
+          "score": 0.9268,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 172.016507,
+          "match": [
+            134,
+            58,
+            67,
+            65
+          ],
+          "anchorErrorWorld": 0.8316,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "sera-abyss",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/sera-abyss-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/sera-abyss-combat.png",
+      "heightCm": 165,
+      "actualGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 0,
+          "score": 0.9131,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 173.765589,
+          "match": [
+            133,
+            57,
+            66,
+            63
+          ],
+          "anchorErrorWorld": 2.079,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "cast",
+          "frame": 7,
+          "score": 0.918,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 173.765589,
+          "match": [
+            133,
+            56,
+            67,
+            65
+          ],
+          "anchorErrorWorld": 1.0634,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "aria-noel",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/aria-noel-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/aria-noel-combat.png",
+      "heightCm": 160,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.9208,
+          "scale": 1.225,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 176.667964,
+          "match": [
+            160,
+            42,
+            65,
+            67
+          ],
+          "anchorErrorWorld": 0.5853,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo0",
+          "frame": 7,
+          "score": 0.9247,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 176.667964,
+          "match": [
+            153,
+            42,
+            62,
+            65
+          ],
+          "anchorErrorWorld": 1.2401,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "aria-noel",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/aria-noel-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/aria-noel-combat.png",
+      "heightCm": 160,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.92,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 176.616341,
+          "match": [
+            158,
+            42,
+            62,
+            65
+          ],
+          "anchorErrorWorld": 1.0904,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo1",
+          "frame": 7,
+          "score": 0.906,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 176.616341,
+          "match": [
+            155,
+            40,
+            62,
+            65
+          ],
+          "anchorErrorWorld": 2.1926,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "aria-noel",
+      "bank": "combo2",
+      "referenceAtlas": "art-source/anatomy2206/aria-noel-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/aria-noel-combat.png",
+      "heightCm": 160,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo2",
+          "frame": 0,
+          "score": 0.9136,
+          "scale": 1.225,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 174.656452,
+          "match": [
+            159,
+            42,
+            65,
+            67
+          ],
+          "anchorErrorWorld": 1.3013,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo2",
+          "frame": 7,
+          "score": 0.9184,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 174.656452,
+          "match": [
+            155,
+            43,
+            61,
+            63
+          ],
+          "anchorErrorWorld": 0.5938,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "aria-noel",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/aria-noel-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/aria-noel-combat.png",
+      "heightCm": 160,
+      "actualGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 0,
+          "score": 0.9148,
+          "scale": 1.2,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 174.536712,
+          "match": [
+            157,
+            43,
+            64,
+            66
+          ],
+          "anchorErrorWorld": 0.5933,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "cast",
+          "frame": 7,
+          "score": 0.9138,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 174.536712,
+          "match": [
+            157,
+            42,
+            62,
+            65
+          ],
+          "anchorErrorWorld": 0.4463,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "aria-aurora",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/aria-aurora-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/aria-aurora-combat.png",
+      "heightCm": 160,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 7,
+          "score": 0.8986,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 168.305079,
+          "match": [
+            137,
+            49,
+            54,
+            65
+          ],
+          "anchorErrorWorld": 0.9154,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "aria-aurora",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/aria-aurora-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/aria-aurora-combat.png",
+      "heightCm": 160,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.8863,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 166.287777,
+          "match": [
+            158,
+            55,
+            53,
+            63
+          ],
+          "anchorErrorWorld": 1.9678,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo1",
+          "frame": 7,
+          "score": 0.8907,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 166.287777,
+          "match": [
+            153,
+            55,
+            54,
+            65
+          ],
+          "anchorErrorWorld": 1.5292,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "aria-aurora",
+      "bank": "combo2",
+      "referenceAtlas": "art-source/anatomy2206/aria-aurora-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/aria-aurora-combat.png",
+      "heightCm": 160,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo2",
+          "frame": 0,
+          "score": 0.8799,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 165.570561,
+          "match": [
+            160,
+            55,
+            53,
+            63
+          ],
+          "anchorErrorWorld": 1.5105,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo2",
+          "frame": 7,
+          "score": 0.8977,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 165.570561,
+          "match": [
+            163,
+            47,
+            54,
+            65
+          ],
+          "anchorErrorWorld": 1.154,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "aria-aurora",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/aria-aurora-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/aria-aurora-combat.png",
+      "heightCm": 160,
+      "actualGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 0,
+          "score": 0.8804,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 165.678825,
+          "match": [
+            156,
+            54,
+            54,
+            65
+          ],
+          "anchorErrorWorld": 2.1459,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "cast",
+          "frame": 7,
+          "score": 0.8764,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 165.678825,
+          "match": [
+            156,
+            55,
+            53,
+            63
+          ],
+          "anchorErrorWorld": 2.2337,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "aria-abyss",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/aria-abyss-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/aria-abyss-combat.png",
+      "heightCm": 160,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.914,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 166.473341,
+          "match": [
+            178,
+            60,
+            55,
+            65
+          ],
+          "anchorErrorWorld": 0.2553,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "aria-abyss",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/aria-abyss-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/aria-abyss-combat.png",
+      "heightCm": 160,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.8954,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 167.923891,
+          "match": [
+            181,
+            57,
+            54,
+            63
+          ],
+          "anchorErrorWorld": 0.6775,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo1",
+          "frame": 7,
+          "score": 0.8631,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 167.923891,
+          "match": [
+            171,
+            57,
+            53,
+            62
+          ],
+          "anchorErrorWorld": 0.7945,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "aria-abyss",
+      "bank": "combo2",
+      "referenceAtlas": "art-source/anatomy2206/aria-abyss-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/aria-abyss-combat.png",
+      "heightCm": 160,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo2",
+          "frame": 0,
+          "score": 0.8951,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 167.409123,
+          "match": [
+            180,
+            64,
+            53,
+            62
+          ],
+          "anchorErrorWorld": 0.288,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo2",
+          "frame": 7,
+          "score": 0.8954,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 167.409123,
+          "match": [
+            179,
+            61,
+            53,
+            62
+          ],
+          "anchorErrorWorld": 0.128,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "aria-abyss",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/aria-abyss-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/aria-abyss-combat.png",
+      "heightCm": 160,
+      "actualGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 0,
+          "score": 0.8877,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 167.070472,
+          "match": [
+            184,
+            60,
+            53,
+            62
+          ],
+          "anchorErrorWorld": 0.4679,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "cast",
+          "frame": 7,
+          "score": 0.8887,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 167.070472,
+          "match": [
+            184,
+            57,
+            53,
+            62
+          ],
+          "anchorErrorWorld": 0.4594,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "elian-noel",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/elian-noel-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/elian-noel-combat.png",
+      "heightCm": 190,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.918,
+          "scale": 1.225,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 177.954156,
+          "match": [
+            170,
+            34,
+            58,
+            67
+          ],
+          "anchorErrorWorld": 1.5098,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo0",
+          "frame": 7,
+          "score": 0.9023,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 177.954156,
+          "match": [
+            170,
+            34,
+            53,
+            62
+          ],
+          "anchorErrorWorld": 1.1169,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "elian-noel",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/elian-noel-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/elian-noel-combat.png",
+      "heightCm": 190,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.9041,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 180.85045,
+          "match": [
+            165,
+            33,
+            54,
+            63
+          ],
+          "anchorErrorWorld": 0.5484,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo1",
+          "frame": 7,
+          "score": 0.8983,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 180.85045,
+          "match": [
+            164,
+            32,
+            53,
+            62
+          ],
+          "anchorErrorWorld": 0.8365,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "elian-noel",
+      "bank": "combo2",
+      "referenceAtlas": "art-source/anatomy2206/elian-noel-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/elian-noel-combat.png",
+      "heightCm": 190,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo2",
+          "frame": 0,
+          "score": 0.907,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 179.098548,
+          "match": [
+            170,
+            30,
+            53,
+            62
+          ],
+          "anchorErrorWorld": 0.9825,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo2",
+          "frame": 7,
+          "score": 0.9087,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 179.098548,
+          "match": [
+            170,
+            31,
+            53,
+            62
+          ],
+          "anchorErrorWorld": 1.6345,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "elian-noel",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/elian-noel-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/elian-noel-combat.png",
+      "heightCm": 190,
+      "actualGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 0,
+          "score": 0.9129,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 179.26257,
+          "match": [
+            169,
+            31,
+            53,
+            62
+          ],
+          "anchorErrorWorld": 0.58,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "elian-ember",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/elian-ember-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/elian-ember-combat.png",
+      "heightCm": 190,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 7,
+          "score": 0.8248,
+          "scale": 1.2,
+          "angle": 15,
+          "estimatedAnchor": false,
+          "reference": 173.56528,
+          "match": [
+            165,
+            39,
+            56,
+            66
+          ],
+          "anchorErrorWorld": 3.9951,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "elian-ember",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/elian-ember-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/elian-ember-combat.png",
+      "heightCm": 190,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.9187,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 170.597718,
+          "match": [
+            183,
+            43,
+            51,
+            62
+          ],
+          "anchorErrorWorld": 1.3753,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "elian-lunar",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/elian-lunar-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/elian-lunar-combat.png",
+      "heightCm": 190,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.885,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 173.509218,
+          "match": [
+            156,
+            40,
+            49,
+            63
+          ],
+          "anchorErrorWorld": 1.3895,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "elian-lunar",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/elian-lunar-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/elian-lunar-combat.png",
+      "heightCm": 190,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.8858,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 172.419579,
+          "match": [
+            155,
+            41,
+            48,
+            62
+          ],
+          "anchorErrorWorld": 0.7844,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo1",
+          "frame": 7,
+          "score": 0.884,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 172.419579,
+          "match": [
+            153,
+            40,
+            48,
+            62
+          ],
+          "anchorErrorWorld": 1.4236,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "elian-lunar",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/elian-lunar-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/elian-lunar-combat.png",
+      "heightCm": 190,
+      "actualGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 0,
+          "score": 0.8749,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 172.634293,
+          "match": [
+            153,
+            39,
+            48,
+            62
+          ],
+          "anchorErrorWorld": 0.6553,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "elian-aurora",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/elian-aurora-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/elian-aurora-combat.png",
+      "heightCm": 190,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.8711,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 167.879187,
+          "match": [
+            163,
+            64,
+            52,
+            65
+          ],
+          "anchorErrorWorld": 3.2816,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo0",
+          "frame": 7,
+          "score": 0.8234,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 167.879187,
+          "match": [
+            177,
+            64,
+            51,
+            63
+          ],
+          "anchorErrorWorld": 1.7376,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "elian-aurora",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/elian-aurora-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/elian-aurora-combat.png",
+      "heightCm": 190,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.8189,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 168.035684,
+          "match": [
+            162,
+            63,
+            51,
+            63
+          ],
+          "anchorErrorWorld": 2.0751,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo1",
+          "frame": 7,
+          "score": 0.845,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 168.035684,
+          "match": [
+            166,
+            60,
+            52,
+            65
+          ],
+          "anchorErrorWorld": 2.5756,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "elian-aurora",
+      "bank": "combo2",
+      "referenceAtlas": "art-source/anatomy2206/elian-aurora-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/elian-aurora-combat.png",
+      "heightCm": 190,
+      "actualGuardMeasurements": [
+        {
+          "bank": "combo2",
+          "frame": 0,
+          "score": 0.8489,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 166.656942,
+          "match": [
+            163,
+            63,
+            51,
+            63
+          ],
+          "anchorErrorWorld": 2.6001,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo2",
+          "frame": 7,
+          "score": 0.8514,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 166.656942,
+          "match": [
+            171,
+            63,
+            51,
+            63
+          ],
+          "anchorErrorWorld": 1.4141,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "elian-aurora",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/elian-aurora-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/elian-aurora-combat.png",
+      "heightCm": 190,
+      "actualGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 0,
+          "score": 0.8256,
+          "scale": 1.175,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 168.885257,
+          "match": [
+            160,
+            60,
+            52,
+            65
+          ],
+          "anchorErrorWorld": 2.228,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "cast",
+          "frame": 7,
+          "score": 0.8488,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 168.885257,
+          "match": [
+            166,
+            60,
+            50,
+            62
+          ],
+          "anchorErrorWorld": 1.7693,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    }
+  ],
+  "uncertainGuardGroups": [
+    {
+      "look": "kael-aurora",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/kael-aurora-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/kael-aurora-combat.png",
+      "heightCm": 185,
+      "uncertainGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.7125,
+          "scale": 1.1,
+          "angle": -15,
+          "estimatedAnchor": false,
+          "reference": 164.891811,
+          "match": [
+            161,
+            67,
+            53,
+            54
+          ],
+          "anchorErrorWorld": 3.2277,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "kael-aurora",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/kael-aurora-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/kael-aurora-combat.png",
+      "heightCm": 185,
+      "uncertainGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 0,
+          "score": 0.4993,
+          "scale": 0.875,
+          "angle": -15,
+          "estimatedAnchor": false,
+          "reference": 161.510736,
+          "match": [
+            171,
+            77,
+            42,
+            43
+          ],
+          "anchorErrorWorld": 3.9799,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "rin",
+      "bank": "combo2",
+      "referenceAtlas": "art-source/anatomy2206/rin-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/rin-combat.png",
+      "heightCm": 170,
+      "uncertainGuardMeasurements": [
+        {
+          "bank": "combo2",
+          "frame": 7,
+          "score": 0.7468,
+          "scale": 0.9,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 244.120984,
+          "match": [
+            162,
+            29,
+            42,
+            50
+          ],
+          "anchorErrorWorld": 2.2406,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "rin-ember",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/rin-ember-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/rin-ember-combat.png",
+      "heightCm": 170,
+      "uncertainGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.582,
+          "scale": 1.1,
+          "angle": 0,
+          "estimatedAnchor": true,
+          "reference": 170.000423,
+          "match": [
+            167,
+            44,
+            50,
+            61
+          ],
+          "anchorErrorWorld": 3.0271,
+          "maxAnchorErrorWorld": 12,
+          "needsReview": true
+        },
+        {
+          "bank": "combo0",
+          "frame": 7,
+          "score": 0.6041,
+          "scale": 1.15,
+          "angle": 0,
+          "estimatedAnchor": true,
+          "reference": 170.000423,
+          "match": [
+            163,
+            40,
+            52,
+            63
+          ],
+          "anchorErrorWorld": 4.4041,
+          "maxAnchorErrorWorld": 12,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "rin-ember",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/rin-ember-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/rin-ember-combat.png",
+      "heightCm": 170,
+      "uncertainGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.5073,
+          "scale": 0.7,
+          "angle": 45,
+          "estimatedAnchor": true,
+          "reference": 170.000481,
+          "match": [
+            178,
+            105,
+            38,
+            34
+          ],
+          "anchorErrorWorld": 11.904,
+          "maxAnchorErrorWorld": 12,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "rin-ember",
+      "bank": "combo2",
+      "referenceAtlas": "art-source/anatomy2206/rin-ember-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/rin-ember-combat.png",
+      "heightCm": 170,
+      "uncertainGuardMeasurements": [
+        {
+          "bank": "combo2",
+          "frame": 0,
+          "score": 0.672,
+          "scale": 1.1,
+          "angle": 0,
+          "estimatedAnchor": true,
+          "reference": 170.000423,
+          "match": [
+            164,
+            42,
+            50,
+            61
+          ],
+          "anchorErrorWorld": 4.0462,
+          "maxAnchorErrorWorld": 12,
+          "needsReview": true
+        },
+        {
+          "bank": "combo2",
+          "frame": 7,
+          "score": 0.6046,
+          "scale": 1.125,
+          "angle": 0,
+          "estimatedAnchor": true,
+          "reference": 170.000423,
+          "match": [
+            164,
+            36,
+            51,
+            62
+          ],
+          "anchorErrorWorld": 7.0929,
+          "maxAnchorErrorWorld": 12,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "rin-ember",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/rin-ember-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/rin-ember-combat.png",
+      "heightCm": 170,
+      "uncertainGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 0,
+          "score": 0.5587,
+          "scale": 1.1,
+          "angle": 0,
+          "estimatedAnchor": true,
+          "reference": 170.000423,
+          "match": [
+            164,
+            45,
+            50,
+            61
+          ],
+          "anchorErrorWorld": 2.7198,
+          "maxAnchorErrorWorld": 12,
+          "needsReview": true
+        },
+        {
+          "bank": "cast",
+          "frame": 7,
+          "score": 0.6422,
+          "scale": 1.1,
+          "angle": 0,
+          "estimatedAnchor": true,
+          "reference": 170.000423,
+          "match": [
+            164,
+            39,
+            50,
+            61
+          ],
+          "anchorErrorWorld": 5.7394,
+          "maxAnchorErrorWorld": 12,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "aria",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/aria-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/aria-combat.png",
+      "heightCm": 160,
+      "uncertainGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 7,
+          "score": 0.5748,
+          "scale": 0.85,
+          "angle": 15,
+          "estimatedAnchor": false,
+          "reference": 210.221368,
+          "match": [
+            154,
+            62,
+            49,
+            47
+          ],
+          "anchorErrorWorld": 3.9875,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "aria-lunar",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/aria-lunar-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/aria-lunar-combat.png",
+      "heightCm": 160,
+      "uncertainGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.4752,
+          "scale": 0.85,
+          "angle": -30,
+          "estimatedAnchor": false,
+          "reference": 167.186586,
+          "match": [
+            165,
+            52,
+            38,
+            48
+          ],
+          "anchorErrorWorld": 3.1109,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "combo0",
+          "frame": 7,
+          "score": 0.6748,
+          "scale": 1.025,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 167.186586,
+          "match": [
+            149,
+            66,
+            47,
+            56
+          ],
+          "anchorErrorWorld": 1.057,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "aria-lunar",
+      "bank": "combo1",
+      "referenceAtlas": "art-source/anatomy2206/aria-lunar-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/aria-lunar-combat.png",
+      "heightCm": 160,
+      "uncertainGuardMeasurements": [
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "score": 0.5434,
+          "scale": 0.75,
+          "angle": 30,
+          "estimatedAnchor": true,
+          "reference": 164.582689,
+          "match": [
+            143,
+            79,
+            38,
+            38
+          ],
+          "anchorErrorWorld": 9.7071,
+          "maxAnchorErrorWorld": 12,
+          "needsReview": true
+        },
+        {
+          "bank": "combo1",
+          "frame": 7,
+          "score": 0.6848,
+          "scale": 0.95,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 164.582689,
+          "match": [
+            152,
+            70,
+            44,
+            52
+          ],
+          "anchorErrorWorld": 1.0721,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "aria-lunar",
+      "bank": "combo2",
+      "referenceAtlas": "art-source/anatomy2206/aria-lunar-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/aria-lunar-combat.png",
+      "heightCm": 160,
+      "uncertainGuardMeasurements": [
+        {
+          "bank": "combo2",
+          "frame": 0,
+          "score": 0.5332,
+          "scale": 0.875,
+          "angle": 0,
+          "estimatedAnchor": true,
+          "reference": 164.083792,
+          "match": [
+            145,
+            57,
+            40,
+            48
+          ],
+          "anchorErrorWorld": 9.9772,
+          "maxAnchorErrorWorld": 12,
+          "needsReview": true
+        },
+        {
+          "bank": "combo2",
+          "frame": 7,
+          "score": 0.6504,
+          "scale": 1.025,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 164.083792,
+          "match": [
+            152,
+            71,
+            47,
+            56
+          ],
+          "anchorErrorWorld": 0.9514,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "aria-lunar",
+      "bank": "cast",
+      "referenceAtlas": "art-source/anatomy2206/aria-lunar-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/aria-lunar-combat.png",
+      "heightCm": 160,
+      "uncertainGuardMeasurements": [
+        {
+          "bank": "cast",
+          "frame": 0,
+          "score": 0.5016,
+          "scale": 0.7,
+          "angle": 30,
+          "estimatedAnchor": true,
+          "reference": 165.843784,
+          "match": [
+            142,
+            77,
+            36,
+            36
+          ],
+          "anchorErrorWorld": 8.0164,
+          "maxAnchorErrorWorld": 12,
+          "needsReview": true
+        },
+        {
+          "bank": "cast",
+          "frame": 7,
+          "score": 0.6586,
+          "scale": 1.025,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 165.843784,
+          "match": [
+            149,
+            67,
+            47,
+            56
+          ],
+          "anchorErrorWorld": 1.0301,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "elian-abyss",
+      "bank": "combo0",
+      "referenceAtlas": "art-source/anatomy2206/elian-abyss-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/elian-abyss-combat.png",
+      "heightCm": 190,
+      "uncertainGuardMeasurements": [
+        {
+          "bank": "combo0",
+          "frame": 7,
+          "score": 0.5395,
+          "scale": 1.125,
+          "angle": 15,
+          "estimatedAnchor": false,
+          "reference": 171.65633,
+          "match": [
+            155,
+            52,
+            51,
+            62
+          ],
+          "anchorErrorWorld": 3.8764,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "look": "elian-abyss",
+      "bank": "combo2",
+      "referenceAtlas": "art-source/anatomy2206/elian-abyss-movement.png",
+      "referenceSourceFrame": 8,
+      "source": "art-source/anatomy2206/elian-abyss-combat.png",
+      "heightCm": 190,
+      "uncertainGuardMeasurements": [
+        {
+          "bank": "combo2",
+          "frame": 7,
+          "score": 0.5543,
+          "scale": 1.1,
+          "angle": 15,
+          "estimatedAnchor": false,
+          "reference": 172.584507,
+          "match": [
+            151,
+            53,
+            50,
+            61
+          ],
+          "anchorErrorWorld": 3.9301,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    }
+  ],
+  "neutralAnatomyReviewRequired": "Measure actual head top/chin, excluding hats/halos, against full body and canonical selection painting. Eye-to-mouth distance alone does not prove normal adult anatomy.",
+  "allPoseReviewRequired": true,
+  "poseFlagsAreNotAllConfirmedDefects": true,
+  "forbiddenFix": "Do not rescale an entire body to fit a head template, warp head/limbs, lower thresholds to pass, or claim source quality restored by interpolation.",
+  "rasterAudit": "tools/audit-raster-density.py",
+  "headAudit": "tools/audit-head-core.py"
+}

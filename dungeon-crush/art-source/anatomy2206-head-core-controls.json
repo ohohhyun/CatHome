@@ -1,0 +1,130 @@
+{
+  "passed": true,
+  "toolSha256": "69c062998d1023c7b367059960ad653a2c43eaf4cb5ebeca7c97f6671a2c980e",
+  "cases": [
+    {
+      "id": "correct-head-despite-mouth-proxy",
+      "sourceSha256": {
+        "movement": "d20a3179b3a309ff66aded239a781738cc7fb379a416eb0cb289879c93fe8dff",
+        "locomotion": "d20a3179b3a309ff66aded239a781738cc7fb379a416eb0cb289879c93fe8dff",
+        "combat": "fd4a0ecffb1981bbdcf059a661c8014a5120efa6a5d7c3e44ce6bf61beb3e98b"
+      },
+      "head": {
+        "bank": "combo0",
+        "frame": 0,
+        "score": 0.892,
+        "scale": 0.975,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 268.284292,
+        "match": [
+          130,
+          19,
+          46,
+          51
+        ],
+        "anchorErrorWorld": 2.6073,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      "bodyRatio": 0.9988349371359304,
+      "headAccept": true,
+      "bodyAccept": true,
+      "accepted": true,
+      "expectedAccepted": true
+    },
+    {
+      "id": "reported-big-head-at-fixed-standing-height",
+      "sourceSha256": {
+        "movement": "868d60fbbf5d9dab11fcb37ef11373fad61674877257463e176944f1652386aa",
+        "locomotion": "868d60fbbf5d9dab11fcb37ef11373fad61674877257463e176944f1652386aa",
+        "combat": "85735032f3a457c50369680ea98f55aeec3f51f194d7d3caa26d6e7419fc4d18"
+      },
+      "head": {
+        "bank": "combo0",
+        "frame": 0,
+        "score": 0.546,
+        "scale": 0.9,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 161.58892331090013,
+        "match": [
+          320,
+          200,
+          51,
+          49
+        ],
+        "anchorErrorWorld": 3.9507,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      "bodyRatio": 0.9999999979554696,
+      "headAccept": false,
+      "bodyAccept": true,
+      "accepted": false,
+      "expectedAccepted": false
+    },
+    {
+      "id": "whole-body-growth-from-facial-fitting",
+      "sourceSha256": {
+        "movement": "d20a3179b3a309ff66aded239a781738cc7fb379a416eb0cb289879c93fe8dff",
+        "locomotion": "d20a3179b3a309ff66aded239a781738cc7fb379a416eb0cb289879c93fe8dff",
+        "combat": "fd4a0ecffb1981bbdcf059a661c8014a5120efa6a5d7c3e44ce6bf61beb3e98b"
+      },
+      "head": {
+        "bank": "combo0",
+        "frame": 0,
+        "score": 0.8861,
+        "scale": 1.1,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 241.4558628,
+        "match": [
+          144,
+          21,
+          52,
+          57
+        ],
+        "anchorErrorWorld": 2.9312,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      "bodyRatio": 1.1098165968177003,
+      "headAccept": true,
+      "bodyAccept": false,
+      "accepted": false,
+      "expectedAccepted": false
+    },
+    {
+      "id": "actual-guard-head-growth-at-fixed-stature",
+      "sourceSha256": {
+        "movement": "be1752b700421454df0a6141074037dfe3c30e011b69bce172f0a784c9b2e00b",
+        "locomotion": "be1752b700421454df0a6141074037dfe3c30e011b69bce172f0a784c9b2e00b",
+        "combat": "81cb5033d811dbe8d8601aa06989407cf80aa16839076fd0a755d7c5256afe4b"
+      },
+      "head": {
+        "bank": "combo0",
+        "frame": 0,
+        "score": 0.8503,
+        "scale": 1.125,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 231.799508,
+        "match": [
+          140,
+          20,
+          48,
+          53
+        ],
+        "anchorErrorWorld": 1.9748,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      "bodyRatio": 0.9983035399913897,
+      "headAccept": false,
+      "bodyAccept": true,
+      "accepted": false,
+      "expectedAccepted": false
+    }
+  ]
+}

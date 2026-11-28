@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "sourceCommit": "465a835bebcdbc0f149d8d5bd92b0bc2f4cbdc34",
+  "controls": [
+    {
+      "id": "correct-head-despite-mouth-proxy",
+      "canonical": {
+        "file": "tests/fixtures/anatomy2206/head-core-kael-noel-neutral.png",
+        "sha256": "d20a3179b3a309ff66aded239a781738cc7fb379a416eb0cb289879c93fe8dff",
+        "eye": [
+          120.68501790364584,
+          28.208563486735027
+        ],
+        "mouth": [
+          121.61655680338541,
+          38.12023417154948
+        ],
+        "reference": 269.673076,
+        "sole": 253,
+        "sourceAtlas": "art-source/anatomy2206/kael-noel-movement.png",
+        "sourceAtlasSha256": "b976dec4cae0dad04398aaabc31179a6fb1cdbcae60a9321e28dbaabe89e5e83",
+        "sourceCell": 8
+      },
+      "candidate": {
+        "file": "tests/fixtures/anatomy2206/head-core-kael-noel-guard.png",
+        "sha256": "fd4a0ecffb1981bbdcf059a661c8014a5120efa6a5d7c3e44ce6bf61beb3e98b",
+        "eye": [
+          111.26343282063802,
+          31.626759847005207
+        ],
+        "mouth": [
+          110.97377014160156,
+          39.49072392781575
+        ],
+        "reference": 268.284292,
+        "sole": 255,
+        "sourceAtlas": "art-source/anatomy2206/kael-noel-combat.png",
+        "sourceAtlasSha256": "5d31b41fb7662e10c764bff240f8b16da3452451ad513a0b2f1fe26c8498c149",
+        "sourceCell": 0
+      },
+      "expectedHeadAccept": true,
+      "expectedBodyAccept": true,
+      "expectedAccept": true
+    },
+    {
+      "id": "reported-big-head-at-fixed-standing-height",
+      "canonical": {
+        "file": "tests/fixtures/anatomy2206/head-core-sera-aurora-neutral.png",
+        "sha256": "868d60fbbf5d9dab11fcb37ef11373fad61674877257463e176944f1652386aa",
+        "eye": [
+          92.56331888834636,
+          45.15050506591797
+        ],
+        "mouth": [
+          92.0008799235026,
+          54.29656982421875
+        ],
+        "reference": 244.549886,
+        "sole": 249,
+        "sourceAtlas": "art-source/anatomy2206/sera-aurora-movement.png",
+        "sourceAtlasSha256": "1dbb3984b66a21139b6451dd618e5022b2c530052287226700edfd3bdfaa8aa3",
+        "sourceCell": 8
+      },
+      "candidate": {
+        "file": "tests/fixtures/anatomy2206/reported-sera-aurora.png",
+        "sha256": "85735032f3a457c50369680ea98f55aeec3f51f194d7d3caa26d6e7419fc4d18",
+        "eye": [
+          143.91756693522137,
+          88.30429077148438
+        ],
+        "mouth": [
+          143.59495035807294,
+          97.16498819986978
+        ],
+        "sole": 223,
+        "reference": 161.58892331090013
+      },
+      "expectedHeadAccept": false,
+      "expectedBodyAccept": true,
+      "expectedAccept": false
+    },
+    {
+      "id": "whole-body-growth-from-facial-fitting",
+      "canonical": {
+        "file": "tests/fixtures/anatomy2206/head-core-kael-noel-neutral.png",
+        "sha256": "d20a3179b3a309ff66aded239a781738cc7fb379a416eb0cb289879c93fe8dff",
+        "eye": [
+          120.68501790364584,
+          28.208563486735027
+        ],
+        "mouth": [
+          121.61655680338541,
+          38.12023417154948
+        ],
+        "reference": 269.673076,
+        "sole": 253,
+        "sourceAtlas": "art-source/anatomy2206/kael-noel-movement.png",
+        "sourceAtlasSha256": "b976dec4cae0dad04398aaabc31179a6fb1cdbcae60a9321e28dbaabe89e5e83",
+        "sourceCell": 8
+      },
+      "candidate": {
+        "file": "tests/fixtures/anatomy2206/head-core-kael-noel-guard.png",
+        "sha256": "fd4a0ecffb1981bbdcf059a661c8014a5120efa6a5d7c3e44ce6bf61beb3e98b",
+        "eye": [
+          111.26343282063802,
+          31.626759847005207
+        ],
+        "mouth": [
+          110.97377014160156,
+          39.49072392781575
+        ],
+        "reference": 241.4558628,
+        "sole": 255,
+        "sourceAtlas": "art-source/anatomy2206/kael-noel-combat.png",
+        "sourceAtlasSha256": "5d31b41fb7662e10c764bff240f8b16da3452451ad513a0b2f1fe26c8498c149",
+        "sourceCell": 0
+      },
+      "expectedHeadAccept": true,
+      "expectedBodyAccept": false,
+      "expectedAccept": false
+    },
+    {
+      "id": "actual-guard-head-growth-at-fixed-stature",
+      "canonical": {
+        "file": "tests/fixtures/anatomy2206/head-core-kael-base-neutral.png",
+        "sha256": "be1752b700421454df0a6141074037dfe3c30e011b69bce172f0a784c9b2e00b",
+        "reference": 252.314554,
+        "eye": [
+          116.79143269856772,
+          23.67810948689779
+        ],
+        "mouth": [
+          116.14327494303384,
+          30.32140350341797
+        ],
+        "sole": 234,
+        "provenance": {
+          "source": "art-source/anatomy2206/kael-movement.png",
+          "sourceSha256": "153462a8fd48da6c66d0eab9a720193f73ece3e721993114a3f19ed5b2454b35",
+          "sourceFrame": 8,
+          "rect": [
+            0,
+            492,
+            180,
+            246
+          ],
+          "sourceCommit": "465a835bebcdbc0f149d8d5bd92b0bc2f4cbdc34"
+        }
+      },
+      "candidate": {
+        "file": "tests/fixtures/anatomy2206/head-core-kael-base-guard.png",
+        "sha256": "81cb5033d811dbe8d8601aa06989407cf80aa16839076fd0a755d7c5256afe4b",
+        "reference": 231.799508,
+        "eye": [
+          103.56974283854166,
+          25.106632232666016
+        ],
+        "mouth": [
+          102.9603271484375,
+          31.653541564941406
+        ],
+        "sole": 218,
+        "provenance": {
+          "source": "art-source/anatomy2206/kael-combat.png",
+          "sourceSha256": "acae7da8cb215cd7b997ab59ab0cb775926f6db75ce1b16d8896633d5027462e",
+          "sourceFrame": 0,
+          "rect": [
+            0,
+            0,
+            161,
+            229
+          ],
+          "sourceCommit": "465a835bebcdbc0f149d8d5bd92b0bc2f4cbdc34"
+        }
+      },
+      "expectedHeadAccept": false,
+      "expectedBodyAccept": true,
+      "expectedAccept": false
+    }
+  ]
+}

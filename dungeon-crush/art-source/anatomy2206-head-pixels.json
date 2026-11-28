@@ -627,11 +627,11 @@
   {
     "id": "kael-noel",
     "templateVersion": 2,
-    "faceInputSha256": "ae69492e21e9644aa45996be14f19f091b0d1a7c1f1ec70d983a5994b08797d0",
+    "faceInputSha256": "7de547ab3bc60664f458836ffc7cb1cf660f5cab99d995a3b894e6251a4d89df",
     "sourceSha256": {
       "movement": "b976dec4cae0dad04398aaabc31179a6fb1cdbcae60a9321e28dbaabe89e5e83",
       "locomotion": "92fa70ce97025dbd28a9508f77c63ccbb5b74a2e8bbbaab5107d9ecd30470ffe",
-      "combat": "5d31b41fb7662e10c764bff240f8b16da3452451ad513a0b2f1fe26c8498c149"
+      "combat": "e0da107112c85a225dcfec97e6fb9a9678a9502c6d210b6751bdbbd5bbf2fe01"
     },
     "method": "Actual RGBA facial-anatomy template matching, excluding hats/hair/weapons, at one normalized body scale, seven rotations and 16 sizes; uncertain or excess-scale cases require visual inspection.",
     "rows": [
@@ -927,7 +927,7 @@
         "bank": "combo0",
         "frame": 0,
         "sourceFrame": 0,
-        "score": 0.82,
+        "score": 0.7909,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -936,8 +936,8 @@
         "bank": "combo0",
         "frame": 1,
         "sourceFrame": 1,
-        "score": 0.7747,
-        "scale": 1.0,
+        "score": 0.7573,
+        "scale": 0.95,
         "angle": 0,
         "manual": false
       },
@@ -945,7 +945,7 @@
         "bank": "combo0",
         "frame": 2,
         "sourceFrame": 2,
-        "score": 0.8004,
+        "score": 0.766,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -954,7 +954,7 @@
         "bank": "combo0",
         "frame": 3,
         "sourceFrame": 3,
-        "score": 0.7931,
+        "score": 0.7932,
         "scale": 0.95,
         "angle": -15,
         "manual": false
@@ -963,7 +963,7 @@
         "bank": "combo0",
         "frame": 4,
         "sourceFrame": 4,
-        "score": 0.7631,
+        "score": 0.7567,
         "scale": 1.0,
         "angle": -15,
         "manual": false
@@ -972,7 +972,7 @@
         "bank": "combo0",
         "frame": 5,
         "sourceFrame": 5,
-        "score": 0.8401,
+        "score": 0.8296,
         "scale": 0.95,
         "angle": -15,
         "manual": false
@@ -981,8 +981,8 @@
         "bank": "combo0",
         "frame": 6,
         "sourceFrame": 6,
-        "score": 0.7542,
-        "scale": 1.0,
+        "score": 0.7286,
+        "scale": 0.95,
         "angle": -15,
         "manual": false
       },
@@ -990,7 +990,7 @@
         "bank": "combo0",
         "frame": 7,
         "sourceFrame": 7,
-        "score": 0.8086,
+        "score": 0.8285,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -999,7 +999,7 @@
         "bank": "combo1",
         "frame": 0,
         "sourceFrame": 8,
-        "score": 0.813,
+        "score": 0.7988,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -1008,7 +1008,7 @@
         "bank": "combo1",
         "frame": 1,
         "sourceFrame": 9,
-        "score": 0.7774,
+        "score": 0.7528,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -1017,7 +1017,7 @@
         "bank": "combo1",
         "frame": 2,
         "sourceFrame": 10,
-        "score": 0.7468,
+        "score": 0.6952,
         "scale": 0.95,
         "angle": 15,
         "manual": false
@@ -1026,7 +1026,7 @@
         "bank": "combo1",
         "frame": 3,
         "sourceFrame": 11,
-        "score": 0.7794,
+        "score": 0.7607,
         "scale": 0.9,
         "angle": 15,
         "manual": false
@@ -1035,16 +1035,16 @@
         "bank": "combo1",
         "frame": 4,
         "sourceFrame": 12,
-        "score": 0.5695,
-        "scale": 0.8,
-        "angle": 15,
+        "score": 0.555,
+        "scale": 0.65,
+        "angle": -45,
         "manual": true
       },
       {
         "bank": "combo1",
         "frame": 5,
         "sourceFrame": 13,
-        "score": 0.7327,
+        "score": 0.6983,
         "scale": 0.85,
         "angle": 0,
         "manual": false
@@ -1053,8 +1053,8 @@
         "bank": "combo1",
         "frame": 6,
         "sourceFrame": 14,
-        "score": 0.7733,
-        "scale": 0.9,
+        "score": 0.7454,
+        "scale": 0.95,
         "angle": 0,
         "manual": false
       },
@@ -1062,7 +1062,7 @@
         "bank": "combo1",
         "frame": 7,
         "sourceFrame": 15,
-        "score": 0.7726,
+        "score": 0.7816,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -1071,7 +1071,7 @@
         "bank": "combo2",
         "frame": 0,
         "sourceFrame": 16,
-        "score": 0.8505,
+        "score": 0.8138,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1080,7 +1080,7 @@
         "bank": "combo2",
         "frame": 1,
         "sourceFrame": 17,
-        "score": 0.861,
+        "score": 0.82,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1089,7 +1089,7 @@
         "bank": "combo2",
         "frame": 2,
         "sourceFrame": 18,
-        "score": 0.8685,
+        "score": 0.8176,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1098,8 +1098,8 @@
         "bank": "combo2",
         "frame": 3,
         "sourceFrame": 19,
-        "score": 0.7581,
-        "scale": 1.0,
+        "score": 0.7252,
+        "scale": 1.05,
         "angle": -15,
         "manual": false
       },
@@ -1107,7 +1107,7 @@
         "bank": "combo2",
         "frame": 4,
         "sourceFrame": 20,
-        "score": 0.7734,
+        "score": 0.7443,
         "scale": 1.0,
         "angle": -15,
         "manual": false
@@ -1116,7 +1116,7 @@
         "bank": "combo2",
         "frame": 5,
         "sourceFrame": 21,
-        "score": 0.8088,
+        "score": 0.7807,
         "scale": 1.05,
         "angle": -15,
         "manual": false
@@ -1125,7 +1125,7 @@
         "bank": "combo2",
         "frame": 6,
         "sourceFrame": 22,
-        "score": 0.8438,
+        "score": 0.8131,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1134,8 +1134,8 @@
         "bank": "combo2",
         "frame": 7,
         "sourceFrame": 23,
-        "score": 0.8499,
-        "scale": 1.0,
+        "score": 0.8217,
+        "scale": 1.05,
         "angle": 0,
         "manual": false
       },
@@ -1143,7 +1143,7 @@
         "bank": "cast",
         "frame": 0,
         "sourceFrame": 24,
-        "score": 0.8431,
+        "score": 0.8392,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1152,7 +1152,7 @@
         "bank": "cast",
         "frame": 1,
         "sourceFrame": 25,
-        "score": 0.8719,
+        "score": 0.8472,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1161,7 +1161,7 @@
         "bank": "cast",
         "frame": 2,
         "sourceFrame": 26,
-        "score": 0.7991,
+        "score": 0.7691,
         "scale": 1.05,
         "angle": 0,
         "manual": false
@@ -1170,7 +1170,7 @@
         "bank": "cast",
         "frame": 3,
         "sourceFrame": 27,
-        "score": 0.8312,
+        "score": 0.7866,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1179,8 +1179,8 @@
         "bank": "cast",
         "frame": 4,
         "sourceFrame": 28,
-        "score": 0.8695,
-        "scale": 1.05,
+        "score": 0.8135,
+        "scale": 1.0,
         "angle": 0,
         "manual": false
       },
@@ -1188,7 +1188,7 @@
         "bank": "cast",
         "frame": 5,
         "sourceFrame": 29,
-        "score": 0.8357,
+        "score": 0.8031,
         "scale": 1.05,
         "angle": 0,
         "manual": false
@@ -1197,8 +1197,8 @@
         "bank": "cast",
         "frame": 6,
         "sourceFrame": 30,
-        "score": 0.8756,
-        "scale": 1.0,
+        "score": 0.8244,
+        "scale": 0.95,
         "angle": 0,
         "manual": false
       },
@@ -1206,7 +1206,7 @@
         "bank": "cast",
         "frame": 7,
         "sourceFrame": 31,
-        "score": 0.8657,
+        "score": 0.8234,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1216,11 +1216,11 @@
   {
     "id": "kael-ember",
     "templateVersion": 2,
-    "faceInputSha256": "154c5c27653de3cde7d0f8c81db63af11bd8f49585991a297c049b3088f7b56e",
+    "faceInputSha256": "9314af55c484d35365335b3ad52d3a0efbb974e1d168129f181e6300f5fa8124",
     "sourceSha256": {
       "movement": "526af923bade65c3b841f551b93022d77e0cbc7d4c9f886d8b877c33e53dda25",
       "locomotion": "5794d252fe892cc79bb59d9bef99dadad4c48323b19ef6e9c75a0e456a0392a4",
-      "combat": "645ea2cc2f714b6dd408ecc457c6a7208e644d1380b15e7a02e69217f6af3bca"
+      "combat": "cbe1a390d538c39942b874b3d4e89c133f5f318dd109eda11eb763c185ec861d"
     },
     "method": "Actual RGBA facial-anatomy template matching, excluding hats/hair/weapons, at one normalized body scale, seven rotations and 16 sizes; uncertain or excess-scale cases require visual inspection.",
     "rows": [
@@ -1516,7 +1516,7 @@
         "bank": "combo0",
         "frame": 0,
         "sourceFrame": 0,
-        "score": 0.9528,
+        "score": 0.928,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1525,7 +1525,7 @@
         "bank": "combo0",
         "frame": 1,
         "sourceFrame": 1,
-        "score": 0.9482,
+        "score": 0.9308,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1534,7 +1534,7 @@
         "bank": "combo0",
         "frame": 2,
         "sourceFrame": 2,
-        "score": 0.9476,
+        "score": 0.9219,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1543,8 +1543,8 @@
         "bank": "combo0",
         "frame": 3,
         "sourceFrame": 3,
-        "score": 0.9401,
-        "scale": 1.05,
+        "score": 0.9085,
+        "scale": 1.0,
         "angle": 0,
         "manual": false
       },
@@ -1552,7 +1552,7 @@
         "bank": "combo0",
         "frame": 4,
         "sourceFrame": 4,
-        "score": 0.9414,
+        "score": 0.9366,
         "scale": 1.05,
         "angle": 0,
         "manual": false
@@ -1561,7 +1561,7 @@
         "bank": "combo0",
         "frame": 5,
         "sourceFrame": 5,
-        "score": 0.9491,
+        "score": 0.9138,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1570,7 +1570,7 @@
         "bank": "combo0",
         "frame": 6,
         "sourceFrame": 6,
-        "score": 0.9522,
+        "score": 0.9161,
         "scale": 1.05,
         "angle": 0,
         "manual": false
@@ -1579,7 +1579,7 @@
         "bank": "combo0",
         "frame": 7,
         "sourceFrame": 7,
-        "score": 0.9596,
+        "score": 0.9392,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1588,7 +1588,7 @@
         "bank": "combo1",
         "frame": 0,
         "sourceFrame": 8,
-        "score": 0.917,
+        "score": 0.897,
         "scale": 1.05,
         "angle": 0,
         "manual": false
@@ -1597,7 +1597,7 @@
         "bank": "combo1",
         "frame": 1,
         "sourceFrame": 9,
-        "score": 0.933,
+        "score": 0.9101,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1606,7 +1606,7 @@
         "bank": "combo1",
         "frame": 2,
         "sourceFrame": 10,
-        "score": 0.9251,
+        "score": 0.9117,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1615,7 +1615,7 @@
         "bank": "combo1",
         "frame": 3,
         "sourceFrame": 11,
-        "score": 0.9099,
+        "score": 0.9059,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -1624,7 +1624,7 @@
         "bank": "combo1",
         "frame": 4,
         "sourceFrame": 12,
-        "score": 0.7765,
+        "score": 0.7551,
         "scale": 0.8,
         "angle": 15,
         "manual": true
@@ -1633,7 +1633,7 @@
         "bank": "combo1",
         "frame": 5,
         "sourceFrame": 13,
-        "score": 0.9337,
+        "score": 0.9059,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -1642,7 +1642,7 @@
         "bank": "combo1",
         "frame": 6,
         "sourceFrame": 14,
-        "score": 0.9364,
+        "score": 0.9298,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1651,7 +1651,7 @@
         "bank": "combo1",
         "frame": 7,
         "sourceFrame": 15,
-        "score": 0.9503,
+        "score": 0.9382,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1660,8 +1660,8 @@
         "bank": "combo2",
         "frame": 0,
         "sourceFrame": 16,
-        "score": 0.9447,
-        "scale": 1.0,
+        "score": 0.9232,
+        "scale": 1.05,
         "angle": 0,
         "manual": false
       },
@@ -1669,7 +1669,7 @@
         "bank": "combo2",
         "frame": 1,
         "sourceFrame": 17,
-        "score": 0.9198,
+        "score": 0.9108,
         "scale": 1.0,
         "angle": -15,
         "manual": false
@@ -1678,7 +1678,7 @@
         "bank": "combo2",
         "frame": 2,
         "sourceFrame": 18,
-        "score": 0.8847,
+        "score": 0.8737,
         "scale": 0.95,
         "angle": -15,
         "manual": false
@@ -1687,7 +1687,7 @@
         "bank": "combo2",
         "frame": 3,
         "sourceFrame": 19,
-        "score": 0.8691,
+        "score": 0.8518,
         "scale": 0.95,
         "angle": -15,
         "manual": false
@@ -1696,7 +1696,7 @@
         "bank": "combo2",
         "frame": 4,
         "sourceFrame": 20,
-        "score": 0.8967,
+        "score": 0.8819,
         "scale": 1.0,
         "angle": -15,
         "manual": false
@@ -1705,7 +1705,7 @@
         "bank": "combo2",
         "frame": 5,
         "sourceFrame": 21,
-        "score": 0.8783,
+        "score": 0.8673,
         "scale": 0.95,
         "angle": -15,
         "manual": false
@@ -1714,7 +1714,7 @@
         "bank": "combo2",
         "frame": 6,
         "sourceFrame": 22,
-        "score": 0.894,
+        "score": 0.8763,
         "scale": 1.0,
         "angle": -15,
         "manual": false
@@ -1723,8 +1723,8 @@
         "bank": "combo2",
         "frame": 7,
         "sourceFrame": 23,
-        "score": 0.9324,
-        "scale": 1.0,
+        "score": 0.9163,
+        "scale": 1.05,
         "angle": 0,
         "manual": false
       },
@@ -1732,7 +1732,7 @@
         "bank": "cast",
         "frame": 0,
         "sourceFrame": 24,
-        "score": 0.9466,
+        "score": 0.743,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1741,7 +1741,7 @@
         "bank": "cast",
         "frame": 1,
         "sourceFrame": 25,
-        "score": 0.7687,
+        "score": 0.7713,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1750,7 +1750,7 @@
         "bank": "cast",
         "frame": 2,
         "sourceFrame": 26,
-        "score": 0.9324,
+        "score": 0.9123,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -1759,7 +1759,7 @@
         "bank": "cast",
         "frame": 3,
         "sourceFrame": 27,
-        "score": 0.9091,
+        "score": 0.9232,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1768,7 +1768,7 @@
         "bank": "cast",
         "frame": 4,
         "sourceFrame": 28,
-        "score": 0.9507,
+        "score": 0.9319,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1777,7 +1777,7 @@
         "bank": "cast",
         "frame": 5,
         "sourceFrame": 29,
-        "score": 0.9328,
+        "score": 0.9168,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1786,7 +1786,7 @@
         "bank": "cast",
         "frame": 6,
         "sourceFrame": 30,
-        "score": 0.9491,
+        "score": 0.9334,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1795,7 +1795,7 @@
         "bank": "cast",
         "frame": 7,
         "sourceFrame": 31,
-        "score": 0.7814,
+        "score": 0.7603,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -1805,11 +1805,11 @@
   {
     "id": "kael-lunar",
     "templateVersion": 2,
-    "faceInputSha256": "31bdcc0afba6eb87a3c9f035f879c6123da26a169c36bee1acf0798c0397e902",
+    "faceInputSha256": "9383d33261acafe8db82ee6d7001894406523cfdf019590676066494a55d7b05",
     "sourceSha256": {
       "movement": "cc428342e7c0a707e606beab1a4e1b080333313c338b08f3d09c8945182b2255",
       "locomotion": "36f423b12217599f0e2ae847fc949db6d131787cacd3941d5a213bb5a34fbe8d",
-      "combat": "9ffdc103b03ce5821145a1e2a6b65819353adb413cf4aac90d9a5619a7225c18"
+      "combat": "beb177ef2f5aa001d45a3f41a5c5f7e36ada782ee2e2d27862e61ee836f316ec"
     },
     "method": "Actual RGBA facial-anatomy template matching, excluding hats/hair/weapons, at one normalized body scale, seven rotations and 16 sizes; uncertain or excess-scale cases require visual inspection.",
     "rows": [
@@ -2105,7 +2105,7 @@
         "bank": "combo0",
         "frame": 0,
         "sourceFrame": 0,
-        "score": 0.9139,
+        "score": 0.8901,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -2114,8 +2114,8 @@
         "bank": "combo0",
         "frame": 1,
         "sourceFrame": 1,
-        "score": 0.905,
-        "scale": 1.0,
+        "score": 0.8861,
+        "scale": 0.95,
         "angle": 0,
         "manual": false
       },
@@ -2123,7 +2123,7 @@
         "bank": "combo0",
         "frame": 2,
         "sourceFrame": 2,
-        "score": 0.9143,
+        "score": 0.8775,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -2132,7 +2132,7 @@
         "bank": "combo0",
         "frame": 3,
         "sourceFrame": 3,
-        "score": 0.9075,
+        "score": 0.876,
         "scale": 1.0,
         "angle": -15,
         "manual": false
@@ -2141,7 +2141,7 @@
         "bank": "combo0",
         "frame": 4,
         "sourceFrame": 4,
-        "score": 0.8628,
+        "score": 0.839,
         "scale": 1.0,
         "angle": -15,
         "manual": false
@@ -2150,8 +2150,8 @@
         "bank": "combo0",
         "frame": 5,
         "sourceFrame": 5,
-        "score": 0.8961,
-        "scale": 0.95,
+        "score": 0.8706,
+        "scale": 0.9,
         "angle": -15,
         "manual": false
       },
@@ -2159,7 +2159,7 @@
         "bank": "combo0",
         "frame": 6,
         "sourceFrame": 6,
-        "score": 0.8773,
+        "score": 0.8435,
         "scale": 0.95,
         "angle": -15,
         "manual": false
@@ -2168,7 +2168,7 @@
         "bank": "combo0",
         "frame": 7,
         "sourceFrame": 7,
-        "score": 0.9262,
+        "score": 0.9059,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -2177,7 +2177,7 @@
         "bank": "combo1",
         "frame": 0,
         "sourceFrame": 8,
-        "score": 0.9508,
+        "score": 0.9271,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -2186,7 +2186,7 @@
         "bank": "combo1",
         "frame": 1,
         "sourceFrame": 9,
-        "score": 0.9067,
+        "score": 0.8762,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -2195,8 +2195,8 @@
         "bank": "combo1",
         "frame": 2,
         "sourceFrame": 10,
-        "score": 0.9152,
-        "scale": 0.95,
+        "score": 0.8925,
+        "scale": 0.9,
         "angle": 0,
         "manual": false
       },
@@ -2204,7 +2204,7 @@
         "bank": "combo1",
         "frame": 3,
         "sourceFrame": 11,
-        "score": 0.7518,
+        "score": 0.7239,
         "scale": 0.85,
         "angle": 0,
         "manual": false
@@ -2213,7 +2213,7 @@
         "bank": "combo1",
         "frame": 4,
         "sourceFrame": 12,
-        "score": 0.8753,
+        "score": 0.8391,
         "scale": 0.9,
         "angle": 15,
         "manual": false
@@ -2222,7 +2222,7 @@
         "bank": "combo1",
         "frame": 5,
         "sourceFrame": 13,
-        "score": 0.8447,
+        "score": 0.8122,
         "scale": 0.95,
         "angle": 15,
         "manual": false
@@ -2231,8 +2231,8 @@
         "bank": "combo1",
         "frame": 6,
         "sourceFrame": 14,
-        "score": 0.9317,
-        "scale": 0.95,
+        "score": 0.9027,
+        "scale": 0.9,
         "angle": 0,
         "manual": false
       },
@@ -2240,7 +2240,7 @@
         "bank": "combo1",
         "frame": 7,
         "sourceFrame": 15,
-        "score": 0.9456,
+        "score": 0.9074,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -2249,8 +2249,8 @@
         "bank": "combo2",
         "frame": 0,
         "sourceFrame": 16,
-        "score": 0.942,
-        "scale": 0.95,
+        "score": 0.9283,
+        "scale": 1.0,
         "angle": 0,
         "manual": false
       },
@@ -2258,7 +2258,7 @@
         "bank": "combo2",
         "frame": 1,
         "sourceFrame": 17,
-        "score": 0.9478,
+        "score": 0.9277,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -2267,8 +2267,8 @@
         "bank": "combo2",
         "frame": 2,
         "sourceFrame": 18,
-        "score": 0.906,
-        "scale": 1.0,
+        "score": 0.8831,
+        "scale": 0.95,
         "angle": 0,
         "manual": false
       },
@@ -2276,7 +2276,7 @@
         "bank": "combo2",
         "frame": 3,
         "sourceFrame": 19,
-        "score": 0.8657,
+        "score": 0.848,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -2285,7 +2285,7 @@
         "bank": "combo2",
         "frame": 4,
         "sourceFrame": 20,
-        "score": 0.89,
+        "score": 0.8699,
         "scale": 0.9,
         "angle": 15,
         "manual": false
@@ -2294,8 +2294,8 @@
         "bank": "combo2",
         "frame": 5,
         "sourceFrame": 21,
-        "score": 0.8559,
-        "scale": 0.9,
+        "score": 0.8375,
+        "scale": 0.95,
         "angle": 0,
         "manual": false
       },
@@ -2303,7 +2303,7 @@
         "bank": "combo2",
         "frame": 6,
         "sourceFrame": 22,
-        "score": 0.9412,
+        "score": 0.9154,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -2312,7 +2312,7 @@
         "bank": "combo2",
         "frame": 7,
         "sourceFrame": 23,
-        "score": 0.9428,
+        "score": 0.9147,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -2321,8 +2321,8 @@
         "bank": "cast",
         "frame": 0,
         "sourceFrame": 24,
-        "score": 0.9458,
-        "scale": 1.0,
+        "score": 0.9224,
+        "scale": 0.95,
         "angle": 0,
         "manual": false
       },
@@ -2330,7 +2330,7 @@
         "bank": "cast",
         "frame": 1,
         "sourceFrame": 25,
-        "score": 0.9421,
+        "score": 0.9172,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -2339,8 +2339,8 @@
         "bank": "cast",
         "frame": 2,
         "sourceFrame": 26,
-        "score": 0.9126,
-        "scale": 1.0,
+        "score": 0.8878,
+        "scale": 0.95,
         "angle": 0,
         "manual": false
       },
@@ -2348,7 +2348,7 @@
         "bank": "cast",
         "frame": 3,
         "sourceFrame": 27,
-        "score": 0.9023,
+        "score": 0.8726,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -2357,7 +2357,7 @@
         "bank": "cast",
         "frame": 4,
         "sourceFrame": 28,
-        "score": 0.8472,
+        "score": 0.8246,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -2366,7 +2366,7 @@
         "bank": "cast",
         "frame": 5,
         "sourceFrame": 29,
-        "score": 0.9292,
+        "score": 0.8977,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -2375,8 +2375,8 @@
         "bank": "cast",
         "frame": 6,
         "sourceFrame": 30,
-        "score": 0.9183,
-        "scale": 0.95,
+        "score": 0.9038,
+        "scale": 1.0,
         "angle": 0,
         "manual": false
       },
@@ -2384,8 +2384,8 @@
         "bank": "cast",
         "frame": 7,
         "sourceFrame": 31,
-        "score": 0.9297,
-        "scale": 0.95,
+        "score": 0.9068,
+        "scale": 1.0,
         "angle": 0,
         "manual": false
       }
@@ -2983,11 +2983,11 @@
   {
     "id": "kael-abyss",
     "templateVersion": 2,
-    "faceInputSha256": "ffaa43e5f344e40dc3fbeb7f1885d56b438ddfe7074c23e3f99d42edb15682d5",
+    "faceInputSha256": "41a3e1b6f6374b83ff4301a5a2bc4d7da081c4ed1bc88e7d84afd69ac4161dbf",
     "sourceSha256": {
       "movement": "5db55dd086bde2a63bf07cf8b0ff0bd77068194ed132416b65ca4cc79ed0795b",
       "locomotion": "b606ee6566304c4f70c08d327370f3a33192f879c019791f5057b133e2e172b5",
-      "combat": "23e775ab0090efb97010446103aa2355e78d0628c214b0db40251e4e13e637ef"
+      "combat": "b7783246179b3f33749bc861509e8781d01aeff12fe28477ca420ffcf20bb733"
     },
     "method": "Actual RGBA facial-anatomy template matching, excluding hats/hair/weapons, at one normalized body scale, seven rotations and 16 sizes; uncertain or excess-scale cases require visual inspection.",
     "rows": [
@@ -3283,7 +3283,7 @@
         "bank": "combo0",
         "frame": 0,
         "sourceFrame": 0,
-        "score": 0.9294,
+        "score": 0.916,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -3292,7 +3292,7 @@
         "bank": "combo0",
         "frame": 1,
         "sourceFrame": 1,
-        "score": 0.859,
+        "score": 0.8341,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -3301,7 +3301,7 @@
         "bank": "combo0",
         "frame": 2,
         "sourceFrame": 2,
-        "score": 0.9023,
+        "score": 0.8772,
         "scale": 0.95,
         "angle": -15,
         "manual": false
@@ -3310,8 +3310,8 @@
         "bank": "combo0",
         "frame": 3,
         "sourceFrame": 3,
-        "score": 0.8853,
-        "scale": 0.9,
+        "score": 0.8638,
+        "scale": 0.95,
         "angle": -15,
         "manual": false
       },
@@ -3319,7 +3319,7 @@
         "bank": "combo0",
         "frame": 4,
         "sourceFrame": 4,
-        "score": 0.8498,
+        "score": 0.8318,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -3328,7 +3328,7 @@
         "bank": "combo0",
         "frame": 5,
         "sourceFrame": 5,
-        "score": 0.8759,
+        "score": 0.8516,
         "scale": 0.95,
         "angle": -15,
         "manual": false
@@ -3337,7 +3337,7 @@
         "bank": "combo0",
         "frame": 6,
         "sourceFrame": 6,
-        "score": 0.887,
+        "score": 0.8767,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -3346,7 +3346,7 @@
         "bank": "combo0",
         "frame": 7,
         "sourceFrame": 7,
-        "score": 0.9464,
+        "score": 0.8884,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -3355,8 +3355,8 @@
         "bank": "combo1",
         "frame": 0,
         "sourceFrame": 8,
-        "score": 0.9088,
-        "scale": 0.95,
+        "score": 0.903,
+        "scale": 1.0,
         "angle": 0,
         "manual": false
       },
@@ -3364,7 +3364,7 @@
         "bank": "combo1",
         "frame": 1,
         "sourceFrame": 9,
-        "score": 0.9372,
+        "score": 0.9221,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -3373,7 +3373,7 @@
         "bank": "combo1",
         "frame": 2,
         "sourceFrame": 10,
-        "score": 0.9081,
+        "score": 0.883,
         "scale": 1.0,
         "angle": 15,
         "manual": false
@@ -3382,7 +3382,7 @@
         "bank": "combo1",
         "frame": 3,
         "sourceFrame": 11,
-        "score": 0.8265,
+        "score": 0.8272,
         "scale": 1.05,
         "angle": 30,
         "manual": false
@@ -3391,7 +3391,7 @@
         "bank": "combo1",
         "frame": 4,
         "sourceFrame": 12,
-        "score": 0.846,
+        "score": 0.8171,
         "scale": 1.0,
         "angle": 30,
         "manual": false
@@ -3400,7 +3400,7 @@
         "bank": "combo1",
         "frame": 5,
         "sourceFrame": 13,
-        "score": 0.9183,
+        "score": 0.9274,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -3409,7 +3409,7 @@
         "bank": "combo1",
         "frame": 6,
         "sourceFrame": 14,
-        "score": 0.9223,
+        "score": 0.9104,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -3418,8 +3418,8 @@
         "bank": "combo1",
         "frame": 7,
         "sourceFrame": 15,
-        "score": 0.906,
-        "scale": 1.0,
+        "score": 0.8795,
+        "scale": 0.95,
         "angle": 0,
         "manual": false
       },
@@ -3427,8 +3427,8 @@
         "bank": "combo2",
         "frame": 0,
         "sourceFrame": 16,
-        "score": 0.9341,
-        "scale": 0.95,
+        "score": 0.8908,
+        "scale": 1.0,
         "angle": 0,
         "manual": false
       },
@@ -3436,7 +3436,7 @@
         "bank": "combo2",
         "frame": 1,
         "sourceFrame": 17,
-        "score": 0.9169,
+        "score": 0.8636,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -3445,8 +3445,8 @@
         "bank": "combo2",
         "frame": 2,
         "sourceFrame": 18,
-        "score": 0.8587,
-        "scale": 0.95,
+        "score": 0.8244,
+        "scale": 0.9,
         "angle": 0,
         "manual": false
       },
@@ -3454,7 +3454,7 @@
         "bank": "combo2",
         "frame": 3,
         "sourceFrame": 19,
-        "score": 0.854,
+        "score": 0.8231,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -3463,7 +3463,7 @@
         "bank": "combo2",
         "frame": 4,
         "sourceFrame": 20,
-        "score": 0.7999,
+        "score": 0.7726,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -3472,7 +3472,7 @@
         "bank": "combo2",
         "frame": 5,
         "sourceFrame": 21,
-        "score": 0.9161,
+        "score": 0.8966,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -3481,7 +3481,7 @@
         "bank": "combo2",
         "frame": 6,
         "sourceFrame": 22,
-        "score": 0.9027,
+        "score": 0.8891,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -3490,7 +3490,7 @@
         "bank": "combo2",
         "frame": 7,
         "sourceFrame": 23,
-        "score": 0.9201,
+        "score": 0.9104,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -3499,7 +3499,7 @@
         "bank": "cast",
         "frame": 0,
         "sourceFrame": 24,
-        "score": 0.9281,
+        "score": 0.8996,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -3508,7 +3508,7 @@
         "bank": "cast",
         "frame": 1,
         "sourceFrame": 25,
-        "score": 0.895,
+        "score": 0.8712,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -3517,7 +3517,7 @@
         "bank": "cast",
         "frame": 2,
         "sourceFrame": 26,
-        "score": 0.9088,
+        "score": 0.8886,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -3526,7 +3526,7 @@
         "bank": "cast",
         "frame": 3,
         "sourceFrame": 27,
-        "score": 0.8843,
+        "score": 0.8878,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -3535,7 +3535,7 @@
         "bank": "cast",
         "frame": 4,
         "sourceFrame": 28,
-        "score": 0.8918,
+        "score": 0.8741,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -3544,7 +3544,7 @@
         "bank": "cast",
         "frame": 5,
         "sourceFrame": 29,
-        "score": 0.9077,
+        "score": 0.8586,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -3553,7 +3553,7 @@
         "bank": "cast",
         "frame": 6,
         "sourceFrame": 30,
-        "score": 0.9194,
+        "score": 0.8845,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -3562,8 +3562,8 @@
         "bank": "cast",
         "frame": 7,
         "sourceFrame": 31,
-        "score": 0.9163,
-        "scale": 0.95,
+        "score": 0.8924,
+        "scale": 1.0,
         "angle": 0,
         "manual": false
       }
@@ -4197,11 +4197,11 @@
   {
     "id": "rin-noel",
     "templateVersion": 2,
-    "faceInputSha256": "0228b5da1e5078129929d45fa6a74a0f7045162920c44a3e49a01191698cb998",
+    "faceInputSha256": "dd3a8e4e5df9ff30819100b61e61e2f6e3741338add7545c34216cdbb4eea01f",
     "sourceSha256": {
       "movement": "ba9a7ae5d8d94a1009c4cb1e997e31c8f77ac4a3081cdb68e51bcd1f3962ffb5",
       "locomotion": "eb62d24f8fb7b306aa40789209746b617fe0961e1c8e920c4cc5b60993b973b4",
-      "combat": "79429b7f4cf54c5419f3aa48e3c0a3d16e58fcbd6d2b0f854b63db4aaf397750"
+      "combat": "a8d45ec28491388b29c037332979686f6617e64dcddd38a97142a7ec4f1d8031"
     },
     "method": "Actual RGBA facial-anatomy template matching, excluding hats/hair/weapons, at one normalized body scale, seven rotations and 16 sizes; uncertain or excess-scale cases require visual inspection.",
     "rows": [
@@ -4497,7 +4497,7 @@
         "bank": "combo0",
         "frame": 0,
         "sourceFrame": 0,
-        "score": 0.9319,
+        "score": 0.9181,
         "scale": 0.85,
         "angle": 0,
         "manual": false
@@ -4506,8 +4506,8 @@
         "bank": "combo0",
         "frame": 1,
         "sourceFrame": 1,
-        "score": 0.9015,
-        "scale": 0.95,
+        "score": 0.8885,
+        "scale": 0.9,
         "angle": 0,
         "manual": false
       },
@@ -4515,7 +4515,7 @@
         "bank": "combo0",
         "frame": 2,
         "sourceFrame": 2,
-        "score": 0.9218,
+        "score": 0.9128,
         "scale": 0.9,
         "angle": 0,
         "manual": false
@@ -4524,16 +4524,16 @@
         "bank": "combo0",
         "frame": 3,
         "sourceFrame": 3,
-        "score": 0.8801,
-        "scale": 0.8,
+        "score": 0.8795,
+        "scale": 0.85,
         "angle": -15,
-        "manual": true
+        "manual": false
       },
       {
         "bank": "combo0",
         "frame": 4,
         "sourceFrame": 4,
-        "score": 0.902,
+        "score": 0.8899,
         "scale": 0.85,
         "angle": -15,
         "manual": false
@@ -4542,8 +4542,8 @@
         "bank": "combo0",
         "frame": 5,
         "sourceFrame": 5,
-        "score": 0.8778,
-        "scale": 0.95,
+        "score": 0.8731,
+        "scale": 0.9,
         "angle": 0,
         "manual": false
       },
@@ -4551,7 +4551,7 @@
         "bank": "combo0",
         "frame": 6,
         "sourceFrame": 6,
-        "score": 0.8833,
+        "score": 0.8702,
         "scale": 0.9,
         "angle": 0,
         "manual": false
@@ -4560,8 +4560,8 @@
         "bank": "combo0",
         "frame": 7,
         "sourceFrame": 7,
-        "score": 0.9216,
-        "scale": 0.9,
+        "score": 0.9132,
+        "scale": 0.85,
         "angle": 0,
         "manual": false
       },
@@ -4569,7 +4569,7 @@
         "bank": "combo1",
         "frame": 0,
         "sourceFrame": 8,
-        "score": 0.9317,
+        "score": 0.9177,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -4578,7 +4578,7 @@
         "bank": "combo1",
         "frame": 1,
         "sourceFrame": 9,
-        "score": 0.9256,
+        "score": 0.9073,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -4587,8 +4587,8 @@
         "bank": "combo1",
         "frame": 2,
         "sourceFrame": 10,
-        "score": 0.9029,
-        "scale": 0.95,
+        "score": 0.8813,
+        "scale": 0.9,
         "angle": 0,
         "manual": false
       },
@@ -4596,7 +4596,7 @@
         "bank": "combo1",
         "frame": 3,
         "sourceFrame": 11,
-        "score": 0.8997,
+        "score": 0.8935,
         "scale": 0.85,
         "angle": -15,
         "manual": false
@@ -4605,7 +4605,7 @@
         "bank": "combo1",
         "frame": 4,
         "sourceFrame": 12,
-        "score": 0.8876,
+        "score": 0.8695,
         "scale": 0.8,
         "angle": 0,
         "manual": true
@@ -4614,7 +4614,7 @@
         "bank": "combo1",
         "frame": 5,
         "sourceFrame": 13,
-        "score": 0.9241,
+        "score": 0.9103,
         "scale": 0.9,
         "angle": 0,
         "manual": false
@@ -4623,7 +4623,7 @@
         "bank": "combo1",
         "frame": 6,
         "sourceFrame": 14,
-        "score": 0.9357,
+        "score": 0.9138,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -4632,7 +4632,7 @@
         "bank": "combo1",
         "frame": 7,
         "sourceFrame": 15,
-        "score": 0.9439,
+        "score": 0.9168,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -4641,7 +4641,7 @@
         "bank": "combo2",
         "frame": 0,
         "sourceFrame": 16,
-        "score": 0.9192,
+        "score": 0.9032,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -4650,8 +4650,8 @@
         "bank": "combo2",
         "frame": 1,
         "sourceFrame": 17,
-        "score": 0.903,
-        "scale": 1.0,
+        "score": 0.8973,
+        "scale": 0.95,
         "angle": 0,
         "manual": false
       },
@@ -4659,7 +4659,7 @@
         "bank": "combo2",
         "frame": 2,
         "sourceFrame": 18,
-        "score": 0.8963,
+        "score": 0.8777,
         "scale": 0.9,
         "angle": 0,
         "manual": false
@@ -4668,8 +4668,8 @@
         "bank": "combo2",
         "frame": 3,
         "sourceFrame": 19,
-        "score": 0.9148,
-        "scale": 0.95,
+        "score": 0.9002,
+        "scale": 0.9,
         "angle": 0,
         "manual": false
       },
@@ -4677,7 +4677,7 @@
         "bank": "combo2",
         "frame": 4,
         "sourceFrame": 20,
-        "score": 0.8765,
+        "score": 0.8714,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -4686,8 +4686,8 @@
         "bank": "combo2",
         "frame": 5,
         "sourceFrame": 21,
-        "score": 0.9163,
-        "scale": 0.9,
+        "score": 0.8909,
+        "scale": 0.95,
         "angle": 0,
         "manual": false
       },
@@ -4695,7 +4695,7 @@
         "bank": "combo2",
         "frame": 6,
         "sourceFrame": 22,
-        "score": 0.9038,
+        "score": 0.8938,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -4704,7 +4704,7 @@
         "bank": "combo2",
         "frame": 7,
         "sourceFrame": 23,
-        "score": 0.9066,
+        "score": 0.888,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -4713,8 +4713,8 @@
         "bank": "cast",
         "frame": 0,
         "sourceFrame": 24,
-        "score": 0.9238,
-        "scale": 0.95,
+        "score": 0.9105,
+        "scale": 0.9,
         "angle": 0,
         "manual": false
       },
@@ -4722,7 +4722,7 @@
         "bank": "cast",
         "frame": 1,
         "sourceFrame": 25,
-        "score": 0.9153,
+        "score": 0.9056,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -4731,8 +4731,8 @@
         "bank": "cast",
         "frame": 2,
         "sourceFrame": 26,
-        "score": 0.9188,
-        "scale": 0.9,
+        "score": 0.9179,
+        "scale": 0.95,
         "angle": -15,
         "manual": false
       },
@@ -4740,7 +4740,7 @@
         "bank": "cast",
         "frame": 3,
         "sourceFrame": 27,
-        "score": 0.8847,
+        "score": 0.8789,
         "scale": 0.85,
         "angle": -15,
         "manual": false
@@ -4749,7 +4749,7 @@
         "bank": "cast",
         "frame": 4,
         "sourceFrame": 28,
-        "score": 0.9079,
+        "score": 0.8898,
         "scale": 0.85,
         "angle": -15,
         "manual": false
@@ -4758,8 +4758,8 @@
         "bank": "cast",
         "frame": 5,
         "sourceFrame": 29,
-        "score": 0.9026,
-        "scale": 0.85,
+        "score": 0.8968,
+        "scale": 0.9,
         "angle": -15,
         "manual": false
       },
@@ -4767,7 +4767,7 @@
         "bank": "cast",
         "frame": 6,
         "sourceFrame": 30,
-        "score": 0.9323,
+        "score": 0.9277,
         "scale": 0.9,
         "angle": 0,
         "manual": false
@@ -4776,7 +4776,7 @@
         "bank": "cast",
         "frame": 7,
         "sourceFrame": 31,
-        "score": 0.9201,
+        "score": 0.9235,
         "scale": 0.95,
         "angle": 0,
         "manual": false

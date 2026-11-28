@@ -29,9 +29,9 @@ const ease=v=>1-(1-clamp(v,0,1))**3;
 function beginFrame(stamp){if(stamp!==frameStamp){frameStamp=stamp;detailUsed=0;}}
 function budget(cost=1){const limit=low()?24:DETAIL_LIMIT;if(detailUsed+cost>limit)return false;detailUsed+=cost;peakDetail=Math.max(peakDetail,detailUsed);return true;}
 function texture(p,kind){
- const key=p.id+':'+kind;if(textures.has(key))return textures.get(key);
- const cv=document.createElement('canvas');cv.width=kind==='trail'?256:192;cv.height=kind==='trail'?96:192;
- const c=cv.getContext('2d'),cx=cv.width/2,cy=cv.height/2,seed=profiles.indexOf(p)*43;
+ const density=Math.min(2.5,Math.max(1,Math.ceil((root.DungeonDisplay?.get().density||1)*2)/2)),key=p.id+':'+kind+':'+density;if(textures.has(key))return textures.get(key);
+ const width=kind==='trail'?256:192,height=kind==='trail'?96:192,cv=document.createElement('canvas');cv.width=width*density;cv.height=height*density;
+ const c=cv.getContext('2d'),cx=width/2,cy=height/2,seed=profiles.indexOf(p)*43;if(density!==1)c.scale(density,density);c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
  if(kind==='trail'){
   for(let i=0;i<8;i++){const k=noise(seed+i),y=cy+(k-.5)*32,g=c.createLinearGradient(5,0,248,0);g.addColorStop(0,p.color+'00');g.addColorStop(.7,p.color+'55');g.addColorStop(1,p.accent+'dd');c.fillStyle=g;c.beginPath();c.moveTo(8,y);c.bezierCurveTo(70,y-10,148,cy-18-k*10,245,cy);c.bezierCurveTo(165,cy+12+k*15,85,y+10,8,y);c.fill();}
  }else if(kind==='haze'){

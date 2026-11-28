@@ -1,0 +1,44 @@
+{
+  "releaseApproved": false,
+  "referencePolicy": "Use high-resolution selection painting for both neutral and combat adult anatomy; independently verify the neutral head outline before changing any canonical calibration. Do not relax source head/stature thresholds.",
+  "prototypes": [
+    {
+      "id": "sera-aurora-combat-action1",
+      "kind": "combat-part",
+      "file": "art-source/anatomy2206/incomplete-action-sources/exec-ef0c8b72-608e-4ff7-b8e0-8a06828deebb.png",
+      "sha256": "911fbecd725574923bce500afbfbc74a576c22f9ab2713225c724140b75b3b74",
+      "columns": 4,
+      "rows": 2,
+      "targetAsset": "sera-aurora-combat",
+      "offset": 8,
+      "uniformResolutionScale": 1,
+      "approved": false
+    },
+    {
+      "id": "sera-aurora-reaction",
+      "kind": "movement-part",
+      "file": "art-source/anatomy2206/incomplete-action-sources/exec-384c6bb7-cff0-4852-a109-96f05a4d8f06.png",
+      "sha256": "f6a92dc4782871280aa76ba90922780147778dd78c66a33fb110e6675ee74ff0",
+      "columns": 4,
+      "rows": 2,
+      "targetAsset": "sera-aurora-movement",
+      "offset": 8,
+      "uniformResolutionScale": 1,
+      "approved": false
+    },
+    {
+      "id": "sera-aurora-combat-action1",
+      "revision": 11,
+      "kind": "combat-part",
+      "file": "art-source/anatomy2206/incomplete-action-sources/exec-992c1373-8a51-489d-be4d-dea03288daff.png",
+      "sha256": "9834acaaad95540eb8c43263f18e51194a783e9ffd676dfa8429605f2cd40f17",
+      "columns": 4,
+      "rows": 2,
+      "targetAsset": "sera-aurora-combat",
+      "offset": 8,
+      "uniformResolutionScale": 1,
+      "approved": false,
+      "qa": "Both upright guards pass actual skull+stature checks against the new neutral; all-pose visual review is still required."
+    }
+  ]
+}
