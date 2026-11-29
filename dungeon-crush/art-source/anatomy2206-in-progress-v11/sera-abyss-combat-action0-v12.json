@@ -1,0 +1,20 @@
+{
+  "id": "sera-abyss-combat-action0",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 180,
+  "targetAsset": "sera-abyss-combat",
+  "offset": 0,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-c67abc93-b5df-44f6-8e15-af37dd779fc1.png",
+  "reference": "sera-abyss-neutral-reference-v12.png",
+  "guide": "sera-combat-guide8-0-v11.png",
+  "weaponFamily": "paired-pistols",
+  "neutralSourceSha256": "aba750a636e54df1a2f104f7f8b80eeab8bfbe317e73d7f2b6343ba4c907527b",
+  "approved": false,
+  "rawSha256": "768f91c891e39a742c13310b85d374bd86e05fc24bf98c360dcf621ac172815c",
+  "rawBytes": 2238523
+}

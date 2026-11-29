@@ -2,24 +2,27 @@
 from pathlib import Path
 from PIL import Image
 import numpy as np,json,statistics,math
+from anatomy_boot_pixels import select_boot
 R=Path(__file__).resolve().parents[1];A=R/'app/src/main/assets'
 def read(p):return json.loads(p.read_text())
 def write(p,d):p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
 f=A/'actors.js';s=f.read_text();st=s.index('const DATA=')+len('const DATA=');D,n=json.JSONDecoder().raw_decode(s[st:]);pf=A/'premium-art-data.js';pre,ps=pf.read_text().split('window.DungeonPremiumArtData=',1);P=json.loads(ps.strip().removesuffix(';'));V=read(R/'art-source/anatomy2206-review.json');M={x.get('id'):x for x in read(R/'generated-art-sources.json')['assets']};audit=[]
-def boot(im,rect):
- x,y,w,h=rect;alpha=np.array(im.crop((x,y,x+w,y+h)))[:,:,3]>200;minimum=max(5,round(h*.02))
- for yy in range(h-1,int(h*.55),-1):
-  row=np.r_[False,alpha[yy],False];changes=np.flatnonzero(row[1:]!=row[:-1]);segments=[(l,r)for l,r in zip(changes[::2],changes[1::2])if r-l>=minimum]
-  if segments:
-   l,r=max(segments,key=lambda q:q[1]-q[0]);return yy,(l+r-1)/2
- raise ValueError('No boot row')
+bootEvidence = read(R/'art-source/anatomy2206-boot-regions.json') if (R/'art-source/anatomy2206-boot-regions.json').exists() else {'sources':{}}
+knownLocomotionSources = {q['rawSha256'] for q in read(R/'art-source/anatomy2206-physical-density.json')['entries'] if q['bank'] in ['walk','run']}
+def boot(im, rect, point):
+ x,y,w,h=rect
+ cell=im.crop((x,y,x+w,y+h)).convert('RGBA')
+ review=bootEvidence['sources'].get(point['rawSha256'],{}).get('frames',{}).get(str(point['frame']))
+ if point['rawSha256'] not in knownLocomotionSources and review is None:
+  raise ValueError('New movement source needs source-bound semantic boot review: '+point['rawSha256'])
+ return select_boot(cell.tobytes(),w,h,review)
 for id,look in V['looks'].items():
  basic='-'not in id;banks=D['heroes'][look['cls']]if basic else P['costumes'][id]['banks'];neutral=look['banks']['reaction'][:4]
  offsets=[(q['eye'][0]-q['hip'][0])/q['reference']for q in neutral if q['eye']and q['hip']and abs(q['eye'][0]-q['hip'][0])<q['reference']*.2];offset=statistics.median(offsets)if offsets else .025
  for name in ['walk','run']:
   bank=banks[name];points=look['banks'][name];im=Image.open(R/M[id+'-locomotion']['originalFile']).convert('RGBA')
   for q,r in zip(points,bank['frames']):
-   sole,x=boot(im,r[1:5]if basic else r[:4]);q.update(sole=sole,supportFoot=dict(x=x,sole=sole,method='lowest contiguous opaque boot segment; thin weapon tips excluded; all 36 contact pairs visually reviewed'),previousPoseSole=q['sole']);q['feet']=[foot for foot in q['feet']if foot.get('side')!='support'];q['feet'].append(dict(side='support',sole=sole,x=x,confidence=1));bank['soles'][q['frame']]=sole
+   sole,x,method=boot(im,r[1:5]if basic else r[:4],q);q.update(sole=sole,supportFoot=dict(x=x,sole=sole,method=method),previousPoseSole=q['sole']);q['feet']=[foot for foot in q['feet']if foot.get('side')!='support'];q['feet'].append(dict(side='support',sole=sole,x=x,confidence=1));bank['soles'][q['frame']]=sole
   valid=[q for q in points if q['eye']]
   assert len(valid)>=6,(id,name,'face registration unavailable')
   # Use the closest neighboring actual face label for rare occlusion; no switch

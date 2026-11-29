@@ -1,0 +1,20 @@
+{
+  "id": "rin-combat-action2",
+  "kind": "combat-part",
+  "basic": true,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 200,
+  "targetAsset": "rin-combat",
+  "offset": 16,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-d580e42a-3e00-4054-9a3d-7b1d8722bda4.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/rin-neutral-reference-v11.png",
+  "guide": "rin-combat-guide8-2-v11.png",
+  "neutralSourceSha256": "759a728cec6fa92c31c73dda2f45541ffb90eeb81f56b6b403ae070f84f08835",
+  "approved": false,
+  "repairReason": "Remove white halo while retaining pale cloth and spear; full QA pending",
+  "rawSha256": "a8ad22bc2bc754b5bf3a8cef584a477d60d98008ea08fbb18928c226e4af246e",
+  "rawBytes": 2602789
+}

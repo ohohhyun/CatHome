@@ -1,0 +1,36 @@
+{
+  "id": "aria-movement-dash",
+  "kind": "movement-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 250,
+  "targetAsset": "aria-movement",
+  "offset": 24,
+  "includeIndices": [
+    0,
+    2,
+    5,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/aria-neutral-reference-v11.png",
+  "guide": "art-source/anatomy2206-in-progress-v11/guides/v14-aria-jump-dash-review.jpg",
+  "approved": false,
+  "role": "aria",
+  "bank": "dash",
+  "targetIndices": [
+    24,
+    26,
+    29,
+    31
+  ],
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-305b7981-3650-4553-9626-b2642a6789af.png",
+  "repairReason": "Canonical adult body and separate upright source-density guard for dash; all poses and continuous motion QA pending",
+  "rawSha256": "bc2e36f947c905c2561c99b3194a53db412aed84ca3ab4c42df5bb4f33ae5338",
+  "rawBytes": 2459085
+}

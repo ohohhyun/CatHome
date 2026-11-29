@@ -1,0 +1,1107 @@
+{
+  "version": 1,
+  "scope": "Upright neutral/attack-guard boot semantics only; complete source/motion approvals remain pending.",
+  "reviewedAt": "2026-11-29T16:27:29.986691+00:00",
+  "evidenceFile": "art-source/anatomy2206-standing-boots-review.png",
+  "evidenceSha256": "689a7241ff8a896f83e44891af7016a708cc7261dbeee82248d5ee5b3233d7ee",
+  "sources": {
+    "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2": {
+      "id": "kael",
+      "kind": "movement",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "78809257af28e4af4b400ac66af6ade254fae4ba603006c07e2a1b9c52b2eb03",
+          "width": 342,
+          "height": 490,
+          "bootRegions": [
+            [
+              118,
+              404,
+              147,
+              489
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 479
+        }
+      }
+    },
+    "ab56907c2e703937d4c51a6a53071a2a1411b774dd51b1bc8d116a7e92c347c1": {
+      "id": "kael",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "6af1a0769c1bfbcd82c6c48cde8edc8037add3d115a837542fd62127ac86ff95",
+          "width": 313,
+          "height": 489,
+          "bootRegions": [
+            [
+              97,
+              403,
+              138,
+              488
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 478
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "80d2fb41b1ab962a878be6422d57bb85aaf974677def6e9de87c3aef366f5e73",
+          "width": 322,
+          "height": 491,
+          "bootRegions": [
+            [
+              104,
+              405,
+              135,
+              490
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 480
+        }
+      }
+    },
+    "81e552d46f02593740b3f4a98008d51186990cb0b0cf080b232d4418f3bbbbb2": {
+      "id": "kael",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "3a051e48835a7f5fa450479f342ea091b6b79860817877eb63ebe56146446113",
+          "width": 318,
+          "height": 465,
+          "bootRegions": [
+            [
+              102,
+              378,
+              141,
+              463
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 453
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "d3bb8be2209d660329b5b7e9cd31cbbf98c8af66e922ba5d843e5497343ed5c8",
+          "width": 320,
+          "height": 468,
+          "bootRegions": [
+            [
+              101,
+              380,
+              144,
+              465
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 455
+        }
+      }
+    },
+    "6b79e1b09a4a08bddb3cab894ddf6e443044927651f4f1d90622ef3445c65b77": {
+      "id": "kael",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "a7163bca6c2a70c816a069c772cb0f8945cacc65754648a0dd837d75af7407a6",
+          "width": 293,
+          "height": 466,
+          "bootRegions": [
+            [
+              89,
+              379,
+              129,
+              464
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 454
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "eca809696b80b07e16f07ca4b8e38a28c9a31f55c8ef31fbfd127c9d9a48add5",
+          "width": 304,
+          "height": 471,
+          "bootRegions": [
+            [
+              93,
+              385,
+              123,
+              470
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 460
+        }
+      }
+    },
+    "f09fd522d15189e5d425b1943181842ae791b8783695910b0f8f1842926a5de9": {
+      "id": "kael",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "2db1d7104230b9d980f65c080cbcaba6ed108d8736fb6bcc56280d1f198beb1d",
+          "width": 331,
+          "height": 495,
+          "bootRegions": [
+            [
+              107,
+              409,
+              142,
+              494
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 484
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "a646eb0411602426357260c4ee96bb9cc6115f31b6b532f25ef86711db1f233a",
+          "width": 319,
+          "height": 496,
+          "bootRegions": [
+            [
+              100,
+              410,
+              140,
+              495
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 485
+        }
+      }
+    },
+    "8d2e4c8f8db7115eac3aef79cb53bad2638133b21e72456105cb0eec384bb3e5": {
+      "id": "rin",
+      "kind": "movement",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "c41dc6b55e2acaa6537b645861d26ea30d4f574979f7ba3f6c4645ea4083f7ce",
+          "width": 317,
+          "height": 478,
+          "bootRegions": [
+            [
+              92,
+              392,
+              119,
+              477
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 467
+        }
+      }
+    },
+    "b893a3a978571860ec88cc7d611a3f5eac8d813e2eafd6a5293d5fa223876c4c": {
+      "id": "rin",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "36d8eb8a6ade9775069606c3654618752f425450753250e15d1bd62bb3a5ca52",
+          "width": 304,
+          "height": 474,
+          "bootRegions": [
+            [
+              96,
+              381,
+              124,
+              466
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 456
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "e7b4ef19012978f4d240850ab06fda2a4ef1790d117375d4ae76835a41f764b6",
+          "width": 306,
+          "height": 470,
+          "bootRegions": [
+            [
+              100,
+              380,
+              128,
+              465
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 455
+        }
+      }
+    },
+    "cddb0a2923f502495a42721d49e3474cd13ccb450ddadf72eab99f5b6a3ae678": {
+      "id": "rin",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "c16c7f56ff8d0f68d39de766d86d724d743fa42b282389256d773efe98375451",
+          "width": 297,
+          "height": 473,
+          "bootRegions": [
+            [
+              89,
+              386,
+              124,
+              471
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 461
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "241dc285a3254a63458cb550da3626cf1d4386b9433b1f580592148730dc9f64",
+          "width": 304,
+          "height": 472,
+          "bootRegions": [
+            [
+              91,
+              385,
+              129,
+              470
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 460
+        }
+      }
+    },
+    "888272b97bcbea627cecaf1a54a4760bee0aeb04d08eff56e720945587f6e2d1": {
+      "id": "rin",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "04cb001f30001fdecebdee4986081a65f16c2439039e7f43b2b654e74401bf7d",
+          "width": 310,
+          "height": 466,
+          "bootRegions": [
+            [
+              201,
+              366,
+              226,
+              451
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 442
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "4cbf4f0c05af9b155d3d760bcb065dbf058b4a9a3b5ba638080d263484ba2b6e",
+          "width": 315,
+          "height": 465,
+          "bootRegions": [
+            [
+              95,
+              378,
+              130,
+              463
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 453
+        }
+      }
+    },
+    "035baf78a1cf5d3c16803fbb4cf49c20708e752936648b5a114095f968027075": {
+      "id": "rin",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "bd8c57f4126c541aa9f8f784fea8755cb5535f38ad48c28d06c9fc63035650b3",
+          "width": 317,
+          "height": 482,
+          "bootRegions": [
+            [
+              90,
+              395,
+              127,
+              480
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 470
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "5512e78f7ec41fc7fbfa0dc1d3c22058036e2b3e2d94d35b5402ce6fd6f3ce6e",
+          "width": 314,
+          "height": 480,
+          "bootRegions": [
+            [
+              92,
+              394,
+              125,
+              479
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 469
+        }
+      }
+    },
+    "0b3f972fde39448165d9ccfc59a393984c79e5c8d097c801770827aed18fc7ca": {
+      "id": "bane",
+      "kind": "movement",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "c52b9d5426675684b9421860503a8c5e03eb8255b93f4ed6f4f0058c9c4438ff",
+          "width": 255,
+          "height": 486,
+          "bootRegions": [
+            [
+              33,
+              400,
+              72,
+              485
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 475
+        }
+      }
+    },
+    "6b17a983b181c2a0918a862dad998c2664099dbb4cd61936731c897871634c6a": {
+      "id": "bane",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "57baa96860a64b5ac4a165a7c6681702ced5c111e13072ed75afba955996f4d9",
+          "width": 245,
+          "height": 500,
+          "bootRegions": [
+            [
+              25,
+              413,
+              69,
+              498
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 488
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "66a4d8c5d44494b66371ea9f5644f1c65f1ab1d7cac64d4c06b46fe7b5dafc15",
+          "width": 251,
+          "height": 499,
+          "bootRegions": [
+            [
+              21,
+              412,
+              76,
+              497
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 487
+        }
+      }
+    },
+    "7d3f75eae49bea9a6a478bf3be8bb9919e63bb5c0ca89271015527e7fe2c2a33": {
+      "id": "bane",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "00121c97a19761653d8103741bbe116226842326e75adfa8d7045c7da0eeb3db",
+          "width": 248,
+          "height": 478,
+          "bootRegions": [
+            [
+              22,
+              391,
+              79,
+              476
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 466
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "b12c75cebf04caee586e8278b871600f4688f22874bb1fa19c469d798e04b013",
+          "width": 247,
+          "height": 474,
+          "bootRegions": [
+            [
+              32,
+              388,
+              57,
+              473
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 463
+        }
+      }
+    },
+    "92545df1d6a1ba3978409107d7ef5ae5abce631529e26c0571eeb91e74997aee": {
+      "id": "bane",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "934754595195e4ac04b1fd13ac0f4feb285f356659abde445431f04acd7c117d",
+          "width": 242,
+          "height": 491,
+          "bootRegions": [
+            [
+              27,
+              404,
+              70,
+              489
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 479
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "8b54c4d6838d71253c1e2c11aeacb1b972d6426c6005aac3b64e23c403390c47",
+          "width": 253,
+          "height": 494,
+          "bootRegions": [
+            [
+              35,
+              408,
+              76,
+              493
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 483
+        }
+      }
+    },
+    "61e43393a083528c17ac70d5434e1e244a008b5e4e31f024a27a6960b9e4325b": {
+      "id": "bane",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "8b86b5b471422d15da6ccb8ac6f170ef93c6ed2ba3d20d95aeaa7201f56e20a7",
+          "width": 240,
+          "height": 475,
+          "bootRegions": [
+            [
+              21,
+              388,
+              70,
+              473
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 463
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "0cb3b4a2874cd0a42d50d9917c03db4823c9245cad3eb9f943ff6d54cbb5807e",
+          "width": 237,
+          "height": 474,
+          "bootRegions": [
+            [
+              17,
+              387,
+              72,
+              472
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 462
+        }
+      }
+    },
+    "feaac45d33bae124130f60718c1e11c48f8a4d39496cbc47ccddec3869c42df2": {
+      "id": "sera",
+      "kind": "movement",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "a1188aeff639c13d0d4c18ee80277990e097e181f559a741e1ae679d90e9f61c",
+          "width": 304,
+          "height": 481,
+          "bootRegions": [
+            [
+              246,
+              394,
+              293,
+              479
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 469
+        }
+      }
+    },
+    "7ff2b054ebf06416010fbd8fedf383c140875933c99c2bb07df6732ce9f62be0": {
+      "id": "sera",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "37a11c70e89681dee7d8c8cdece808ae895f668248b19c55be3884944dc55b84",
+          "width": 282,
+          "height": 484,
+          "bootRegions": [
+            [
+              90,
+              396,
+              136,
+              481
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 472
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "0b804eeaa52bd8c31a3e86f9825144f8edcd072952aacc6cad0e17fc24679562",
+          "width": 280,
+          "height": 483,
+          "bootRegions": [
+            [
+              95,
+              396,
+              132,
+              481
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 471
+        }
+      }
+    },
+    "cc54fed865f61ae613a622d4198f817a9abe9f17b6232cd169469dd28526b643": {
+      "id": "sera",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "7118de0c1ea87623a279ed01f2ec1b5f3f67c51d993e8e5b5b39950feb6aee45",
+          "width": 279,
+          "height": 466,
+          "bootRegions": [
+            [
+              228,
+              379,
+              271,
+              464
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 454
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "b64de0584bbb1d5da1ca28949f332b0d940c4e80a7d7fe8d45a3aedc3062c57c",
+          "width": 283,
+          "height": 466,
+          "bootRegions": [
+            [
+              231,
+              380,
+              268,
+              465
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 455
+        }
+      }
+    },
+    "9fa92209c1ef2db20b1a137a247ad134e9cecc9ad48c0e16b2a23887f08e06de": {
+      "id": "sera",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "ade341ca83805fb40c800168d5ab5633f832e9cc3a1eecae8046db29a5042e35",
+          "width": 285,
+          "height": 484,
+          "bootRegions": [
+            [
+              229,
+              393,
+              281,
+              478
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 468
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "ef1b3d03cf165959052a9333897e2416fabf2123a7beeb4ec3d40e16ba001842",
+          "width": 285,
+          "height": 487,
+          "bootRegions": [
+            [
+              248,
+              396,
+              276,
+              481
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 471
+        }
+      }
+    },
+    "cb461c6e80798cee63009b5f7d82ae8f2cb9e0b45119b84bfde9e17454db7f12": {
+      "id": "sera",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "a91e7fc10222fcd1e0ca645719e8d9c7535683a53f5ca3278c2eaff36e3a0a42",
+          "width": 280,
+          "height": 487,
+          "bootRegions": [
+            [
+              230,
+              399,
+              280,
+              484
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 474
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "25f39d236aad7fdd07c2272a2c707c23efb33e4eade630e57526c6e562552652",
+          "width": 289,
+          "height": 487,
+          "bootRegions": [
+            [
+              101,
+              400,
+              145,
+              485
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 475
+        }
+      }
+    },
+    "ad3df3646e517a081093692c5db61b5bece49b90a7b8533e37b9ad688bdf3b32": {
+      "id": "aria",
+      "kind": "movement",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "dbb8c18baea21572f00455571741b76e799e0b63c03725f748237d5187677e36",
+          "width": 312,
+          "height": 495,
+          "bootRegions": [
+            [
+              105,
+              407,
+              138,
+              492
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 482
+        }
+      }
+    },
+    "52c85d3436417e94c550eac2f4fd2b7e42797012ad5b3e6de765504768b9c876": {
+      "id": "aria",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "880074b38b45e951a6e975c461bc74db6353d4ad23ed4b4212e9bd25cac52149",
+          "width": 260,
+          "height": 455,
+          "bootRegions": [
+            [
+              83,
+              368,
+              126,
+              453
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 443
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "7eaa4a25939da2e987914b75a17c5cf2c71f9d75cca65d6e4c84046e7997955a",
+          "width": 265,
+          "height": 457,
+          "bootRegions": [
+            [
+              85,
+              371,
+              122,
+              456
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 446
+        }
+      }
+    },
+    "1fb2539cdefe22fcf7dac0a9c50a31d624489228bb75ec5488ae682dcfd3d462": {
+      "id": "aria",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "c1a5f47cc758ca5889ec80dff4eea9b6bc3cca8d535f4385b9878e798813dd4b",
+          "width": 241,
+          "height": 440,
+          "bootRegions": [
+            [
+              74,
+              353,
+              114,
+              438
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 428
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "a9677f2f491137c41627a3014af6bcb7e0097e9f4e05bf19234fc1cf89063d90",
+          "width": 244,
+          "height": 441,
+          "bootRegions": [
+            [
+              77,
+              354,
+              117,
+              439
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 429
+        }
+      }
+    },
+    "6695299ea1961aadffc91bf7834897bf9807f3c0ed75c5588e57b63f6965971e": {
+      "id": "aria",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "78f45177d8a1a1ec547ce21f9a6cbabee3a99ca0cff989e6d9102a31220d7be4",
+          "width": 253,
+          "height": 479,
+          "bootRegions": [
+            [
+              84,
+              393,
+              126,
+              478
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 468
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "5a7a5d9ec799484e28cf92980baaa60cb4361b9afca773d7a82f29171c182016",
+          "width": 258,
+          "height": 490,
+          "bootRegions": [
+            [
+              90,
+              404,
+              131,
+              489
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 479
+        }
+      }
+    },
+    "1de5a0665d62b758a79ac59e5a3e197a792a8d0d9e825dd89becfc8fcb90ea46": {
+      "id": "aria",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "dc7439dc6d5a1eea6d8fd630a64f61258e55a6490db298f3f8b4e3fcc926c597",
+          "width": 290,
+          "height": 494,
+          "bootRegions": [
+            [
+              98,
+              405,
+              131,
+              490
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 480
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "d96af8e3974e4dd8e2cf9b855f6fdf9201a8198b5cf2e4e7258ae68d29e0fa16",
+          "width": 295,
+          "height": 492,
+          "bootRegions": [
+            [
+              94,
+              404,
+              135,
+              489
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 479
+        }
+      }
+    },
+    "f63e4868f23d14bb9e522f708420acbb4f8de80bfe5630050e3272cde75544db": {
+      "id": "elian",
+      "kind": "movement",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "dfea1070a67b6e9f313f42231459e16661aeab5e26cdbfd03d20d833c5039c1d",
+          "width": 323,
+          "height": 478,
+          "bootRegions": [
+            [
+              109,
+              391,
+              156,
+              476
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 466
+        }
+      }
+    },
+    "277fc9b9bc6d812cca50f776d20ec33af7a6f071e278b28fbba49f41cbce79aa": {
+      "id": "elian",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "06d1993af67366d9d95963f12c66125cc26894a701ac906c66a0bc38a7e55242",
+          "width": 290,
+          "height": 463,
+          "bootRegions": [
+            [
+              101,
+              377,
+              136,
+              462
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 452
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "c159c9c4014bb30120b901be05b895a980b3eafd0e70bafa1bd2ff2fe2658492",
+          "width": 289,
+          "height": 463,
+          "bootRegions": [
+            [
+              95,
+              376,
+              142,
+              461
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 452
+        }
+      }
+    },
+    "645279a73ab4e7894e12bb52b5dfd612d8e8e2bb5caa7fc769abde70e9b597f6": {
+      "id": "elian",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "67c002c6c3565f90d645431c9e06d822765336c3d213d51efed7dcc0f9d5d1e4",
+          "width": 322,
+          "height": 452,
+          "bootRegions": [
+            [
+              110,
+              365,
+              156,
+              450
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 441
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "4fc635df02d1944c9de730c8f12aac010589a67aa8b6fec83b45ae9c8e140d14",
+          "width": 333,
+          "height": 459,
+          "bootRegions": [
+            [
+              115,
+              372,
+              159,
+              457
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 447
+        }
+      }
+    },
+    "6d85e41370835bc3d33b4a7fc2d40365fac450778537984cab877005989ac9b4": {
+      "id": "elian",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "40dd183d83025d1da3cf0ca9263a314cdf7329cd73fd58e53f0f580785b5283f",
+          "width": 309,
+          "height": 455,
+          "bootRegions": [
+            [
+              102,
+              367,
+              153,
+              452
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 442
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "0da6370b7e1d89f6a8ca3e3a9fc64bf9e5d5549930270897642f01213ba439e0",
+          "width": 318,
+          "height": 455,
+          "bootRegions": [
+            [
+              106,
+              368,
+              143,
+              453
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 443
+        }
+      }
+    },
+    "d6a167714c7d40e940c05a6d9d750989d653e3c6ca6f58a3af9654d2e23a2d75": {
+      "id": "elian",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "96389d86803f1175bed9b30e643086a709b9da5db81091ef172169d26af606f9",
+          "width": 268,
+          "height": 485,
+          "bootRegions": [
+            [
+              77,
+              399,
+              117,
+              484
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 474
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "ba40ef43bbef3e9abd0fb17fd88a1ef91e90e1b6f9cf4c6981d729853faf6113",
+          "width": 269,
+          "height": 484,
+          "bootRegions": [
+            [
+              77,
+              398,
+              116,
+              483
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot at the upright neutral/attack guard was visually checked in the54-source matrix; not a weapon, robe hem or shadow.",
+          "sole": 473
+        }
+      }
+    }
+  }
+}

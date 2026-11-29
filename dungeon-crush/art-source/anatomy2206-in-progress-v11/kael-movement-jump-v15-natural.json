@@ -1,0 +1,34 @@
+{
+  "id": "kael-movement-jump",
+  "kind": "movement-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 250,
+  "targetAsset": "kael-movement",
+  "offset": 16,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+  "guide": "art-source/anatomy2206-in-progress-v11/guides/v14-kael-jump-dash-review.jpg",
+  "approved": false,
+  "role": "kael",
+  "bank": "jump",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-fad6f0fc-3eaa-401e-92ff-736e24c28f7b.png",
+  "repairReason": "Canonical adult body and separate upright source-density guard for jump; all poses and continuous motion QA pending",
+  "rawSha256": "0548048207ec7c34c996927f15f21e236d36b625bc683c162e4b3256ba1624ef",
+  "rawBytes": 1846487
+}

@@ -14,5 +14,7 @@
   "guide": "sera-combat-guide8-1-v11.png",
   "weaponFamily": "paired-pistols",
   "neutralSourceSha256": "ebc326c3ca308e79fc7f203d3c6abce0559c3e3f239e9f4419c133304caffec3",
-  "approved": false
+  "approved": false,
+  "rawSha256": "813aa34cea46f97b2ba3c2f91d275af80b1b10e12a2288ca896a75fa9b016585",
+  "rawBytes": 2097420
 }

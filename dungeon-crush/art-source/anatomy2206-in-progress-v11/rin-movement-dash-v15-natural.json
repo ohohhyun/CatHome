@@ -1,0 +1,36 @@
+{
+  "id": "rin-movement-dash",
+  "kind": "movement-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 250,
+  "targetAsset": "rin-movement",
+  "offset": 24,
+  "includeIndices": [
+    0,
+    2,
+    5,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-8b2a52a1-c667-4251-b636-6d3e507cd0c7.png",
+  "guide": "art-source/anatomy2206-in-progress-v11/guides/v14-rin-jump-dash-review.jpg",
+  "approved": false,
+  "role": "rin",
+  "bank": "dash",
+  "targetIndices": [
+    24,
+    26,
+    29,
+    31
+  ],
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-dec38067-908a-4794-a2da-57bb26a71ea0.png",
+  "repairReason": "Canonical adult body and separate upright source-density guard for dash; all poses and continuous motion QA pending",
+  "rawSha256": "c3ed9ac751a567af0b1b3eca23cb5e1bffe9fc77396c9926e01681a22957d4ee",
+  "rawBytes": 2018996
+}

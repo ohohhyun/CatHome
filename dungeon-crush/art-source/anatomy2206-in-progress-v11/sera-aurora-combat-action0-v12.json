@@ -1,0 +1,20 @@
+{
+  "id": "sera-aurora-combat-action0",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 180,
+  "targetAsset": "sera-aurora-combat",
+  "offset": 0,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-ba57554d-951f-484c-b1a9-00da2aef92d5.png",
+  "reference": "sera-aurora-neutral-reference-v12.png",
+  "guide": "sera-combat-guide8-0-v11.png",
+  "weaponFamily": "paired-pistols",
+  "neutralSourceSha256": "f0b4a5c9649263487e7d804365c13b87c2757ae4216865c44f3179286b609db7",
+  "approved": false,
+  "rawSha256": "5732739ba682a05f40698e37529a6eb46889f1cac1fc426f506c56dc9b43a795",
+  "rawBytes": 2061158
+}

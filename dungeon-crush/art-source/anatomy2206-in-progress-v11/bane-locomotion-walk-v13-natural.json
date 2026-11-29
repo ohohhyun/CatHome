@@ -1,0 +1,34 @@
+{
+  "id": "bane-locomotion-walk",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 200,
+  "targetAsset": "bane-locomotion",
+  "offset": 0,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/bane-neutral-reference-v11.png",
+  "guide": "locomotion-guide9-walk-v11.png",
+  "approved": false,
+  "role": "bane",
+  "bank": "walk",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-709b07a5-d65c-4999-aa8f-f1d858484a64.png",
+  "repairReason": "Adult fixed skeleton and alternating legs with separate upright calibration; complete motion QA pending",
+  "rawSha256": "5f647412d2617855428952cbc228675d741c6d0fda7af154d9a60fa0f2ef6e02",
+  "rawBytes": 2379181
+}

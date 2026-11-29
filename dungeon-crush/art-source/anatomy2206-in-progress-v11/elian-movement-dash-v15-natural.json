@@ -1,0 +1,36 @@
+{
+  "id": "elian-movement-dash",
+  "kind": "movement-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 250,
+  "targetAsset": "elian-movement",
+  "offset": 24,
+  "includeIndices": [
+    0,
+    2,
+    5,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/elian-neutral-reference-v11.png",
+  "guide": "art-source/anatomy2206-in-progress-v11/guides/v14-elian-jump-dash-review.jpg",
+  "approved": false,
+  "role": "elian",
+  "bank": "dash",
+  "targetIndices": [
+    24,
+    26,
+    29,
+    31
+  ],
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-c9b8bcd9-4278-4913-ae22-99260738aeb1.png",
+  "repairReason": "Canonical adult body and separate upright source-density guard for dash; all poses and continuous motion QA pending",
+  "rawSha256": "38255c42add3561a911ed139b2c9e08e74345e57dc26b5680a5b81d3af10441a",
+  "rawBytes": 2334160
+}

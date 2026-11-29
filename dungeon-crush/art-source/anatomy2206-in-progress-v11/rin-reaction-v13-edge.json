@@ -1,0 +1,20 @@
+{
+  "id": "rin-reaction",
+  "kind": "movement-part",
+  "basic": true,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 200,
+  "targetAsset": "rin-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-83216d0b-4ee0-4efe-b1db-366d685c9f86.png",
+  "reference": "rin.png",
+  "referenceFile": "art/key-art/rin.webp",
+  "referenceSha256": "ebb7b0e80229c7d3ed593a173c7c18e5385a24a81486a8c6239ee23ce284a189",
+  "approved": false,
+  "repairReason": "Remove white sticker matte without erasing pale costume or spear; QA pending",
+  "rawSha256": "d9a8baeea3a6ab046c6fee55a97606028e9b7879f7da080b7a99c8c2d291a2bd",
+  "rawBytes": 3003826
+}

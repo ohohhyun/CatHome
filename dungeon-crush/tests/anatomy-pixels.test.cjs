@@ -11,6 +11,25 @@ function requireUnrejectedSource(entry){for(const raw of entry.rawGeneratorSourc
 for(const entry of M.assets)requireUnrejectedSource(entry);
 for(const[rawSha,q]of rejectedSources)assert.throws(()=>requireUnrejectedSource({id:q.id,rawGeneratorSources:[{sha256:rawSha}]}),/explicitly rejected/);
 console.log('PASS: '+rejectedSources.size+' exact rejected source PNGs are excluded from packaged artwork.');
+// Actual narrow heel pixels sit below the other foot in these two source poses.
+// The old global minimum-width rule missed them; reviewed boot regions must not.
+const heelControls=read('tests/fixtures/anatomy2206/forward-heel-controls.json');
+for(const spec of heelControls.cases){
+ assert.equal(sha(spec.file),spec.sha256);const im=pixels(fs.readFileSync(spec.file));assert.equal(im.channels,4);assert.equal(im.width,spec.width);assert.equal(im.height,spec.height);
+ function boot(review){const args=['tools/anatomy_boot_pixels.py','--width',String(im.width),'--height',String(im.height)];if(review)args.push('--review',JSON.stringify(review));return JSON.parse(require('node:child_process').execFileSync('python3',args,{input:Buffer.from(im.data),stdio:['pipe','pipe','pipe']}).toString());}
+ assert.equal(boot().sole,spec.legacySole,spec.id+' reproduces the real prior missed heel');assert.equal(boot(spec.review).sole,spec.expectedSole,spec.id+' actual forward heel support');assert(spec.expectedSole>spec.legacySole);
+ assert.throws(()=>boot({...spec.review,sourceCellPixelSha256:'0'.repeat(64)}),/exact source pixels/,'changed source pixels invalidate manual boot evidence');
+}
+console.log('PASS: two actual forward-heel source controls and stale-source rejection.');
+// A real pose detector placed Aria's contact on her robe,74px above the boot.
+for(const spec of read('tests/fixtures/anatomy2206/contact-region-controls.json').cases){
+ assert.equal(sha(spec.file),spec.sha256);const im=pixels(fs.readFileSync(spec.file));
+ assert(im.data[(spec.previousPoseSole*im.width+spec.previousPoseX)*4+3]>200,'the old contact really lies on opaque cloth, so alpha alone cannot validate it');
+ assert(!spec.review.bootRegions.some(([l,t,r,b])=>spec.previousPoseX>=l&&spec.previousPoseX<r&&spec.previousPoseSole>=t&&spec.previousPoseSole<b),'reviewed boot region excludes the robe label');
+ const output=require('node:child_process').execFileSync('python3',['tools/anatomy_boot_pixels.py','--width',String(im.width),'--height',String(im.height),'--review',JSON.stringify(spec.review)],{input:Buffer.from(im.data)});
+ assert.equal(JSON.parse(output).sole,spec.expectedSole);assert(spec.expectedSole-spec.previousPoseSole>70,'the actual robe false positive must not pull the body off the floor');
+}
+console.log('PASS: real robe-as-boot false positive corrected using actual boot pixels.');
 const coreData=read('art-source/anatomy2206-head-core-diagnostic.json'),core=new Map(coreData.records.map(q=>[q.id,q]));assert.equal(core.size,36);assert.equal(coreData.version,3);assert.equal(coreData.toolSha256,sha('tools/audit-head-core.py'),'main head measurements use this exact diagnostic algorithm');
 function validHead(q){return !!q&&!q.estimatedAnchor&&q.score>=.75&&q.anchorErrorWorld<=4&&q.scale>=.9&&q.scale<=1.1;}
 function validBody(ratio){return ratio>=.97&&ratio<=1.03;}

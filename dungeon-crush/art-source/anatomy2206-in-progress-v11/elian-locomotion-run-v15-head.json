@@ -1,0 +1,32 @@
+{
+  "id": "elian-locomotion-run",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 200,
+  "targetAsset": "elian-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-7b1e28b0-6cd7-4387-9527-5ed7f640681e.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/elian-neutral-reference-v11.png",
+  "guide": "locomotion-guide9-run-v11.png",
+  "approved": false,
+  "repairReason": "Correct independently measured oversized gait skull at fixed body scale; full source and motion QA pending",
+  "rawSha256": "48e87c0d978f92d7f29c312f73d44fb047e243636f4b863b89223e05d7876d2e",
+  "rawBytes": 2330924
+}

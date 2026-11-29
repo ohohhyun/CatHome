@@ -1,0 +1,34 @@
+{
+  "id": "rin-locomotion-walk",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 200,
+  "targetAsset": "rin-locomotion",
+  "offset": 0,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-83216d0b-4ee0-4efe-b1db-366d685c9f86.png",
+  "guide": "locomotion-guide9-walk-v11.png",
+  "approved": false,
+  "role": "rin",
+  "bank": "walk",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-f0dcfbb2-2d95-4a3a-a16f-23c8d4b5c82e.png",
+  "repairReason": "Adult fixed skeleton and alternating legs with separate upright calibration; complete motion QA pending",
+  "rawSha256": "178c9f7ebc665e4f98a17f17fb4a51f8e510bb3dd0595cc1264254358df5bb42",
+  "rawBytes": 2857360
+}

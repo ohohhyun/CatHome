@@ -40,4 +40,43 @@ class PhysicalDensity(unittest.TestCase):
  def test_check_rejects_actual_changed_world_scale(self):
   self.s[4]['heroes'][0]['walk']['frames'][0][-1]*=1.11
   with self.assertRaisesRegex(ValueError,'Physical-density mismatch'):self.run_plan(check=True)
+ def reviewed_source_records(self):
+  records=ORIGINAL_READ(ROOT/'art-source/anatomy2206-density-overrides.json')
+  for look,banks in records.items():
+   for bank,raws in banks.items():
+    for raw,record in raws.items():yield look,bank,raw,record
+ def source_model(self,record):
+  point=record['standingReferenceEvidence']
+  return dict(standingProbeIndices=[point['rawIndex']],probes=[dict(index=point['rawIndex'],eye=list(point['eye']),sole=point['sole'])])
+ def test_actual_upright_probe_evidence_preserves_measured_world_units(self):
+  count=0
+  for look,bank,raw,record in self.reviewed_source_records():
+   with self.subTest(look=look,bank=bank):
+    model=self.source_model(record)
+    actual=density.verified_override(look,bank,raw,record,model,self.v['commonEyeRatio'])
+    self.assertEqual(actual,round(record['reference'],6));count+=1
+  self.assertGreaterEqual(count,4)
+ def test_stale_probe_or_foreign_source_cannot_authorize_size_changes(self):
+  for look,bank,raw,record in self.reviewed_source_records():
+   model=self.source_model(record)
+   for field in ['sha256','rawSha256']:
+    with self.subTest(look=look,bank=bank,field=field):
+     damaged=copy.deepcopy(record);damaged['standingReferenceEvidence'][field]='0'*64
+     with self.assertRaisesRegex(ValueError,'actual source PNG'):
+      density.verified_override(look,bank,raw,damaged,model,self.v['commonEyeRatio'])
+ def test_missing_upright_frame_or_mismatched_boot_measurement_is_rejected(self):
+  for look,bank,raw,record in self.reviewed_source_records():
+   with self.subTest(look=look,bank=bank):
+    with self.assertRaisesRegex(ValueError,'explicit upright calibration frame'):
+     density.verified_override(look,bank,raw,record,dict(self.source_model(record),standingProbeIndices=[]),self.v['commonEyeRatio'])
+    damaged=copy.deepcopy(record);damaged['standingReferenceEvidence']['sole']+=1
+    with self.assertRaisesRegex(ValueError,'actual boot-pixel evidence'):
+     density.verified_override(look,bank,raw,damaged,self.source_model(record),self.v['commonEyeRatio'])
+ def test_changed_eye_cannot_hide_world_scale_change_behind_valid_probe_png(self):
+  for look,bank,raw,record in self.reviewed_source_records():
+   with self.subTest(look=look,bank=bank):
+    damaged=copy.deepcopy(record);damaged['standingReferenceEvidence']['eye'][1]+=20
+    point=damaged['standingReferenceEvidence'];damaged['reference']=round((point['sole']-point['eye'][1])/self.v['commonEyeRatio'],6)
+    with self.assertRaisesRegex(ValueError,'recorded source landmarks'):
+     density.verified_override(look,bank,raw,damaged,self.source_model(record),self.v['commonEyeRatio'])
 if __name__=='__main__':unittest.main()

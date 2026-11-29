@@ -1,0 +1,68 @@
+{
+  "cases": [
+    {
+      "id": "aria-forward-heel",
+      "file": "tests/fixtures/anatomy2206/aria-forward-heel.png",
+      "sha256": "dd18856c909f7247f2b25bdb6695ce2ba5ff7c7391e64eea3966b79c1962003b",
+      "width": 332,
+      "height": 460,
+      "review": {
+        "reviewed": true,
+        "sourceCellPixelSha256": "4065931f1a86737ee1e499e42eebe0cd561c8ad0b71fbc97123f9c035cb08b54",
+        "width": 332,
+        "height": 460,
+        "bootRegions": [
+          [
+            25,
+            368,
+            58,
+            458
+          ],
+          [
+            245,
+            355,
+            330,
+            459
+          ]
+        ],
+        "sole": 449,
+        "rawIndex": 0,
+        "note": "Actual boots verified in the36-crop matrix. For Aria/Elian run0 the separate forward heel was also inspected at2x; legacy minimum-width detection chose the other foot1/2pixels above the real heel."
+      },
+      "expectedSole": 449,
+      "legacySole": 448
+    },
+    {
+      "id": "elian-forward-heel",
+      "file": "tests/fixtures/anatomy2206/elian-forward-heel.png",
+      "sha256": "207c705b51511b970cee1620c9c74dab609a12d6303f10405be15279dfb442f6",
+      "width": 341,
+      "height": 408,
+      "review": {
+        "reviewed": true,
+        "sourceCellPixelSha256": "73cb9286374d0c18e7995fa5991bbf8ba3fc73c31c9ca57f5579d7cd4b2ca81d",
+        "width": 341,
+        "height": 408,
+        "bootRegions": [
+          [
+            63,
+            314,
+            95,
+            404
+          ],
+          [
+            240,
+            340,
+            333,
+            405
+          ]
+        ],
+        "sole": 396,
+        "rawIndex": 0,
+        "note": "Actual boots verified in the36-crop matrix. For Aria/Elian run0 the separate forward heel was also inspected at2x; legacy minimum-width detection chose the other foot1/2pixels above the real heel."
+      },
+      "expectedSole": 396,
+      "legacySole": 394
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "kael-movement-dash",
+  "kind": "movement-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 250,
+  "targetAsset": "kael-movement",
+  "offset": 24,
+  "includeIndices": [
+    0,
+    2,
+    5,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+  "guide": "art-source/anatomy2206-in-progress-v11/guides/v14-kael-jump-dash-review.jpg",
+  "approved": false,
+  "role": "kael",
+  "bank": "dash",
+  "targetIndices": [
+    24,
+    26,
+    29,
+    31
+  ],
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-2060fd8e-1def-48e0-8554-11126433b1b8.png",
+  "repairReason": "Canonical adult body and separate upright source-density guard for dash; all poses and continuous motion QA pending",
+  "rawSha256": "8f1a94d3e9dab88dd1beb4ef689023569dcd141ca68d94629edcf27172374d0b",
+  "rawBytes": 2365265
+}

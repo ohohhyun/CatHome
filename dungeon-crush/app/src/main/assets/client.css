@@ -460,7 +460,7 @@ body[data-phase=battle] #toast{top:calc(26% + var(--safe-top));bottom:auto;max-w
 .service-confirm button{margin-right:8px}
 @media(max-height:380px){.town-service{font-size:9px;margin:0 0 3px}.equipment-help,.bag-help{font-size:9px;margin-bottom:6px}.town-npc .npc-name{top:-25px}.town-npc .npc-service{top:-4px}.gear-inspect-modal{padding:12px}.inspect-heading>.item-art{width:64px;height:64px;flex-basis:64px}.inspect-heading{gap:9px}.gear-comparison{padding:8px}.gear-inspect-modal p,.compare-table,.compare-totals{font-size:11px}}
 
-.town-npc .npc-label{position:absolute;left:50%;bottom:100%;transform:translateX(-50%);display:flex;flex-direction:column;width:clamp(92px,13vw,180px);max-width:180px}
+.town-npc .npc-label{position:absolute;left:50%;bottom:calc(100% + var(--npc-label-lift,0px));transform:translateX(-50%);display:flex;flex-direction:column;width:clamp(92px,13vw,180px);max-width:180px}
 .town-npc .npc-name,.town-npc .npc-service{position:static;transform:none;top:auto;width:100%;max-width:100%}
 body[data-phase=town] #town-guide{top:auto;bottom:calc(8% + var(--safe-bottom));left:30%;width:42%;max-width:42%;text-align:center;background:#07101db0;padding:3px 6px;box-sizing:border-box}
 /* Release tools remain within the settings scroll pane on compact phones. */

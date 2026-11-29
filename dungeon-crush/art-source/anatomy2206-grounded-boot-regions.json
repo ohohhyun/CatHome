@@ -1,0 +1,3556 @@
+{
+  "version": 1,
+  "scope": "Only actual boot contacts of192 grounded basic attacks and6 upright neutrals; full source, anatomy, weapon, matte and continuous motion approvals remain pending.",
+  "reviewedAt": "2026-11-29T16:56:24.352934+00:00",
+  "evidenceFile": "art-source/anatomy2206-grounded-boots-review.png",
+  "evidenceSha256": "075b5306f7c50d459b99c94167e88249dfac832409cdd220d9ce43f4cb887332",
+  "sources": {
+    "ab56907c2e703937d4c51a6a53071a2a1411b774dd51b1bc8d116a7e92c347c1": {
+      "id": "kael",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "6af1a0769c1bfbcd82c6c48cde8edc8037add3d115a837542fd62127ac86ff95",
+          "width": 313,
+          "height": 489,
+          "bootRegions": [
+            [
+              84,
+              413,
+              151,
+              489
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 478
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "6e03853c3e1467b5902d4106b6fefe7b91f4e5ba2c34913ddc699a4d306c4f7c",
+          "width": 315,
+          "height": 483,
+          "bootRegions": [
+            [
+              84,
+              407,
+              151,
+              483
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 472
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "4777fd38f51bb44c801c4e01350d1295ab50fb2b4c6393ed95ee0bd0b08bf8e8",
+          "width": 327,
+          "height": 477,
+          "bootRegions": [
+            [
+              67,
+              400,
+              139,
+              477
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 465
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "7eadfa163fb38979b245510eea4699182da7d01c800484ff7f4c8e1f70dfb0c5",
+          "width": 370,
+          "height": 462,
+          "bootRegions": [
+            [
+              67,
+              385,
+              140,
+              462
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 450
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "43fa0a7a4ff515ad284922bd6d1c878244e40f46f9fdad4cc0c82706c0c6e26f",
+          "width": 413,
+          "height": 462,
+          "bootRegions": [
+            [
+              65,
+              385,
+              134,
+              462
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 450
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "1baba0180451a2fb64d66046ccb49bc080c9d4624bcf7a9536986742be61f728",
+          "width": 428,
+          "height": 463,
+          "bootRegions": [
+            [
+              72,
+              387,
+              129,
+              463
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 452
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "b7e932e9c764b1d1d2b5cd7a1ce62a23a0c3bfb924eea713b616887858d2f98f",
+          "width": 367,
+          "height": 479,
+          "bootRegions": [
+            [
+              82,
+              403,
+              150,
+              479
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 468
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "80d2fb41b1ab962a878be6422d57bb85aaf974677def6e9de87c3aef366f5e73",
+          "width": 322,
+          "height": 491,
+          "bootRegions": [
+            [
+              91,
+              415,
+              148,
+              491
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 480
+        }
+      }
+    },
+    "81e552d46f02593740b3f4a98008d51186990cb0b0cf080b232d4418f3bbbbb2": {
+      "id": "kael",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "3a051e48835a7f5fa450479f342ea091b6b79860817877eb63ebe56146446113",
+          "width": 318,
+          "height": 465,
+          "bootRegions": [
+            [
+              89,
+              388,
+              154,
+              465
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 453
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "fd7acb113b1984ae46b9d7cc7c03cb7b2efed0a3ab506aedd99ad12d64ff4d4e",
+          "width": 304,
+          "height": 454,
+          "bootRegions": [
+            [
+              69,
+              377,
+              138,
+              454
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 442
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "65d2547996868c4d6cdd808ea7f7e256c568e422c904427079aa2a3f6b052e38",
+          "width": 321,
+          "height": 450,
+          "bootRegions": [
+            [
+              83,
+              373,
+              144,
+              450
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 438
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "1854e2de8856ed7cc0f980cb899758ea37983cab1a8089c12fc5292ff1809ea9",
+          "width": 334,
+          "height": 484,
+          "bootRegions": [
+            [
+              84,
+              407,
+              141,
+              484
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 472
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "2120e301f7f8703e59b5570504cbe71b280434e46910763833b135574913260c",
+          "width": 319,
+          "height": 488,
+          "bootRegions": [
+            [
+              64,
+              410,
+              131,
+              488
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 475
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "0a19e53f45a37ca84e54eb5fa105ab098fb19e2fee9bab8558c99ee3e6e756f0",
+          "width": 349,
+          "height": 455,
+          "bootRegions": [
+            [
+              51,
+              377,
+              121,
+              455
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 442
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "87054bb82512f40ee6cc25eebb39252302f06cb0df31bc50fba26cd4120c644d",
+          "width": 337,
+          "height": 465,
+          "bootRegions": [
+            [
+              218,
+              368,
+              277,
+              446
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 433
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "d3bb8be2209d660329b5b7e9cd31cbbf98c8af66e922ba5d843e5497343ed5c8",
+          "width": 320,
+          "height": 468,
+          "bootRegions": [
+            [
+              88,
+              390,
+              157,
+              468
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 455
+        }
+      }
+    },
+    "95e8c465c010cf2cdfa4f2f3c51ceab0141a3ef4aa8d6a14fef4f3468da655b7": {
+      "id": "kael",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "e8a3396c1b00fd380babf07e9bb29562d54b7c6b6ffca78e925fc42c647f90a1",
+          "width": 293,
+          "height": 462,
+          "bootRegions": [
+            [
+              79,
+              386,
+              136,
+              462
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 451
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "99501a4c19d9e2200d4d76540a85ec5d31e912ed92fabd316a7dcde44a857a70",
+          "width": 355,
+          "height": 448,
+          "bootRegions": [
+            [
+              136,
+              372,
+              197,
+              448
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 437
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "d046a4548a9a2c7b5c92fbec7b7315e686a084d549258415c8e255b5a36616e0",
+          "width": 375,
+          "height": 440,
+          "bootRegions": [
+            [
+              115,
+              364,
+              166,
+              440
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 429
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "f9dadb39b20ad58a6069d57ef202a7a2996e3652ad5c3f3cc65fa983128237e3",
+          "width": 409,
+          "height": 496,
+          "bootRegions": [
+            [
+              147,
+              419,
+              214,
+              496
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 484
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "08b5bb89bd7a168955d24696d2740f64d553dbdd6fd09b46da3c07d9485aefb1",
+          "width": 431,
+          "height": 438,
+          "bootRegions": [
+            [
+              35,
+              361,
+              100,
+              438
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 426
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "a6691afdf09db23fb48ea3d5990f16f6a35dac8ecb5ea8228d5dc4406d219363",
+          "width": 487,
+          "height": 427,
+          "bootRegions": [
+            [
+              22,
+              351,
+              80,
+              427
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 416
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "5fe3e5f383a232d3ed01d70265feabf9d929fc0e45bffa416072b41bf5261cab",
+          "width": 388,
+          "height": 451,
+          "bootRegions": [
+            [
+              82,
+              375,
+              145,
+              451
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 440
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "604d1978ece0c661a73efbab10f9145043c3eaf18a36370c09a562f99578bd49",
+          "width": 302,
+          "height": 468,
+          "bootRegions": [
+            [
+              81,
+              392,
+              138,
+              468
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 457
+        }
+      }
+    },
+    "f09fd522d15189e5d425b1943181842ae791b8783695910b0f8f1842926a5de9": {
+      "id": "kael",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "2db1d7104230b9d980f65c080cbcaba6ed108d8736fb6bcc56280d1f198beb1d",
+          "width": 331,
+          "height": 495,
+          "bootRegions": [
+            [
+              94,
+              419,
+              155,
+              495
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 484
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "b1461173f6f121b6113ad4ed1f2be96e97bd33c55f867667337756a224436910",
+          "width": 374,
+          "height": 478,
+          "bootRegions": [
+            [
+              87,
+              402,
+              144,
+              478
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 467
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "72f0aa1e42539ebd03db4d738ee937dc87630c4a6ca9ba290d629706a4e816a3",
+          "width": 357,
+          "height": 507,
+          "bootRegions": [
+            [
+              73,
+              431,
+              136,
+              507
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 496
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "478bae4b265b427011a66181d7007829810420494a15c9e6eb1daed9991c02e5",
+          "width": 416,
+          "height": 480,
+          "bootRegions": [
+            [
+              77,
+              404,
+              147,
+              480
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 469
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "1987156ccadca09943b754a6518fb112a8dfb90ce353e3aa5386c4442f65cc03",
+          "width": 419,
+          "height": 466,
+          "bootRegions": [
+            [
+              85,
+              390,
+              147,
+              466
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 455
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "b6513cac644eb395db3633e2e654e89104b38d1e479e82fb898879765a3eb3cd",
+          "width": 381,
+          "height": 484,
+          "bootRegions": [
+            [
+              91,
+              407,
+              159,
+              484
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 472
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "076ca09e77886be0b1705461ed85ead6dbb58f035506ff9fa583f5e40e5e1eef",
+          "width": 350,
+          "height": 491,
+          "bootRegions": [
+            [
+              91,
+              414,
+              159,
+              491
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 479
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "a646eb0411602426357260c4ee96bb9cc6115f31b6b532f25ef86711db1f233a",
+          "width": 319,
+          "height": 496,
+          "bootRegions": [
+            [
+              87,
+              420,
+              153,
+              496
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 485
+        }
+      }
+    },
+    "3f55d5f7f65577bb851cc91bbf5b0752a449e638fdd9d331ff6be791614470ab": {
+      "id": "rin",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "76ff8d2f826218f945bbf8d9c9dd76d6c1bda41714728ef760dece156f499e93",
+          "width": 294,
+          "height": 463,
+          "bootRegions": [
+            [
+              72,
+              387,
+              133,
+              463
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 452
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "30a24b5495fca3ff2fb51a6f8ea25ed6b634747b8a81a86b92d7b9ffafb71010",
+          "width": 324,
+          "height": 446,
+          "bootRegions": [
+            [
+              87,
+              369,
+              151,
+              446
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 434
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "9c30ef6c939fee7e852d59d9c45ace7fcca959dedfd26225c8b85fb950f5c834",
+          "width": 361,
+          "height": 424,
+          "bootRegions": [
+            [
+              95,
+              348,
+              146,
+              424
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 413
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "685ba7a769d6d226d507df1d98052f7f0dd2db8f9530993883103ac9a42e7a84",
+          "width": 380,
+          "height": 404,
+          "bootRegions": [
+            [
+              87,
+              327,
+              153,
+              404
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 392
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "4ebe0ce56e71a95c78fd2abf707654bdc08e1dcc6ef2b2d6f694549c9143c105",
+          "width": 429,
+          "height": 394,
+          "bootRegions": [
+            [
+              41,
+              318,
+              104,
+              394
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 383
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "4c69b2a9b7597b0423d29ce662a3b61cf99081281ab6018d758cb848e11ccf13",
+          "width": 382,
+          "height": 399,
+          "bootRegions": [
+            [
+              76,
+              323,
+              130,
+              399
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 388
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "5498a6261071025da63085f27510df81de92fb59d64f9bba219607add6514399",
+          "width": 340,
+          "height": 433,
+          "bootRegions": [
+            [
+              79,
+              356,
+              139,
+              433
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 421
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "b69317ccd6eada396e262c4b177ade2dbdcbe21251bdb5086afb515692d7ff1e",
+          "width": 298,
+          "height": 459,
+          "bootRegions": [
+            [
+              77,
+              382,
+              140,
+              459
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 447
+        }
+      }
+    },
+    "0fde57a18f07ef248808bc6adbc79e7e8fe91bea19e82f20dbd4f3358917f2b2": {
+      "id": "rin",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "fe6a400e2134baa54509f49ba5e1d7c514dedbf5dec556befa29a74b4e791d0d",
+          "width": 299,
+          "height": 472,
+          "bootRegions": [
+            [
+              77,
+              396,
+              136,
+              472
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 461
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "800a068a00755181323eff214bae8229313fbed553d2753b15ae779c83c03ab8",
+          "width": 326,
+          "height": 477,
+          "bootRegions": [
+            [
+              73,
+              400,
+              136,
+              477
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 465
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "c03cad9543a8916222a8f36b1fb4e875055d629564295c6670d6fc85f015aa12",
+          "width": 300,
+          "height": 483,
+          "bootRegions": [
+            [
+              77,
+              407,
+              138,
+              483
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 472
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "ee69d1b83baaf517b9e1f1a878a67b54392a6569a761c63c56f243442f4062ac",
+          "width": 388,
+          "height": 413,
+          "bootRegions": [
+            [
+              90,
+              337,
+              153,
+              413
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 402
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "d043fe3369a36309da336bce6030d13cb2f8f0720ccda2d0a68038a2cecbc6f7",
+          "width": 388,
+          "height": 413,
+          "bootRegions": [
+            [
+              93,
+              336,
+              156,
+              413
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 401
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "693a6aa4877f365eac8f5b6aa62d82a6b39e2a324424f81e99272463e1e6da7a",
+          "width": 373,
+          "height": 414,
+          "bootRegions": [
+            [
+              92,
+              337,
+              158,
+              414
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 402
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "1ed3dc03c07f37c7be9d36861ca8f54a30d6b4e213bd6fb117f56c3c2b41f2ff",
+          "width": 331,
+          "height": 453,
+          "bootRegions": [
+            [
+              74,
+              376,
+              138,
+              453
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 441
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "cd57a8e23204ef2ddafcb5056793315a19911827913d52083eecebf5884693a7",
+          "width": 308,
+          "height": 475,
+          "bootRegions": [
+            [
+              219,
+              389,
+              290,
+              467
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 454
+        }
+      }
+    },
+    "a8ad22bc2bc754b5bf3a8cef584a477d60d98008ea08fbb18928c226e4af246e": {
+      "id": "rin",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "5004a146b8405c42fc4309866fa11e2876b813fc3b4183d94e13de4832e49ef4",
+          "width": 312,
+          "height": 467,
+          "bootRegions": [
+            [
+              76,
+              391,
+              133,
+              467
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 456
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "cc1002194603242f709626ab88c31a948bb87dc1dd6cf4a9e012be10b50d86e0",
+          "width": 360,
+          "height": 451,
+          "bootRegions": [
+            [
+              73,
+              374,
+              138,
+              451
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 439
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "da3129ac8780c6e439f148785502ec03d2d744d1d04312802e9807542e87401e",
+          "width": 404,
+          "height": 424,
+          "bootRegions": [
+            [
+              79,
+              347,
+              145,
+              424
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 412
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "aa02615a586502a836f689c5c5dc8a9066b40b35f9791a4e910fb3a5cc1f11a4",
+          "width": 394,
+          "height": 368,
+          "bootRegions": [
+            [
+              54,
+              292,
+              107,
+              368
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 357
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "74c45f960be57e4736971fc646214355e2481f91de38d2a89bf42ca7a7102869",
+          "width": 450,
+          "height": 363,
+          "bootRegions": [
+            [
+              14,
+              287,
+              70,
+              363
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 352
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "3f6f49e1c93cd4b435c42a60adb4a995d1878560889aef3f9ca397a937698d92",
+          "width": 383,
+          "height": 391,
+          "bootRegions": [
+            [
+              67,
+              314,
+              123,
+              391
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 379
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "144850a39dd2ac93bbb8df0bd37078036c788675be2e06d424e4c2f0f1d3616f",
+          "width": 376,
+          "height": 440,
+          "bootRegions": [
+            [
+              67,
+              364,
+              125,
+              440
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 429
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "2191e0420dcbb7ad49ad6fcd1dbede3980f34df2ae0df80c2f0c367848a201a4",
+          "width": 317,
+          "height": 467,
+          "bootRegions": [
+            [
+              81,
+              390,
+              143,
+              467
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 455
+        }
+      }
+    },
+    "d1650ac73efdd71a2a99b1cf993a9582112f2bc5921b67c10978e9d854fcb051": {
+      "id": "rin",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "af433190ba586348b6cb5f3cff4ee304cc95e3fddf4b5b70e1515d1f917cb022",
+          "width": 317,
+          "height": 484,
+          "bootRegions": [
+            [
+              222,
+              397,
+              287,
+              475
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 462
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "de92095d4913c53c8c6ed50476f6bdba0d1b024267d0efa755ae536397cbbcd0",
+          "width": 353,
+          "height": 467,
+          "bootRegions": [
+            [
+              87,
+              389,
+              145,
+              467
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 454
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "adeedd5e6344e5907eb0b548f9079db3f73cd4f500526809b95a4811b12b4c07",
+          "width": 367,
+          "height": 442,
+          "bootRegions": [
+            [
+              83,
+              364,
+              148,
+              442
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 429
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "82eccfe047f114ed7478822b16d5ebc98782f0604f47c1e15f766532be832d96",
+          "width": 399,
+          "height": 417,
+          "bootRegions": [
+            [
+              95,
+              339,
+              162,
+              417
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 404
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "3c9f39f40e4108f40f07be357ff9fbdd67caec17135e1b9ca1a03fd62d84c420",
+          "width": 379,
+          "height": 429,
+          "bootRegions": [
+            [
+              97,
+              352,
+              158,
+              429
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 417
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "e60512e38932dc9adfe390df192f44d39d68d3a9241c800388e6d9445aba5946",
+          "width": 349,
+          "height": 454,
+          "bootRegions": [
+            [
+              91,
+              376,
+              152,
+              454
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 441
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "ff0ede5030e08bd7eba0c7b9ac348be046fe6a4960f6df509708c2265fd26199",
+          "width": 348,
+          "height": 474,
+          "bootRegions": [
+            [
+              97,
+              397,
+              153,
+              474
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 462
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "23ae65ba4a6fc518bc6cac6e501ed8c934351dab08e84fa02f60510857d47e6c",
+          "width": 318,
+          "height": 486,
+          "bootRegions": [
+            [
+              80,
+              409,
+              142,
+              486
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 474
+        }
+      }
+    },
+    "6b17a983b181c2a0918a862dad998c2664099dbb4cd61936731c897871634c6a": {
+      "id": "bane",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "57baa96860a64b5ac4a165a7c6681702ced5c111e13072ed75afba955996f4d9",
+          "width": 245,
+          "height": 500,
+          "bootRegions": [
+            [
+              12,
+              423,
+              82,
+              500
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 488
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "cca53ba392891bd28cbce9dfb32cfd15b1e6b893f772417ce478e6e7e61b33d2",
+          "width": 248,
+          "height": 477,
+          "bootRegions": [
+            [
+              2,
+              401,
+              69,
+              477
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 466
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "933e151ba11b3c83c9eae93797857e81d4bf1b2a874f1e1d86f4c03d17a16343",
+          "width": 301,
+          "height": 453,
+          "bootRegions": [
+            [
+              1,
+              376,
+              69,
+              453
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 441
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "f01cccfd8767cb3ef8fc6a08d343bed0a0235c0d97543e9202d64ec9dbcfc7d0",
+          "width": 369,
+          "height": 446,
+          "bootRegions": [
+            [
+              3,
+              370,
+              66,
+              446
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 435
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "6e1296e836596eeea2ce986da2e77f34a38f4117784b279c53dd4d4b582ee7be",
+          "width": 373,
+          "height": 447,
+          "bootRegions": [
+            [
+              1,
+              370,
+              73,
+              447
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 435
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "57d47040035630a2c93bab2a075e3e963ac71e2091a4d7c796fc464241ad41dc",
+          "width": 305,
+          "height": 463,
+          "bootRegions": [
+            [
+              1,
+              386,
+              76,
+              463
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 451
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "1b15bfb123c2ad892ad2d68f5b8f6a40d0848a3bc8a768d2e85940825d8ac6f2",
+          "width": 259,
+          "height": 488,
+          "bootRegions": [
+            [
+              1,
+              411,
+              73,
+              488
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 476
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "66a4d8c5d44494b66371ea9f5644f1c65f1ab1d7cac64d4c06b46fe7b5dafc15",
+          "width": 251,
+          "height": 499,
+          "bootRegions": [
+            [
+              8,
+              422,
+              89,
+              499
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 487
+        }
+      }
+    },
+    "7d3f75eae49bea9a6a478bf3be8bb9919e63bb5c0ca89271015527e7fe2c2a33": {
+      "id": "bane",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "00121c97a19761653d8103741bbe116226842326e75adfa8d7045c7da0eeb3db",
+          "width": 248,
+          "height": 478,
+          "bootRegions": [
+            [
+              9,
+              401,
+              92,
+              478
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 466
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "7fc0a1d28d797d44ab45c31f84eb85cf4ee9dddb31366bc2a38a16934d5b7991",
+          "width": 253,
+          "height": 469,
+          "bootRegions": [
+            [
+              7,
+              393,
+              74,
+              469
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 458
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "5cc828861a865af4e361d37c922707f25929a3af31ca03ba33c234e11672cf2e",
+          "width": 280,
+          "height": 450,
+          "bootRegions": [
+            [
+              20,
+              374,
+              81,
+              450
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 439
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "e3dcf42451157c86c1c27a146869a6acdc61c9a30f6951150267309197b6ca77",
+          "width": 244,
+          "height": 466,
+          "bootRegions": [
+            [
+              4,
+              390,
+              70,
+              466
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 455
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "63cb32ba42824b8f675b5408c47f7b67ab86a3a9bf342217583c7dd06f303749",
+          "width": 260,
+          "height": 498,
+          "bootRegions": [
+            [
+              1,
+              421,
+              79,
+              498
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 486
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "12fc2c26a3768ea181b1d712ca38ba037d916f6d7524c017344e6ea6a48557ef",
+          "width": 252,
+          "height": 465,
+          "bootRegions": [
+            [
+              0,
+              389,
+              57,
+              465
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 454
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "43a5bcda9b171e512f00808c6666ffdc0d6342562e45fc28e2508aba6f3025f9",
+          "width": 244,
+          "height": 468,
+          "bootRegions": [
+            [
+              4,
+              392,
+              56,
+              468
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 457
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "b12c75cebf04caee586e8278b871600f4688f22874bb1fa19c469d798e04b013",
+          "width": 247,
+          "height": 474,
+          "bootRegions": [
+            [
+              19,
+              398,
+              70,
+              474
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 463
+        }
+      }
+    },
+    "92545df1d6a1ba3978409107d7ef5ae5abce631529e26c0571eeb91e74997aee": {
+      "id": "bane",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "934754595195e4ac04b1fd13ac0f4feb285f356659abde445431f04acd7c117d",
+          "width": 242,
+          "height": 491,
+          "bootRegions": [
+            [
+              14,
+              414,
+              83,
+              491
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 479
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "f466e69690b01b13efd694346a2131b04da5d532f22d8b39043b46061a315486",
+          "width": 253,
+          "height": 482,
+          "bootRegions": [
+            [
+              0,
+              405,
+              74,
+              482
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 470
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "faa2986d9c18d63ed460894af80e5a7410974671d5db7c71548c630d97e0881b",
+          "width": 284,
+          "height": 468,
+          "bootRegions": [
+            [
+              2,
+              392,
+              66,
+              468
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 457
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "67cb5b9a4ae7b444a8ecb9757ecadac9481621b997594240ee1b0ead2550cacf",
+          "width": 309,
+          "height": 461,
+          "bootRegions": [
+            [
+              7,
+              385,
+              70,
+              461
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 450
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "2a40ad17623961f9543589b53e443ea7239e8f4bed42cf9c3960e548064dc5f3",
+          "width": 357,
+          "height": 466,
+          "bootRegions": [
+            [
+              0,
+              390,
+              76,
+              466
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 455
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "d7e62f1f8b79824089b7d17d703889a8e201454386b842442e8cb73de3be86f3",
+          "width": 330,
+          "height": 468,
+          "bootRegions": [
+            [
+              0,
+              391,
+              79,
+              468
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 456
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "dffa83e58fc1d6327bc81aad6fa7ec2e3c93a42b4df19b5fa624dd0a0c8f0f34",
+          "width": 290,
+          "height": 484,
+          "bootRegions": [
+            [
+              0,
+              408,
+              72,
+              484
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 473
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "8b54c4d6838d71253c1e2c11aeacb1b972d6426c6005aac3b64e23c403390c47",
+          "width": 253,
+          "height": 494,
+          "bootRegions": [
+            [
+              22,
+              418,
+              89,
+              494
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 483
+        }
+      }
+    },
+    "61e43393a083528c17ac70d5434e1e244a008b5e4e31f024a27a6960b9e4325b": {
+      "id": "bane",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "8b86b5b471422d15da6ccb8ac6f170ef93c6ed2ba3d20d95aeaa7201f56e20a7",
+          "width": 240,
+          "height": 475,
+          "bootRegions": [
+            [
+              8,
+              398,
+              83,
+              475
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 463
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "e00d23cd6b8826c0d43c1df28a3f506856149545ab05a146f38940843ec7c361",
+          "width": 232,
+          "height": 463,
+          "bootRegions": [
+            [
+              3,
+              387,
+              72,
+              463
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 452
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "cbb13f3045726959ab73a5316ed18b3d1e87df467dc8ee301ad8c54de03f5595",
+          "width": 226,
+          "height": 442,
+          "bootRegions": [
+            [
+              151,
+              356,
+              207,
+              434
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 421
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "238bb13d1c9e49244433bc6e5d19d4eefa8e9cea3ce789c97e79c7f8177e6eab",
+          "width": 227,
+          "height": 412,
+          "bootRegions": [
+            [
+              0,
+              336,
+              71,
+              412
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 401
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "df0f13bf676bd7e66b03dbde83f7b92a8a44d8e42ad0ba9f360550ff7b9b123c",
+          "width": 225,
+          "height": 432,
+          "bootRegions": [
+            [
+              0,
+              355,
+              72,
+              432
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 420
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "49b57d400d002a8185796ca8a1eda445c956acb4970e7bda9de3c67a6cc099cb",
+          "width": 232,
+          "height": 455,
+          "bootRegions": [
+            [
+              0,
+              378,
+              77,
+              455
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 443
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "4265735034cfd4cc5d90c4b2ef92d6522211f36da7c8fe9211c20804aa9c1bce",
+          "width": 236,
+          "height": 470,
+          "bootRegions": [
+            [
+              3,
+              393,
+              84,
+              470
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 458
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "0cb3b4a2874cd0a42d50d9917c03db4823c9245cad3eb9f943ff6d54cbb5807e",
+          "width": 237,
+          "height": 474,
+          "bootRegions": [
+            [
+              4,
+              397,
+              85,
+              474
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 462
+        }
+      }
+    },
+    "7ff2b054ebf06416010fbd8fedf383c140875933c99c2bb07df6732ce9f62be0": {
+      "id": "sera",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "37a11c70e89681dee7d8c8cdece808ae895f668248b19c55be3884944dc55b84",
+          "width": 282,
+          "height": 484,
+          "bootRegions": [
+            [
+              84,
+              407,
+              147,
+              484
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 472
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "8d769071341cb4eadb2f0003941a4d1b93d0a59545a69231614738afa5b1935b",
+          "width": 281,
+          "height": 480,
+          "bootRegions": [
+            [
+              225,
+              400,
+              281,
+              478
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 465
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "a5f0ea12e518ea34cc4225504be8d95831b5c38f011fff75d3015423290a0717",
+          "width": 296,
+          "height": 467,
+          "bootRegions": [
+            [
+              62,
+              390,
+              129,
+              467
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 455
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "f10d44d5748519673783720d965499dea33c6806461aa1727a5898ff33f4c832",
+          "width": 337,
+          "height": 450,
+          "bootRegions": [
+            [
+              63,
+              373,
+              136,
+              450
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 438
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "c2c6cce39574e9f78f2c192ead2e1c950b0201ed32ad545eb3bb8e5b04f0f200",
+          "width": 364,
+          "height": 448,
+          "bootRegions": [
+            [
+              64,
+              371,
+              135,
+              448
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 436
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "850d522d21c02045fbc5d3277e53cafb89189479f73cce82497a46db98e74a42",
+          "width": 343,
+          "height": 451,
+          "bootRegions": [
+            [
+              248,
+              370,
+              322,
+              448
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 435
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "a43465a6b9c9945a95405637d0eaae65be17648bba643559a642bccc0380b924",
+          "width": 313,
+          "height": 464,
+          "bootRegions": [
+            [
+              84,
+              387,
+              144,
+              464
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 452
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "0b804eeaa52bd8c31a3e86f9825144f8edcd072952aacc6cad0e17fc24679562",
+          "width": 280,
+          "height": 483,
+          "bootRegions": [
+            [
+              82,
+              406,
+              145,
+              483
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 471
+        }
+      }
+    },
+    "cc54fed865f61ae613a622d4198f817a9abe9f17b6232cd169469dd28526b643": {
+      "id": "sera",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "7118de0c1ea87623a279ed01f2ec1b5f3f67c51d993e8e5b5b39950feb6aee45",
+          "width": 279,
+          "height": 466,
+          "bootRegions": [
+            [
+              215,
+              389,
+              279,
+              466
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 454
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "ff285b0c8e3d582d98c51b27c81b933f8bc7029c16d455a83254a53ba890ffae",
+          "width": 286,
+          "height": 461,
+          "bootRegions": [
+            [
+              216,
+              384,
+              286,
+              461
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 449
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "95d67fb3fea14ced3b48f5c61f227ea3f066deabf54ea2d255ff15918186a486",
+          "width": 277,
+          "height": 451,
+          "bootRegions": [
+            [
+              215,
+              374,
+              277,
+              451
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 439
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "219057e2b22f91c455d0068831870783c03547564e9115c5558bab976b31c3ee",
+          "width": 302,
+          "height": 441,
+          "bootRegions": [
+            [
+              84,
+              364,
+              152,
+              441
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 429
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "a49ca0cf370da335f3f110697359f2c21cc30a57d470d5e971d644b09957af1e",
+          "width": 321,
+          "height": 452,
+          "bootRegions": [
+            [
+              231,
+              376,
+              289,
+              452
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 441
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "6d8adfa1a5cd94f72554bbfd8067b7bcbfe5472cb51c99b05f182f18710c5bdb",
+          "width": 302,
+          "height": 452,
+          "bootRegions": [
+            [
+              195,
+              371,
+              246,
+              449
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 440
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "278c368eb0bed4b6726f9e7a50a896375d3fe2b7727e053b927dea69bf660655",
+          "width": 282,
+          "height": 462,
+          "bootRegions": [
+            [
+              227,
+              386,
+              282,
+              462
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 451
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "b64de0584bbb1d5da1ca28949f332b0d940c4e80a7d7fe8d45a3aedc3062c57c",
+          "width": 283,
+          "height": 466,
+          "bootRegions": [
+            [
+              218,
+              390,
+              281,
+              466
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 455
+        }
+      }
+    },
+    "9fa92209c1ef2db20b1a137a247ad134e9cecc9ad48c0e16b2a23887f08e06de": {
+      "id": "sera",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "ade341ca83805fb40c800168d5ab5633f832e9cc3a1eecae8046db29a5042e35",
+          "width": 285,
+          "height": 484,
+          "bootRegions": [
+            [
+              216,
+              403,
+              285,
+              481
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 468
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "d32d255f6f2866c78bba3f223803635b0677d2634f536b53a951aac144d95f7c",
+          "width": 296,
+          "height": 473,
+          "bootRegions": [
+            [
+              87,
+              396,
+              153,
+              473
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 461
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "3507641bfd84df01c345af8689c47f8bd2338a6a75ca14be7795c2c79b1f8730",
+          "width": 299,
+          "height": 452,
+          "bootRegions": [
+            [
+              93,
+              376,
+              155,
+              452
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 441
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "9321fc31eabe1769a2fad99af09fa0d2004c91159747205e4619fbf70f8a8664",
+          "width": 348,
+          "height": 467,
+          "bootRegions": [
+            [
+              86,
+              390,
+              158,
+              467
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 455
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "0252931e372307cc35ab00e57048aa40e65cf44084a7698785a90474fe3a7db4",
+          "width": 359,
+          "height": 469,
+          "bootRegions": [
+            [
+              78,
+              393,
+              142,
+              469
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 458
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "32396c46bcd4bfa5953a1f4b70fc963df98bc3817b50d49be5654f022f4cd32d",
+          "width": 331,
+          "height": 472,
+          "bootRegions": [
+            [
+              75,
+              396,
+              141,
+              472
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 461
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "64a0dc1dbd2c99ce76a8db57f674a12ec6d59927e5822ed7ebaf20d753a9baf1",
+          "width": 292,
+          "height": 479,
+          "bootRegions": [
+            [
+              76,
+              402,
+              148,
+              479
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 467
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "ef1b3d03cf165959052a9333897e2416fabf2123a7beeb4ec3d40e16ba001842",
+          "width": 285,
+          "height": 487,
+          "bootRegions": [
+            [
+              235,
+              406,
+              285,
+              484
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 471
+        }
+      }
+    },
+    "cb461c6e80798cee63009b5f7d82ae8f2cb9e0b45119b84bfde9e17454db7f12": {
+      "id": "sera",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "a91e7fc10222fcd1e0ca645719e8d9c7535683a53f5ca3278c2eaff36e3a0a42",
+          "width": 280,
+          "height": 487,
+          "bootRegions": [
+            [
+              217,
+              409,
+              280,
+              487
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 474
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "e566c0a83bdffa4c6c40e39cc4b8b28324cbc446f5327aabb15ebbbddd54f4ca",
+          "width": 278,
+          "height": 469,
+          "bootRegions": [
+            [
+              212,
+              389,
+              278,
+              467
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 454
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "dc3ef78eacf482abdeaaadd5eae3c9594652502e21cad0a440b7ea340502f673",
+          "width": 290,
+          "height": 454,
+          "bootRegions": [
+            [
+              85,
+              377,
+              156,
+              454
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 442
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "fedb0d436fd5c60f104294d18f503b83ddfb4d6d04e499395a04e996e49237a8",
+          "width": 346,
+          "height": 438,
+          "bootRegions": [
+            [
+              91,
+              361,
+              163,
+              438
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 426
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "cbfbaaa6ca139be86137c5d15dceec1501cef95c4e7ec2af5eaa8ee2edf1596f",
+          "width": 318,
+          "height": 444,
+          "bootRegions": [
+            [
+              91,
+              367,
+              159,
+              444
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 432
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "078207a88545738218052b19f1db971545a3dc9c669d2a0beb88afe4b8a4139b",
+          "width": 295,
+          "height": 465,
+          "bootRegions": [
+            [
+              230,
+              385,
+              291,
+              463
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 450
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "d6880547fbfb6018ab86bf6833ab46d555b14f46bd3981ad8b9d28147a96d85f",
+          "width": 285,
+          "height": 478,
+          "bootRegions": [
+            [
+              78,
+              399,
+              155,
+              477
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 467
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "25f39d236aad7fdd07c2272a2c707c23efb33e4eade630e57526c6e562552652",
+          "width": 289,
+          "height": 487,
+          "bootRegions": [
+            [
+              88,
+              410,
+              158,
+              487
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 475
+        }
+      }
+    },
+    "52c85d3436417e94c550eac2f4fd2b7e42797012ad5b3e6de765504768b9c876": {
+      "id": "aria",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "880074b38b45e951a6e975c461bc74db6353d4ad23ed4b4212e9bd25cac52149",
+          "width": 260,
+          "height": 455,
+          "bootRegions": [
+            [
+              70,
+              378,
+              139,
+              455
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 443
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "a691e179c1def9915dba14005b209549306c0202555531bf0be04b1500baba89",
+          "width": 294,
+          "height": 447,
+          "bootRegions": [
+            [
+              60,
+              370,
+              127,
+              447
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 435
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "60657fcafac320f3cda614684ab14e5beb6724fecf9459925d9fad125404b815",
+          "width": 344,
+          "height": 439,
+          "bootRegions": [
+            [
+              74,
+              363,
+              132,
+              439
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 428
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "be569c0ecee1be74c08452a4aaa2fa9fcd9face6654be488a2b9ee69f8a0943a",
+          "width": 404,
+          "height": 419,
+          "bootRegions": [
+            [
+              70,
+              342,
+              130,
+              419
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 407
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "af9742e8d5b939e5f289c643a14c65828a0b8b18e412cfc224c4367dbba6a85f",
+          "width": 411,
+          "height": 410,
+          "bootRegions": [
+            [
+              123,
+              289,
+              181,
+              367
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 354
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "fb70879f88ae27856ee8318d08d1f9f5a4c3c2c560e9df4fc99b254b91b46d8a",
+          "width": 355,
+          "height": 415,
+          "bootRegions": [
+            [
+              53,
+              339,
+              106,
+              415
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 404
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "14166c05606d49e9bee376295ce954eb76fa52e19a7cbba6c3f640bd8b7c15b6",
+          "width": 294,
+          "height": 444,
+          "bootRegions": [
+            [
+              168,
+              359,
+              222,
+              437
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 425
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "7eaa4a25939da2e987914b75a17c5cf2c71f9d75cca65d6e4c84046e7997955a",
+          "width": 265,
+          "height": 457,
+          "bootRegions": [
+            [
+              72,
+              381,
+              135,
+              457
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 446
+        }
+      }
+    },
+    "1fb2539cdefe22fcf7dac0a9c50a31d624489228bb75ec5488ae682dcfd3d462": {
+      "id": "aria",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "c1a5f47cc758ca5889ec80dff4eea9b6bc3cca8d535f4385b9878e798813dd4b",
+          "width": 241,
+          "height": 440,
+          "bootRegions": [
+            [
+              61,
+              363,
+              127,
+              440
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 428
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "cb2a2317d6165f14508dc52db0cb172f2bc4811624394c67c0a484520403a0cc",
+          "width": 274,
+          "height": 432,
+          "bootRegions": [
+            [
+              62,
+              355,
+              131,
+              432
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 420
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "1fc5578df1d76b00e462d5bcaf569b5934021e1bb675ca9776adb568db0f111f",
+          "width": 260,
+          "height": 471,
+          "bootRegions": [
+            [
+              64,
+              395,
+              123,
+              471
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 460
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "9d7d16ee32f0aba8c4a9322d831e6f016df764eb12fa4e9b876cad29264938cb",
+          "width": 278,
+          "height": 459,
+          "bootRegions": [
+            [
+              45,
+              380,
+              125,
+              459
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion. The automatic pose estimate was on the robe hem; the real rear boot was independently inspected in the complete native pose and selected explicitly.",
+          "sole": 448
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "f1d44573afd49a3b462a98fad23aee169da27b561f051ab5a34e65b2a8a2f8c5",
+          "width": 311,
+          "height": 471,
+          "bootRegions": [
+            [
+              63,
+              395,
+              125,
+              471
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 460
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "9476fa9e1d0ab0d3ba57bcbf7550c2df33fd49b993eb9270a7b99e801b57c132",
+          "width": 368,
+          "height": 404,
+          "bootRegions": [
+            [
+              82,
+              328,
+              138,
+              404
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 393
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "a67886b4ad9e6af0e0f22d05b17df959365eb487d4a0ee3572f69f0f4efb486f",
+          "width": 317,
+          "height": 424,
+          "bootRegions": [
+            [
+              67,
+              347,
+              140,
+              424
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 412
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "a9677f2f491137c41627a3014af6bcb7e0097e9f4e05bf19234fc1cf89063d90",
+          "width": 244,
+          "height": 441,
+          "bootRegions": [
+            [
+              64,
+              364,
+              130,
+              441
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 429
+        }
+      }
+    },
+    "6695299ea1961aadffc91bf7834897bf9807f3c0ed75c5588e57b63f6965971e": {
+      "id": "aria",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "78f45177d8a1a1ec547ce21f9a6cbabee3a99ca0cff989e6d9102a31220d7be4",
+          "width": 253,
+          "height": 479,
+          "bootRegions": [
+            [
+              71,
+              403,
+              139,
+              479
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 468
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "1504b63adfb66601b7eb2554e1ad6fc98489c73e3ca2c7a20b57e3829d48fde4",
+          "width": 287,
+          "height": 473,
+          "bootRegions": [
+            [
+              54,
+              397,
+              113,
+              473
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 462
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "4d71980c86f9cf52cc582f1af83fe60f04c676b267f9c9c5c371668ba288c1e6",
+          "width": 324,
+          "height": 455,
+          "bootRegions": [
+            [
+              46,
+              378,
+              115,
+              455
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 443
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "3183b16309fae76fc232bef986487c79c14e1f7630a30a1b274612c264f4e68d",
+          "width": 411,
+          "height": 418,
+          "bootRegions": [
+            [
+              234,
+              334,
+              305,
+              412
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 399
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "2f8abd1c736bf8293c689b9fed5da45e03e6e692288f2c696ca1f3686759e456",
+          "width": 363,
+          "height": 435,
+          "bootRegions": [
+            [
+              23,
+              359,
+              83,
+              435
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 424
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "752d2415a43982052cdbc4284d4706e36b07e9304fe5d432a6255a51295f6a7b",
+          "width": 323,
+          "height": 470,
+          "bootRegions": [
+            [
+              43,
+              393,
+              107,
+              470
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 458
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "c54a7c3ad5d06402c688d72ec5e58d9c821e19da595a01d665ef2b8c503a43c8",
+          "width": 292,
+          "height": 484,
+          "bootRegions": [
+            [
+              69,
+              407,
+              141,
+              484
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 472
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "5a7a5d9ec799484e28cf92980baaa60cb4361b9afca773d7a82f29171c182016",
+          "width": 258,
+          "height": 490,
+          "bootRegions": [
+            [
+              77,
+              414,
+              144,
+              490
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 479
+        }
+      }
+    },
+    "2e4beffb7e9d57b1bd88b5b403d5a30af71b5a7712f5a083d352fb935424dd8a": {
+      "id": "aria",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "7eb5238b0573b89fa67115a67a3279fdc2c80e6d75cab0c70865746775dcc877",
+          "width": 290,
+          "height": 492,
+          "bootRegions": [
+            [
+              82,
+              415,
+              152,
+              492
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 480
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "6cfd3a9c81835442a137aed09793746a279690280b584923bb94e782b7413ab8",
+          "width": 302,
+          "height": 476,
+          "bootRegions": [
+            [
+              77,
+              399,
+              149,
+              476
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 464
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "d71308de98c842c825711daa451315fc6eefeff5065e6fe03008f82b2cc90002",
+          "width": 340,
+          "height": 451,
+          "bootRegions": [
+            [
+              94,
+              374,
+              167,
+              451
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 439
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "41c39446de876ea68ee3c2538bde12d07cc8fb2ff8edd951a52cdbf337e55a9c",
+          "width": 360,
+          "height": 427,
+          "bootRegions": [
+            [
+              96,
+              350,
+              166,
+              427
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 415
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "ec918e0c2b8c127d225d44d18b55b081e591c121aa4af255a835c35783bfefe2",
+          "width": 335,
+          "height": 435,
+          "bootRegions": [
+            [
+              86,
+              358,
+              159,
+              435
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 423
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "2e387ba7db2561fefa61ee3a2417d13dcb80d00fbc7e0b694dc67dad8de20caa",
+          "width": 313,
+          "height": 462,
+          "bootRegions": [
+            [
+              91,
+              386,
+              149,
+              462
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 451
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "fff68a7aa69efca1a62687684be3eb44acdbb270550ba5f6957d6fae0e20b08c",
+          "width": 299,
+          "height": 481,
+          "bootRegions": [
+            [
+              93,
+              405,
+              147,
+              481
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 470
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "e63b2edc7abdeab68c3e74fe2458863063b1d195acb29f3b1e50f48ba78f1c67",
+          "width": 292,
+          "height": 492,
+          "bootRegions": [
+            [
+              84,
+              416,
+              142,
+              492
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 481
+        }
+      }
+    },
+    "277fc9b9bc6d812cca50f776d20ec33af7a6f071e278b28fbba49f41cbce79aa": {
+      "id": "elian",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "06d1993af67366d9d95963f12c66125cc26894a701ac906c66a0bc38a7e55242",
+          "width": 290,
+          "height": 463,
+          "bootRegions": [
+            [
+              88,
+              387,
+              149,
+              463
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 452
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "218641f69c63acf7702d28bfba838822fd5a5f80eddccb50be5c8211fef2dd77",
+          "width": 281,
+          "height": 453,
+          "bootRegions": [
+            [
+              60,
+              376,
+              131,
+              453
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 441
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "aa1e906ff5b6f7e324b342636b4a89373e630a5e3a7742223c0a34715ea63835",
+          "width": 281,
+          "height": 445,
+          "bootRegions": [
+            [
+              67,
+              368,
+              135,
+              445
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 433
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "1925d114efd6b747c189eb3a98da252d71673869549440eeea316ba1ad727bf2",
+          "width": 317,
+          "height": 423,
+          "bootRegions": [
+            [
+              67,
+              347,
+              126,
+              423
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 412
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "0513534cd4013968bf04ff0cbf76cf4fc22dd500b9713930aacd330a38a16951",
+          "width": 394,
+          "height": 410,
+          "bootRegions": [
+            [
+              59,
+              333,
+              123,
+              410
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 398
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "3094802a620f97928564866e58cab1001ca53336782e0332cd7ee81c65240789",
+          "width": 396,
+          "height": 406,
+          "bootRegions": [
+            [
+              57,
+              329,
+              125,
+              406
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 394
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "5bbc23db6271c0450e94b0b894fd506e4af673dcf1bcd8ea117cfebb79d56b82",
+          "width": 344,
+          "height": 430,
+          "bootRegions": [
+            [
+              62,
+              354,
+              121,
+              430
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 419
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "c159c9c4014bb30120b901be05b895a980b3eafd0e70bafa1bd2ff2fe2658492",
+          "width": 289,
+          "height": 463,
+          "bootRegions": [
+            [
+              90,
+              387,
+              147,
+              463
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 452
+        }
+      }
+    },
+    "645279a73ab4e7894e12bb52b5dfd612d8e8e2bb5caa7fc769abde70e9b597f6": {
+      "id": "elian",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "67c002c6c3565f90d645431c9e06d822765336c3d213d51efed7dcc0f9d5d1e4",
+          "width": 322,
+          "height": 452,
+          "bootRegions": [
+            [
+              107,
+              376,
+              162,
+              452
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 441
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "422e63b2dbcf214166a5ae7971b5d818c8a92e0fbb64faff63ce6de19bbba749",
+          "width": 330,
+          "height": 443,
+          "bootRegions": [
+            [
+              90,
+              366,
+              161,
+              443
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 431
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "a0f34691e1954914dc0787f1b798009b41bb5d8580953f0535ab526d8aad0df7",
+          "width": 321,
+          "height": 445,
+          "bootRegions": [
+            [
+              88,
+              369,
+              157,
+              445
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 434
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "a6707aace5f4604d2da38f36d01b3176aa9f67f03892ae6ba45e3e2336c1fbcb",
+          "width": 329,
+          "height": 493,
+          "bootRegions": [
+            [
+              87,
+              417,
+              152,
+              493
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 482
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "6522c06620f14714514a42e0e923ee0098bf6c27813ba040f3bbc1d405a29328",
+          "width": 341,
+          "height": 503,
+          "bootRegions": [
+            [
+              77,
+              427,
+              147,
+              503
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 492
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "92048a6b0b26ccceeeb7084532df358e8f726fb71316dbbed7feeb9ff5f1cfa8",
+          "width": 347,
+          "height": 488,
+          "bootRegions": [
+            [
+              74,
+              411,
+              151,
+              488
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 476
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "3cb86de8c4a026985622c3d345807105840420db2a44ca5b740aefd2ae898294",
+          "width": 403,
+          "height": 431,
+          "bootRegions": [
+            [
+              97,
+              354,
+              165,
+              431
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 419
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "4fc635df02d1944c9de730c8f12aac010589a67aa8b6fec83b45ae9c8e140d14",
+          "width": 333,
+          "height": 459,
+          "bootRegions": [
+            [
+              102,
+              382,
+              172,
+              459
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 447
+        }
+      }
+    },
+    "6d85e41370835bc3d33b4a7fc2d40365fac450778537984cab877005989ac9b4": {
+      "id": "elian",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "40dd183d83025d1da3cf0ca9263a314cdf7329cd73fd58e53f0f580785b5283f",
+          "width": 309,
+          "height": 455,
+          "bootRegions": [
+            [
+              89,
+              377,
+              166,
+              455
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 442
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "6c042e0c23383df69335fd86c7b99de995d206df054add3db5adeb45d9e30377",
+          "width": 341,
+          "height": 439,
+          "bootRegions": [
+            [
+              70,
+              361,
+              143,
+              439
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 426
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "2c478c1706f517c691aa9c2f2516b9a1793f3f9b83eb2ed595295b7ad8395967",
+          "width": 343,
+          "height": 437,
+          "bootRegions": [
+            [
+              66,
+              360,
+              117,
+              437
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 425
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "6a068be684d7826b2fa3333de5517837d0c4c815c97b8cf029de41c22036f8b0",
+          "width": 352,
+          "height": 472,
+          "bootRegions": [
+            [
+              61,
+              395,
+              113,
+              472
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 460
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "997291988f03ac6318bf24a7668730e22321b7aaa8ad667835dcbb632040cb4a",
+          "width": 368,
+          "height": 431,
+          "bootRegions": [
+            [
+              81,
+              354,
+              133,
+              431
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 419
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "83b45113bc7703f1ce925656d8bcce96c23df6e48f890b9fb143671fbd59e9a4",
+          "width": 386,
+          "height": 396,
+          "bootRegions": [
+            [
+              82,
+              319,
+              137,
+              396
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 384
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "0cc2ce9e887e37cd73aafc81e9ad5f2a89630b4fa1820973efc22ad676f82de6",
+          "width": 363,
+          "height": 413,
+          "bootRegions": [
+            [
+              50,
+              335,
+              122,
+              413
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 400
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "0da6370b7e1d89f6a8ca3e3a9fc64bf9e5d5549930270897642f01213ba439e0",
+          "width": 318,
+          "height": 455,
+          "bootRegions": [
+            [
+              93,
+              378,
+              156,
+              455
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 443
+        }
+      }
+    },
+    "d6a167714c7d40e940c05a6d9d750989d653e3c6ca6f58a3af9654d2e23a2d75": {
+      "id": "elian",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "96389d86803f1175bed9b30e643086a709b9da5db81091ef172169d26af606f9",
+          "width": 268,
+          "height": 485,
+          "bootRegions": [
+            [
+              64,
+              409,
+              130,
+              485
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 474
+        },
+        "1": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "a6f50aa40f786de1deeb3335e372d1bb13193168648d1992c4ec1efaea676f37",
+          "width": 270,
+          "height": 481,
+          "bootRegions": [
+            [
+              68,
+              405,
+              131,
+              481
+            ]
+          ],
+          "rawIndex": 1,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 470
+        },
+        "2": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "aec6241130acdd5601766c0135e44ff882491af03a914c0a53431d0e2efd2a40",
+          "width": 272,
+          "height": 470,
+          "bootRegions": [
+            [
+              71,
+              394,
+              129,
+              470
+            ]
+          ],
+          "rawIndex": 2,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 459
+        },
+        "3": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "edc38b49aff7db071676d2e4af4c24800a64c66c70d8f9739ab63afe481b71f1",
+          "width": 272,
+          "height": 454,
+          "bootRegions": [
+            [
+              72,
+              378,
+              130,
+              454
+            ]
+          ],
+          "rawIndex": 3,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 443
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "078d901d8c11cf638475cf3cb7fabe33e851e7136a2c7314eb2e0e246bee6e07",
+          "width": 265,
+          "height": 444,
+          "bootRegions": [
+            [
+              64,
+              367,
+              138,
+              444
+            ]
+          ],
+          "rawIndex": 4,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 432
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "d0b3575c658531fabb2e5559d83940dff8df17be56a0f52df970ccd2f37b937d",
+          "width": 269,
+          "height": 458,
+          "bootRegions": [
+            [
+              70,
+              382,
+              131,
+              458
+            ]
+          ],
+          "rawIndex": 5,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 447
+        },
+        "6": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "a1d1baa1b3a5259c1396cb20eb5a36f7cc499cbbc3d38af4c6ed6a68d251b81e",
+          "width": 278,
+          "height": 478,
+          "bootRegions": [
+            [
+              68,
+              402,
+              131,
+              478
+            ]
+          ],
+          "rawIndex": 6,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 467
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "ba40ef43bbef3e9abd0fb17fd88a1ef91e90e1b6f9cf4c6981d729853faf6113",
+          "width": 269,
+          "height": 484,
+          "bootRegions": [
+            [
+              64,
+              408,
+              129,
+              484
+            ]
+          ],
+          "rawIndex": 7,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 473
+        }
+      }
+    },
+    "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2": {
+      "id": "kael",
+      "kind": "movement",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "78809257af28e4af4b400ac66af6ade254fae4ba603006c07e2a1b9c52b2eb03",
+          "width": 342,
+          "height": 490,
+          "bootRegions": [
+            [
+              96,
+              413,
+              166,
+              490
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 479
+        }
+      }
+    },
+    "d9a8baeea3a6ab046c6fee55a97606028e9b7879f7da080b7a99c8c2d291a2bd": {
+      "id": "rin",
+      "kind": "movement",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "ccf28d95276a444b1c88ebd184b273cc832cfc02317da3a3bc6e7f783ff456cc",
+          "width": 312,
+          "height": 475,
+          "bootRegions": [
+            [
+              72,
+              397,
+              135,
+              475
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 463
+        }
+      }
+    },
+    "0b3f972fde39448165d9ccfc59a393984c79e5c8d097c801770827aed18fc7ca": {
+      "id": "bane",
+      "kind": "movement",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "c52b9d5426675684b9421860503a8c5e03eb8255b93f4ed6f4f0058c9c4438ff",
+          "width": 255,
+          "height": 486,
+          "bootRegions": [
+            [
+              20,
+              410,
+              85,
+              486
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 475
+        }
+      }
+    },
+    "feaac45d33bae124130f60718c1e11c48f8a4d39496cbc47ccddec3869c42df2": {
+      "id": "sera",
+      "kind": "movement",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "a1188aeff639c13d0d4c18ee80277990e097e181f559a741e1ae679d90e9f61c",
+          "width": 304,
+          "height": 481,
+          "bootRegions": [
+            [
+              233,
+              404,
+              304,
+              481
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 469
+        }
+      }
+    },
+    "ad3df3646e517a081093692c5db61b5bece49b90a7b8533e37b9ad688bdf3b32": {
+      "id": "aria",
+      "kind": "movement",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "dbb8c18baea21572f00455571741b76e799e0b63c03725f748237d5187677e36",
+          "width": 312,
+          "height": 495,
+          "bootRegions": [
+            [
+              84,
+              416,
+              153,
+              494
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 482
+        }
+      }
+    },
+    "f63e4868f23d14bb9e522f708420acbb4f8de80bfe5630050e3272cde75544db": {
+      "id": "elian",
+      "kind": "movement",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "dfea1070a67b6e9f313f42231459e16661aeab5e26cdbfd03d20d833c5039c1d",
+          "width": 323,
+          "height": 478,
+          "bootRegions": [
+            [
+              96,
+              401,
+              169,
+              478
+            ]
+          ],
+          "rawIndex": 0,
+          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "sole": 466
+        }
+      }
+    }
+  },
+  "reviewNote": "All198 actual selected contact points were visually rechecked with green source-pixel markers after correcting the Aria11 robe false positive. Source and cell hashes remain binding."
+}

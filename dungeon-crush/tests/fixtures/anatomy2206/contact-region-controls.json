@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "id": "aria-robe-is-not-a-boot",
+      "file": "tests/fixtures/anatomy2206/aria-robe-not-boot.png",
+      "sha256": "538569ea68fc7eb8739c3f6df49f405c8f043ffce9442980f50d91051032ea57",
+      "rawSha256": "1fb2539cdefe22fcf7dac0a9c50a31d624489228bb75ec5488ae682dcfd3d462",
+      "rawIndex": 3,
+      "review": {
+        "reviewed": true,
+        "sourceCellPixelSha256": "9d7d16ee32f0aba8c4a9322d831e6f016df764eb12fa4e9b876cad29264938cb",
+        "width": 278,
+        "height": 459,
+        "bootRegions": [
+          [
+            45,
+            380,
+            125,
+            459
+          ]
+        ],
+        "rawIndex": 3,
+        "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion. The automatic pose estimate was on the robe hem; the real rear boot was independently inspected in the complete native pose and selected explicitly.",
+        "sole": 448
+      },
+      "previousPoseSole": 374,
+      "previousPoseX": 53,
+      "expectedSole": 448,
+      "reason": "Actual automatic pose label was on the cloak hem,74 native pixels above the boot. The complete native figure was visually checked before selecting its rear boot."
+    }
+  ]
+}

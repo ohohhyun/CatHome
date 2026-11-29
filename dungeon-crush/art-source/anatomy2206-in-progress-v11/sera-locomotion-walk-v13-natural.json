@@ -1,0 +1,34 @@
+{
+  "id": "sera-locomotion-walk",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 200,
+  "targetAsset": "sera-locomotion",
+  "offset": 0,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/sera-neutral-reference-v11.png",
+  "guide": "locomotion-guide9-walk-v11.png",
+  "approved": false,
+  "role": "sera",
+  "bank": "walk",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-9b742320-7831-4df8-b854-09a090de4048.png",
+  "repairReason": "Adult fixed skeleton and alternating legs with separate upright calibration; complete motion QA pending",
+  "rawSha256": "4dee6fdf5bbb34b8c576cfd4f51549a69dadceaa29795bfeef42e23ad2cc8f2d",
+  "rawBytes": 2583823
+}

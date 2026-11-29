@@ -1,0 +1,19 @@
+{
+  "id": "kael-combat-action2",
+  "kind": "combat-part",
+  "basic": true,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 200,
+  "targetAsset": "kael-combat",
+  "offset": 16,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-fb60bcb8-d137-4f33-b697-e594a1ff918e.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+  "replacesRejectedRawSha256": "a08d135c93a4a24dcbce51f3fe53bd8d54a07e5c1f5cf5337901c806462791b4",
+  "approved": false,
+  "repairReason": "Reduce oversized skull with adult body retained; complete-pose and head-pixel QA pending",
+  "rawSha256": "95e8c465c010cf2cdfa4f2f3c51ceab0141a3ef4aa8d6a14fef4f3468da655b7",
+  "rawBytes": 2303274
+}

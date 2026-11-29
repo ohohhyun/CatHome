@@ -1,0 +1,242 @@
+{
+  "bane": {
+    "run": {
+      "40b14dd7d525e3670dd5ad50fb7f1a05f5a0f8c6b653b6f53d7be0e97817b7f0": {
+        "reviewed": true,
+        "reference": 539.263145,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/40b14dd7d525e3670dd5ad50fb7f1a05f5a0f8c6b653b6f53d7be0e97817b7f0-standing8.png",
+          "sha256": "e507e68e3fe4aada9363eef6ae8ecc2102af1d6387aa0e497da6c77b224a69f9",
+          "rawSha256": "40b14dd7d525e3670dd5ad50fb7f1a05f5a0f8c6b653b6f53d7be0e97817b7f0",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "bcdb2371b78e7f7b5b30a77f57d3ee87e49325c2a45324453a7467ba6470b4c4",
+          "sole": 489,
+          "eye": [
+            162.10411834716797,
+            39.486318588256836
+          ]
+        },
+        "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+      }
+    },
+    "walk": {
+      "5f647412d2617855428952cbc228675d741c6d0fda7af154d9a60fa0f2ef6e02": {
+        "reviewed": true,
+        "reference": 521.029302,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/5f647412d2617855428952cbc228675d741c6d0fda7af154d9a60fa0f2ef6e02-standing8.png",
+          "sha256": "7ec6be474452e733a0a511e8323d6d1b98524a277abe855723818cb56f7720ca",
+          "rawSha256": "5f647412d2617855428952cbc228675d741c6d0fda7af154d9a60fa0f2ef6e02",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "1008425be55fba63289953c229bf62b4bb035731bfe6950b4015815d82fa6f00",
+          "sole": 472,
+          "eye": [
+            150.13408660888672,
+            37.68550682067871
+          ]
+        },
+        "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+      }
+    }
+  },
+  "aria": {
+    "run": {
+      "9af9fa0ba6f246eb95a1818c8e02d949496417711e53edfe9987bbc3869bb672": {
+        "reviewed": true,
+        "reference": 512.515045,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/9af9fa0ba6f246eb95a1818c8e02d949496417711e53edfe9987bbc3869bb672-standing8.png",
+          "sha256": "4cda831f561aec767d0b52256428caaf482f44da15fb48ad35d08e1de0d693f2",
+          "rawSha256": "9af9fa0ba6f246eb95a1818c8e02d949496417711e53edfe9987bbc3869bb672",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "d1b6954a4c4a969962aca0a437d07df726a720ff5268d72f48874d9670b68626",
+          "sole": 495,
+          "eye": [
+            205.0015640258789,
+            67.7827377319336
+          ]
+        },
+        "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+      }
+    },
+    "walk": {
+      "40fde4fc3e2aefdf14def839d45536109a0916de67fe6ca2d0262c206e61e899": {
+        "reviewed": true,
+        "reference": 478.725421,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/40fde4fc3e2aefdf14def839d45536109a0916de67fe6ca2d0262c206e61e899-standing8.png",
+          "sha256": "212302b3ff3ae7d6a86dd05927c82a6b218639184cfd2826c297656518dd8295",
+          "rawSha256": "40fde4fc3e2aefdf14def839d45536109a0916de67fe6ca2d0262c206e61e899",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "6dc8c09bc9d0b0410e34f2d5c0cc6148f520234e56da8e1470ec6eaab0636bd6",
+          "sole": 462,
+          "eye": [
+            184.52129364013672,
+            62.948760986328125
+          ]
+        },
+        "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+      }
+    }
+  },
+  "elian": {
+    "walk": {
+      "118fb1b50e8c2a7ae5b6187324ff852897c46f021dcbcf4a5946a1f180565059": {
+        "reviewed": true,
+        "reference": 479.723579,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/118fb1b50e8c2a7ae5b6187324ff852897c46f021dcbcf4a5946a1f180565059-standing8.png",
+          "sha256": "bbc8e1faf1873c147065f12fa2e7efaf3a91224d761c776874b591a4448b99f6",
+          "rawSha256": "118fb1b50e8c2a7ae5b6187324ff852897c46f021dcbcf4a5946a1f180565059",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "8cb4913f10d7556835805c34a646180a08ef6378052d8a9e8d102dbf4f4f1ac9",
+          "sole": 439,
+          "eye": [
+            183.60220336914062,
+            39.11672592163086
+          ]
+        },
+        "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+      }
+    },
+    "run": {
+      "cbba1ae301909ffe342316e77d3e35707143dd42e23241044cdd1c764a49f0df": {
+        "reviewed": true,
+        "reference": 493.962876,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/cbba1ae301909ffe342316e77d3e35707143dd42e23241044cdd1c764a49f0df-standing8.png",
+          "sha256": "fe8d2a40a0c6011ef70ae76a054ef236e681cb1b08f098c7629af8615b9b95b1",
+          "rawSha256": "cbba1ae301909ffe342316e77d3e35707143dd42e23241044cdd1c764a49f0df",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "62a8a33f417590f9e60b16d1a7145ceb76ae9bca1ad20b4fe733acd25ca02172",
+          "sole": 452,
+          "eye": [
+            203.62728881835938,
+            40.24727249145508
+          ]
+        },
+        "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+      }
+    }
+  },
+  "kael": {
+    "walk": {
+      "73c27941f28c6970e4d6750fb621d97ccd0f3c674e8bf872ecc2d2e587888db2": {
+        "reviewed": true,
+        "reference": 408.155727,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/73c27941f28c6970e4d6750fb621d97ccd0f3c674e8bf872ecc2d2e587888db2-standing8.png",
+          "sha256": "4bae89c6d3508e9ef18045b6f9d6c7f81350a307c081e1b860d1c6a6b1c9b07f",
+          "rawSha256": "73c27941f28c6970e4d6750fb621d97ccd0f3c674e8bf872ecc2d2e587888db2",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "5257dd98680678905a82c5ad5f6742a039a047f06375e2587e32268e7d095cd1",
+          "sole": 372,
+          "eye": [
+            172.54275512695312,
+            31.7735538482666
+          ]
+        },
+        "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+      }
+    },
+    "run": {
+      "d0e93a9336e814185eddfc2b2eb01d0583cf17ce6706f55dd06215f6b86bb6d8": {
+        "reviewed": true,
+        "reference": 514.188448,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/d0e93a9336e814185eddfc2b2eb01d0583cf17ce6706f55dd06215f6b86bb6d8-standing8.png",
+          "sha256": "cfa837157b3c53ea0adac578b222917d8dfec6bcdd8e86df9835c96bdcee77b5",
+          "rawSha256": "d0e93a9336e814185eddfc2b2eb01d0583cf17ce6706f55dd06215f6b86bb6d8",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "08c920250fd7497f80646239d26234d6cfbffc597845014795799752bf0948ed",
+          "sole": 467,
+          "eye": [
+            201.83190155029297,
+            38.38783836364746
+          ]
+        },
+        "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+      }
+    }
+  },
+  "rin": {
+    "walk": {
+      "ab4b697c66a67718d2ebca6afe8ab7bcc401409a591c1a1b9cb519f8436af8e2": {
+        "reviewed": true,
+        "reference": 469.583169,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/ab4b697c66a67718d2ebca6afe8ab7bcc401409a591c1a1b9cb519f8436af8e2-standing8.png",
+          "sha256": "6f3febfddf75637039e9dfd7c6cf9e96ef19babec5ba8d6643135df58044aa0e",
+          "rawSha256": "ab4b697c66a67718d2ebca6afe8ab7bcc401409a591c1a1b9cb519f8436af8e2",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "7e3849d8ae67ec7783b30c54b4464042d976905dea3ddf45ee0e5b729554bafc",
+          "sole": 459,
+          "eye": [
+            168.7617645263672,
+            67.5694694519043
+          ]
+        },
+        "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+      }
+    },
+    "run": {
+      "f8e664e6345ba74900aad096a870366ec6af7fc93ba2b4cd338b087d0867ec6f": {
+        "reviewed": true,
+        "reference": 402.020119,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/f8e664e6345ba74900aad096a870366ec6af7fc93ba2b4cd338b087d0867ec6f-standing8.png",
+          "sha256": "9719215e791ac922b475a90aa736c29f3f178fa5dab46c154a9a9dc205e38cdb",
+          "rawSha256": "f8e664e6345ba74900aad096a870366ec6af7fc93ba2b4cd338b087d0867ec6f",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "7f446a76ac7cd23b5aa24fe10caec8e04acef070c9974c9eb9013e56647384cc",
+          "sole": 399,
+          "eye": [
+            172.5474853515625,
+            63.88801383972168
+          ]
+        },
+        "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+      }
+    }
+  },
+  "sera": {
+    "walk": {
+      "4dee6fdf5bbb34b8c576cfd4f51549a69dadceaa29795bfeef42e23ad2cc8f2d": {
+        "reviewed": true,
+        "reference": 499.312631,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/4dee6fdf5bbb34b8c576cfd4f51549a69dadceaa29795bfeef42e23ad2cc8f2d-standing8.png",
+          "sha256": "59159c0e9b2f5748a75ab22275506c56e9b44264e8cfa93817175769ffd67c0b",
+          "rawSha256": "4dee6fdf5bbb34b8c576cfd4f51549a69dadceaa29795bfeef42e23ad2cc8f2d",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "e8f5655aeedf917974a4aac2ae156534c6396950dccb2a6d2ed670b30c38731c",
+          "sole": 458,
+          "eye": [
+            176.74417877197266,
+            41.78787612915039
+          ]
+        },
+        "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+      }
+    },
+    "run": {
+      "f1ac6847cc5acc7b9a3097ce23bf2b82a2d78c92f0322b20c58105bd9372515d": {
+        "reviewed": true,
+        "reference": 494.205902,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/f1ac6847cc5acc7b9a3097ce23bf2b82a2d78c92f0322b20c58105bd9372515d-standing8.png",
+          "sha256": "d28f5c0080ff80c3bfbe9992e3da1580dee88eb9b4e02c6d34bd5e553ceef3f3",
+          "rawSha256": "f1ac6847cc5acc7b9a3097ce23bf2b82a2d78c92f0322b20c58105bd9372515d",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "54b4b6f8fe3d60b0b320a8092692558f561d81dfa6c4f1df69ac92635dcc7878",
+          "sole": 454,
+          "eye": [
+            182.49635314941406,
+            42.04469299316406
+          ]
+        },
+        "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+      }
+    }
+  }
+}

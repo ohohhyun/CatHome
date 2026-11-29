@@ -1,0 +1,34 @@
+{
+  "id": "rin-locomotion-walk",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 210,
+  "targetAsset": "rin-locomotion",
+  "offset": 0,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-83216d0b-4ee0-4efe-b1db-366d685c9f86.png",
+  "guide": "locomotion-guide9-walk-v11.png",
+  "approved": false,
+  "role": "rin",
+  "bank": "walk",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-c01468d5-a765-447f-8558-fd2b1c8c0ca5.png",
+  "repairReason": "Remove pale gait matte rim against clean combat reference; skeleton and motion QA pending",
+  "rawSha256": "ab4b697c66a67718d2ebca6afe8ab7bcc401409a591c1a1b9cb519f8436af8e2",
+  "rawBytes": 2787045
+}

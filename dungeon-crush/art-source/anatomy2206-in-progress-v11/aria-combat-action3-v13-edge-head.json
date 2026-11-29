@@ -1,0 +1,20 @@
+{
+  "id": "aria-combat-action3",
+  "kind": "combat-part",
+  "basic": true,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 200,
+  "targetAsset": "aria-combat",
+  "offset": 24,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-a27eac9d-8a36-4d4a-a44c-0cd5b45160c6.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/aria-neutral-reference-v11.png",
+  "guide": "aria-combat-guide8-3-v11.png",
+  "neutralSourceSha256": "02b6003e0ea2fac4243608755b7c893259866bc9d21437204edfd3dc596f9c30",
+  "approved": false,
+  "repairReason": "Remove white matte halo and correct undersized cast skull; body and poses retained; QA pending",
+  "rawSha256": "2e4beffb7e9d57b1bd88b5b403d5a30af71b5a7712f5a083d352fb935424dd8a",
+  "rawBytes": 2413959
+}

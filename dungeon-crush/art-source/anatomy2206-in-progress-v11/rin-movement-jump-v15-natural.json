@@ -1,0 +1,34 @@
+{
+  "id": "rin-movement-jump",
+  "kind": "movement-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 250,
+  "targetAsset": "rin-movement",
+  "offset": 16,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-8b2a52a1-c667-4251-b636-6d3e507cd0c7.png",
+  "guide": "art-source/anatomy2206-in-progress-v11/guides/v14-rin-jump-dash-review.jpg",
+  "approved": false,
+  "role": "rin",
+  "bank": "jump",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-3fa4c96b-0510-4fb1-abf5-6c0f4e56ca80.png",
+  "repairReason": "Canonical adult body and separate upright source-density guard for jump; all poses and continuous motion QA pending",
+  "rawSha256": "9b8d776dea3af8e25694ded481299c6081e75c5b6a87f15d406139d35464f453",
+  "rawBytes": 2193527
+}
