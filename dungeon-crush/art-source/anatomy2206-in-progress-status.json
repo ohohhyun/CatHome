@@ -1,7 +1,7 @@
 {
   "version": "2.20.6",
   "releaseApproved": false,
-  "runtimeAssetsUpdatedByThisCheckpoint": true,
+  "runtimeAssetsUpdatedByThisCheckpoint": false,
   "sourceSnapshot": "f9eb54715b4f968decb6693a6d82d40ae9b04484",
   "purpose": "Unapproved source candidates and measured remaining issues; generation or a diagnostic pass is not final anatomy/identity approval.",
   "sourceRecords": [
@@ -78,6 +78,15 @@
       "preferred": 170
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/aria-combat-action2-v21-guards.json",
+      "id": "aria-combat-action2",
+      "rawSha256": "c7058fa25d04fe68cc616617a294e669ebd72f51525eb38606c3f4a5932eb1ad",
+      "rawBytes": 2704866,
+      "approved": false,
+      "rejected": false,
+      "preferred": 200
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/aria-combat-action2.json",
       "id": "aria-combat-action2",
       "rawSha256": "e2aec489b94add0bc4b5251ffcfaecedc91bbd798e4fe01dfef952001fc916b5",
@@ -112,6 +121,51 @@
       "approved": false,
       "rejected": false,
       "preferred": 130
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/aria-locomotion-contact4-v29-pair.json",
+      "id": "aria-locomotion-contact4",
+      "rawSha256": "89feb40424a130d6497daa5b9717cea48a790b5dce16e3cff3c73897c6ae796e",
+      "rawBytes": 1615667,
+      "approved": false,
+      "rejected": false,
+      "preferred": 300
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/aria-locomotion-run-v23-gait.json",
+      "id": "aria-locomotion-run",
+      "rawSha256": "772bd7031e1f1a991a25a190dfa1ab1e0c12f0e1aea6a2515ef8e137e1c79272",
+      "rawBytes": 2293192,
+      "approved": false,
+      "rejected": true,
+      "preferred": 200
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/aria-locomotion-run-v24-gait-alpha.json",
+      "id": "aria-locomotion-run",
+      "rawSha256": "3d1b53c8fdd804431f79080a32079fec4e133ad100b6810d6edba57229dc5ea3",
+      "rawBytes": 2473491,
+      "approved": false,
+      "rejected": false,
+      "preferred": 210
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/aria-locomotion-run-v25-contact.json",
+      "id": "aria-locomotion-run",
+      "rawSha256": "e9db675820aad85e9596ad49ef107912f195a4e874a17013991208e53eabe342",
+      "rawBytes": 2477455,
+      "approved": false,
+      "rejected": false,
+      "preferred": 220
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/aria-locomotion-run-v26-contact.json",
+      "id": "aria-locomotion-run",
+      "rawSha256": "b0d8f0fd72bc1b31118b00910c0ed58d713a3b46ab29649a6e4984e65a94d2ce",
+      "rawBytes": 2515648,
+      "approved": false,
+      "rejected": false,
+      "preferred": 230
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/aria-locomotion-run.json",
@@ -202,6 +256,24 @@
       "approved": false,
       "rejected": false,
       "preferred": 200
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-aurora-reaction-v20-head.json",
+      "id": "bane-aurora-reaction",
+      "rawSha256": "3fb3533cc9fcef1f6c85a4473d8a0f70af5e09d46ff1e85f513aa96cd1928c4e",
+      "rawBytes": 2388638,
+      "approved": false,
+      "rejected": false,
+      "preferred": 210
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-aurora-reaction-v22-head.json",
+      "id": "bane-aurora-reaction",
+      "rawSha256": "18eb1c6f112a29eeabbb1d82fb5267d0e32e7ce13af454ef0232c9187c4a79b8",
+      "rawBytes": 2506757,
+      "approved": false,
+      "rejected": false,
+      "preferred": 220
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/bane-aurora-reaction.json",
@@ -420,6 +492,42 @@
       "preferred": 130
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-locomotion-contact4-v29-pair.json",
+      "id": "elian-locomotion-contact4",
+      "rawSha256": "24fbc5a17c8268740a859e53e312bb0d419de5fd6acd5f8b5539dd8e46b446af",
+      "rawBytes": 1484120,
+      "approved": false,
+      "rejected": false,
+      "preferred": 300
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-locomotion-contact4-v30-pair.json",
+      "id": "elian-locomotion-contact4",
+      "rawSha256": "338deca33ac5d31c1bfd478d6f6f29b0ad3a4094a0a84e9bc61cd7784a1333e0",
+      "rawBytes": 1526659,
+      "approved": false,
+      "rejected": false,
+      "preferred": 310
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-locomotion-contact4-v31-head.json",
+      "id": "elian-locomotion-contact4",
+      "rawSha256": "afa2eb7ce23459abe88797f213fdcf4045586ca7fb5f5b918ffeacdfdd454481",
+      "rawBytes": 1501812,
+      "approved": false,
+      "rejected": false,
+      "preferred": 320
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-locomotion-contact4-v32-contact.json",
+      "id": "elian-locomotion-contact4",
+      "rawSha256": "c8e955e36858dac23d1b71a2cca36d6283c8775ba7f9563d371792a38bf344fb",
+      "rawBytes": 1476491,
+      "approved": false,
+      "rejected": false,
+      "preferred": 330
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/elian-locomotion-run-v15-head.json",
       "id": "elian-locomotion-run",
       "rawSha256": "48e87c0d978f92d7f29c312f73d44fb047e243636f4b863b89223e05d7876d2e",
@@ -427,6 +535,42 @@
       "approved": false,
       "rejected": false,
       "preferred": 200
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-locomotion-run-v23-gait.json",
+      "id": "elian-locomotion-run",
+      "rawSha256": "48e87c0d978f92d7f29c312f73d44fb047e243636f4b863b89223e05d7876d2e",
+      "rawBytes": 2330924,
+      "approved": false,
+      "rejected": true,
+      "preferred": 210
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-locomotion-run-v24-gait-alpha.json",
+      "id": "elian-locomotion-run",
+      "rawSha256": "c68f705af16485eb1724333b6d2596634fc978049321ef24f6a9ae39d553fb84",
+      "rawBytes": 2282059,
+      "approved": false,
+      "rejected": false,
+      "preferred": 220
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-locomotion-run-v25-contact.json",
+      "id": "elian-locomotion-run",
+      "rawSha256": "d25878430a253f4aaafb908c46396d346171aa6f45687cde1a894cf9418cd375",
+      "rawBytes": 2331633,
+      "approved": false,
+      "rejected": false,
+      "preferred": 230
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-locomotion-run-v26-contact.json",
+      "id": "elian-locomotion-run",
+      "rawSha256": "5f1f8c866aee7e5aff70c0276f569d7a31e3f146c3578284a4196d5f2c2035e2",
+      "rawBytes": 2342342,
+      "approved": false,
+      "rejected": false,
+      "preferred": 240
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/elian-locomotion-run.json",
@@ -654,6 +798,24 @@
       "preferred": 210
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-locomotion-run-v23-gait.json",
+      "id": "kael-locomotion-run",
+      "rawSha256": "3049c16dcd8c8e2d48611e2d800ef3504377a142c724d7cae16830f863a59bb3",
+      "rawBytes": 2076599,
+      "approved": false,
+      "rejected": true,
+      "preferred": 220
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-locomotion-run-v24-gait-alpha.json",
+      "id": "kael-locomotion-run",
+      "rawSha256": "a823dedcd1e080dac639fcb6bc2bfcc21470d99c4bd0fb646a3743f361c7c951",
+      "rawBytes": 2290644,
+      "approved": false,
+      "rejected": false,
+      "preferred": 230
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-locomotion-walk-v13-natural.json",
       "id": "kael-locomotion-walk",
       "rawSha256": "73c27941f28c6970e4d6750fb621d97ccd0f3c674e8bf872ecc2d2e587888db2",
@@ -735,6 +897,24 @@
       "preferred": 130
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-aurora-combat-action0-v22.json",
+      "id": "rin-aurora-combat-action0",
+      "rawSha256": "8cfcdcc55d82d018579dade6baefdb41cc011b8a713f67a85b1d126928693650",
+      "rawBytes": 2598902,
+      "approved": false,
+      "rejected": false,
+      "preferred": 260
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-aurora-combat-action1-v22.json",
+      "id": "rin-aurora-combat-action1",
+      "rawSha256": "8a1839749cdbdad982d16be4c769dbbf43afa15ff6ebf6dab1a9a68726a31b20",
+      "rawBytes": 1988145,
+      "approved": false,
+      "rejected": false,
+      "preferred": 260
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/rin-aurora-reaction-v18-head.json",
       "id": "rin-aurora-reaction",
       "rawSha256": "370923264a182d3faf466be73018a62efbcd76c38ad0a79a1185dbaf07a71968",
@@ -742,6 +922,15 @@
       "approved": false,
       "rejected": false,
       "preferred": 200
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-aurora-reaction-v20-head.json",
+      "id": "rin-aurora-reaction",
+      "rawSha256": "eb735fddb5e4c102a0427a9c84d2deb89705fcb23df86f15fb9b943878a6d21e",
+      "rawBytes": 2429506,
+      "approved": false,
+      "rejected": false,
+      "preferred": 210
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/rin-aurora-reaction.json",
@@ -1192,6 +1381,15 @@
       "approved": false,
       "rejected": false,
       "preferred": 260
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-movement-jump-v19-head.json",
+      "id": "sera-movement-jump",
+      "rawSha256": "cb4745b914ff1caa21dd7ab89f2df3a475ca6433a02ea4921dc2ce2affc96712",
+      "rawBytes": 2331239,
+      "approved": false,
+      "rejected": false,
+      "preferred": 270
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/sera-noel-combat-action0-v12.json",
@@ -8549,13 +8747,67 @@
     "actualRobeFalsePositiveControlPassed": true,
     "correctedWeaponSourcesAllEightPosesReviewed": 7,
     "candidateBrowser": {
-      "id": "base6-v14",
+      "id": "base6-v33-contact-pairs",
       "approved": false,
-      "coherentColdJumpDashPassed": true,
       "actualFootworkRenders": 1152,
       "actualFootworkLooks": 36,
-      "footworkPassed": true,
-      "scope": "Only the earlier RAM candidate snapshot, not latest head/jump/dash replacements or the public APK."
+      "footworkPassed": false,
+      "basicGaitRowsPassed": 24,
+      "remainingPaidRows": 8,
+      "failures": [
+        {
+          "id": "kael-aurora",
+          "row": 2,
+          "message": "kael-aurora/2 actual composed gait opposite-foot head heights differ: 6.215 physical world pixels"
+        },
+        {
+          "id": "kael-aurora",
+          "row": 3,
+          "message": "kael-aurora/3 actual composed gait opposite-foot head heights differ: 6.215 physical world pixels"
+        },
+        {
+          "id": "rin-lunar",
+          "row": 2,
+          "message": "rin-lunar/2 actual composed gait opposite-foot head heights differ: 7.116 physical world pixels"
+        },
+        {
+          "id": "rin-lunar",
+          "row": 3,
+          "message": "rin-lunar/3 actual composed gait opposite-foot head heights differ: 7.116 physical world pixels"
+        },
+        {
+          "id": "elian-lunar",
+          "row": 2,
+          "message": "elian-lunar/2 actual composed gait opposite-foot head heights differ: 6.474 physical world pixels"
+        },
+        {
+          "id": "elian-lunar",
+          "row": 3,
+          "message": "elian-lunar/3 actual composed gait opposite-foot head heights differ: 6.474 physical world pixels"
+        },
+        {
+          "id": "elian-aurora",
+          "row": 2,
+          "message": "elian-aurora/2 actual composed gait head jumps between gait cels: 8.283 physical world pixels"
+        },
+        {
+          "id": "elian-aurora",
+          "row": 3,
+          "message": "elian-aurora/3 actual composed gait head jumps between gait cels: 8.283 physical world pixels"
+        }
+      ],
+      "reportFile": "art-source/anatomy2206-candidate-gait-verification-v33.json",
+      "scope": "All6basic walking/running rows pass this actual Canvas coordinate gate. Four paid looks fail both directions. Anatomy/manual dispositions, other motions and complete required checks remain separate. Candidate is disposable, not an APK.",
+      "coldOtherMotionCheck": {
+        "passed": true,
+        "classes": 6,
+        "townAndBattle": true,
+        "bothDirections": true,
+        "coldMovingJumpAndDash": true,
+        "changingFullBodyLegs": true,
+        "fourClassCachePressure": true,
+        "scope": "Isolated candidate only; gait-head failures and source anatomy/manual review remain separate."
+      }
     },
     "npcLabelClearance": {
       "passed": true,
@@ -8593,22 +8845,88 @@
         "Sera airborne head smaller than idle at fixed physical scale"
       ],
       "wholeArtworkApproved": false
-    }
+    },
+    "latestBasicSourceScan": {
+      "report": "art-source/anatomy2206-basic-source-diagnostic-v33.json",
+      "sha256": "0fb6d77346fb18ea69a8d8f43ba8ed8758da9b9fca446f7b3e8afd4f6559c961",
+      "poses": 408,
+      "sourceGuards": 26,
+      "confidentHeadSizeFailures": 0,
+      "attackStandingBodyGuards": 48,
+      "attackStandingBodyWithinThreePercent": true,
+      "lowConfidenceRuntimePoses": 124,
+      "lowConfidenceSourceGuards": [
+        {
+          "id": "guard16-kael-run-a823dedc",
+          "scale": 1.025,
+          "score": 0.7486
+        },
+        {
+          "id": "guard16-sera-run-f1ac6847",
+          "scale": 1.025,
+          "score": 0.6942
+        },
+        {
+          "id": "guard16-sera-jump-cb4745b9",
+          "scale": 1.025,
+          "score": 0.7226
+        },
+        {
+          "id": "guard16-aria-dash-bc2e36f9",
+          "scale": 0.9,
+          "score": 0.6749
+        }
+      ],
+      "approved": false
+    },
+    "bootSourceBindingTests": {
+      "actualPaidCellTests": 4,
+      "passed": true,
+      "semantics": "Generator index, including real run8..15, or exact whole-cell RGBA match; never bank-local frame number."
+    },
+    "paidGaitContactReview": {
+      "looks": 30,
+      "poses": 480,
+      "contactSemanticsReviewed": true,
+      "wholeArtworkApproved": false,
+      "unresolvedIsolationCandidate": "art-source/anatomy2206-packing-candidate-v27.json"
+    },
+    "sourceDensityPassed": true,
+    "actualNeighborCellIsolationControlPassed": true,
+    "actualPostureBeforeAfterControlPassed": true
   },
   "pending": [
-    "Latest3 gait head replacements and12 jump/dash sources: actual standing calibration/boot evidence, every-frame anatomy/weapon/matte and continuous motion review",
-    "Remaining paid neutral/attack/jump/dash/gait corrections and actual game review",
-    "Production integration only with atlas and pose/probe hash-bound source approvals",
-    "Final exact-source74 checks including Android54-to55 upgrade",
-    "Signed APK, publish and complete anonymous public download verification",
-    "Latest localized head corrections must receive fresh source-bound guard/contact/root/head and continuous-render checks; old RAM candidate pass is not final validation."
+    "Four paid running loops still fail actual composed gait head continuity in both directions: KaelAurora, RinLunar, ElianLunar, ElianAurora.",
+    "Formal source-bound manual dispositions for current low-confidence/rotated head poses and guards; Aria new contact profile is low confidence.",
+    "Other paid neutral/attack/jump/dash body/weapon/source-identity corrections and PC/tablet source resolution and actual state-transition inspection.",
+    "RinNoel native component-ownership candidate: every affected pose/edge plus pixel-variant-bound contact evidence before integration.",
+    "Remaining BaneAuroraV22 neutral and RinAuroraV22 attack0/1 pilots must be reviewed; no approval from generation.",
+    "Only hash-bound approved sources may be integrated into production. Full74 exact-source checks including native54-to55 upgrade, signing and anonymous full-download verification are still pending.",
+    "Physical hardware Wi-Fi2to4, touch/keyboard/audio and sustained FPS/heat remain outside automated test evidence."
   ],
   "runtimeCharacterArtUpdatedByThisCheckpoint": false,
-  "runtimeChangeScope": "Production hero PNG/WebP/banks unchanged from F9. Source-pixel contact/root/head-region evidence and tooling improved; opt-in source-clip root registration exercised in a disposable candidate only.",
-  "updatedAt": "2026-11-30T06:09:18.097253+00:00",
+  "runtimeChangeScope": "This checkpoint changes source-pixel evidence and verification tooling only. Production hero art/banks remain F9; candidate33 is isolated in disposable RAM and must not be packaged.",
+  "updatedAt": "2026-11-30T07:38:54.974347+00:00",
   "latestSourceCandidates": {
-    "newHeadCorrections": 9,
+    "records": 160,
     "allApproved": false,
-    "scope": "Four v16 gait/dash/jump repairs, additional Elian jump correction, three paid neutral corrections, Sera jump correction. Latest source density/contact/root/head and continuous-playback review still in progress."
-  }
+    "scope": "Actual retained source PNGs verified against original generated_images files. Basic contact-pair corrections and native gait continuity improved. Paid motion/anatomy and manual head dispositions remain incomplete."
+  },
+  "knownRejectedPackingSources": [
+    {
+      "id": "aria-locomotion-run",
+      "rawSha256": "772bd7031e1f1a991a25a190dfa1ab1e0c12f0e1aea6a2515ef8e137e1c79272",
+      "metadata": "art-source/anatomy2206-in-progress-v11/aria-locomotion-run-v23-gait.json"
+    },
+    {
+      "id": "elian-locomotion-run",
+      "rawSha256": "48e87c0d978f92d7f29c312f73d44fb047e243636f4b863b89223e05d7876d2e",
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-locomotion-run-v23-gait.json"
+    },
+    {
+      "id": "kael-locomotion-run",
+      "rawSha256": "3049c16dcd8c8e2d48611e2d800ef3504377a142c724d7cae16830f863a59bb3",
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-locomotion-run-v23-gait.json"
+    }
+  ]
 }

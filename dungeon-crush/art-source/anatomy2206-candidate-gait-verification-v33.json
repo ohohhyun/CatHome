@@ -1,0 +1,751 @@
+{
+  "approved": false,
+  "checkedAt": "2026-11-30T07:38:00.572575+00:00",
+  "candidate": "base6-v33-contact-pairs",
+  "reportFile": "art-source/anatomy2206-candidate-gait-render-v33.json",
+  "reportSha256": "9854bb75bf3452178ca9504047d519a10f53831f70863c3d4b3af140b88150d6",
+  "sourceFingerprint": {
+    "app/src/main/assets/actors.js": "35bd341812cc73514cdc8e87a304966c58b5408fe9f6e290a106e7950ba77ffb",
+    "app/src/main/assets/premium-art-data.js": "eb7ff3b50b86f61b1377da676d19653e731c171ea449f9f6aba36d975675eeb5",
+    "generated-art-sources.json": "90701b96284eb370bf3a6efadec8c4aef5ea50f614b001b08c19fde3b8c41341",
+    "art-source/anatomy2206-review.json": "b88c309bd73d4146e4028593344465c3ca057ecb30ff2a4630e2b1e75bd1c728",
+    "locomotion-review.json": "cb33dc181b93d6985d1115c80ccbadc3f9d1f9cc5d79b56c0a6d5dd4e4c91b08",
+    "art-source/anatomy2206-root-registration.json": "b304fee6460d6a42c08cc790a25d21ea43bf8a10169f22225cdb55473c31550a"
+  },
+  "gaitSources": {
+    "kael-locomotion": {
+      "originalFile": "art-source/anatomy2206/kael-locomotion.png",
+      "originalSha256": "ee7f5fa035e95f1c2d119070813f068d0ee417a4d927933e53cd62197b550539",
+      "sha256": "033cc6ebe41d59000aa074c9d89005ed9edd6e2a6cf54486928c4f83a3dd5a96",
+      "file": "art/locomotion2203/kael.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-aa7e5721-29bc-471a-9a86-53063f0f755a.png",
+          "sha256": "7ebf1ee210fe68be66027ee305ad79e3e4aab6a6f2c66e584427d83814f922d8",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-70fd3944-778e-41a5-bf2f-ac9370a86bc3.png",
+          "sha256": "a823dedcd1e080dac639fcb6bc2bfcc21470d99c4bd0fb646a3743f361c7c951",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      ]
+    },
+    "rin-locomotion": {
+      "originalFile": "art-source/anatomy2206/rin-locomotion.png",
+      "originalSha256": "eabb3aaecab589c310da6fdd2df008c7259c29ba42510e64ea157c2693ff7355",
+      "sha256": "30156701b5fffcf6f074342067ac8cf492d8d9457c8303bbc4f4202eccdc5b13",
+      "file": "art/locomotion2203/rin.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-c01468d5-a765-447f-8558-fd2b1c8c0ca5.png",
+          "sha256": "ab4b697c66a67718d2ebca6afe8ab7bcc401409a591c1a1b9cb519f8436af8e2",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-0169fc04-36f3-41e4-87d0-53bfdfc3e739.png",
+          "sha256": "f8e664e6345ba74900aad096a870366ec6af7fc93ba2b4cd338b087d0867ec6f",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      ]
+    },
+    "bane-locomotion": {
+      "originalFile": "art-source/anatomy2206/bane-locomotion.png",
+      "originalSha256": "632164ebe88e1b44dc2814847aa896ed24b61855e321a7c2e6029e5bf428a96d",
+      "sha256": "21bc1d68f762882c893de616e9d8ca2a06978d6c445474c263f664b15983b2ad",
+      "file": "art/locomotion2203/bane.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-709b07a5-d65c-4999-aa8f-f1d858484a64.png",
+          "sha256": "5f647412d2617855428952cbc228675d741c6d0fda7af154d9a60fa0f2ef6e02",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-d44f4004-1913-451f-ab4f-4744775ce531.png",
+          "sha256": "40b14dd7d525e3670dd5ad50fb7f1a05f5a0f8c6b653b6f53d7be0e97817b7f0",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      ]
+    },
+    "sera-locomotion": {
+      "originalFile": "art-source/anatomy2206/sera-locomotion.png",
+      "originalSha256": "29586058d45c434171426b29bb2fe1c9632b47702ec1dc152b71ffca06ad7904",
+      "sha256": "cbe663c37a13b21971ada2d82e8f84011e689c50cfd0987ebffacb9dd8bc46e6",
+      "file": "art/locomotion2203/sera.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-9b742320-7831-4df8-b854-09a090de4048.png",
+          "sha256": "4dee6fdf5bbb34b8c576cfd4f51549a69dadceaa29795bfeef42e23ad2cc8f2d",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-c3aec0b3-debc-4dcc-b645-19e553662e4e.png",
+          "sha256": "f1ac6847cc5acc7b9a3097ce23bf2b82a2d78c92f0322b20c58105bd9372515d",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      ]
+    },
+    "aria-locomotion": {
+      "originalFile": "art-source/anatomy2206/aria-locomotion.png",
+      "originalSha256": "52334cc442f5730f7059370f73159573dbafd697b05c405809fe458f48608fd2",
+      "sha256": "348fe6f1d5ee960909e8faf98b1d715bcd0807e123f96d2517fd39091a37eaef",
+      "file": "art/locomotion2203/aria.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-cd482a55-9722-40bb-8e57-23920545c10f.png",
+          "sha256": "40fde4fc3e2aefdf14def839d45536109a0916de67fe6ca2d0262c206e61e899",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-6a7ab272-02e6-4a86-a2a3-3fef44a79e6b.png",
+          "sha256": "b0d8f0fd72bc1b31118b00910c0ed58d713a3b46ab29649a6e4984e65a94d2ce",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-1bb8f643-1e86-41e9-8650-99956d023e22.png",
+          "sha256": "89feb40424a130d6497daa5b9717cea48a790b5dce16e3cff3c73897c6ae796e",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      ]
+    },
+    "elian-locomotion": {
+      "originalFile": "art-source/anatomy2206/elian-locomotion.png",
+      "originalSha256": "bcf2f59359fc30e324044504605151d3763ac05c37cf8bd1ff73b65ace273045",
+      "sha256": "a19f4f35aa212dfa82a66a697f05786fc087fa57347abba5e00f5ed6a7bd9f76",
+      "file": "art/locomotion2203/elian.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-fb41ba14-ce37-401e-b8b7-d0981cf48650.png",
+          "sha256": "118fb1b50e8c2a7ae5b6187324ff852897c46f021dcbcf4a5946a1f180565059",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-c12c43d9-3454-4c66-afe8-7e54e4f149d9.png",
+          "sha256": "5f1f8c866aee7e5aff70c0276f569d7a31e3f146c3578284a4196d5f2c2035e2",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-156a9692-4d09-4e34-859e-89250032db2e.png",
+          "sha256": "c8e955e36858dac23d1b71a2cca36d6283c8775ba7f9563d371792a38bf344fb",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      ]
+    },
+    "kael-noel-locomotion": {
+      "originalFile": "art-source/anatomy2206/kael-noel-locomotion.png",
+      "originalSha256": "92fa70ce97025dbd28a9508f77c63ccbb5b74a2e8bbbaab5107d9ecd30470ffe",
+      "sha256": "1a8f1dd069a4d8c8b96d0d6061305f797040d81b4227ce381416051b0f0974b5",
+      "file": "art/locomotion2203/kael-noel.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-d7b69777-5d89-4d4a-8873-2a6a403ddcf3.png",
+          "sha256": "39e8f26d17730b5a3b87b81b71f112e706702eb1477e637df1e021aa7a91315e",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-77707843-64e4-4145-8dc0-c241705517b2.png",
+          "sha256": "9b4593f2cf193f9088649014c21cdde5dc983ac72156dae1bf6eadf801e71461",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "kael-ember-locomotion": {
+      "originalFile": "art-source/anatomy2206/kael-ember-locomotion.png",
+      "originalSha256": "5794d252fe892cc79bb59d9bef99dadad4c48323b19ef6e9c75a0e456a0392a4",
+      "sha256": "66681cfd0604713af846f9b016f1138171e35a22e19fdd7fe7b20a6cb440b494",
+      "file": "art/locomotion2203/kael-ember.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-d8568e15-fd42-4661-9eb4-960ef047c0c6.png",
+          "sha256": "ac3bd9e4e98806681164b99d05ec44a437e3593860528ecd404378a36bb6a1c3",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-2b5b982d-1de5-4954-bfaf-23ec5f5569e1.png",
+          "sha256": "8fce3dee32a6ce32ab3fbb5e17c43201cd156d9d8b130a2d84164c0255b76803",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "kael-lunar-locomotion": {
+      "originalFile": "art-source/anatomy2206/kael-lunar-locomotion.png",
+      "originalSha256": "36f423b12217599f0e2ae847fc949db6d131787cacd3941d5a213bb5a34fbe8d",
+      "sha256": "c6491fdcb112bcfa95c2b322fb664d6d841fe38e7037cddb159b49653ab59aa2",
+      "file": "art/locomotion2203/kael-lunar.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-14357aa0-46db-4832-8a85-c490aad9fdb6.png",
+          "sha256": "d4cb50d4e4be645d88c141bf7d2d5e20b2f451ab84a1c1fe21afb45cd62b50ad",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "kael-aurora-locomotion": {
+      "originalFile": "art-source/anatomy2206/kael-aurora-locomotion.png",
+      "originalSha256": "d4c158bc0e6910c70d0fe467390ecdfd88a7d0df32db1e1b5146efa852ccc70d",
+      "sha256": "1f6a759ac3776cc382bd698e32ecc59e6e889cb5eb5398309d3cf420209eb9b9",
+      "file": "art/locomotion2203/kael-aurora.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-d6277b97-cfed-45bc-bc45-a2c6f942271b.png",
+          "sha256": "5660d19d5bbc189e5e71e95e5d0a2574c03d7417b69d6e121d8ef28f8a1de1fa",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-0aa3cfa3-ccdb-45a9-831e-3f0633859b37.png",
+          "sha256": "ccc36e1f9278cd006be76639d221be3b6968ba6e8eeba2afe2c4c9268f5d6c81",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "kael-abyss-locomotion": {
+      "originalFile": "art-source/anatomy2206/kael-abyss-locomotion.png",
+      "originalSha256": "b606ee6566304c4f70c08d327370f3a33192f879c019791f5057b133e2e172b5",
+      "sha256": "baf7f4f83f4cffeeaf47b6f56c5a85b9f6e848238ff3245a28fd8e2bf03a2301",
+      "file": "art/locomotion2203/kael-abyss.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-cbf0cb11-cf60-4618-a222-4ceb4aaf4476.png",
+          "sha256": "a1099935b5cc13c921ad83eb2470727f392aa8e9132e9c59481da90096248e34",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-8abf9429-b9a8-4c5a-b2fd-779e6952de83.png",
+          "sha256": "d6abb3477c267765070aff4de099ea25a2162a0f8fc8515518973e7b6b9aaada",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "rin-noel-locomotion": {
+      "originalFile": "art-source/anatomy2206/rin-noel-locomotion.png",
+      "originalSha256": "eb62d24f8fb7b306aa40789209746b617fe0961e1c8e920c4cc5b60993b973b4",
+      "sha256": "8aa710878b293dede57bb357f406d6d95e061cd8aeedfc1ddfe28e968bbfbe47",
+      "file": "art/locomotion2203/rin-noel.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-35469727-0b9c-4e0b-ae60-66c1c05bb33d.png",
+          "sha256": "6c09b5742d0f4f0e2745d5b78384d40ca9923328f66f82ac66448373212dc14b",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-c7492e74-9d46-412a-87d4-04bd298a27dd.png",
+          "sha256": "8bf826831f1e3e3a5f53bb0cd6019eaf14ad48cbd9b479e242af7c6fb37ea6eb",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-5341bae8-69d7-4137-9199-f4da4126ba0d.png",
+          "sha256": "3f48086262f46176fd1c97da94c8258b46afee954f3f455d80a1a053f0efb8e6",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "rin-ember-locomotion": {
+      "originalFile": "art-source/anatomy2206/rin-ember-locomotion.png",
+      "originalSha256": "f0ccb61d57750603dd1247939815d575ac10a66963d7acd4bfd2d83cbb195ae7",
+      "sha256": "0eb973538de060607b762f34a2af1af13c7432312e0fa381d6ad06f419565c65",
+      "file": "art/locomotion2203/rin-ember.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-005ba2aa-b167-40a7-9cf6-d7448706eb67.png",
+          "sha256": "0beb6b0b37ca60e83d49449a246818302c46536c81394f14d28063b6d7470c18",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-226eb55d-9872-44c9-9009-c3aeb819571b.png",
+          "sha256": "54263c37c053d635442e97e3ebc1c14a3d9d4fb6eea34b1f2d76dd58a962f7a2",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "rin-lunar-locomotion": {
+      "originalFile": "art-source/anatomy2206/rin-lunar-locomotion.png",
+      "originalSha256": "e36ea158b76afb466d5073c544d5032b49ff19e2eb9acc3afb371d15b52937d0",
+      "sha256": "ce771afaa0479d217ab1d29af877cc3024d31dde581d0d69bd1f54d5abf36877",
+      "file": "art/locomotion2203/rin-lunar.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-303b58b5-c647-4287-8bf7-e0412f75dd15.png",
+          "sha256": "e56daaa11c665e0d39ddfc33ff9bb46477e8ab8ccc9a3b9e42d5be93a4659030",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-97478de2-3903-423a-a2e5-3f4ca1b7dca4.png",
+          "sha256": "850b985f188c6f042a739e495e814002dfdd8f8dfa285e191abf00f3f38e65ae",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "rin-aurora-locomotion": {
+      "originalFile": "art-source/anatomy2206/rin-aurora-locomotion.png",
+      "originalSha256": "34ba689da4b2d70631e6764c534c836432893cc1bb44bcef8ddbc68514a5a986",
+      "sha256": "d3d941b80c1947acbf4808d805f87266b479c8d2004f0fd017f5ae06cf88ce67",
+      "file": "art/locomotion2203/rin-aurora.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-8cc838c2-f9ce-4cd1-b739-ffa00719d6d2.png",
+          "sha256": "defd38031c57a5138893482853efffb2dde291eec3593341d9c82304959c927e",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-16df02da-0c15-4849-90a8-8bf4070fb885.png",
+          "sha256": "52e33e806671d1ad20a522a24736219fcf514bf685d060c305618dea020ba1d0",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-e29fe6a8-63f5-4287-9f00-941c58574583.png",
+          "sha256": "e4609fbb6211f029fb4a4377e39ecd3f8b8dfd75f53b49f30e991d789400518b",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "rin-abyss-locomotion": {
+      "originalFile": "art-source/anatomy2206/rin-abyss-locomotion.png",
+      "originalSha256": "f2ad6d9a2c29be6d7a1c241c6d1e3c6d2839ce2b355c1c833c9a584bc42f581a",
+      "sha256": "47f4bea38dcc47fe5bc65409dc781481a4aad6f4b2e6c3230fc132c292301a81",
+      "file": "art/locomotion2203/rin-abyss.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-e94d44d8-d6ac-495a-98e2-4ef7aff1f7ae.png",
+          "sha256": "be5f6356a6f4ba256e3683a48cccc74086ff27a633b9f21c554159f92ac959cc",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-0c946444-1c93-4952-b66a-181b832af672.png",
+          "sha256": "713672f99b7d0f48620a4e77664977db17bace959727c4f5aee333c2eab05c9b",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "bane-noel-locomotion": {
+      "originalFile": "art-source/anatomy2206/bane-noel-locomotion.png",
+      "originalSha256": "68b292e8f85dc7200e48b3dc14cb204f72acb3d4c5e524ae904ed96b52064b0b",
+      "sha256": "652c596bac9cc81ad07f3b34e50fb0d0949e810304807e02b7da3c2605fdc79d",
+      "file": "art/locomotion2203/bane-noel.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-1a21d272-c1e9-4355-a801-d01671b6cb8e.png",
+          "sha256": "f3136d5ccf8be45e45fc5a3e9e6354a1ae0e354252b8e6f9ca78f0f9a55b8306",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-7265b3d6-03b6-48e7-b205-97fe985fb8e9.png",
+          "sha256": "fc09c017ef4ce247a579f5c738d020bab0e650b993801962aa52987f26d31d12",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "bane-ember-locomotion": {
+      "originalFile": "art-source/anatomy2206/bane-ember-locomotion.png",
+      "originalSha256": "0d482d4d3da66d692a6c68bce5c092e72122f833f6805c1ae422ed0b43ca99a1",
+      "sha256": "c091a645494693d0a7466bc482f1781f9d1d8095a3abc60c19986170126eff11",
+      "file": "art/locomotion2203/bane-ember.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-364e41a9-bd58-42a3-8ab8-c7a890defedb.png",
+          "sha256": "4d2cc05836b510694089a7bd05af32c2e6b490c8caff06455860547ba2a22226",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-11445e50-fa4a-49a5-9377-c8dde688a731.png",
+          "sha256": "4689981a78c46d121bd93431fa00d689e7a103230eec2b47a85002a9810d3e7c",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "bane-lunar-locomotion": {
+      "originalFile": "art-source/anatomy2206/bane-lunar-locomotion.png",
+      "originalSha256": "1a8cdbc03e215bce4c43cd0c058ee115c446a5232496d4dca76e4895371f7859",
+      "sha256": "db0ed02731276124dea01d1e53b483fbffd22a08e6f1772298f46d246439bf63",
+      "file": "art/locomotion2203/bane-lunar.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-de064880-9200-44f3-9c72-7af5b7c00727.png",
+          "sha256": "ad9e63e6ac2c09c5d30e4aa6d30d13d35ad1b143acb801c525b07b4eea5192de",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-58ba1368-9710-419d-8a7c-151dff5b070a.png",
+          "sha256": "e9e695de56fb3ae9b941347d02d90ecea0fa61447155345e5b8f98afdee9ee67",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "bane-aurora-locomotion": {
+      "originalFile": "art-source/anatomy2206/bane-aurora-locomotion.png",
+      "originalSha256": "53bd8c84bd5db252b3dc1c1084bb8e3c7fa5ef271ec21aba50aafea36a150392",
+      "sha256": "3287097b45e18f8fdb4366249416844be24c47df4ad7f1a9dd3a6845b32531b7",
+      "file": "art/locomotion2203/bane-aurora.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-ffaf4539-1e9a-48df-a019-8ae02c43a0b7.png",
+          "sha256": "44f62ebcd8f1b70ee31dfee7822218bff0df67af2c914433e3cfe1f4d9b130c4",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-c27ec50f-b862-4e80-a7c3-4c3764395404.png",
+          "sha256": "f5bda15bac35bcc761f6a293973088805b5f59a0851ba22235f3b06214ca8c03",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "bane-abyss-locomotion": {
+      "originalFile": "art-source/anatomy2206/bane-abyss-locomotion.png",
+      "originalSha256": "ed1d006fc533510806bf5c3c96517c24a4fc68a06829886d2fa9e7c922600805",
+      "sha256": "8c89537f33b69a20c1fe31a565868d88f380543ebfa2e2366b19e68f652267e2",
+      "file": "art/locomotion2203/bane-abyss.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-43f1e0a0-77b3-4f81-b747-bdd7ab722cbd.png",
+          "sha256": "eea3aacf71a989d5bad367ba5c903c88220875f43b6f8bae6f8f8cd03e53b304",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-fe61a482-4058-4e69-a8cc-8e8c9f4b162a.png",
+          "sha256": "0c0228196d8c30267eb7c7d6249a7d689abcbeab7a82d31fd7970780fadc99fc",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "sera-noel-locomotion": {
+      "originalFile": "art-source/anatomy2206/sera-noel-locomotion.png",
+      "originalSha256": "2b0f31cd117224c9131ff2d365427273bfca6bee7e5085e6ea67472aca46dd88",
+      "sha256": "e02185ec5441ff29fc372808a56fc00858441c1b8fe01ce3c08123498ab581c1",
+      "file": "art/locomotion2203/sera-noel.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-b47d2da9-be88-40bf-ab48-5a41ff3a0ac2.png",
+          "sha256": "a9add38fdd1233103d50c7589510df33274613d34fd2c09878b614abcbb46a5c",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-9d479496-8ca3-4fba-8480-5ee9ff2da37c.png",
+          "sha256": "c4e4fcc1cd9d8694e49a758acdd4bbbfe829bb53848b18830567447e05c8cb1b",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "sera-ember-locomotion": {
+      "originalFile": "art-source/anatomy2206/sera-ember-locomotion.png",
+      "originalSha256": "9212f222d16d3696d6a3fa48ae58385240a98df2f296b6db235a019b692bf869",
+      "sha256": "063b8980949df4c0c7b5ecbb97a4730036838d19558ac08024c530bd6b329651",
+      "file": "art/locomotion2203/sera-ember.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-5b4f7d72-1523-4f49-84f6-d1239d6af1d8.png",
+          "sha256": "217b3c30d6a7df75a4348d21453bc21eb9f12e8993f53dc7e4874644cc7723dd",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-ebc60073-48c7-4e86-a098-6963b052ed59.png",
+          "sha256": "19e0bff9b6a0cd3158373caa8613f34a93a0e3228d05e81343f3813e2d92e824",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "sera-lunar-locomotion": {
+      "originalFile": "art-source/anatomy2206/sera-lunar-locomotion.png",
+      "originalSha256": "c6c29ab9a16f7434c92f370470ea94027feb44fc554098cae90d991c49843c1a",
+      "sha256": "6faf33f877c632f21d28f4cf68190e3c59c8c5dac723348760e62198a0d54e5e",
+      "file": "art/locomotion2203/sera-lunar.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-1dac3d8a-e87c-486b-b9d0-e99151324f35.png",
+          "sha256": "d92bd69424f1a450b21180aaa84e43a3952d538e7564da1250f328278d59bb2e",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-a17dc019-7f02-42d5-b00b-158ba21d4d4d.png",
+          "sha256": "ed051032d62a7195e158ed1576ee9a372339e51bbc95919204f247d5705f8925",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-e381710d-ebd4-4152-907d-ae74a6a820a5.png",
+          "sha256": "9288d1971de8f51131d0d2ce38f3456bd14fde8c856e497938da74c211317ffa",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "sera-aurora-locomotion": {
+      "originalFile": "art-source/anatomy2206/sera-aurora-locomotion.png",
+      "originalSha256": "788d63468214ccb7fa39019867d098f894db256990e26cdcfaa7ceac3e97de6f",
+      "sha256": "ae4960a8571a758d85f45ee84b7509a00fccb9d3ac5efe7998818ffefe9ed972",
+      "file": "art/locomotion2203/sera-aurora.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-cb6e815f-0dfd-43ed-9934-c9b2fd2456c8.png",
+          "sha256": "6757b45e1f515de83f78568c1ef71811f291a2259a20ce2d4ec22014022aed4b",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-8adf54bb-625d-4eb3-9e1e-cd09303b8f7d.png",
+          "sha256": "adae441edd526cf6cba2c8a9c0f04f086b8006ed8ec14d6259155636bd1413f6",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "sera-abyss-locomotion": {
+      "originalFile": "art-source/anatomy2206/sera-abyss-locomotion.png",
+      "originalSha256": "955f31749e0e11de6f8b3b950b1c1a6fe506d4684b940ebf0f339e25cc216494",
+      "sha256": "211ab50d6c198dc0f58d7a814304780825c4c4040346fef515ad643a5fb806b5",
+      "file": "art/locomotion2203/sera-abyss.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-076ef19c-906b-4465-ad9f-a0f3b12aae0b.png",
+          "sha256": "4c75a4b27e81ea305eff5034190c06577f4fc4c814afc2b8bc74eb69ee47dede",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-902afa3b-2b7f-4605-ba18-16bf9e8598f6.png",
+          "sha256": "6f586fcab76d0be51d853d6a421caf68984957c5dbbdfd12cf95bd83023525ba",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "aria-noel-locomotion": {
+      "originalFile": "art-source/anatomy2206/aria-noel-locomotion.png",
+      "originalSha256": "84ae23d943c66b95d5dae2c91f2cb5477660971b70ce799b390068441faef7bb",
+      "sha256": "4676f8cbce2f0db541f8440bf4667c7fff10b6dd533a50bd5bad1111156ef353",
+      "file": "art/locomotion2203/aria-noel.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-3d4a1c0e-6e94-4e1f-b130-bdc55e13a0ae.png",
+          "sha256": "cc596f5dd89b4872c602842cc4d463f4f8d56f0f50b02e00e904d997eccb718f",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-1bd73e68-a977-4fa3-bc03-fa1f659f0ae0.png",
+          "sha256": "3ca27025133f4a3e9a88093b813bafe0153edc292c0783b0bbba9307f399e7c8",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "aria-ember-locomotion": {
+      "originalFile": "art-source/anatomy2206/aria-ember-locomotion.png",
+      "originalSha256": "894e449a1ec2af8865b104d09087483c08abdaed2a9540092128d30292f7fd65",
+      "sha256": "f4c5f65024a38c716b92a413da1fad78a35e403833076db47e658f6a069d1a60",
+      "file": "art/locomotion2203/aria-ember.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-51634a3c-8bc2-4914-9ac8-06d55ac2e2d3.png",
+          "sha256": "0b7213224a9eaddeea772c8d809d1a7262378f07e817450f378fd0549717a0b9",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-a987def7-1d45-4e59-866b-97befb376d5e.png",
+          "sha256": "803ef8bd377c46d908d3873e2c9c6f8ad149ea1823b146b1783bcf3c000d5e0d",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "aria-lunar-locomotion": {
+      "originalFile": "art-source/anatomy2206/aria-lunar-locomotion.png",
+      "originalSha256": "fcc1d1b288de90c3692b1ae87ffc51f121122673dccb06f1258a4d1e2111ec50",
+      "sha256": "927d06569759c5c0fd2d3c46c25926e674a4f4a1cc08a6a271dba109934c7abd",
+      "file": "art/locomotion2203/aria-lunar.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-03c985a3-3bb4-408b-bab8-26b7c98773f9.png",
+          "sha256": "a43d2714be9405f1fffc4cae3c77c6cb2c2076380b8465fa86f42efc93b9f4aa",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-9a3eea55-384d-4807-bf27-248158d04129.png",
+          "sha256": "0996f7f70f4691febfd4d7eca52767089fcfa885ec0ff6d1c3c18bf33495f7de",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "aria-aurora-locomotion": {
+      "originalFile": "art-source/anatomy2206/aria-aurora-locomotion.png",
+      "originalSha256": "69a70e20e83b6494756162a0b2d8985af809c48fde8420ff22e946cfe3b17b96",
+      "sha256": "fc0b990c068907ec8f48adcb66fb44ee644754afc0f41cd3f283fccba11d9b4e",
+      "file": "art/locomotion2203/aria-aurora.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-43fefcde-8c37-4287-81a9-d52f0b6b931b.png",
+          "sha256": "fce381d99d2d7d2a06037a11ef8126972c5a4eaf42c3f3a6a64694a45e2be5fd",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-28a9aaeb-9539-4f6f-b47c-732f05ffe561.png",
+          "sha256": "00b424d530b767fb2b73d8064e72f91385556dabcdb11dc5cc4efaf224486548",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "aria-abyss-locomotion": {
+      "originalFile": "art-source/anatomy2206/aria-abyss-locomotion.png",
+      "originalSha256": "8a50fab2bd03bf2caca380a18e764f975ac2bdf43b7bcd0b84323523d7f2cf24",
+      "sha256": "32ca71645a53eb98f76f488fc1d01545331a0613c7ce24c37e3a4eed702830ac",
+      "file": "art/locomotion2203/aria-abyss.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-932ca9af-2c47-4166-96eb-9ac3d6396827.png",
+          "sha256": "65fd1ab0c0e8f7a1415f52777fefd6e836bc353d8fbbd39f73014a542f1f59f9",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-9d168021-11ac-421d-b902-0203b25f450b.png",
+          "sha256": "fbd9b334cc3fd08d8a8b68d8b1ea2cf4f572474fab10621698fd8c877aee9b90",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "elian-noel-locomotion": {
+      "originalFile": "art-source/anatomy2206/elian-noel-locomotion.png",
+      "originalSha256": "f3288d5d532b4ff0a1b91f3c135a002a279e0d28e882f1d476df1612326359a3",
+      "sha256": "b013a5f03ee6fb2a9972b8747907c9e5b8dc987f619e1245c0b1b19701fcccee",
+      "file": "art/locomotion2203/elian-noel.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-600452a3-0940-423d-8e1b-701bbeda4946.png",
+          "sha256": "02b1951257d61caeb4cd7043a488aa46d5afd775e7140387f843f4b83faaa9af",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-aa6cc89e-8b85-4168-9275-d65f9e4bd068.png",
+          "sha256": "a1e779035b27e0491a7126a283235145ca9d8d898de0b5b0c5b16c59ae3770aa",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "elian-ember-locomotion": {
+      "originalFile": "art-source/anatomy2206/elian-ember-locomotion.png",
+      "originalSha256": "36b1e6c93332ac807a7e4095e9c6bedf771b8d9d9e434bc6bc9b4eb8414d9663",
+      "sha256": "0648371799a260f011e788e62494b4ba015f0779b3a8126267c90bb9fdfa5f72",
+      "file": "art/locomotion2203/elian-ember.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-ad6d889f-ccd0-40f0-aa8d-601f1a70ac8e.png",
+          "sha256": "6c019576c29b81bccfd83999f1d6b9f7355d27694b850fece0db4aac771bb6e7",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-c081a0e9-4291-4bcf-9e21-4da24e5916b5.png",
+          "sha256": "b1830573e7129e3e12f2232d0e5ad8e357ff3360c89628c7d48916ff7e56734e",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "elian-lunar-locomotion": {
+      "originalFile": "art-source/anatomy2206/elian-lunar-locomotion.png",
+      "originalSha256": "3230249b98214d5e624f49662a799fa882fde8271f4cec0fb73f6e70949e930b",
+      "sha256": "cd9a7ee6158a4b7abee5a1d9b70a33a47c80a9aa40b24fea7b25e5690553e5bd",
+      "file": "art/locomotion2203/elian-lunar.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-bda92c77-a03e-4749-b605-c564278974fe.png",
+          "sha256": "45b49085f31325b7eadb1575975cc503a685454f909d12180ceb668644008de6",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-cd602db2-6c61-4000-b094-69e3ba803b18.png",
+          "sha256": "9225ffd99089bcf815b58e0a47a0dc26634f3bf46d7a5af57c301eb64811b3a4",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "elian-aurora-locomotion": {
+      "originalFile": "art-source/anatomy2206/elian-aurora-locomotion.png",
+      "originalSha256": "7baa46b63612e1f3598bd0e77757b397ce2429f4d29bf4dd4a8f5110678d1cf4",
+      "sha256": "4f2d93026bdd9d38080e7d02b1423374a32a7f0e17de0aabb591cdab6130484a",
+      "file": "art/locomotion2203/elian-aurora.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-221930f2-a44c-4014-8374-5df1ed0cb270.png",
+          "sha256": "3845017a5277d3784b0a0dd211316ccd9a3b953521708d223a738b14139e85b2",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-87086c90-abac-456a-b046-46dddf30a20c.png",
+          "sha256": "8881bf5eaaa135eea8344f7cf45252e0c9b5930577278fc92bdbaf97421ecf38",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    "elian-abyss-locomotion": {
+      "originalFile": "art-source/anatomy2206/elian-abyss-locomotion.png",
+      "originalSha256": "d31153f6273b2599002c97d21890d893acc4a2e8975d251d9470e3837cb5ea11",
+      "sha256": "f8ef9ec48a62bbb94b66e0d292585c845972b01458e66087706b734c21990a98",
+      "file": "art/locomotion2203/elian-abyss.webp",
+      "rawGeneratorSources": [
+        {
+          "file": "exec-e6be69c3-e6f4-46f5-ada4-5287b62226ed.png",
+          "sha256": "48f46b325347ad45228b0190edebd2b839c5b2ac08b9325b7c47e953bd290a3f",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-2f758afd-8d8e-4e44-9424-27a7c05fb614.png",
+          "sha256": "a9782c0199375060b13c0dab88652e44c82b9c49e9cd2939c2307bc4a0b4b598",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-ad38a867-edd0-48e1-8a61-b2474b26e248.png",
+          "sha256": "be627825426f47d8020d06fe8fb937d46d807a2553a48b9424904d4aa187b02d",
+          "uniformResolutionScale": 1
+        }
+      ]
+    }
+  },
+  "looks": 36,
+  "renders": 1152,
+  "passed": false,
+  "basicGaitRowsPassed": 24,
+  "failures": [
+    {
+      "id": "kael-aurora",
+      "row": 2,
+      "message": "kael-aurora/2 actual composed gait opposite-foot head heights differ: 6.215 physical world pixels"
+    },
+    {
+      "id": "kael-aurora",
+      "row": 3,
+      "message": "kael-aurora/3 actual composed gait opposite-foot head heights differ: 6.215 physical world pixels"
+    },
+    {
+      "id": "rin-lunar",
+      "row": 2,
+      "message": "rin-lunar/2 actual composed gait opposite-foot head heights differ: 7.116 physical world pixels"
+    },
+    {
+      "id": "rin-lunar",
+      "row": 3,
+      "message": "rin-lunar/3 actual composed gait opposite-foot head heights differ: 7.116 physical world pixels"
+    },
+    {
+      "id": "elian-lunar",
+      "row": 2,
+      "message": "elian-lunar/2 actual composed gait opposite-foot head heights differ: 6.474 physical world pixels"
+    },
+    {
+      "id": "elian-lunar",
+      "row": 3,
+      "message": "elian-lunar/3 actual composed gait opposite-foot head heights differ: 6.474 physical world pixels"
+    },
+    {
+      "id": "elian-aurora",
+      "row": 2,
+      "message": "elian-aurora/2 actual composed gait head jumps between gait cels: 8.283 physical world pixels"
+    },
+    {
+      "id": "elian-aurora",
+      "row": 3,
+      "message": "elian-aurora/3 actual composed gait head jumps between gait cels: 8.283 physical world pixels"
+    }
+  ],
+  "scope": "All6basic walking/running rows pass this actual Canvas coordinate gate. Four paid looks fail both directions. Anatomy/manual dispositions, other motions and complete required checks remain separate. Candidate is disposable, not an APK."
+}

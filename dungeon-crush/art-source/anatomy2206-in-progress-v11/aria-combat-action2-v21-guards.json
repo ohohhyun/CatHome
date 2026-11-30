@@ -1,0 +1,19 @@
+{
+  "id": "aria-combat-action2",
+  "kind": "combat-part",
+  "basic": true,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 200,
+  "targetAsset": "aria-combat",
+  "offset": 16,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-53c5cd10-9715-4065-99a7-4bbdd74eda45.png",
+  "reference": "aria-neutral-reference-v11.png",
+  "replacesRejectedRawSha256": "e2aec489b94add0bc4b5251ffcfaecedc91bbd798e4fe01dfef952001fc916b5",
+  "approved": false,
+  "repairReason": "Actual body/skull scale passes but first/last upright face identity confidence remains below strict guard policy. Match canonical guard face angle without changing anatomy; all8 source/weapon/contact and head QA pending.",
+  "rawSha256": "c7058fa25d04fe68cc616617a294e669ebd72f51525eb38606c3f4a5932eb1ad",
+  "rawBytes": 2704866
+}

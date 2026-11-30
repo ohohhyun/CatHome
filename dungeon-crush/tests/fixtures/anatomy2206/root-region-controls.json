@@ -28,6 +28,36 @@
         74.51246643066406,
         144.88079833984375
       ]
+    },
+    {
+      "id": "aria-skirt",
+      "file": "tests/fixtures/anatomy2206/aria-skirt-not-pelvis.png",
+      "sha256": "16f725cd37c7c1706b0c2534ea1739dd60c5bb3e6f8fc79144a7336554d3e348",
+      "review": {
+        "reviewed": true,
+        "width": 292,
+        "height": 477,
+        "sourceCellPixelSha256": "f1d33468c0bff258fbf7dd058c711f8b775db0728ca430fd71ed2512e31e68ad",
+        "rawSha256": "c7058fa25d04fe68cc616617a294e669ebd72f51525eb38606c3f4a5932eb1ad",
+        "rawIndex": 1,
+        "root": [
+          167.34690856933594,
+          221.63815307617188
+        ],
+        "pelvisRegions": [
+          [
+            143,
+            199,
+            192,
+            244
+          ]
+        ]
+      },
+      "rejectedNonPelvicRoot": [
+        108.10081073641777,
+        363.6649143397808
+      ],
+      "falseLabelKind": "skirt below hip"
     }
   ]
 }

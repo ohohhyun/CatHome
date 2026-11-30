@@ -1,6 +1,7 @@
 /* Independent source-pixel/scale regression check for the reported big-head defect. */
 const fs=require('node:fs'),crypto=require('node:crypto'),vm=require('node:vm'),assert=require('node:assert/strict'),pixels=require('./png-pixels.cjs');
 require('node:child_process').execFileSync('python3',['tests/physical-density.test.py'],{stdio:'inherit'});
+require('node:child_process').execFileSync('python3',['tests/boot-source-binding.test.py'],{stdio:'inherit'});
 const read=p=>JSON.parse(fs.readFileSync(p)),sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex'),root='app/src/main/assets/';
 const M=read('generated-art-sources.json'),V=read('art-source/anatomy2206-review.json'),C=read('art-source/anatomy2206-head-calibration.json'),N=read('art-source/anatomy2206-head-pixels.json'),entries=new Map(M.assets.map(q=>[q.file,q])),head=new Map(N.map(q=>[q.id,q]));
 assert.deepEqual(Object.values(V.heightCm),[185,170,200,165,160,190]);assert.equal(Object.keys(V.looks).length,36);assert.equal(C.looks.length,36);assert.equal(N.length,36);
@@ -35,14 +36,14 @@ console.log('PASS: actual robe-as-boot and two ankle-as-sole false positives cor
 for(const spec of read('tests/fixtures/anatomy2206/root-region-controls.json').cases){
  assert.equal(sha(spec.file),spec.sha256);const im=pixels(fs.readFileSync(spec.file));
  const locate=review=>JSON.parse(require('node:child_process').execFileSync('python3',['tools/anatomy_root_pixels.py','--width',String(im.width),'--height',String(im.height),'--raw-sha',spec.review.rawSha256,'--raw-index',String(spec.review.rawIndex),'--review',JSON.stringify(review)],{input:Buffer.from(im.data),stdio:['pipe','pipe','pipe']}).toString());
- const[x,y]=spec.rejectedHairRoot.map(Math.round);assert(im.data[(y*im.width+x)*4+3]>200,'the rejected model root really lies on opaque hair');
+ const[x,y]=(spec.rejectedNonPelvicRoot||spec.rejectedHairRoot).map(Math.round);assert(im.data[(y*im.width+x)*4+3]>200,'the rejected model root really lies on opaque non-pelvic artwork');
  assert.deepEqual(locate(spec.review),spec.review.root);
- assert.throws(()=>locate({...spec.review,root:spec.rejectedHairRoot}),/outside the reviewed pelvis region/);
+ assert.throws(()=>locate({...spec.review,root:spec.rejectedNonPelvicRoot||spec.rejectedHairRoot}),/outside the reviewed pelvis region/);
  assert.throws(()=>locate({...spec.review,sourceCellPixelSha256:'0'.repeat(64)}),/exact source pixels/);
  assert.throws(()=>locate({...spec.review,rawIndex:spec.review.rawIndex+1}),/different source pose/);
  assert.throws(()=>locate({...spec.review,reviewed:false}),/explicit semantic pelvis review/);
 }
-console.log('PASS: real opaque hair-as-pelvis false positive and stale/unreviewed source-root rejection.');
+console.log('PASS: real opaque hair/skirt-as-pelvis false positives and stale/unreviewed source-root rejection.');
 // Real down-state eyes are hair-occluded. Armor and knees must not become faces.
 for(const spec of read('tests/fixtures/anatomy2206/head-region-controls.json').cases){
  assert.equal(sha(spec.file),spec.sha256);const im=pixels(fs.readFileSync(spec.file));
@@ -54,6 +55,20 @@ for(const spec of read('tests/fixtures/anatomy2206/head-region-controls.json').c
  assert.throws(()=>check({...spec.review,rawIndex:0},null),/restricted to the reviewed down-state/);
 }
 console.log('PASS: three actual armor/knee-as-face false positives rejected; occluded down-state eyes stay unknown.');
+// These19 actual opaque pixels belong to the next generator row's hat, not Rin's foot.
+const neighborControl=read('tests/fixtures/anatomy2206/neighbor-cell-controls.json');assert.equal(sha(neighborControl.rawFile),neighborControl.rawSha256);
+const neighborImages={};for(const key of ['before','after']){const q=neighborControl[key];assert.equal(sha(q.file),q.sha256);const im=pixels(fs.readFileSync(q.file));assert.equal(im.width,q.width);assert.equal(im.height,q.height);assert.equal(crypto.createHash('sha256').update(im.data).digest('hex'),q.sourceCellPixelSha256);neighborImages[key]=im;}
+function opaqueBelow(im,row){let count=0;for(let y=row+1;y<im.height;y++)for(let x=0;x<im.width;x++)if(im.data[(y*im.width+x)*4+3]>200)count++;return count;}
+assert.equal(opaqueBelow(neighborImages.before,neighborControl.mainLastOpaqueRow),neighborControl.unrelatedOpaquePixelsBefore);assert.equal(opaqueBelow(neighborImages.after,neighborControl.mainLastOpaqueRow),0);
+assert.equal(neighborImages.before.width,neighborImages.after.width);let alphaChanges=0,rgbChanges=0;for(let y=0;y<=neighborControl.mainLastOpaqueRow;y++)for(let x=0;x<neighborImages.before.width;x++){const at=(y*neighborImages.before.width+x)*4,a=neighborImages.before.data,b=neighborImages.after.data;if((a[at+3]>0||b[at+3]>0)&&a[at+3]!==b[at+3])alphaChanges++;if(a[at+3]>200||b[at+3]>200)for(let k=0;k<3;k++)if(a[at+k]!==b[at+k])rgbChanges++;}
+assert.equal(alphaChanges,neighborControl.visibleAlphaChangesWithinBodyRows);assert.equal(rgbChanges,0,'native body RGB pixels and their positions must stay unchanged by component isolation');
+console.log('PASS: actual next-row19-pixel contamination and private corrected native component-isolation controls; no whole-artwork approval inferred.');
+// Real Kael poses5/6 formerly jumped almost14world pixels with one fixed body scale.
+const gaitControl=read('tests/fixtures/anatomy2206/gait-head-jump-controls.json');
+for(const q of [...gaitControl.samples,...gaitControl.correctedSamples]){assert.equal(sha(q.file),q.sha256);assert.equal(sha(q.rawFile),q.rawSha256);const im=pixels(fs.readFileSync(q.file));assert.equal(crypto.createHash('sha256').update(im.data).digest('hex'),q.sourceCellPixelSha256);const[x,y]=q.eye.map(Math.round);assert(im.data[(y*im.width+x)*4+3]>200,'the measured eye lies on actual opaque head pixels');assert(Math.abs((q.eye[1]-q.pivotY)*260/q.reference-q.normalizedHeadY)<1e-9);if(q.actualCanvasNormalizedHeadY!==undefined)assert(Math.abs(q.actualCanvasNormalizedHeadY-q.normalizedHeadY)<.00001,'actual composed Canvas head agrees with the source-pixel projection');}
+assert(gaitControl.expectedMaximumAdjacent>13);assert.throws(()=>require('./gait-head-continuity.cjs').adjacent(gaitControl.samples,'actual old Kael run'),/head jumps between gait cels/);
+const correctedJump=require('./gait-head-continuity.cjs').adjacent(gaitControl.correctedSamples,'actual corrected Kael run');assert(correctedJump<gaitControl.expectedMaximumAdjacent/4,'native posture correction removes the abrupt head jump without weakening the same gate');
+console.log('PASS: actual old/corrected Kael source pixels and real Canvas coordinates reject the jump and verify its posture correction.');
 const coreData=read('art-source/anatomy2206-head-core-diagnostic.json'),core=new Map(coreData.records.map(q=>[q.id,q]));assert.equal(core.size,36);assert.equal(coreData.version,3);assert.equal(coreData.toolSha256,sha('tools/audit-head-core.py'),'main head measurements use this exact diagnostic algorithm');
 function validHead(q){return !!q&&!q.estimatedAnchor&&q.score>=.75&&q.anchorErrorWorld<=4&&q.scale>=.9&&q.scale<=1.1;}
 function validBody(ratio){return ratio>=.97&&ratio<=1.03;}

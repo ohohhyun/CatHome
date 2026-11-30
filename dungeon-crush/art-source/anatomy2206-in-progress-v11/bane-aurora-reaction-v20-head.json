@@ -1,0 +1,34 @@
+{
+  "id": "bane-aurora-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 210,
+  "targetAsset": "bane-aurora-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-395dc6b8-7f34-4bfa-b61b-0226b5552ccc.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/bane-aurora.png",
+  "repairedSource": "/workspace/generated_images/exec-d636bf1b-91b2-403e-a7a9-434c0dc7ec08.png",
+  "approved": false,
+  "repairReason": "Canonical painting source-head measurement remains1.125..1.15 after prior edit; explicit head-only correction, physical body unchanged. Full8/source/continuous re-review required.",
+  "rawSha256": "3fb3533cc9fcef1f6c85a4473d8a0f70af5e09d46ff1e85f513aa96cd1928c4e",
+  "rawBytes": 2388638,
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-e11da4a2-15ab-469d-8f93-8747d31f3042.png",
+  "guideSha256": "7694df57ab79265857f3056dee1741cbb099d9d1ea0b288ea9f7f0f9e6464d56",
+  "referenceSha256": "fcfac04e18918477d2550498c84c14c2cbe4b67023c405b0bdfdad40469579d0",
+  "editedFromSha256": "7694df57ab79265857f3056dee1741cbb099d9d1ea0b288ea9f7f0f9e6464d56",
+  "generationInputs": "Previous retained sheet as first input; recorded canonical reference as second input. Recovered from the actual generation record during continuation.",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-e11da4a2-15ab-469d-8f93-8747d31f3042.png",
+      "sha256": "7694df57ab79265857f3056dee1741cbb099d9d1ea0b288ea9f7f0f9e6464d56"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/bane-aurora.png",
+      "sha256": "fcfac04e18918477d2550498c84c14c2cbe4b67023c405b0bdfdad40469579d0"
+    }
+  ]
+}

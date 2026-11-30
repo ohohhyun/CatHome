@@ -1,0 +1,32 @@
+{
+  "id": "aria-locomotion-contact4",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 2,
+  "rows": 1,
+  "preferred": 300,
+  "targetAsset": "aria-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0
+  ],
+  "targetIndices": [
+    12
+  ],
+  "standingProbeIndices": [
+    1
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-1bb8f643-1e86-41e9-8650-99956d023e22.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/aria-neutral-reference-v11.png",
+  "guide": "art-source/anatomy2206-in-progress-v11/guides/b0d8f0fd72bc1b31118b00910c0ed58d713a3b46ab29649a6e4984e65a94d2ce-0.png",
+  "approved": false,
+  "role": "aria",
+  "bank": "run",
+  "scope": "Separate native opposite-foot contact plus actual upright density guard. Physical bone/head consistency, matte, foot/root semantics and complete gait continuity unapproved.",
+  "rawSha256": "89feb40424a130d6497daa5b9717cea48a790b5dce16e3cff3c73897c6ae796e",
+  "rawBytes": 1615667,
+  "referenceSha256": "27ffb29deb7cea0e5af3fed78d54ded727c724d2ce2b956632555c5bbb7b9eb4",
+  "guideSha256": "d9c3314edc05975ab4a53f5a3df6970ea75b046c6ed23f122d18a48208919dcb"
+}

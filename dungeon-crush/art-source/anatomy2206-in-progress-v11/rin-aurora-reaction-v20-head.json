@@ -1,0 +1,34 @@
+{
+  "id": "rin-aurora-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 210,
+  "targetAsset": "rin-aurora-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-fe7b6f21-bed5-4b57-b00b-3796c0ab9672.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/rin-aurora.png",
+  "referenceFile": "art/key-art/rin-aurora.webp",
+  "referenceSha256": "fdd7f55c77784c6509ce401f05c3056b18d3acf53002bfcddd5a0650e7d7fd8d",
+  "approved": false,
+  "repairReason": "Canonical painting source-head measurement remains1.125..1.15 after prior edit; explicit head-only correction, physical body unchanged. Full8/source/continuous re-review required.",
+  "rawSha256": "eb735fddb5e4c102a0427a9c84d2deb89705fcb23df86f15fb9b943878a6d21e",
+  "rawBytes": 2429506,
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-09fdaefd-fb1b-4935-97d1-95eb71c03789.png",
+  "guideSha256": "370923264a182d3faf466be73018a62efbcd76c38ad0a79a1185dbaf07a71968",
+  "editedFromSha256": "370923264a182d3faf466be73018a62efbcd76c38ad0a79a1185dbaf07a71968",
+  "generationInputs": "Previous retained sheet as first input; recorded canonical reference as second input. Recovered from the actual generation record during continuation.",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-09fdaefd-fb1b-4935-97d1-95eb71c03789.png",
+      "sha256": "370923264a182d3faf466be73018a62efbcd76c38ad0a79a1185dbaf07a71968"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/rin-aurora.png",
+      "sha256": "fdd7f55c77784c6509ce401f05c3056b18d3acf53002bfcddd5a0650e7d7fd8d"
+    }
+  ]
+}

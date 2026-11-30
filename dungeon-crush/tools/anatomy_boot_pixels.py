@@ -9,6 +9,35 @@ import json
 import sys
 
 
+def source_review(pixels, width, height, frames, raw_index=None):
+    """Bind reviews to generator cells, never to a bank-local animation index.
+
+    Older manifests did not export rawIndex: resolve those by exact RGBA bytes.
+    A known source with stale/missing cell evidence must not fall back silently.
+    """
+    if not frames:
+        return None
+    if len(pixels) != width * height * 4:
+        raise ValueError('Expected complete native RGBA cell bytes')
+    digest = hashlib.sha256(pixels).hexdigest()
+    if raw_index is not None:
+        review = frames.get(str(raw_index))
+        if review is None:
+            raise ValueError('Missing reviewed generator cell index')
+        # select_boot also checks review status, dimensions and complete pixels.
+        select_boot(pixels, width, height, review)
+        return review
+    matches = [q for q in frames.values()
+               if q.get('sourceCellPixelSha256') == digest
+               and (q.get('width'), q.get('height')) == (width, height)]
+    if not matches:
+        raise ValueError('No boot review matches these exact generator cell pixels')
+    contacts = {select_boot(pixels, width, height, q)[:2] for q in matches}
+    if len(contacts) != 1:
+        raise ValueError('Conflicting boot reviews for identical generator pixels')
+    return matches[0]
+
+
 def segments(pixels, width, row, left=0, right=None):
     right = width if right is None else right
     start = None

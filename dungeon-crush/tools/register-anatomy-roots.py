@@ -2,7 +2,7 @@
 from pathlib import Path
 from PIL import Image
 import numpy as np,json,statistics,math,argparse
-from anatomy_boot_pixels import select_boot
+from anatomy_boot_pixels import select_boot,source_review
 parser=argparse.ArgumentParser();parser.add_argument('--reviewed-looks',nargs='*',default=[],help='Apply non-locomotion root registration only to explicitly reviewed source looks');args=parser.parse_args();selected=set(args.reviewed_looks)
 R=Path(__file__).resolve().parents[1];A=R/'app/src/main/assets'
 def read(p):return json.loads(p.read_text())
@@ -13,7 +13,9 @@ knownLocomotionSources = {q['rawSha256'] for q in read(R/'art-source/anatomy2206
 def boot(im, rect, point):
  x,y,w,h=rect
  cell=im.crop((x,y,x+w,y+h)).convert('RGBA')
- review=bootEvidence['sources'].get(point['rawSha256'],{}).get('frames',{}).get(str(point['frame']))
+ reviews=bootEvidence['sources'].get(point['rawSha256'],{}).get('frames',{})
+ review=source_review(cell.tobytes(),w,h,reviews,point.get('rawIndex'))
+ if review is not None:point['rawIndex']=review['rawIndex']
  if point['rawSha256'] not in knownLocomotionSources and review is None:
   raise ValueError('New movement source needs source-bound semantic boot review: '+point['rawSha256'])
  return select_boot(cell.tobytes(),w,h,review)

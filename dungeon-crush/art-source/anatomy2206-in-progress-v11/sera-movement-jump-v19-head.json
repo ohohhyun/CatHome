@@ -1,0 +1,48 @@
+{
+  "id": "sera-movement-jump",
+  "kind": "movement-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 270,
+  "targetAsset": "sera-movement",
+  "offset": 16,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/sera-neutral-reference-v11.png",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-c0a5309a-f82c-48b4-88d6-465afd2d7ed6.png",
+  "approved": false,
+  "role": "sera",
+  "bank": "jump",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-eb049e54-f441-4e86-b83a-0510a08b6f2f.png",
+  "repairReason": "Previous first-eight correction overshot actual skull policy (1.125..1.2); reduce first-eight heads, preserve guard. Source/contact/physical head and continuous motion QA pending.",
+  "rawSha256": "cb4745b914ff1caa21dd7ab89f2df3a475ca6433a02ea4921dc2ce2affc96712",
+  "rawBytes": 2331239,
+  "guideSha256": "e48c136db09883e044c89483d3c85c1e6599a1069b8923faa174b6c49b7d3d2e",
+  "referenceSha256": "bbd5abb57f642f0716c5ed464ea364171ca6443f6849e7fef8aaff6c30bb65a7",
+  "editedFromSha256": "e48c136db09883e044c89483d3c85c1e6599a1069b8923faa174b6c49b7d3d2e",
+  "generationInputs": "Previous retained sheet as first input; recorded canonical reference as second input. Recovered from the actual generation record during continuation.",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-c0a5309a-f82c-48b4-88d6-465afd2d7ed6.png",
+      "sha256": "e48c136db09883e044c89483d3c85c1e6599a1069b8923faa174b6c49b7d3d2e"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/sera-neutral-reference-v11.png",
+      "sha256": "bbd5abb57f642f0716c5ed464ea364171ca6443f6849e7fef8aaff6c30bb65a7"
+    }
+  ]
+}

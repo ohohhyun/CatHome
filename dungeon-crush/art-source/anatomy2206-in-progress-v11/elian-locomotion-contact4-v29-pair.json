@@ -1,0 +1,32 @@
+{
+  "id": "elian-locomotion-contact4",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 2,
+  "rows": 1,
+  "preferred": 300,
+  "targetAsset": "elian-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0
+  ],
+  "targetIndices": [
+    12
+  ],
+  "standingProbeIndices": [
+    1
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-a8dc5850-10b4-415a-9edd-25b0b5305659.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/elian-neutral-reference-v11.png",
+  "guide": "art-source/anatomy2206-in-progress-v11/guides/5f1f8c866aee7e5aff70c0276f569d7a31e3f146c3578284a4196d5f2c2035e2-0.png",
+  "approved": false,
+  "role": "elian",
+  "bank": "run",
+  "scope": "Separate native opposite-foot contact plus actual upright density guard. Physical bone/head consistency, matte, foot/root semantics and complete gait continuity unapproved.",
+  "rawSha256": "24fbc5a17c8268740a859e53e312bb0d419de5fd6acd5f8b5539dd8e46b446af",
+  "rawBytes": 1484120,
+  "referenceSha256": "9e58be2d35514d302829dd9c54229eeb97daa4246b6327fb332414c3e6da1161",
+  "guideSha256": "96594ed7d9e5fad06709ecc506d495820975be85f3003d2032230d727f1e294c"
+}

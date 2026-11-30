@@ -1,0 +1,44 @@
+{
+  "id": "kael-locomotion-run",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 230,
+  "targetAsset": "kael-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-e5db9b63-0039-4d6a-927a-98b99faab7d1.png",
+  "approved": false,
+  "role": "kael",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-70fd3944-778e-41a5-bf2f-ac9370a86bc3.png",
+  "repairReason": "Restore true transparent sprite alpha after localized gait posture edit; all-pose QA pending",
+  "editedFromSha256": "3049c16dcd8c8e2d48611e2d800ef3504377a142c724d7cae16830f863a59bb3",
+  "generationInputs": "Background-removal edit of the immediately preceding opaque gait sheet only; canonical reference retained as authoring metadata, not an input to this background-removal call.",
+  "rawSha256": "a823dedcd1e080dac639fcb6bc2bfcc21470d99c4bd0fb646a3743f361c7c951",
+  "rawBytes": 2290644,
+  "referenceSha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b",
+  "guideSha256": "3049c16dcd8c8e2d48611e2d800ef3504377a142c724d7cae16830f863a59bb3",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-e5db9b63-0039-4d6a-927a-98b99faab7d1.png",
+      "sha256": "3049c16dcd8c8e2d48611e2d800ef3504377a142c724d7cae16830f863a59bb3"
+    }
+  ]
+}

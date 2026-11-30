@@ -42,6 +42,26 @@
     {
       "file": "art-source/anatomy2206-source-root-correction.png",
       "sha256": "e4b246bff718d87df6bc90d83d48a57207a53470ecb80d6ca7211337d4e951bb"
+    },
+    {
+      "file": "art-source/anatomy2206-source-root-review-036a427f8a112a4a.png",
+      "sha256": "036a427f8a112a4a867e80db27f9826cd7c849af37eb9fdeb66545d88426dc62"
+    },
+    {
+      "file": "art-source/anatomy2206-source-root-review-bf464330cebd04d9.png",
+      "sha256": "bf464330cebd04d9dedf08ce633207693d0744d32209745eb84271e35a630809"
+    },
+    {
+      "file": "art-source/anatomy2206-source-root-review-c83d41c45912af7a.png",
+      "sha256": "c83d41c45912af7a53e5ed2d406d1bc61854eb3e2a3ef74d94b048786f4b0a51"
+    },
+    {
+      "file": "art-source/anatomy2206-source-root-correction.png",
+      "sha256": "e4b246bff718d87df6bc90d83d48a57207a53470ecb80d6ca7211337d4e951bb"
+    },
+    {
+      "file": "art-source/anatomy2206-aria-pelvis-reviewed-c9c708d138d090c9.png",
+      "sha256": "c9c708d138d090c9a3ae7233769ccc4a9d665054cef4ba3a0e31d878d01177f3"
     }
   ],
   "sources": {
@@ -2187,6 +2207,180 @@
             ]
           ],
           "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        }
+      }
+    },
+    "c7058fa25d04fe68cc616617a294e669ebd72f51525eb38606c3f4a5932eb1ad": {
+      "id": "aria",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "rawSha256": "c7058fa25d04fe68cc616617a294e669ebd72f51525eb38606c3f4a5932eb1ad",
+          "rawIndex": 0,
+          "width": 258,
+          "height": 482,
+          "sourceCellPixelSha256": "73052a5863042d496723d1398a4edb3385dcb62c2a7223fcded8939b74ca1593",
+          "root": [
+            147.41677856445312,
+            222.83596801757812
+          ],
+          "pelvisRegions": [
+            [
+              123,
+              200,
+              172,
+              245
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "1": {
+          "reviewed": true,
+          "rawSha256": "c7058fa25d04fe68cc616617a294e669ebd72f51525eb38606c3f4a5932eb1ad",
+          "rawIndex": 1,
+          "width": 292,
+          "height": 477,
+          "sourceCellPixelSha256": "f1d33468c0bff258fbf7dd058c711f8b775db0728ca430fd71ed2512e31e68ad",
+          "root": [
+            167.34690856933594,
+            221.63815307617188
+          ],
+          "pelvisRegions": [
+            [
+              143,
+              199,
+              192,
+              244
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "2": {
+          "reviewed": true,
+          "rawSha256": "c7058fa25d04fe68cc616617a294e669ebd72f51525eb38606c3f4a5932eb1ad",
+          "rawIndex": 2,
+          "width": 330,
+          "height": 460,
+          "sourceCellPixelSha256": "dd40dd527616a7625bcf498d156b4440aa96a02084dbe08e94f26cf4c862da92",
+          "root": [
+            168.24977111816406,
+            214.42147827148438
+          ],
+          "pelvisRegions": [
+            [
+              144,
+              192,
+              193,
+              237
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "3": {
+          "reviewed": true,
+          "rawSha256": "c7058fa25d04fe68cc616617a294e669ebd72f51525eb38606c3f4a5932eb1ad",
+          "rawIndex": 3,
+          "width": 414,
+          "height": 422,
+          "sourceCellPixelSha256": "915891c0e2207c33a05cf1450e89c656ee72a68c2af299f1a452c3851d45d9d2",
+          "root": [
+            184.6005859375,
+            202.84286499023438
+          ],
+          "pelvisRegions": [
+            [
+              160,
+              180,
+              209,
+              225
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "4": {
+          "reviewed": true,
+          "rawSha256": "c7058fa25d04fe68cc616617a294e669ebd72f51525eb38606c3f4a5932eb1ad",
+          "rawIndex": 4,
+          "width": 365,
+          "height": 439,
+          "sourceCellPixelSha256": "bf7132101edef701fe0ddfd157eaa42e05b4968fa8d4393408260370dbe53a7c",
+          "root": [
+            184.0,
+            226.0
+          ],
+          "pelvisRegions": [
+            [
+              165,
+              205,
+              205,
+              250
+            ]
+          ],
+          "note": "Actual native pelvis/hip region under the belt reviewed; secondary model breast/sleeve point rejected. Guard root uses the same anatomical hip location as the initial stance."
+        },
+        "5": {
+          "reviewed": true,
+          "rawSha256": "c7058fa25d04fe68cc616617a294e669ebd72f51525eb38606c3f4a5932eb1ad",
+          "rawIndex": 5,
+          "width": 323,
+          "height": 472,
+          "sourceCellPixelSha256": "6e2e966ef15ab28ce8f1d172355dc032e0e3bd8e3ddc362ee5e496c92bbcfc17",
+          "root": [
+            179.712646484375,
+            220.37245178222656
+          ],
+          "pelvisRegions": [
+            [
+              155,
+              198,
+              204,
+              243
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "6": {
+          "reviewed": true,
+          "rawSha256": "c7058fa25d04fe68cc616617a294e669ebd72f51525eb38606c3f4a5932eb1ad",
+          "rawIndex": 6,
+          "width": 295,
+          "height": 488,
+          "sourceCellPixelSha256": "490b88e8126b343458e9b80a6fea33f9668293cbc0c365bfd3d5e34a74abeb18",
+          "root": [
+            165.953369140625,
+            220.54931640625
+          ],
+          "pelvisRegions": [
+            [
+              141,
+              198,
+              190,
+              243
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "7": {
+          "reviewed": true,
+          "rawSha256": "c7058fa25d04fe68cc616617a294e669ebd72f51525eb38606c3f4a5932eb1ad",
+          "rawIndex": 7,
+          "width": 260,
+          "height": 493,
+          "sourceCellPixelSha256": "cda155b949b45bbf4af0da6268c05c43a24f8b435c2e2caf11cfa3da32a3e265",
+          "root": [
+            151.0,
+            242.0
+          ],
+          "pelvisRegions": [
+            [
+              130,
+              225,
+              177,
+              262
+            ]
+          ],
+          "note": "Actual native pelvis/hip region under the belt reviewed; secondary model breast/sleeve point rejected. Guard root uses the same anatomical hip location as the initial stance."
         }
       }
     }

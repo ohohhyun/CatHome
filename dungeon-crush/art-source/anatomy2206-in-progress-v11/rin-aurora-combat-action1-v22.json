@@ -1,0 +1,23 @@
+{
+  "id": "rin-aurora-combat-action1",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 260,
+  "targetAsset": "rin-aurora-combat",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-0ae1b2be-6581-4dfd-b038-266e62e96ab4.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/rin-aurora-neutral-reference-v21.png",
+  "guide": "art-source/anatomy2206-in-progress-v11/guides/rin-combat-guide8-1-v11.png",
+  "weaponFamily": "long-spear",
+  "neutralSourceSha256": "eb735fddb5e4c102a0427a9c84d2deb89705fcb23df86f15fb9b943878a6d21e",
+  "approved": false,
+  "scope": "New native8-pose source candidate only; anatomy/weapon/matte/contact/root/continuous-motion review required.",
+  "rawSha256": "8a1839749cdbdad982d16be4c769dbbf43afa15ff6ebf6dab1a9a68726a31b20",
+  "rawBytes": 1988145,
+  "referenceSha256": "fd4b4ffec2d6496ae162d2bfaf1722ad99381f10bd9eb6c0f5730e1e00d9487c",
+  "guideSha256": "7ee4a64c2b5e4b5cd7430b9e44bcb35b784bd9c3141adccd36af9f9c50858f74"
+}

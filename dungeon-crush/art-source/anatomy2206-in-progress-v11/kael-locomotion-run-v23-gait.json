@@ -1,0 +1,40 @@
+{
+  "id": "kael-locomotion-run",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 220,
+  "targetAsset": "kael-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-3f10963e-07d7-4c4e-82d5-64e9be1c9697.png",
+  "approved": false,
+  "role": "kael",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-e5db9b63-0039-4d6a-927a-98b99faab7d1.png",
+  "repairReason": "Correct raw6 opposite-half-cycle torso and knee posture; actual Canvas head continuity failed by 13.879 world pixels; full-source revalidation pending",
+  "editedFromSha256": "83758aabc0a2ea6cd72f1bf087a6ec681709e8633915b469c71694e058a03a42",
+  "generationInputs": "Existing retained sprite sheet as first image; recorded canonical reference as second image.",
+  "rawSha256": "3049c16dcd8c8e2d48611e2d800ef3504377a142c724d7cae16830f863a59bb3",
+  "rawBytes": 2076599,
+  "referenceSha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b",
+  "guideSha256": "83758aabc0a2ea6cd72f1bf087a6ec681709e8633915b469c71694e058a03a42",
+  "rejected": true,
+  "rejectionReason": "Opaque RGB studio background; rejected for sprite assembly. Posture edit was retained solely as the input to a subsequent transparent-background repair."
+}

@@ -1,0 +1,35 @@
+{
+  "approved": false,
+  "scope": "Actual wrong-row component packing reproducer; corrected private isolation candidate only, not current game art approval.",
+  "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-c7492e74-9d46-412a-87d4-04bd298a27dd.png",
+  "rawSha256": "8bf826831f1e3e3a5f53bb0cd6019eaf14ad48cbd9b479e242af7c6fb37ea6eb",
+  "rawIndex": 1,
+  "actualGeneratorGrid": [
+    4,
+    2
+  ],
+  "neighborRawIndex": 5,
+  "mainLastOpaqueRow": 350,
+  "unrelatedOpaquePixelsBefore": 19,
+  "unrelatedOpaquePixelsAfter": 0,
+  "visibleAlphaChangesWithinBodyRows": 47,
+  "opaqueRgbChanges": 0,
+  "unchangedNativeOrigin": [
+    685,
+    9
+  ],
+  "before": {
+    "file": "tests/fixtures/anatomy2206/rin-noel-neighbor-before.png",
+    "sha256": "65f246ac47471d686197c050fa461784cc4d61a401d7f8f696b69e4ff795e7be",
+    "sourceCellPixelSha256": "d189624e2322221df0c804ef1b560363f505ae20ed4cea0dbdd6db501a1d9c2b",
+    "width": 303,
+    "height": 401
+  },
+  "after": {
+    "file": "tests/fixtures/anatomy2206/rin-noel-neighbor-after.png",
+    "sha256": "d3887f417202ef077d717ce2f482e1c8966e09402077c046bb1872ecc62efe7a",
+    "sourceCellPixelSha256": "9449e3eb65e6bc3f466bfd8c882c562e8d4989b7ab260a2cb5ddf56d9f53c8ee",
+    "width": 303,
+    "height": 361
+  }
+}

@@ -1,9 +1,9 @@
 {
   "version": 3,
   "scope": "Native boot/body contact semantics only. Updated basic reaction48 and four9-pose movement sources per class, including24 upright density guards. Existing reviewed contacts retained. Anatomy and continuous animation remain unapproved.",
-  "reviewedAt": "2026-11-30T06:03:29.560421+00:00",
-  "evidenceFile": "art-source/anatomy2206-motion-support-review-abb497786cd4e2dd.png",
-  "evidenceSha256": "abb497786cd4e2dd606370e3f36a258781fd8c5a5e45f502135b6f84f14f96dc",
+  "reviewedAt": "2026-11-30T07:18:02.740767+00:00",
+  "evidenceFile": "art-source/anatomy2206-motion-support-review-933f2374a8bef04c.png",
+  "evidenceSha256": "933f2374a8bef04cad1f8a94efeca5d31d6fe5216a75aa6d69b460d52c165b8c",
   "sources": {
     "ab56907c2e703937d4c51a6a53071a2a1411b774dd51b1bc8d116a7e92c347c1": {
       "id": "kael",
@@ -8068,6 +8068,606 @@
           "sole": 460
         }
       }
+    },
+    "370923264a182d3faf466be73018a62efbcd76c38ad0a79a1185dbaf07a71968": {
+      "id": "rin-aurora",
+      "bank": "reaction",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 309,
+          "height": 486,
+          "sourceCellPixelSha256": "f83dacc1dbc170e4261cafa34af1092f84a6a44a34954a5cfa2df1984abec62e",
+          "bootRegions": [
+            [
+              0,
+              267,
+              309,
+              486
+            ]
+          ],
+          "sole": 475,
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 309,
+          "height": 486,
+          "sourceCellPixelSha256": "041c1ee2a4a52ec414f609455384dde0cc0bf0cb02ebd781a04a231bbcc0341f",
+          "bootRegions": [
+            [
+              0,
+              267,
+              309,
+              486
+            ]
+          ],
+          "sole": 475,
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 299,
+          "height": 486,
+          "sourceCellPixelSha256": "61ec17356f299ac9656dad50147cac67639e0e60ea159400eec19eff33608de2",
+          "bootRegions": [
+            [
+              0,
+              267,
+              299,
+              486
+            ]
+          ],
+          "sole": 475,
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 303,
+          "height": 486,
+          "sourceCellPixelSha256": "1126da0c4106f6c8f98a8cfdc4048ecb07aab10c7e30fba6a551cc76eecad813",
+          "bootRegions": [
+            [
+              0,
+              267,
+              303,
+              486
+            ]
+          ],
+          "sole": 475,
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 323,
+          "height": 481,
+          "sourceCellPixelSha256": "059fc40482510f7ae4f772fe4a564d2f410a217c9c021f7cbdbcd844b3c2e8ab",
+          "bootRegions": [
+            [
+              0,
+              264,
+              323,
+              481
+            ]
+          ],
+          "sole": 470,
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 350,
+          "height": 478,
+          "sourceCellPixelSha256": "55fb43d6754292e4428c80ee8a39cb7222d603fdca4eed72dd5ec03e852f7d17",
+          "bootRegions": [
+            [
+              0,
+              262,
+              350,
+              478
+            ]
+          ],
+          "sole": 467,
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        },
+        "6": {
+          "reviewed": true,
+          "width": 337,
+          "height": 449,
+          "sourceCellPixelSha256": "f37e900bd2a0cfb2d8d76092126afe95094a9129c5aa8af4158833f82c755a30",
+          "bootRegions": [
+            [
+              0,
+              246,
+              337,
+              449
+            ]
+          ],
+          "sole": 438,
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        },
+        "7": {
+          "reviewed": true,
+          "width": 385,
+          "height": 354,
+          "sourceCellPixelSha256": "546e7396825b938920907f28f69231e08ac19d6d89e9a387bb3f065448ef19ad",
+          "bootRegions": [
+            [
+              0,
+              194,
+              385,
+              354
+            ]
+          ],
+          "sole": 339,
+          "rawIndex": 7,
+          "supportKind": "grounded-body",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        }
+      }
+    },
+    "7fd56bf202c03da514f5082d2c4c7a0765bd0c7cc78aefd79aca02df1a5622b7": {
+      "id": "rin-ember",
+      "bank": "reaction",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 348,
+          "height": 498,
+          "sourceCellPixelSha256": "3db6e551d6e6519776df40aadf73379a3c3c793b57d32fd1504e6dcbb464d32d",
+          "bootRegions": [
+            [
+              0,
+              273,
+              348,
+              498
+            ]
+          ],
+          "sole": 487,
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 344,
+          "height": 498,
+          "sourceCellPixelSha256": "dc853f6129b6c2d19fa2aa4de358b6c31bfdef6c78bfd2cff5ccdfc159596b6c",
+          "bootRegions": [
+            [
+              0,
+              273,
+              344,
+              498
+            ]
+          ],
+          "sole": 486,
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 345,
+          "height": 498,
+          "sourceCellPixelSha256": "0ac4855dcaed31d07be17b9c009b76a766d84a1b223029686a8d5ac21f715289",
+          "bootRegions": [
+            [
+              0,
+              273,
+              345,
+              498
+            ]
+          ],
+          "sole": 486,
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 343,
+          "height": 500,
+          "sourceCellPixelSha256": "f74b43b9ae743d799dab54fcf309ee443e5abdfa32f24f01620f3be558749884",
+          "bootRegions": [
+            [
+              0,
+              275,
+              343,
+              500
+            ]
+          ],
+          "sole": 488,
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 344,
+          "height": 497,
+          "sourceCellPixelSha256": "c441c4be708e4a4868b989179bbb7cbfcb4fdc658ac33e449c74b3893ab847cf",
+          "bootRegions": [
+            [
+              0,
+              273,
+              344,
+              497
+            ]
+          ],
+          "sole": 486,
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 372,
+          "height": 496,
+          "sourceCellPixelSha256": "5029b8f67c15753268928982fd4bd9f9afa79ded40b03831fce5051ed932ddc5",
+          "bootRegions": [
+            [
+              0,
+              272,
+              372,
+              496
+            ]
+          ],
+          "sole": 484,
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        },
+        "6": {
+          "reviewed": true,
+          "width": 379,
+          "height": 476,
+          "sourceCellPixelSha256": "0022a5f5fb2a6fd0518d3d7e1075dc92dd36cb84c28af9afdf1e648119068ad6",
+          "bootRegions": [
+            [
+              0,
+              261,
+              379,
+              476
+            ]
+          ],
+          "sole": 464,
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        },
+        "7": {
+          "reviewed": true,
+          "width": 411,
+          "height": 355,
+          "sourceCellPixelSha256": "55a2b447ed3e7622ca558e3e30b93584a1fa18781600369b491e9cdd8e6bf4e3",
+          "bootRegions": [
+            [
+              0,
+              195,
+              411,
+              355
+            ]
+          ],
+          "sole": 341,
+          "rawIndex": 7,
+          "supportKind": "grounded-body",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        }
+      }
+    },
+    "7694df57ab79265857f3056dee1741cbb099d9d1ea0b288ea9f7f0f9e6464d56": {
+      "id": "bane-aurora",
+      "bank": "reaction",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 257,
+          "height": 450,
+          "sourceCellPixelSha256": "976d8f7f5a1b44bfc2f91e4d49e89766e2bc9ded1032ed61abe708eaeb9a7cba",
+          "bootRegions": [
+            [
+              0,
+              247,
+              257,
+              450
+            ]
+          ],
+          "sole": 439,
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 257,
+          "height": 450,
+          "sourceCellPixelSha256": "5b96b95579f805ad70d82c5789a24d382f4e02d1ab5f164336a5f0c59c7eea97",
+          "bootRegions": [
+            [
+              0,
+              247,
+              257,
+              450
+            ]
+          ],
+          "sole": 439,
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 256,
+          "height": 450,
+          "sourceCellPixelSha256": "c87ab5b2429d41f17cd2bcdc0a9e4049f3d9afe2a92cfe4d4a13af189e7129aa",
+          "bootRegions": [
+            [
+              0,
+              247,
+              256,
+              450
+            ]
+          ],
+          "sole": 439,
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 256,
+          "height": 450,
+          "sourceCellPixelSha256": "f6a87340d96a8a8aafe519b9524c148547032e65a1522c25abecf88982e0ea39",
+          "bootRegions": [
+            [
+              0,
+              247,
+              256,
+              450
+            ]
+          ],
+          "sole": 439,
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 279,
+          "height": 443,
+          "sourceCellPixelSha256": "26a531181d3ac491abd332e5efc5dd1ca4d5b3f2d2c423d5b641671e28e0939e",
+          "bootRegions": [
+            [
+              0,
+              243,
+              279,
+              443
+            ]
+          ],
+          "sole": 432,
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 288,
+          "height": 442,
+          "sourceCellPixelSha256": "8e09fbc8f7bc0577f8db23bae705c59119266cb7f61a33ad833b7abb0958caf7",
+          "bootRegions": [
+            [
+              0,
+              243,
+              288,
+              442
+            ]
+          ],
+          "sole": 430,
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        },
+        "6": {
+          "reviewed": true,
+          "width": 282,
+          "height": 424,
+          "sourceCellPixelSha256": "2c9817ab36c0781411c4b1004e827479fe05849b76b14cab26bd2f24bd81b031",
+          "bootRegions": [
+            [
+              0,
+              233,
+              282,
+              424
+            ]
+          ],
+          "sole": 412,
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        },
+        "7": {
+          "reviewed": true,
+          "width": 347,
+          "height": 306,
+          "sourceCellPixelSha256": "c0d03e087f188f5e5c818637b5c08e18b35c0940a12e6d58b55bbf3caa5be2f8",
+          "bootRegions": [
+            [
+              0,
+              168,
+              347,
+              306
+            ]
+          ],
+          "sole": 295,
+          "rawIndex": 7,
+          "supportKind": "grounded-body",
+          "note": "All24 native body/contact poses visually reviewed. Actual Rin Aurora skirt/ankle and Ember kneel corrections checked against full painted boots/body. Contact-only approval; anatomy and continuous motion remain unapproved."
+        }
+      }
+    },
+    "c7058fa25d04fe68cc616617a294e669ebd72f51525eb38606c3f4a5932eb1ad": {
+      "id": "aria",
+      "bank": "combo2",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 258,
+          "height": 482,
+          "sourceCellPixelSha256": "73052a5863042d496723d1398a4edb3385dcb62c2a7223fcded8939b74ca1593",
+          "bootRegions": [
+            [
+              0,
+              265,
+              258,
+              482
+            ]
+          ],
+          "sole": 470,
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "All8 complete native staff poses and real boot/toe contacts visually inspected. Contact-only approval; pelvis labels and strict guard-head checks are separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 292,
+          "height": 477,
+          "sourceCellPixelSha256": "f1d33468c0bff258fbf7dd058c711f8b775db0728ca430fd71ed2512e31e68ad",
+          "bootRegions": [
+            [
+              0,
+              262,
+              292,
+              477
+            ]
+          ],
+          "sole": 465,
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "All8 complete native staff poses and real boot/toe contacts visually inspected. Contact-only approval; pelvis labels and strict guard-head checks are separate."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 330,
+          "height": 460,
+          "sourceCellPixelSha256": "dd40dd527616a7625bcf498d156b4440aa96a02084dbe08e94f26cf4c862da92",
+          "bootRegions": [
+            [
+              0,
+              253,
+              330,
+              460
+            ]
+          ],
+          "sole": 448,
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "All8 complete native staff poses and real boot/toe contacts visually inspected. Contact-only approval; pelvis labels and strict guard-head checks are separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 414,
+          "height": 422,
+          "sourceCellPixelSha256": "915891c0e2207c33a05cf1450e89c656ee72a68c2af299f1a452c3851d45d9d2",
+          "bootRegions": [
+            [
+              0,
+              232,
+              414,
+              422
+            ]
+          ],
+          "sole": 410,
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "All8 complete native staff poses and real boot/toe contacts visually inspected. Contact-only approval; pelvis labels and strict guard-head checks are separate."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 365,
+          "height": 439,
+          "sourceCellPixelSha256": "bf7132101edef701fe0ddfd157eaa42e05b4968fa8d4393408260370dbe53a7c",
+          "bootRegions": [
+            [
+              0,
+              241,
+              365,
+              439
+            ]
+          ],
+          "sole": 427,
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "All8 complete native staff poses and real boot/toe contacts visually inspected. Contact-only approval; pelvis labels and strict guard-head checks are separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 323,
+          "height": 472,
+          "sourceCellPixelSha256": "6e2e966ef15ab28ce8f1d172355dc032e0e3bd8e3ddc362ee5e496c92bbcfc17",
+          "bootRegions": [
+            [
+              0,
+              259,
+              323,
+              472
+            ]
+          ],
+          "sole": 460,
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "All8 complete native staff poses and real boot/toe contacts visually inspected. Contact-only approval; pelvis labels and strict guard-head checks are separate."
+        },
+        "6": {
+          "reviewed": true,
+          "width": 295,
+          "height": 488,
+          "sourceCellPixelSha256": "490b88e8126b343458e9b80a6fea33f9668293cbc0c365bfd3d5e34a74abeb18",
+          "bootRegions": [
+            [
+              0,
+              268,
+              295,
+              488
+            ]
+          ],
+          "sole": 476,
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "All8 complete native staff poses and real boot/toe contacts visually inspected. Contact-only approval; pelvis labels and strict guard-head checks are separate."
+        },
+        "7": {
+          "reviewed": true,
+          "width": 260,
+          "height": 493,
+          "sourceCellPixelSha256": "cda155b949b45bbf4af0da6268c05c43a24f8b435c2e2caf11cfa3da32a3e265",
+          "bootRegions": [
+            [
+              0,
+              271,
+              260,
+              493
+            ]
+          ],
+          "sole": 482,
+          "rawIndex": 7,
+          "supportKind": "boot",
+          "note": "All8 complete native staff poses and real boot/toe contacts visually inspected. Contact-only approval; pelvis labels and strict guard-head checks are separate."
+        }
+      }
     }
   },
   "reviewNote": "All198 actual selected contact points were visually rechecked with green source-pixel markers after correcting the Aria11 robe false positive. Source and cell hashes remain binding.",
@@ -8087,6 +8687,26 @@
     {
       "evidenceFile": "art-source/anatomy2206-paid-sera-support-b5fb9c275d9a1378.png",
       "evidenceSha256": "b5fb9c275d9a1378b3dea5d46ebcab5614aac9c36ced3c6fcf8cb40a0e0e2865"
+    },
+    {
+      "evidenceFile": "art-source/anatomy2206-motion-support-review-abb497786cd4e2dd.png",
+      "evidenceSha256": "abb497786cd4e2dd606370e3f36a258781fd8c5a5e45f502135b6f84f14f96dc"
+    },
+    {
+      "evidenceFile": "art-source/anatomy2206-motion-support-review-21861bcb8888a72b.png",
+      "evidenceSha256": "21861bcb8888a72b9ed6b2614550ee01def0b3cf4fb3f3ffaf6b5adb8d2ec9b8"
+    },
+    {
+      "evidenceFile": "art-source/anatomy2206-paid-neutral-support-06f6f4639b8766f2.png",
+      "evidenceSha256": "06f6f4639b8766f206ff91dd75b6d397321354ff18efd222535e7333b7da7e1e"
+    },
+    {
+      "evidenceFile": "art-source/anatomy2206-motion-support-review-2179a223743cf71e.png",
+      "evidenceSha256": "2179a223743cf71ec8108814d6b94a6ad894fc0ec046b12d42323e48875d985b"
+    },
+    {
+      "evidenceFile": "art-source/anatomy2206-aria-guard-contact-dba3ad67f00b6302.png",
+      "evidenceSha256": "dba3ad67f00b630293668f41eef0c3dfff58bb0d92bf56cf4879480439b5535d"
     }
   ],
   "correctionsEvidence": {

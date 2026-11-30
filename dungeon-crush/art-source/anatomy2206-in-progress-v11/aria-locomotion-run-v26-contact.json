@@ -1,0 +1,47 @@
+{
+  "id": "aria-locomotion-run",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 230,
+  "targetAsset": "aria-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-6a7ab272-02e6-4a86-a2a3-3fef44a79e6b.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/e9db675820aad85e9596ad49ef107912f195a4e874a17013991208e53eabe342-0.png",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-47ae8956-e375-4439-8716-0da1ba8c144e.png",
+  "approved": false,
+  "repairReason": "Replace center contact from actual opposite contact reference; full-source posture revalidation pending",
+  "editedFromSha256": "e9db675820aad85e9596ad49ef107912f195a4e874a17013991208e53eabe342",
+  "generationInputs": "First image: prior retained 3x3 sheet. Second image: exact native-resolution top-left contact pose crop, not the canonical painting.",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-47ae8956-e375-4439-8716-0da1ba8c144e.png",
+      "sha256": "e9db675820aad85e9596ad49ef107912f195a4e874a17013991208e53eabe342"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/e9db675820aad85e9596ad49ef107912f195a4e874a17013991208e53eabe342-0.png",
+      "sha256": "670d30406418d51c8c117d66f38b581569a73a76d7a26606920f2980eedcb888"
+    }
+  ],
+  "rawSha256": "b0d8f0fd72bc1b31118b00910c0ed58d713a3b46ab29649a6e4984e65a94d2ce",
+  "rawBytes": 2515648,
+  "referenceSha256": "670d30406418d51c8c117d66f38b581569a73a76d7a26606920f2980eedcb888",
+  "guideSha256": "e9db675820aad85e9596ad49ef107912f195a4e874a17013991208e53eabe342",
+  "canonicalReference": "art-source/anatomy2206-in-progress-v11/guides/aria-neutral-reference-v11.png"
+}

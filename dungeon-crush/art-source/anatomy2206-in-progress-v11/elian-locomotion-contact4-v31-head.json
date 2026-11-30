@@ -1,0 +1,41 @@
+{
+  "id": "elian-locomotion-contact4",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 2,
+  "rows": 1,
+  "preferred": 320,
+  "targetAsset": "elian-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0
+  ],
+  "targetIndices": [
+    12
+  ],
+  "standingProbeIndices": [
+    1
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-c2edc6ce-863d-4c5f-b6b4-c17e08e38665.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/elian-neutral-reference-v11.png",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-b60eeb1c-855a-4a56-8bbd-de0b87b3ec56.png",
+  "approved": false,
+  "role": "elian",
+  "bank": "run",
+  "scope": "Separate native opposite-foot contact plus actual upright density guard. Physical bone/head consistency, matte, foot/root semantics and complete gait continuity unapproved.",
+  "repairReason": "Correct measured upright skull1.125 at constant body units; preserve repaired contact posture; full-pair review pending",
+  "editedFromSha256": "338deca33ac5d31c1bfd478d6f6f29b0ad3a4094a0a84e9bc61cd7784a1333e0",
+  "generationInputs": "Existing retained sprite sheet as first image; recorded canonical reference as second image.",
+  "actualImageInputs": [
+    {
+      "path": "/workspace/generated_images/exec-a8dc5850-10b4-415a-9edd-25b0b5305659.png",
+      "sha256": "24fbc5a17c8268740a859e53e312bb0d419de5fd6acd5f8b5539dd8e46b446af"
+    }
+  ],
+  "rawSha256": "afa2eb7ce23459abe88797f213fdcf4045586ca7fb5f5b918ffeacdfdd454481",
+  "rawBytes": 1501812,
+  "referenceSha256": "9e58be2d35514d302829dd9c54229eeb97daa4246b6327fb332414c3e6da1161",
+  "guideSha256": "338deca33ac5d31c1bfd478d6f6f29b0ad3a4094a0a84e9bc61cd7784a1333e0"
+}

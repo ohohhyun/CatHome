@@ -1,0 +1,42 @@
+{
+  "id": "aria-locomotion-run",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 210,
+  "targetAsset": "aria-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-006f912f-3d12-4991-b535-262615ec72ba.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/aria-neutral-reference-v11.png",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-a3fd473d-a965-4b50-9858-2a691d67eb4f.png",
+  "approved": false,
+  "repairReason": "Restore true transparent sprite alpha after localized gait posture edit; all-pose QA pending",
+  "editedFromSha256": "772bd7031e1f1a991a25a190dfa1ab1e0c12f0e1aea6a2515ef8e137e1c79272",
+  "generationInputs": "Background-removal edit of the immediately preceding opaque gait sheet only; canonical reference retained as authoring metadata, not an input to this background-removal call.",
+  "rawSha256": "3d1b53c8fdd804431f79080a32079fec4e133ad100b6810d6edba57229dc5ea3",
+  "rawBytes": 2473491,
+  "referenceSha256": "27ffb29deb7cea0e5af3fed78d54ded727c724d2ce2b956632555c5bbb7b9eb4",
+  "guideSha256": "772bd7031e1f1a991a25a190dfa1ab1e0c12f0e1aea6a2515ef8e137e1c79272",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-a3fd473d-a965-4b50-9858-2a691d67eb4f.png",
+      "sha256": "772bd7031e1f1a991a25a190dfa1ab1e0c12f0e1aea6a2515ef8e137e1c79272"
+    }
+  ]
+}

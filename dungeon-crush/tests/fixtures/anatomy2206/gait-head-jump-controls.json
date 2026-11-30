@@ -1,0 +1,71 @@
+{
+  "scope": "Actual old Kael running poses5/6 reproduce a13.88-world-pixel discontinuity at fixed body size; no source scaling.",
+  "samples": [
+    {
+      "frame": 5,
+      "file": "tests/fixtures/anatomy2206/kael-run-head-jump-5.png",
+      "sha256": "5b09b6e76e442aabefe03148a9a14f222404d34c1572f08a40cb39d8166a0771",
+      "sourceCellPixelSha256": "13e08a1dd5fb0dd0aa21be1f7b601c9a1b2b1286a2021021a9aef0a58d1aa2eb",
+      "eye": [
+        259.83189392089844,
+        38.5077018737793
+      ],
+      "pivotY": 385.0345,
+      "reference": 510.522016,
+      "rawSha256": "83758aabc0a2ea6cd72f1bf087a6ec681709e8633915b469c71694e058a03a42",
+      "normalizedHeadY": -176.48008252168577,
+      "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-3f10963e-07d7-4c4e-82d5-64e9be1c9697.png"
+    },
+    {
+      "frame": 6,
+      "file": "tests/fixtures/anatomy2206/kael-run-head-jump-6.png",
+      "sha256": "df37bcdfc547b97e5474b94081e2daaf4be79151fca4f666e7ad2651954e9da9",
+      "sourceCellPixelSha256": "07f07bd621d568d5a005e111ece4e14f6f5407ba7d5b578edb458f3675618831",
+      "eye": [
+        257.5964889526367,
+        38.22165298461914
+      ],
+      "pivotY": 412.0,
+      "reference": 510.522016,
+      "rawSha256": "83758aabc0a2ea6cd72f1bf087a6ec681709e8633915b469c71694e058a03a42",
+      "normalizedHeadY": -190.35882327942352,
+      "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-3f10963e-07d7-4c4e-82d5-64e9be1c9697.png"
+    }
+  ],
+  "expectedMaximumAdjacent": 13.878740757737745,
+  "correctedSamples": [
+    {
+      "frame": 5,
+      "file": "tests/fixtures/anatomy2206/kael-run-corrected-5.png",
+      "sha256": "23db61a65c1c2b3a64ff1c50b9efe73cdbef723c2d5b18283210977c5793e821",
+      "sourceCellPixelSha256": "e2784cc1ca1d8f3fbea96a55dd2baff276d306d83d37c3c073503bf9fcc6d8a3",
+      "eye": [
+        261.9408721923828,
+        39.07409858703613
+      ],
+      "pivotY": 387.5826,
+      "reference": 510.967662,
+      "rawSha256": "a823dedcd1e080dac639fcb6bc2bfcc21470d99c4bd0fb646a3743f361c7c951",
+      "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-70fd3944-778e-41a5-bf2f-ac9370a86bc3.png",
+      "normalizedHeadY": -177.3345303550161,
+      "actualCanvasNormalizedHeadY": -177.3345303550161
+    },
+    {
+      "frame": 6,
+      "file": "tests/fixtures/anatomy2206/kael-run-corrected-6.png",
+      "sha256": "d20b2af21d1f3c68d4e06803d149899213ff27377c3ce4b61756df76e38ee514",
+      "sourceCellPixelSha256": "bccd4ef76d83386395ddf08964e2c7df6bab6918d393cde7816aa0044e0db986",
+      "eye": [
+        258.0527038574219,
+        38.49739074707031
+      ],
+      "pivotY": 393.0,
+      "reference": 510.967662,
+      "rawSha256": "a823dedcd1e080dac639fcb6bc2bfcc21470d99c4bd0fb646a3743f361c7c951",
+      "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-70fd3944-778e-41a5-bf2f-ac9370a86bc3.png",
+      "normalizedHeadY": -180.38456297800255,
+      "actualCanvasNormalizedHeadY": -180.38456297800258
+    }
+  ],
+  "correctionScope": "Actual native contact/flight posture correction measured in an unapproved v28 candidate. Actual Canvas coordinate agrees with native-source projection; this is continuity evidence, not whole-source anatomy approval."
+}

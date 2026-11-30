@@ -1,0 +1,41 @@
+{
+  "id": "elian-locomotion-contact4",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 2,
+  "rows": 1,
+  "preferred": 330,
+  "targetAsset": "elian-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0
+  ],
+  "targetIndices": [
+    12
+  ],
+  "standingProbeIndices": [
+    1
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-156a9692-4d09-4e34-859e-89250032db2e.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/elian-neutral-reference-v11.png",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-c2edc6ce-863d-4c5f-b6b4-c17e08e38665.png",
+  "approved": false,
+  "role": "elian",
+  "bank": "run",
+  "scope": "Separate native opposite-foot contact plus actual upright density guard. Physical bone/head consistency, matte, foot/root semantics and complete gait continuity unapproved.",
+  "repairReason": "Subtle supporting-knee/hip flexion at constant bone/head units; physical continuity and full-source review pending",
+  "editedFromSha256": "afa2eb7ce23459abe88797f213fdcf4045586ca7fb5f5b918ffeacdfdd454481",
+  "generationInputs": "Only image input was the preceding two-pose source; canonical reference is retained authoring metadata.",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-c2edc6ce-863d-4c5f-b6b4-c17e08e38665.png",
+      "sha256": "afa2eb7ce23459abe88797f213fdcf4045586ca7fb5f5b918ffeacdfdd454481"
+    }
+  ],
+  "rawSha256": "c8e955e36858dac23d1b71a2cca36d6283c8775ba7f9563d371792a38bf344fb",
+  "rawBytes": 1476491,
+  "referenceSha256": "9e58be2d35514d302829dd9c54229eeb97daa4246b6327fb332414c3e6da1161",
+  "guideSha256": "afa2eb7ce23459abe88797f213fdcf4045586ca7fb5f5b918ffeacdfdd454481"
+}
