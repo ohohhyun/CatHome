@@ -1,0 +1,1072 @@
+{
+  "releaseApproved": false,
+  "selectionSources": [
+    {
+      "id": "rin-noel",
+      "selectionSourceReviewed": true,
+      "releaseApproved": false,
+      "source": {
+        "file": "art-source/anatomy2206-selection-candidates/exec-b1f62a8c-7fd2-427b-b9ba-f860fcf3b857.png",
+        "sha256": "21f8e64a8078a923c5570d840d5be53a5897421e17ec2ae9f117c1861d9f7414",
+        "width": 1024,
+        "height": 1536
+      },
+      "input": [
+        {
+          "file": "art-source/anatomy2206-selection-candidates/rin-noel-canonical.png",
+          "sha256": "29368dca9178bdbc7732878893132ba4d305d8c9905856b0ba3338e4913b7289"
+        }
+      ],
+      "previousSelectionMarker": {
+        "src": "art/key-art/rin-noel.webp",
+        "cls": 1,
+        "eyeY": 216,
+        "soleY": 1405,
+        "width": 1024,
+        "height": 1536,
+        "sha256": "677ed4b30f1abe79128b4713692bd778524b3c4e91fc84a5f63406bb309f3fc6"
+      },
+      "selectionMarker": {
+        "src": "art/selection/rin-noel.webp",
+        "cls": 1,
+        "eyeY": 197.24679565429688,
+        "soleY": 1378,
+        "width": 1024,
+        "height": 1536,
+        "sha256": "86d737a487533273ed5a464c6a9314d8c6bda68df9a4a9d73e535e9dd31c2380"
+      },
+      "headDiagnostic": {
+        "id": "selection-v45-rin-noel",
+        "version": 3,
+        "mode": "all",
+        "normalizedPaddingWorld": 32,
+        "fingerprint": "e817ca977212dcae86586705c82ea324fa86b2c831094e74cc47de21956e6967",
+        "sourceSha256": {
+          "movement": "29368dca9178bdbc7732878893132ba4d305d8c9905856b0ba3338e4913b7289",
+          "locomotion": "29368dca9178bdbc7732878893132ba4d305d8c9905856b0ba3338e4913b7289",
+          "combat": "21f8e64a8078a923c5570d840d5be53a5897421e17ec2ae9f117c1861d9f7414"
+        },
+        "headCorePolygonWorld": [
+          [
+            -18,
+            -18
+          ],
+          [
+            -4,
+            -18
+          ],
+          [
+            8,
+            -12
+          ],
+          [
+            12,
+            -2
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            1,
+            17
+          ],
+          [
+            -9,
+            18
+          ],
+          [
+            -20,
+            11
+          ],
+          [
+            -25,
+            0
+          ],
+          [
+            -24,
+            -10
+          ]
+        ],
+        "method": "Physical body stature held fixed; masked opaque head-core pixel comparison including close hair/helmet and face, excluding floating ornaments, 24 available rotations and 29 sizes; matching eye anchors must agree within four physical world pixels; estimated anchors require manual review. Eye-to-mouth distance is not a skull-size metric.",
+        "rows": [
+          {
+            "bank": "reaction",
+            "frame": 0,
+            "score": 1.0,
+            "scale": 1.0,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 1417.3582584177798,
+            "match": [
+              177,
+              76,
+              57,
+              55
+            ],
+            "anchorErrorWorld": 0.0,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": false
+          },
+          {
+            "bank": "combo0",
+            "frame": 0,
+            "score": 0.8772,
+            "scale": 1.0,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 1416.5012388213847,
+            "match": [
+              177,
+              76,
+              57,
+              55
+            ],
+            "anchorErrorWorld": 0.3437,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": false
+          }
+        ]
+      },
+      "alpha": {
+        "clearFraction": 0.505041758219401,
+        "opaqueFraction": 0.43689854939778644,
+        "outerFivePixelMaximum": 3,
+        "outerFivePixelsAbove10": 0
+      },
+      "nativeBootRegion": [
+        200,
+        1250,
+        940,
+        1420
+      ],
+      "reviewedScope": "Actual head crops at fixed physical body units; native complete figure/weapon; actual eye/boot marks; alpha on light/dark backgrounds; sixteen actual phone/tablet/desktop renders. Selection image only. Gameplay/reaction/gait/attack sources remain independently unapproved."
+    },
+    {
+      "id": "sera-aurora",
+      "selectionSourceReviewed": true,
+      "releaseApproved": false,
+      "source": {
+        "file": "art-source/anatomy2206-selection-candidates/exec-e77df970-200c-4213-9fe6-3d0a44e5b940.png",
+        "sha256": "708b7eb08ab0c137c0f18adfa2f7c36830343185ced6ffd0bead5c8f7bc95702",
+        "width": 1024,
+        "height": 1536
+      },
+      "input": [
+        {
+          "file": "art-source/anatomy2206-selection-candidates/sera-aurora-canonical.png",
+          "sha256": "27fa99c494555fd853cd92ea1a1bdfddd411507444491a1b15b40637f27dec41"
+        }
+      ],
+      "previousSelectionMarker": {
+        "src": "art/key-art/sera-aurora.webp",
+        "cls": 3,
+        "eyeY": 190,
+        "soleY": 1400,
+        "width": 1024,
+        "height": 1536,
+        "sha256": "bcb57c2af9d27b51212669d16632685499f2c1993deaef82e47897ef4e5c2dd9"
+      },
+      "selectionMarker": {
+        "src": "art/selection/sera-aurora.webp",
+        "cls": 3,
+        "eyeY": 188.73773193359375,
+        "soleY": 1464,
+        "width": 1024,
+        "height": 1536,
+        "sha256": "0d1b668e54ebfd2619fc56cb52a7b5327a4fed961b5391d0d0dd110647a996b2"
+      },
+      "headDiagnostic": {
+        "id": "selection-v45-sera-aurora",
+        "version": 3,
+        "mode": "all",
+        "normalizedPaddingWorld": 32,
+        "fingerprint": "ed016b0148109f4c1d9f86ed6baeb7108856ebccdb3f72ba1b4def3b0e7302e2",
+        "sourceSha256": {
+          "movement": "27fa99c494555fd853cd92ea1a1bdfddd411507444491a1b15b40637f27dec41",
+          "locomotion": "27fa99c494555fd853cd92ea1a1bdfddd411507444491a1b15b40637f27dec41",
+          "combat": "708b7eb08ab0c137c0f18adfa2f7c36830343185ced6ffd0bead5c8f7bc95702"
+        },
+        "headCorePolygonWorld": [
+          [
+            -18,
+            -18
+          ],
+          [
+            -4,
+            -18
+          ],
+          [
+            8,
+            -12
+          ],
+          [
+            12,
+            -2
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            1,
+            17
+          ],
+          [
+            -9,
+            18
+          ],
+          [
+            -20,
+            11
+          ],
+          [
+            -25,
+            0
+          ],
+          [
+            -24,
+            -10
+          ]
+        ],
+        "method": "Physical body stature held fixed; masked opaque head-core pixel comparison including close hair/helmet and face, excluding floating ornaments, 24 available rotations and 29 sizes; matching eye anchors must agree within four physical world pixels; estimated anchors require manual review. Eye-to-mouth distance is not a skull-size metric.",
+        "rows": [
+          {
+            "bank": "reaction",
+            "frame": 0,
+            "score": 1.0,
+            "scale": 1.0,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 1451.0373456155946,
+            "match": [
+              161,
+              72,
+              57,
+              55
+            ],
+            "anchorErrorWorld": 0.0,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": false
+          },
+          {
+            "bank": "combo0",
+            "frame": 0,
+            "score": 0.8624,
+            "scale": 0.975,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 1529.8798901326963,
+            "match": [
+              155,
+              71,
+              56,
+              54
+            ],
+            "anchorErrorWorld": 0.8956,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": false
+          }
+        ]
+      },
+      "alpha": {
+        "clearFraction": 0.6812286376953125,
+        "opaqueFraction": 0.2339496612548828,
+        "outerFivePixelMaximum": 23,
+        "outerFivePixelsAbove10": 2
+      },
+      "nativeBootRegion": [
+        180,
+        1300,
+        900,
+        1510
+      ],
+      "reviewedScope": "Actual head crops at fixed physical body units; native complete figure/weapon; actual eye/boot marks; alpha on light/dark backgrounds; sixteen actual phone/tablet/desktop renders. Selection image only. Gameplay/reaction/gait/attack sources remain independently unapproved."
+    },
+    {
+      "id": "rin-lunar",
+      "selectionSourceReviewed": true,
+      "releaseApproved": false,
+      "source": {
+        "file": "art-source/anatomy2206-selection-candidates/exec-0a3ef209-7ec4-4c0c-b3c4-095e91988896.png",
+        "sha256": "87dfa0c5e9abeceb8951e30bbb6a7b06b54574408e2408ff77fd630731bede43",
+        "width": 1024,
+        "height": 1536
+      },
+      "input": [
+        {
+          "file": "art-source/anatomy2206-selection-candidates/rin-lunar-canonical.png",
+          "sha256": "63c98731f632eb1098d29f8c8cefedb88ceed1f287798e2be749b2ea1fe8a19a"
+        }
+      ],
+      "previousSelectionMarker": {
+        "src": "art/key-art/rin-lunar.webp",
+        "cls": 1,
+        "eyeY": 280,
+        "soleY": 1440,
+        "width": 1024,
+        "height": 1536,
+        "sha256": "8df082f0fb0f0dbaaa28831d79a4eec2dec6458dd5170b652fda353812d733e8"
+      },
+      "selectionMarker": {
+        "src": "art/selection/rin-lunar.webp",
+        "cls": 1,
+        "eyeY": 281.26751708984375,
+        "soleY": 1431,
+        "width": 1024,
+        "height": 1536,
+        "sha256": "329499def4dcfb4dfdf04cc616dce051552f033ea9d8c2d49444f6ca307128dd"
+      },
+      "headDiagnostic": {
+        "id": "selection-v45-rin-lunar",
+        "version": 3,
+        "mode": "all",
+        "normalizedPaddingWorld": 32,
+        "fingerprint": "bdeb51ba78e17af9aa15c8196a388ef99c532326445b62dd3f48b99596b21256",
+        "sourceSha256": {
+          "movement": "63c98731f632eb1098d29f8c8cefedb88ceed1f287798e2be749b2ea1fe8a19a",
+          "locomotion": "63c98731f632eb1098d29f8c8cefedb88ceed1f287798e2be749b2ea1fe8a19a",
+          "combat": "87dfa0c5e9abeceb8951e30bbb6a7b06b54574408e2408ff77fd630731bede43"
+        },
+        "headCorePolygonWorld": [
+          [
+            -18,
+            -18
+          ],
+          [
+            -4,
+            -18
+          ],
+          [
+            8,
+            -12
+          ],
+          [
+            12,
+            -2
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            1,
+            17
+          ],
+          [
+            -9,
+            18
+          ],
+          [
+            -20,
+            11
+          ],
+          [
+            -25,
+            0
+          ],
+          [
+            -24,
+            -10
+          ]
+        ],
+        "method": "Physical body stature held fixed; masked opaque head-core pixel comparison including close hair/helmet and face, excluding floating ornaments, 24 available rotations and 29 sizes; matching eye anchors must agree within four physical world pixels; estimated anchors require manual review. Eye-to-mouth distance is not a skull-size metric.",
+        "rows": [
+          {
+            "bank": "reaction",
+            "frame": 0,
+            "score": 1.0,
+            "scale": 1.0,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 1365.2788956844472,
+            "match": [
+              173,
+              104,
+              57,
+              55
+            ],
+            "anchorErrorWorld": 0.0,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": false
+          },
+          {
+            "bank": "combo0",
+            "frame": 0,
+            "score": 0.8856,
+            "scale": 1.025,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 1379.2869503647769,
+            "match": [
+              171,
+              103,
+              58,
+              56
+            ],
+            "anchorErrorWorld": 0.4971,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": false
+          }
+        ]
+      },
+      "alpha": {
+        "clearFraction": 0.5904839833577474,
+        "opaqueFraction": 0.3535194396972656,
+        "outerFivePixelMaximum": 1,
+        "outerFivePixelsAbove10": 0
+      },
+      "nativeBootRegion": [
+        220,
+        1300,
+        800,
+        1480
+      ],
+      "reviewedScope": "Actual head crops at fixed physical body units; native complete figure/weapon; actual eye/boot marks; alpha on light/dark backgrounds; sixteen actual phone/tablet/desktop renders. Selection image only. Gameplay/reaction/gait/attack sources remain independently unapproved."
+    },
+    {
+      "id": "elian-lunar",
+      "selectionSourceReviewed": true,
+      "releaseApproved": false,
+      "source": {
+        "file": "art-source/anatomy2206-selection-candidates/exec-06265011-9038-4001-911f-308385921b75.png",
+        "sha256": "3a9b2a996b0eac0758348ec0bcab29207a9ecdb71dc7f4ed2b896934d998056b",
+        "width": 1024,
+        "height": 1536
+      },
+      "input": [
+        {
+          "file": "art-source/anatomy2206-selection-candidates/elian-lunar-canonical.png",
+          "sha256": "b318f7ccd0aa75df50987ca2c1c15c89038617f463cb507910772aa7edad03c9"
+        }
+      ],
+      "previousSelectionMarker": {
+        "src": "art/key-art/elian-lunar.webp",
+        "cls": 5,
+        "eyeY": 185,
+        "soleY": 1455,
+        "width": 1024,
+        "height": 1536,
+        "sha256": "522adf84b9bddf62946d8a2fcd60bf22bb4ada0cd005fe93b4e84355749b8682"
+      },
+      "selectionMarker": {
+        "src": "art/selection/elian-lunar.webp",
+        "cls": 5,
+        "eyeY": 179.2373046875,
+        "soleY": 1442,
+        "width": 1024,
+        "height": 1536,
+        "sha256": "d4fea297dd30797b9e06b132e1dac9a887a745c7f7227062b66cb6a7c489dc63"
+      },
+      "headDiagnostic": {
+        "id": "selection-v45-elian-lunar",
+        "version": 3,
+        "mode": "all",
+        "normalizedPaddingWorld": 32,
+        "fingerprint": "93edebea005b9553acc6cb096704d5877d4d2c554cfc5dd754a504a184311302",
+        "sourceSha256": {
+          "movement": "b318f7ccd0aa75df50987ca2c1c15c89038617f463cb507910772aa7edad03c9",
+          "locomotion": "b318f7ccd0aa75df50987ca2c1c15c89038617f463cb507910772aa7edad03c9",
+          "combat": "3a9b2a996b0eac0758348ec0bcab29207a9ecdb71dc7f4ed2b896934d998056b"
+        },
+        "headCorePolygonWorld": [
+          [
+            -18,
+            -18
+          ],
+          [
+            -4,
+            -18
+          ],
+          [
+            8,
+            -12
+          ],
+          [
+            12,
+            -2
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            1,
+            17
+          ],
+          [
+            -9,
+            18
+          ],
+          [
+            -20,
+            11
+          ],
+          [
+            -25,
+            0
+          ],
+          [
+            -24,
+            -10
+          ]
+        ],
+        "method": "Physical body stature held fixed; masked opaque head-core pixel comparison including close hair/helmet and face, excluding floating ornaments, 24 available rotations and 29 sizes; matching eye anchors must agree within four physical world pixels; estimated anchors require manual review. Eye-to-mouth distance is not a skull-size metric.",
+        "rows": [
+          {
+            "bank": "reaction",
+            "frame": 0,
+            "score": 1.0,
+            "scale": 1.0,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 1517.377816105009,
+            "match": [
+              164,
+              68,
+              57,
+              55
+            ],
+            "anchorErrorWorld": 0.0,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": false
+          },
+          {
+            "bank": "combo0",
+            "frame": 0,
+            "score": 0.8403,
+            "scale": 1.0,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 1514.8846648599792,
+            "match": [
+              164,
+              68,
+              57,
+              55
+            ],
+            "anchorErrorWorld": 0.3931,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": false
+          }
+        ]
+      },
+      "alpha": {
+        "clearFraction": 0.5353965759277344,
+        "opaqueFraction": 0.4398937225341797,
+        "outerFivePixelMaximum": 0,
+        "outerFivePixelsAbove10": 0
+      },
+      "nativeBootRegion": [
+        240,
+        1300,
+        800,
+        1490
+      ],
+      "reviewedScope": "Actual head crops at fixed physical body units; native complete figure/weapon; actual eye/boot marks; alpha on light/dark backgrounds; sixteen actual phone/tablet/desktop renders. Selection image only. Gameplay/reaction/gait/attack sources remain independently unapproved."
+    }
+  ],
+  "browser": {
+    "passed": true,
+    "scope": "Only4HDselection cutout candidates at4phone/tablet/desktop sizes, not whole anatomy/motion/build approval.",
+    "results": [
+      {
+        "size": {
+          "width": 1280,
+          "height": 591
+        },
+        "id": "rin-noel",
+        "src": "http://127.0.0.1:8765/art/selection/rin-noel.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 399.03778076171875,
+          "y": 194.02581787109375,
+          "width": 311.1119384765625,
+          "height": 368.34716796875,
+          "top": 194.02581787109375,
+          "right": 710.1497192382812,
+          "bottom": 562.3729858398438,
+          "left": 399.03778076171875
+        },
+        "scale": 0.765049,
+        "fit": 481,
+        "eye": 241.6399937100652,
+        "sole": 524.5199950182291,
+        "body": 282.8800013081639,
+        "expectedBody": 282.88000000000005,
+        "sourcePixelsPerCssPixel": 4.17404269967962,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 1280,
+          "height": 591
+        },
+        "id": "sera-aurora",
+        "src": "http://127.0.0.1:8765/art/selection/sera-aurora.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 414.80206298828125,
+          "y": 209.00308227539062,
+          "width": 279.5833740234375,
+          "height": 331.0182800292969,
+          "top": 209.00308227539062,
+          "right": 694.3854370117188,
+          "bottom": 540.0213623046875,
+          "left": 414.80206298828125
+        },
+        "scale": 0.687518,
+        "fit": 481,
+        "eye": 249.95986759900615,
+        "sole": 524.5199798984376,
+        "body": 274.5601122994314,
+        "expectedBody": 274.56,
+        "sourcePixelsPerCssPixel": 4.644747036946224,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 1280,
+          "height": 591
+        },
+        "id": "rin-lunar",
+        "src": "http://127.0.0.1:8765/art/selection/rin-lunar.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 394.84075927734375,
+          "y": 172.06869506835938,
+          "width": 319.5059814453125,
+          "height": 378.2854919433594,
+          "top": 172.06869506835938,
+          "right": 714.3467407226562,
+          "bottom": 550.3541870117188,
+          "left": 394.84075927734375
+        },
+        "scale": 0.785691,
+        "fit": 481,
+        "eye": 241.63986328143966,
+        "sole": 524.5199917285156,
+        "body": 282.88012844707595,
+        "expectedBody": 282.88000000000005,
+        "sourcePixelsPerCssPixel": 4.0643805177190435,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 1280,
+          "height": 591
+        },
+        "id": "elian-lunar",
+        "src": "http://127.0.0.1:8765/art/selection/elian-lunar.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 392.0281066894531,
+          "y": 163.10928344726562,
+          "width": 325.1313171386719,
+          "height": 384.9456481933594,
+          "top": 163.10928344726562,
+          "right": 717.159423828125,
+          "bottom": 548.054931640625,
+          "left": 392.0281066894531
+        },
+        "scale": 0.799524,
+        "fit": 481,
+        "eye": 208.3598494813919,
+        "sole": 524.5199849375,
+        "body": 316.1601354561081,
+        "expectedBody": 316.16,
+        "sourcePixelsPerCssPixel": 3.994060457656297,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 1024,
+          "height": 768
+        },
+        "id": "rin-noel",
+        "src": "http://127.0.0.1:8765/art/selection/rin-noel.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 319.21990966796875,
+          "y": 252.85653686523438,
+          "width": 248.9039306640625,
+          "height": 482.9610900878906,
+          "top": 252.85653686523438,
+          "right": 568.1238403320312,
+          "bottom": 735.817626953125,
+          "left": 319.21990966796875
+        },
+        "scale": 0.765049,
+        "fit": 487.5,
+        "eye": 410.75040519997106,
+        "sole": 697.4531092285156,
+        "body": 286.70270402854453,
+        "expectedBody": 286.7027027027027,
+        "sourcePixelsPerCssPixel": 4.118388797017224,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 1024,
+          "height": 768
+        },
+        "id": "sera-aurora",
+        "src": "http://127.0.0.1:8765/art/selection/sera-aurora.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 331.83209228515625,
+          "y": 279.14697265625,
+          "width": 223.6795654296875,
+          "height": 434.01702880859375,
+          "top": 279.14697265625,
+          "right": 555.5116577148438,
+          "bottom": 713.1640014648438,
+          "left": 331.83209228515625
+        },
+        "scale": 0.687518,
+        "fit": 487.5,
+        "eye": 419.18275683070726,
+        "sole": 697.4531409179688,
+        "body": 278.2703840872615,
+        "expectedBody": 278.27027027027026,
+        "sourcePixelsPerCssPixel": 4.582817076453607,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 1024,
+          "height": 768
+        },
+        "id": "rin-lunar",
+        "src": "http://127.0.0.1:8765/art/selection/rin-lunar.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 315.8620910644531,
+          "y": 227.64462280273438,
+          "width": 255.61959838867188,
+          "height": 495.9917907714844,
+          "top": 227.64462280273438,
+          "right": 571.481689453125,
+          "bottom": 723.6364135742188,
+          "left": 315.8620910644531
+        },
+        "scale": 0.785691,
+        "fit": 487.5,
+        "eye": 410.75027465839537,
+        "sole": 697.4531075439453,
+        "body": 286.7028328855499,
+        "expectedBody": 286.7027027027027,
+        "sourcePixelsPerCssPixel": 4.0101887774827905,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 1024,
+          "height": 768
+        },
+        "id": "elian-lunar",
+        "src": "http://127.0.0.1:8765/art/selection/elian-lunar.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 313.61187744140625,
+          "y": 216.581787109375,
+          "width": 260.1199951171875,
+          "height": 504.72430419921875,
+          "top": 216.581787109375,
+          "right": 573.7318725585938,
+          "bottom": 721.3060913085938,
+          "left": 313.61187744140625
+        },
+        "scale": 0.799524,
+        "fit": 487.5,
+        "eye": 377.0205350661278,
+        "sole": 697.4531047851563,
+        "body": 320.43256971902844,
+        "expectedBody": 320.4324324324324,
+        "sourcePixelsPerCssPixel": 3.9408063182208797,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 1920,
+          "height": 1080
+        },
+        "id": "rin-noel",
+        "src": "http://127.0.0.1:8765/art/selection/rin-noel.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 596.59423828125,
+          "y": 329.731689453125,
+          "width": 469.2021484375,
+          "height": 712.8822021484375,
+          "top": 329.731689453125,
+          "right": 1065.79638671875,
+          "bottom": 1042.6138916015625,
+          "left": 596.59423828125
+        },
+        "scale": 0.765049,
+        "fit": 919.5,
+        "eye": 429.487101033306,
+        "sole": 970.252508939453,
+        "body": 540.7654079061471,
+        "expectedBody": 540.7654054054054,
+        "sourcePixelsPerCssPixel": 2.1834850881412695,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 1920,
+          "height": 1080
+        },
+        "id": "sera-aurora",
+        "src": "http://127.0.0.1:8765/art/selection/sera-aurora.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 620.3690795898438,
+          "y": 359.248046875,
+          "width": 421.65240478515625,
+          "height": 640.6375732421875,
+          "top": 359.248046875,
+          "right": 1042.021484375,
+          "bottom": 999.8856201171875,
+          "left": 620.3690795898438
+        },
+        "scale": 0.687518,
+        "fit": 919.5,
+        "eye": 445.39176485341613,
+        "sole": 970.2525200703125,
+        "body": 524.8607552168963,
+        "expectedBody": 524.8605405405406,
+        "sourcePixelsPerCssPixel": 2.4297154157380465,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 1920,
+          "height": 1080
+        },
+        "id": "rin-lunar",
+        "src": "http://127.0.0.1:8765/art/selection/rin-lunar.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 590.2645263671875,
+          "y": 287.5218505859375,
+          "width": 481.861572265625,
+          "height": 732.1163940429688,
+          "top": 287.5218505859375,
+          "right": 1072.1260986328125,
+          "bottom": 1019.6382446289062,
+          "left": 590.2645263671875
+        },
+        "scale": 0.785691,
+        "fit": 919.5,
+        "eye": 429.48685030459933,
+        "sole": 970.2525012548828,
+        "body": 540.7656509502834,
+        "expectedBody": 540.7654054054054,
+        "sourcePixelsPerCssPixel": 2.126119661797564,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 1920,
+          "height": 1080
+        },
+        "id": "elian-lunar",
+        "src": "http://127.0.0.1:8765/art/selection/elian-lunar.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 586.0226440429688,
+          "y": 270.23675537109375,
+          "width": 490.34527587890625,
+          "height": 745.006103515625,
+          "top": 270.23675537109375,
+          "right": 1076.367919921875,
+          "bottom": 1015.2428588867188,
+          "left": 586.0226440429688
+        },
+        "scale": 0.799524,
+        "fit": 919.5,
+        "eye": 365.8673328047753,
+        "sole": 970.2524566132813,
+        "body": 604.385123808506,
+        "expectedBody": 604.3848648648649,
+        "sourcePixelsPerCssPixel": 2.0893345080290144,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 2560,
+          "height": 1440
+        },
+        "id": "rin-noel",
+        "src": "http://127.0.0.1:8765/art/selection/rin-noel.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 785.6500854492188,
+          "y": 413.88189697265625,
+          "width": 638.2778930664062,
+          "height": 988.2998657226562,
+          "top": 413.88189697265625,
+          "right": 1423.927978515625,
+          "bottom": 1402.1817626953125,
+          "left": 785.6500854492188
+        },
+        "scale": 0.765049,
+        "fit": 1251,
+        "eye": 568.0092613349113,
+        "sole": 1303.7325079804687,
+        "body": 735.7232466455573,
+        "expectedBody": 735.7232432432432,
+        "sourcePixelsPerCssPixel": 1.6048877206601897,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 2560,
+          "height": 1440
+        },
+        "id": "sera-aurora",
+        "src": "http://127.0.0.1:8765/art/selection/sera-aurora.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 817.9921264648438,
+          "y": 455.90496826171875,
+          "width": 573.5938110351562,
+          "height": 888.1439819335938,
+          "top": 455.90496826171875,
+          "right": 1391.5859375,
+          "bottom": 1344.0489501953125,
+          "left": 817.9921264648438
+        },
+        "scale": 0.687518,
+        "fit": 1251,
+        "eye": 589.6478485803283,
+        "sole": 1303.7324649765626,
+        "body": 714.0846163962343,
+        "expectedBody": 714.0843243243243,
+        "sourcePixelsPerCssPixel": 1.7858699638458302,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 2560,
+          "height": 1440
+        },
+        "id": "rin-lunar",
+        "src": "http://127.0.0.1:8765/art/selection/rin-lunar.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 777.0394287109375,
+          "y": 355.95782470703125,
+          "width": 655.499267578125,
+          "height": 1014.9650268554688,
+          "top": 355.95782470703125,
+          "right": 1432.5386962890625,
+          "bottom": 1370.9228515625,
+          "left": 777.0394287109375
+        },
+        "scale": 0.785691,
+        "fit": 1251,
+        "eye": 568.0088827754332,
+        "sole": 1303.7324600878906,
+        "body": 735.7235773124573,
+        "expectedBody": 735.7232432432432,
+        "sourcePixelsPerCssPixel": 1.5627234444627178,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 2560,
+          "height": 1440
+        },
+        "id": "elian-lunar",
+        "src": "http://127.0.0.1:8765/art/selection/elian-lunar.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 771.26904296875,
+          "y": 332.1082763671875,
+          "width": 667.0400390625,
+          "height": 1032.8345947265625,
+          "top": 332.1082763671875,
+          "right": 1438.30908203125,
+          "bottom": 1364.94287109375,
+          "left": 771.26904296875
+        },
+        "scale": 0.799524,
+        "fit": 1251,
+        "eye": 481.4531667669297,
+        "sole": 1303.732437984375,
+        "body": 822.2792712174454,
+        "expectedBody": 822.2789189189189,
+        "sourcePixelsPerCssPixel": 1.5356859153738442,
+        "visible": "visible",
+        "objectFit": "contain"
+      }
+    ],
+    "errors": []
+  }
+}

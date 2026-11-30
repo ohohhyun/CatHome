@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scope": "Actual head regions for three bowed down-state poses. Eyes are hair-occluded; false armor/knee detections rejected rather than inventing eye landmarks. This does not approve anatomy or animation.",
+  "scope": "Source-bound actual head semantics for bowed down poses and one back-facing intermediate attack. Armor/knee/weapon false faces rejected; no invented hidden eyes. Not anatomy or motion approval.",
   "sources": {
     "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2": {
       "id": "kael",
@@ -79,10 +79,44 @@
           "note": "Bowed head and hair conceal the eye line. Native head/face area visually identified; old opaque armor/knee face lies outside it. No fabricated eye/mouth measurement."
         }
       }
+    },
+    "2a210f927579935017e1c38f140e153c9ee17d5369e2989ac8ccb2b825130e4a": {
+      "id": "elian-abyss",
+      "assetKind": "combat",
+      "frames": {
+        "4": {
+          "reviewed": true,
+          "id": "elian-abyss",
+          "bank": "combo0",
+          "rawSha256": "2a210f927579935017e1c38f140e153c9ee17d5369e2989ac8ccb2b825130e4a",
+          "rawIndex": 4,
+          "width": 376,
+          "height": 464,
+          "sourceCellPixelSha256": "c261656e4436d1934338ed924a018e4bec0792da4566c9c38b1ee7f826429915",
+          "headRegions": [
+            [
+              110,
+              82,
+              205,
+              170
+            ]
+          ],
+          "occludedEyes": true,
+          "occlusionKind": "back-facing-attack",
+          "face": null,
+          "note": "Actual native6xheadcrop andcompletefigure viewed: back of head under fan hat; eye line occluded. Previous eye/mouth were on the pearl staff head at327,42. No fabricated facial coordinates; anatomy and continuous motion independently unapproved."
+        }
+      }
     }
   },
   "evidence": {
     "file": "art-source/anatomy2206-real-head-region-review-06c72bd264e2a5d6.png",
     "sha256": "06c72bd264e2a5d676ed80035a4f52dcde6a6582f0ea0e3db8c5658457085c2a"
-  }
+  },
+  "additionalEvidence": [
+    {
+      "file": "tests/fixtures/anatomy2206/elian-abyss-orb-not-face.png",
+      "sha256": "184e00cb47b5a2ffe0b20149288753041bda519474e8e26ec4e0a3c4c44daf2c"
+    }
+  ]
 }

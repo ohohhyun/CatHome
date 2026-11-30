@@ -1,0 +1,30 @@
+{
+  "id": "kael-lunar-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 200,
+  "targetAsset": "kael-lunar-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-6934f678-5b6b-4fd4-8e57-ef52b7e97b5a.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/kael-lunar.png",
+  "referenceFile": "art/key-art/kael-lunar.webp",
+  "referenceSha256": "0f017187b6ff7d065d017433508c0b5a2485ab31bb66cd331a6e669f99254990",
+  "approved": false,
+  "repairReason": "Remove opaque white silhouette halo; preserve source adult proportions/poses; full-native edge/head/contact QA pending",
+  "editedFromSha256": "7cf0ed559d4d0fcfa042384393023dfedfb0d11e5c93dc1a7fe38dea68a764be",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-1af38872-dca1-49f7-a72b-aed686fe44e4.png",
+  "generationInputs": "Only image input was the existing eight-pose sprite sheet; canonical reference retained as authoring metadata, not a generation input for this edge cleanup.",
+  "rawSha256": "de6de2e5a6efb92b87beeebfd1f9bf756a1db62d9f21d10d42ff899ef5549e44",
+  "rawBytes": 2837117,
+  "guideSha256": "7cf0ed559d4d0fcfa042384393023dfedfb0d11e5c93dc1a7fe38dea68a764be",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-1af38872-dca1-49f7-a72b-aed686fe44e4.png",
+      "sha256": "7cf0ed559d4d0fcfa042384393023dfedfb0d11e5c93dc1a7fe38dea68a764be"
+    }
+  ]
+}

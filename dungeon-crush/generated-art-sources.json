@@ -26768,6 +26768,58 @@
           "uniformResolutionScale": 1
         }
       ]
+    },
+    {
+      "id": "selection-rin-noel",
+      "file": "art/selection/rin-noel.webp",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "86d737a487533273ed5a464c6a9314d8c6bda68df9a4a9d73e535e9dd31c2380",
+      "originalFile": "art-source/selection-rin-noel.png",
+      "originalSha256": "21f8e64a8078a923c5570d840d5be53a5897421e17ec2ae9f117c1861d9f7414",
+      "tool": "OpenAI image_gen",
+      "encoding": "lossless WebP; exact native RGBA, no rescaling or body deformation",
+      "packaged": true,
+      "selectionPixelReview": "art-source/anatomy2206-selection-four-v45.json"
+    },
+    {
+      "id": "selection-sera-aurora",
+      "file": "art/selection/sera-aurora.webp",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "0d1b668e54ebfd2619fc56cb52a7b5327a4fed961b5391d0d0dd110647a996b2",
+      "originalFile": "art-source/selection-sera-aurora.png",
+      "originalSha256": "708b7eb08ab0c137c0f18adfa2f7c36830343185ced6ffd0bead5c8f7bc95702",
+      "tool": "OpenAI image_gen",
+      "encoding": "lossless WebP; exact native RGBA, no rescaling or body deformation",
+      "packaged": true,
+      "selectionPixelReview": "art-source/anatomy2206-selection-four-v45.json"
+    },
+    {
+      "id": "selection-rin-lunar",
+      "file": "art/selection/rin-lunar.webp",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "329499def4dcfb4dfdf04cc616dce051552f033ea9d8c2d49444f6ca307128dd",
+      "originalFile": "art-source/selection-rin-lunar.png",
+      "originalSha256": "87dfa0c5e9abeceb8951e30bbb6a7b06b54574408e2408ff77fd630731bede43",
+      "tool": "OpenAI image_gen",
+      "encoding": "lossless WebP; exact native RGBA, no rescaling or body deformation",
+      "packaged": true,
+      "selectionPixelReview": "art-source/anatomy2206-selection-four-v45.json"
+    },
+    {
+      "id": "selection-elian-lunar",
+      "file": "art/selection/elian-lunar.webp",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "d4fea297dd30797b9e06b132e1dac9a887a745c7f7227062b66cb6a7c489dc63",
+      "originalFile": "art-source/selection-elian-lunar.png",
+      "originalSha256": "3a9b2a996b0eac0758348ec0bcab29207a9ecdb71dc7f4ed2b896934d998056b",
+      "tool": "OpenAI image_gen",
+      "encoding": "lossless WebP; exact native RGBA, no rescaling or body deformation",
+      "packaged": true,
+      "selectionPixelReview": "art-source/anatomy2206-selection-four-v45.json"
     }
   ],
   "activeCharacterFrames": 408,

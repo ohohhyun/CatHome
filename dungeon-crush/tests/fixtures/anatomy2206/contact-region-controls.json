@@ -83,6 +83,72 @@
       },
       "excludePreviousPoint": false,
       "minimumCorrection": 50
+    },
+    {
+      "id": "rin-lunar-weapon-not-body-ground",
+      "file": "tests/fixtures/anatomy2206/rin-lunar-down-weapon-ground.png",
+      "sha256": "7ac99b2fca08ce1d982d2c6697d30eacd3a799328db2e68927e7061f3d3e7030",
+      "previousPoseSole": 273,
+      "previousPoseX": 70,
+      "expectedSole": 255,
+      "minimumCorrection": 15,
+      "correctionDirection": "upward",
+      "review": {
+        "reviewed": true,
+        "width": 397,
+        "height": 285,
+        "sourceCellPixelSha256": "2d2c8e0653c2d00b0a7d12fa36329b674157e7d1f64940f51ce67d310f14ed4e",
+        "bootRegions": [
+          [
+            192,
+            239,
+            216,
+            256
+          ]
+        ],
+        "supportKind": "grounded-hand",
+        "rawIndex": 7
+      },
+      "scope": "Real opaque spear tip is18pixels below grounded fingers. Contact-only control; this source still has an unapproved white outline."
+    },
+    {
+      "id": "elian-abyss-staff-not-boot",
+      "file": "tests/fixtures/anatomy2206/elian-abyss-staff-not-boot.png",
+      "sha256": "1a7dad571cac46d209be89d4ddd48ee280f3aed0e969180dff5b83fa71481dfd",
+      "previousPoseSole": 483,
+      "previousPoseX": 189,
+      "expectedSole": 481,
+      "minimumCorrection": 1,
+      "correctionDirection": "upward",
+      "review": {
+        "reviewed": true,
+        "width": 285,
+        "height": 495,
+        "rawIndex": 0,
+        "sourceCellPixelSha256": "a38eb611681adf230bcb353196404604816303c727fbdc5278e19143b8a46be3",
+        "bootRegions": [
+          [
+            75,
+            400,
+            142,
+            487
+          ]
+        ],
+        "supportKind": "boot",
+        "evidence": [
+          {
+            "file": "art-source/anatomy2206-elian-abyss32-bodies-v52-b266de9ae31f53b3.png",
+            "sha256": "b266de9ae31f53b325d861cd37b46adc3fcb57bebbbd422cbdb12a55d3dfd5ab"
+          },
+          {
+            "file": "art-source/anatomy2206-elian-abyss32-contacts-v52-8138049b81c35bb3.png",
+            "sha256": "8138049b81c35bb3d5f823da0833fc4078c16efd62d47a8ceae94b46dafc755b"
+          }
+        ],
+        "note": "All32native whole bodies and footer contact grids visually inspected. Newcombo2start stafftip483 excluded, actualboot481. Contact semantics only; Head/body/root/continuous motion remain independently unapproved; matte-cleanedfirst16need their own full-source pixel checks.",
+        "sole": 481
+      },
+      "scope": "Actual narrow staff tip at483 is below the broad left boot481; exact native source and explicit boot region, contact-only review."
     }
   ]
 }

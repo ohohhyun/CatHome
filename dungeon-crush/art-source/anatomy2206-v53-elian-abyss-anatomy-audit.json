@@ -1,0 +1,4050 @@
+{
+  "approved": false,
+  "scope": "Native4new attacks32poses plus current8neutral diagnostic. Contact-only source reviews; head/body/identity and source-edge/roots/motion are separate gates.",
+  "physical": [
+    {
+      "bank": "combo0",
+      "reference": 450.6589441198879,
+      "guardBodyRatios": [
+        0.9991477714401885,
+        1.0008522285598116
+      ]
+    },
+    {
+      "bank": "combo1",
+      "reference": 466.0997260424223,
+      "guardBodyRatios": [
+        1.0008243742495029,
+        0.9991756257504972
+      ]
+    },
+    {
+      "bank": "combo2",
+      "reference": 491.2953365554208,
+      "guardBodyRatios": [
+        1.0008576217049712,
+        0.9991423782950287
+      ]
+    },
+    {
+      "bank": "cast",
+      "reference": 489.34007182728453,
+      "guardBodyRatios": [
+        0.9989088488064527,
+        1.0010911511935474
+      ]
+    }
+  ],
+  "head": {
+    "id": "elian-abyss53",
+    "version": 3,
+    "mode": "all",
+    "normalizedPaddingWorld": 32,
+    "fingerprint": "4abfbea6ff249b1816e7b498afc6382846fe0ed9aa79cfdbe627b2107b03cb5d",
+    "sourceSha256": {
+      "movement": "ba35f485ea512d9721f235d5d442cf631e5e7327c7c9aa93bf7a32b98f8d7f16",
+      "locomotion": "ba35f485ea512d9721f235d5d442cf631e5e7327c7c9aa93bf7a32b98f8d7f16",
+      "combat": "390e32dce43e8325d1f1954034b32ae52048aa8916654c041b3e7b3edebe47b7"
+    },
+    "headCorePolygonWorld": [
+      [
+        -18,
+        -18
+      ],
+      [
+        -4,
+        -18
+      ],
+      [
+        8,
+        -12
+      ],
+      [
+        12,
+        -2
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        1,
+        17
+      ],
+      [
+        -9,
+        18
+      ],
+      [
+        -20,
+        11
+      ],
+      [
+        -25,
+        0
+      ],
+      [
+        -24,
+        -10
+      ]
+    ],
+    "method": "Physical body stature held fixed; masked opaque head-core pixel comparison including close hair/helmet and face, excluding floating ornaments, 24 available rotations and 29 sizes; matching eye anchors must agree within four physical world pixels; estimated anchors require manual review. Eye-to-mouth distance is not a skull-size metric.",
+    "rows": [
+      {
+        "bank": "reaction",
+        "frame": 0,
+        "score": 1.0,
+        "scale": 1.0,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 454.29574461433606,
+        "match": [
+          165,
+          75,
+          44,
+          55
+        ],
+        "anchorErrorWorld": 0.0,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "reaction",
+        "frame": 1,
+        "score": 0.9781,
+        "scale": 1.0,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 454.29574461433606,
+        "match": [
+          162,
+          75,
+          44,
+          55
+        ],
+        "anchorErrorWorld": 0.5261,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "reaction",
+        "frame": 2,
+        "score": 0.9602,
+        "scale": 1.0,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 454.29574461433606,
+        "match": [
+          162,
+          75,
+          44,
+          55
+        ],
+        "anchorErrorWorld": 0.5529,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "reaction",
+        "frame": 3,
+        "score": 0.9573,
+        "scale": 1.0,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 454.29574461433606,
+        "match": [
+          162,
+          74,
+          44,
+          55
+        ],
+        "anchorErrorWorld": 0.9667,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "reaction",
+        "frame": 4,
+        "score": 0.8096,
+        "scale": 0.975,
+        "angle": 15,
+        "estimatedAnchor": false,
+        "reference": 454.29574461433606,
+        "match": [
+          145,
+          69,
+          45,
+          54
+        ],
+        "anchorErrorWorld": 1.3399,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "reaction",
+        "frame": 5,
+        "score": 0.7092,
+        "scale": 1.025,
+        "angle": 30,
+        "estimatedAnchor": false,
+        "reference": 454.29574461433606,
+        "match": [
+          157,
+          77,
+          53,
+          54
+        ],
+        "anchorErrorWorld": 1.9724,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "reaction",
+        "frame": 6,
+        "score": 0.755,
+        "scale": 0.975,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 454.29574461433606,
+        "match": [
+          200,
+          115,
+          47,
+          59
+        ],
+        "anchorErrorWorld": 1.123,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "reaction",
+        "frame": 7,
+        "score": 0.3876,
+        "scale": 0.725,
+        "angle": -45,
+        "estimatedAnchor": false,
+        "reference": 454.29574461433606,
+        "match": [
+          302,
+          80,
+          38,
+          41
+        ],
+        "anchorErrorWorld": 3.6062,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo0",
+        "frame": 0,
+        "score": 0.8239,
+        "scale": 1.05,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 450.6589441198879,
+        "match": [
+          148,
+          79,
+          46,
+          58
+        ],
+        "anchorErrorWorld": 0.5106,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 1,
+        "score": 0.7628,
+        "scale": 1.1,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 450.6589441198879,
+        "match": [
+          131,
+          86,
+          48,
+          61
+        ],
+        "anchorErrorWorld": 1.4128,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 2,
+        "score": 0.7316,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 450.6589441198879,
+        "match": [
+          147,
+          83,
+          45,
+          56
+        ],
+        "anchorErrorWorld": 1.6265,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo0",
+        "frame": 3,
+        "score": 0.6975,
+        "scale": 1.025,
+        "angle": 15,
+        "estimatedAnchor": false,
+        "reference": 450.6589441198879,
+        "match": [
+          159,
+          119,
+          47,
+          56
+        ],
+        "anchorErrorWorld": 1.4878,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo0",
+        "frame": 4,
+        "score": 0.2869,
+        "scale": 0.725,
+        "angle": 15,
+        "estimatedAnchor": true,
+        "reference": 450.6589441198879,
+        "match": [
+          172,
+          96,
+          33,
+          40
+        ],
+        "anchorErrorWorld": 11.8137,
+        "maxAnchorErrorWorld": 12,
+        "needsReview": true
+      },
+      {
+        "bank": "combo0",
+        "frame": 5,
+        "score": 0.7761,
+        "scale": 0.925,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 450.6589441198879,
+        "match": [
+          168,
+          85,
+          41,
+          51
+        ],
+        "anchorErrorWorld": 1.2653,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 6,
+        "score": 0.7619,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 450.6589441198879,
+        "match": [
+          151,
+          78,
+          45,
+          56
+        ],
+        "anchorErrorWorld": 0.4138,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 7,
+        "score": 0.8193,
+        "scale": 1.05,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 450.6589441198879,
+        "match": [
+          150,
+          79,
+          46,
+          58
+        ],
+        "anchorErrorWorld": 0.7801,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo1",
+        "frame": 0,
+        "score": 0.8717,
+        "scale": 0.975,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 466.0997260424223,
+        "match": [
+          150,
+          76,
+          43,
+          54
+        ],
+        "anchorErrorWorld": 0.5506,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo1",
+        "frame": 1,
+        "score": 0.7914,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 466.0997260424223,
+        "match": [
+          152,
+          90,
+          45,
+          56
+        ],
+        "anchorErrorWorld": 1.0551,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo1",
+        "frame": 2,
+        "score": 0.8453,
+        "scale": 1.0,
+        "angle": 15,
+        "estimatedAnchor": false,
+        "reference": 466.0997260424223,
+        "match": [
+          154,
+          105,
+          46,
+          55
+        ],
+        "anchorErrorWorld": 1.0039,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo1",
+        "frame": 3,
+        "score": 0.7382,
+        "scale": 0.925,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 466.0997260424223,
+        "match": [
+          188,
+          77,
+          41,
+          51
+        ],
+        "anchorErrorWorld": 0.7286,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo1",
+        "frame": 4,
+        "score": 0.7163,
+        "scale": 0.925,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 466.0997260424223,
+        "match": [
+          208,
+          104,
+          41,
+          51
+        ],
+        "anchorErrorWorld": 1.1534,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo1",
+        "frame": 5,
+        "score": 0.8513,
+        "scale": 0.95,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 466.0997260424223,
+        "match": [
+          177,
+          74,
+          42,
+          52
+        ],
+        "anchorErrorWorld": 0.2232,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo1",
+        "frame": 6,
+        "score": 0.8203,
+        "scale": 0.95,
+        "angle": 15,
+        "estimatedAnchor": false,
+        "reference": 466.0997260424223,
+        "match": [
+          144,
+          74,
+          44,
+          52
+        ],
+        "anchorErrorWorld": 0.6909,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo1",
+        "frame": 7,
+        "score": 0.8817,
+        "scale": 0.975,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 466.0997260424223,
+        "match": [
+          150,
+          74,
+          43,
+          54
+        ],
+        "anchorErrorWorld": 0.4676,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo2",
+        "frame": 0,
+        "score": 0.8691,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 491.2953365554208,
+        "match": [
+          150,
+          79,
+          45,
+          56
+        ],
+        "anchorErrorWorld": 0.4787,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo2",
+        "frame": 1,
+        "score": 0.7821,
+        "scale": 0.95,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 491.2953365554208,
+        "match": [
+          144,
+          78,
+          42,
+          52
+        ],
+        "anchorErrorWorld": 1.3353,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo2",
+        "frame": 2,
+        "score": 0.7424,
+        "scale": 1.025,
+        "angle": 15,
+        "estimatedAnchor": false,
+        "reference": 491.2953365554208,
+        "match": [
+          154,
+          97,
+          47,
+          56
+        ],
+        "anchorErrorWorld": 1.7922,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo2",
+        "frame": 3,
+        "score": 0.7245,
+        "scale": 1.0,
+        "angle": 15,
+        "estimatedAnchor": false,
+        "reference": 491.2953365554208,
+        "match": [
+          155,
+          96,
+          46,
+          55
+        ],
+        "anchorErrorWorld": 1.2694,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo2",
+        "frame": 4,
+        "score": 0.71,
+        "scale": 0.95,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 491.2953365554208,
+        "match": [
+          183,
+          82,
+          42,
+          52
+        ],
+        "anchorErrorWorld": 1.2401,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo2",
+        "frame": 5,
+        "score": 0.6579,
+        "scale": 1.025,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 491.2953365554208,
+        "match": [
+          170,
+          74,
+          49,
+          62
+        ],
+        "anchorErrorWorld": 0.9896,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo2",
+        "frame": 6,
+        "score": 0.8202,
+        "scale": 1.0,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 491.2953365554208,
+        "match": [
+          155,
+          80,
+          44,
+          55
+        ],
+        "anchorErrorWorld": 0.1471,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo2",
+        "frame": 7,
+        "score": 0.8549,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 491.2953365554208,
+        "match": [
+          149,
+          79,
+          45,
+          56
+        ],
+        "anchorErrorWorld": 0.296,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "cast",
+        "frame": 0,
+        "score": 0.838,
+        "scale": 1.0,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 489.34007182728453,
+        "match": [
+          155,
+          77,
+          44,
+          55
+        ],
+        "anchorErrorWorld": 0.4387,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "cast",
+        "frame": 1,
+        "score": 0.7903,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 489.34007182728453,
+        "match": [
+          154,
+          76,
+          45,
+          56
+        ],
+        "anchorErrorWorld": 0.3669,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "cast",
+        "frame": 2,
+        "score": 0.7614,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 489.34007182728453,
+        "match": [
+          153,
+          76,
+          45,
+          56
+        ],
+        "anchorErrorWorld": 0.5438,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "cast",
+        "frame": 3,
+        "score": 0.7374,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 489.34007182728453,
+        "match": [
+          154,
+          75,
+          45,
+          56
+        ],
+        "anchorErrorWorld": 0.1215,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "cast",
+        "frame": 4,
+        "score": 0.7671,
+        "scale": 0.975,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 489.34007182728453,
+        "match": [
+          154,
+          77,
+          43,
+          54
+        ],
+        "anchorErrorWorld": 0.5782,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "cast",
+        "frame": 5,
+        "score": 0.7682,
+        "scale": 0.975,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 489.34007182728453,
+        "match": [
+          157,
+          79,
+          43,
+          54
+        ],
+        "anchorErrorWorld": 0.4016,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "cast",
+        "frame": 6,
+        "score": 0.772,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 489.34007182728453,
+        "match": [
+          157,
+          76,
+          45,
+          56
+        ],
+        "anchorErrorWorld": 0.4278,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "cast",
+        "frame": 7,
+        "score": 0.8232,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 489.34007182728453,
+        "match": [
+          152,
+          76,
+          45,
+          56
+        ],
+        "anchorErrorWorld": 0.1591,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      }
+    ]
+  },
+  "sourceFrames": [
+    {
+      "index": 0,
+      "bank": "combo0",
+      "frame": 0,
+      "rawSha256": "2a210f927579935017e1c38f140e153c9ee17d5369e2989ac8ccb2b825130e4a",
+      "rawIndex": 0,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/0.png",
+      "sourceCellPixelSha256": "4a3fe2e5f9a6d358bb6cdd735c63e1cdb05229556b03bcf328e4c196bcb4d9db",
+      "width": 265,
+      "height": 454,
+      "eye": [
+        157.243896484375,
+        67.6642837524414
+      ],
+      "face": {
+        "points": [
+          [
+            155.62142944335938,
+            67.63457489013672
+          ],
+          [
+            158.86636352539062,
+            67.6939926147461
+          ],
+          [
+            161.45455932617188,
+            72.87995910644531
+          ],
+          [
+            154.96604919433594,
+            78.84629821777344
+          ],
+          [
+            157.3095245361328,
+            79.74321746826172
+          ]
+        ],
+        "eye": [
+          157.243896484375,
+          67.6642837524414
+        ],
+        "mouth": [
+          156.13778686523438,
+          79.29475784301758
+        ],
+        "unit": 11.682953653127237,
+        "confidence": 0.8987360000610352,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            140.65443420410156,
+            57.93307113647461
+          ],
+          [
+            162.10903930664062,
+            57.93307113647461
+          ],
+          [
+            162.10903930664062,
+            87.73868560791016
+          ],
+          [
+            140.65443420410156,
+            87.73868560791016
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 443,
+      "x": 87.0,
+      "contactRegions": [
+        [
+          57,
+          353,
+          118,
+          448
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 450.6589441198879,
+      "contactReviewed": true
+    },
+    {
+      "index": 1,
+      "bank": "combo0",
+      "frame": 1,
+      "rawSha256": "2a210f927579935017e1c38f140e153c9ee17d5369e2989ac8ccb2b825130e4a",
+      "rawIndex": 1,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/1.png",
+      "sourceCellPixelSha256": "cbe0b520e1b0b16c2e536e40ba56cc37878d6ddf84faf62077fe183e52c2599a",
+      "width": 301,
+      "height": 454,
+      "eye": [
+        137.35101318359375,
+        77.9720230102539
+      ],
+      "face": {
+        "points": [
+          [
+            134.13816833496094,
+            78.02650451660156
+          ],
+          [
+            140.56385803222656,
+            77.91754150390625
+          ],
+          [
+            142.06358337402344,
+            83.25677490234375
+          ],
+          [
+            134.77914428710938,
+            90.73738861083984
+          ],
+          [
+            139.35397338867188,
+            89.62393951416016
+          ]
+        ],
+        "eye": [
+          137.35101318359375,
+          77.9720230102539
+        ],
+        "mouth": [
+          137.06655883789062,
+          90.1806640625
+        ],
+        "unit": 12.211954414317882,
+        "confidence": 0.9201132655143738,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            119.60713195800781,
+            68.70478057861328
+          ],
+          [
+            142.8061981201172,
+            68.70478057861328
+          ],
+          [
+            142.8061981201172,
+            98.63504791259766
+          ],
+          [
+            119.60713195800781,
+            98.63504791259766
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 443,
+      "x": 61.0,
+      "contactRegions": [
+        [
+          31,
+          353,
+          92,
+          448
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 450.6589441198879,
+      "contactReviewed": true
+    },
+    {
+      "index": 2,
+      "bank": "combo0",
+      "frame": 2,
+      "rawSha256": "2a210f927579935017e1c38f140e153c9ee17d5369e2989ac8ccb2b825130e4a",
+      "rawIndex": 2,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/2.png",
+      "sourceCellPixelSha256": "882fd244ab53e31bb9c6a97ee73522866439f79b4de99ee0e9bf7d0785aba97b",
+      "width": 319,
+      "height": 439,
+      "eye": [
+        153.27554321289062,
+        72.9466438293457
+      ],
+      "face": {
+        "points": [
+          [
+            150.14483642578125,
+            73.0801773071289
+          ],
+          [
+            156.40625,
+            72.8131103515625
+          ],
+          [
+            157.46669006347656,
+            77.55938720703125
+          ],
+          [
+            150.9140625,
+            84.5649642944336
+          ],
+          [
+            155.17430114746094,
+            83.06990814208984
+          ]
+        ],
+        "eye": [
+          153.27554321289062,
+          72.9466438293457
+        ],
+        "mouth": [
+          153.04418182373047,
+          83.81743621826172
+        ],
+        "unit": 10.873254124470213,
+        "confidence": 0.8995940089225769,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            137.44244384765625,
+            64.14790344238281
+          ],
+          [
+            158.5980682373047,
+            64.14790344238281
+          ],
+          [
+            158.5980682373047,
+            90.38793182373047
+          ],
+          [
+            137.44244384765625,
+            90.38793182373047
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 428,
+      "x": 68.5,
+      "contactRegions": [
+        [
+          38,
+          338,
+          99,
+          433
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 450.6589441198879,
+      "contactReviewed": true
+    },
+    {
+      "index": 3,
+      "bank": "combo0",
+      "frame": 3,
+      "rawSha256": "2a210f927579935017e1c38f140e153c9ee17d5369e2989ac8ccb2b825130e4a",
+      "rawIndex": 3,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/3.png",
+      "sourceCellPixelSha256": "14985d3ed16d5d48c18769c6e032eb6083dcbcbc30d241fd201388e5db452ffb",
+      "width": 375,
+      "height": 454,
+      "eye": [
+        169.12824249267578,
+        110.61736297607422
+      ],
+      "face": {
+        "points": [
+          [
+            166.4334716796875,
+            110.81007385253906
+          ],
+          [
+            171.82301330566406,
+            110.42465209960938
+          ],
+          [
+            174.05441284179688,
+            115.92879486083984
+          ],
+          [
+            167.51205444335938,
+            121.55117797851562
+          ],
+          [
+            171.20181274414062,
+            121.83644104003906
+          ]
+        ],
+        "eye": [
+          169.12824249267578,
+          110.61736297607422
+        ],
+        "mouth": [
+          169.35693359375,
+          121.69380950927734
+        ],
+        "unit": 11.078807129949418,
+        "confidence": 0.8906972408294678,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            152.85452270507812,
+            100.49760437011719
+          ],
+          [
+            173.66517639160156,
+            100.49760437011719
+          ],
+          [
+            173.66517639160156,
+            129.2521209716797
+          ],
+          [
+            152.85452270507812,
+            129.2521209716797
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 443,
+      "x": 24.5,
+      "contactRegions": [
+        [
+          0,
+          353,
+          55,
+          448
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 450.6589441198879,
+      "contactReviewed": true
+    },
+    {
+      "index": 4,
+      "bank": "combo0",
+      "frame": 4,
+      "rawSha256": "2a210f927579935017e1c38f140e153c9ee17d5369e2989ac8ccb2b825130e4a",
+      "rawIndex": 4,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/4.png",
+      "sourceCellPixelSha256": "c261656e4436d1934338ed924a018e4bec0792da4566c9c38b1ee7f826429915",
+      "width": 376,
+      "height": 464,
+      "eye": null,
+      "face": null,
+      "pose": null,
+      "sole": 452,
+      "x": 27.5,
+      "contactRegions": [
+        [
+          0,
+          362,
+          58,
+          457
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 450.6589441198879,
+      "contactReviewed": true
+    },
+    {
+      "index": 5,
+      "bank": "combo0",
+      "frame": 5,
+      "rawSha256": "2a210f927579935017e1c38f140e153c9ee17d5369e2989ac8ccb2b825130e4a",
+      "rawIndex": 5,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/5.png",
+      "sourceCellPixelSha256": "8ce4b5d08bc22e1dc1ea9f30bff2cd7e514cb4b89c04ecf35a2a1f05e8752f37",
+      "width": 345,
+      "height": 417,
+      "eye": [
+        176.32440185546875,
+        70.48485565185547
+      ],
+      "face": {
+        "points": [
+          [
+            173.6470184326172,
+            70.59146118164062
+          ],
+          [
+            179.0017852783203,
+            70.37825012207031
+          ],
+          [
+            180.9571990966797,
+            75.54002380371094
+          ],
+          [
+            174.05113220214844,
+            82.04100799560547
+          ],
+          [
+            177.62905883789062,
+            81.78288269042969
+          ]
+        ],
+        "eye": [
+          176.32440185546875,
+          70.48485565185547
+        ],
+        "mouth": [
+          175.84009552001953,
+          81.91194534301758
+        ],
+        "unit": 11.43734809457243,
+        "confidence": 0.8965626358985901,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            159.34701538085938,
+            61.3580322265625
+          ],
+          [
+            181.15858459472656,
+            61.3580322265625
+          ],
+          [
+            181.15858459472656,
+            89.77789306640625
+          ],
+          [
+            159.34701538085938,
+            89.77789306640625
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 406,
+      "x": 51.5,
+      "contactRegions": [
+        [
+          21,
+          316,
+          82,
+          411
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 450.6589441198879,
+      "contactReviewed": true
+    },
+    {
+      "index": 6,
+      "bank": "combo0",
+      "frame": 6,
+      "rawSha256": "2a210f927579935017e1c38f140e153c9ee17d5369e2989ac8ccb2b825130e4a",
+      "rawIndex": 6,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/6.png",
+      "sourceCellPixelSha256": "eb4107729a4011f121a0184b95338ac600ecc8bb2969b7587d04b1e0c0e1982a",
+      "width": 286,
+      "height": 444,
+      "eye": [
+        158.4409408569336,
+        65.21319580078125
+      ],
+      "face": {
+        "points": [
+          [
+            155.3074951171875,
+            65.44465637207031
+          ],
+          [
+            161.5743865966797,
+            64.98173522949219
+          ],
+          [
+            163.0209503173828,
+            70.43911743164062
+          ],
+          [
+            156.2390594482422,
+            78.08622741699219
+          ],
+          [
+            160.23025512695312,
+            76.64002227783203
+          ]
+        ],
+        "eye": [
+          158.4409408569336,
+          65.21319580078125
+        ],
+        "mouth": [
+          158.23465728759766,
+          77.36312484741211
+        ],
+        "unit": 12.151680079278842,
+        "confidence": 0.8921840190887451,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            141.13136291503906,
+            54.464866638183594
+          ],
+          [
+            164.28790283203125,
+            54.464866638183594
+          ],
+          [
+            164.28790283203125,
+            85.16626739501953
+          ],
+          [
+            141.13136291503906,
+            85.16626739501953
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 432,
+      "x": 92.0,
+      "contactRegions": [
+        [
+          62,
+          342,
+          123,
+          437
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 450.6589441198879,
+      "contactReviewed": true
+    },
+    {
+      "index": 7,
+      "bank": "combo0",
+      "frame": 7,
+      "rawSha256": "2a210f927579935017e1c38f140e153c9ee17d5369e2989ac8ccb2b825130e4a",
+      "rawIndex": 7,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/7.png",
+      "sourceCellPixelSha256": "bc4ab8eaab016f72cde93847cb78d9aa3544f526422cd7952a709496f909295c",
+      "width": 266,
+      "height": 455,
+      "eye": [
+        159.79792022705078,
+        68.02399444580078
+      ],
+      "face": {
+        "points": [
+          [
+            157.68312072753906,
+            67.71656799316406
+          ],
+          [
+            161.9127197265625,
+            68.3314208984375
+          ],
+          [
+            163.5409698486328,
+            73.33230590820312
+          ],
+          [
+            156.5828399658203,
+            79.58246612548828
+          ],
+          [
+            159.30767822265625,
+            80.40950775146484
+          ]
+        ],
+        "eye": [
+          159.79792022705078,
+          68.02399444580078
+        ],
+        "mouth": [
+          157.94525909423828,
+          79.99598693847656
+        ],
+        "unit": 12.11449369630111,
+        "confidence": 0.9059484004974365,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            143.1056365966797,
+            58.499141693115234
+          ],
+          [
+            163.57656860351562,
+            58.499141693115234
+          ],
+          [
+            163.57656860351562,
+            88.05427551269531
+          ],
+          [
+            143.1056365966797,
+            88.05427551269531
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 444,
+      "x": 88.0,
+      "contactRegions": [
+        [
+          58,
+          354,
+          119,
+          449
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 450.6589441198879,
+      "contactReviewed": true
+    },
+    {
+      "index": 8,
+      "bank": "combo1",
+      "frame": 0,
+      "rawSha256": "42004259a2d5d4c084fda2b9e5d50240c6490bbfa59d433fd620b37ff2013a0c",
+      "rawIndex": 0,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/8.png",
+      "sourceCellPixelSha256": "02ded0c314e752272e0a308c18cc032db2bfb389fbe260ecec432710e91e741d",
+      "width": 271,
+      "height": 464,
+      "eye": [
+        160.33287811279297,
+        63.15287208557129
+      ],
+      "face": {
+        "points": [
+          [
+            157.71678161621094,
+            63.23655700683594
+          ],
+          [
+            162.948974609375,
+            63.06918716430664
+          ],
+          [
+            165.07220458984375,
+            68.32357025146484
+          ],
+          [
+            158.00091552734375,
+            75.73381805419922
+          ],
+          [
+            161.495361328125,
+            75.03791809082031
+          ]
+        ],
+        "eye": [
+          160.33287811279297,
+          63.15287208557129
+        ],
+        "mouth": [
+          159.74813842773438,
+          75.38586807250977
+        ],
+        "unit": 12.246963350795792,
+        "confidence": 0.9086654782295227,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            143.02621459960938,
+            52.503089904785156
+          ],
+          [
+            164.75865173339844,
+            52.503089904785156
+          ],
+          [
+            164.75865173339844,
+            83.47404479980469
+          ],
+          [
+            143.02621459960938,
+            83.47404479980469
+          ]
+        ]
+      },
+      "pose": [
+        [
+          156.5643454194069,
+          62.36854648590088,
+          0.9995730519294739
+        ],
+        [
+          154.84865337610245,
+          55.335304737091064,
+          0.9992559552192688
+        ],
+        [
+          155.8624552488327,
+          55.069138050079346,
+          0.9990757703781128
+        ],
+        [
+          157.0922208428383,
+          55.11078882217407,
+          0.9991832375526428
+        ],
+        [
+          149.86762863397598,
+          55.247190952301025,
+          0.9992203712463379
+        ],
+        [
+          146.43953973054886,
+          55.08203983306885,
+          0.9990528225898743
+        ],
+        [
+          143.6880133152008,
+          55.14121103286743,
+          0.9991979002952576
+        ],
+        [
+          151.93251317739487,
+          59.02065134048462,
+          0.9986571073532104
+        ],
+        [
+          134.3508694767952,
+          59.902605056762695,
+          0.9994140863418579
+        ],
+        [
+          158.50323766469955,
+          72.64655208587646,
+          0.999651312828064
+        ],
+        [
+          151.8991575241089,
+          72.63453531265259,
+          0.9997202754020691
+        ],
+        [
+          169.75501215457916,
+          112.53848481178284,
+          0.9998445510864258
+        ],
+        [
+          115.12436401844025,
+          104.95014142990112,
+          0.9998695850372314
+        ],
+        [
+          182.35627722740173,
+          171.29307317733765,
+          0.4214033782482147
+        ],
+        [
+          101.0098749101162,
+          162.32423210144043,
+          0.9321854114532471
+        ],
+        [
+          203.16261303424835,
+          151.3495855331421,
+          0.616720974445343
+        ],
+        [
+          110.51700335741043,
+          210.43662643432617,
+          0.8685764670372009
+        ],
+        [
+          211.85635620355606,
+          148.00861835479736,
+          0.569270133972168
+        ],
+        [
+          111.3488917350769,
+          224.8259310722351,
+          0.8244114518165588
+        ],
+        [
+          211.7229174375534,
+          139.88403511047363,
+          0.5885052680969238
+        ],
+        [
+          120.55946984887123,
+          224.4524154663086,
+          0.8228787779808044
+        ],
+        [
+          207.21615678071976,
+          140.0068302154541,
+          0.568726658821106
+        ],
+        [
+          121.44976696372032,
+          218.46956968307495,
+          0.7764918208122253
+        ],
+        [
+          139.58951616287231,
+          214.36201810836792,
+          0.9978771209716797
+        ],
+        [
+          108.26086089015007,
+          212.89471340179443,
+          0.9967415928840637
+        ],
+        [
+          147.70169180631638,
+          292.4066734313965,
+          0.1360631138086319
+        ],
+        [
+          109.77913269400597,
+          285.17487144470215,
+          0.3272053301334381
+        ],
+        [
+          126.87934044003487,
+          374.3724613189697,
+          0.1226905882358551
+        ],
+        [
+          92.43955573439598,
+          374.52440643310547,
+          0.17789918184280396
+        ],
+        [
+          118.63347566127777,
+          382.6314277648926,
+          0.20894940197467804
+        ],
+        [
+          86.12079161405563,
+          384.0812397003174,
+          0.19339248538017273
+        ],
+        [
+          138.90608870983124,
+          406.02848625183105,
+          0.17945502698421478
+        ],
+        [
+          105.09594243764877,
+          412.0181770324707,
+          0.2563071846961975
+        ]
+      ],
+      "sole": 452,
+      "x": 108.5,
+      "contactRegions": [
+        [
+          78,
+          362,
+          139,
+          457
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 466.0997260424223,
+      "contactReviewed": true
+    },
+    {
+      "index": 9,
+      "bank": "combo1",
+      "frame": 1,
+      "rawSha256": "42004259a2d5d4c084fda2b9e5d50240c6490bbfa59d433fd620b37ff2013a0c",
+      "rawIndex": 1,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/9.png",
+      "sourceCellPixelSha256": "a80115295271a37b015717d8571784268aabe2c7e730abc1786fce216bcbf65f",
+      "width": 344,
+      "height": 460,
+      "eye": [
+        163.79210662841797,
+        81.45601654052734
+      ],
+      "face": {
+        "points": [
+          [
+            161.59927368164062,
+            81.7919921875
+          ],
+          [
+            165.9849395751953,
+            81.12004089355469
+          ],
+          [
+            168.89283752441406,
+            86.43602752685547
+          ],
+          [
+            162.772705078125,
+            92.68724060058594
+          ],
+          [
+            167.00665283203125,
+            92.45643615722656
+          ]
+        ],
+        "eye": [
+          163.79210662841797,
+          81.45601654052734
+        ],
+        "mouth": [
+          164.88967895507812,
+          92.57183837890625
+        ],
+        "unit": 11.169877356302154,
+        "confidence": 0.9114335775375366,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            147.11228942871094,
+            71.12477111816406
+          ],
+          [
+            169.21017456054688,
+            71.12477111816406
+          ],
+          [
+            169.21017456054688,
+            99.61784362792969
+          ],
+          [
+            147.11228942871094,
+            99.61784362792969
+          ]
+        ]
+      },
+      "pose": [
+        [
+          164.35618138313293,
+          82.72826373577118,
+          0.9998917579650879
+        ],
+        [
+          163.8340368270874,
+          73.58301281929016,
+          0.9998067021369934
+        ],
+        [
+          165.18879747390747,
+          73.33524882793427,
+          0.9997790455818176
+        ],
+        [
+          166.13343715667725,
+          73.04626166820526,
+          0.9997803568840027
+        ],
+        [
+          157.53756666183472,
+          74.29358124732971,
+          0.9998199343681335
+        ],
+        [
+          154.0123655796051,
+          74.41652417182922,
+          0.9997994303703308
+        ],
+        [
+          150.76955580711365,
+          74.52171385288239,
+          0.9997888207435608
+        ],
+        [
+          160.6561427116394,
+          75.72334110736847,
+          0.999640703201294
+        ],
+        [
+          139.6644778251648,
+          77.90349423885345,
+          0.99988853931427
+        ],
+        [
+          165.7183644771576,
+          91.08355700969696,
+          0.9997782111167908
+        ],
+        [
+          157.47178983688354,
+          92.30428099632263,
+          0.9998910427093506
+        ],
+        [
+          178.8402976989746,
+          118.24015200138092,
+          0.999862790107727
+        ],
+        [
+          116.77395820617676,
+          121.69464528560638,
+          0.9998260140419006
+        ],
+        [
+          211.5753607749939,
+          135.0810980796814,
+          0.8128355741500854
+        ],
+        [
+          95.93166494369507,
+          171.67320609092712,
+          0.9566172361373901
+        ],
+        [
+          241.08295106887817,
+          108.04113984107971,
+          0.8798885941505432
+        ],
+        [
+          128.07860159873962,
+          198.8718605041504,
+          0.856208324432373
+        ],
+        [
+          247.56178379058838,
+          102.91837632656097,
+          0.8186619281768799
+        ],
+        [
+          134.85444498062134,
+          212.42786705493927,
+          0.780060887336731
+        ],
+        [
+          244.20810890197754,
+          102.53512561321259,
+          0.8218941688537598
+        ],
+        [
+          144.9435293674469,
+          204.68295633792877,
+          0.7732272744178772
+        ],
+        [
+          242.9307098388672,
+          102.36605167388916,
+          0.8106332421302795
+        ],
+        [
+          138.5427041053772,
+          198.06530117988586,
+          0.7210584282875061
+        ],
+        [
+          159.1345717906952,
+          236.92346334457397,
+          0.9992774128913879
+        ],
+        [
+          120.18096399307251,
+          238.3237624168396,
+          0.9987685084342957
+        ],
+        [
+          198.26201248168945,
+          316.3822102546692,
+          0.582284152507782
+        ],
+        [
+          129.59186840057373,
+          311.7753601074219,
+          0.9076908230781555
+        ],
+        [
+          193.58228254318237,
+          393.26732635498047,
+          0.6446152925491333
+        ],
+        [
+          94.32706308364868,
+          391.47401571273804,
+          0.8738190531730652
+        ],
+        [
+          183.11911296844482,
+          410.60545921325684,
+          0.6563393473625183
+        ],
+        [
+          82.19702613353729,
+          408.5064363479614,
+          0.6134239435195923
+        ],
+        [
+          229.06192874908447,
+          421.1655819416046,
+          0.7008563280105591
+        ],
+        [
+          103.65720224380493,
+          436.4786386489868,
+          0.836372435092926
+        ]
+      ],
+      "sole": 449,
+      "x": 93.5,
+      "contactRegions": [
+        [
+          63,
+          359,
+          124,
+          454
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 466.0997260424223,
+      "contactReviewed": true
+    },
+    {
+      "index": 10,
+      "bank": "combo1",
+      "frame": 2,
+      "rawSha256": "42004259a2d5d4c084fda2b9e5d50240c6490bbfa59d433fd620b37ff2013a0c",
+      "rawIndex": 2,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/10.png",
+      "sourceCellPixelSha256": "390ab964544d7b5294fabb0bdc8465435073d3185d5e32b03d84b74eda10b9b0",
+      "width": 305,
+      "height": 479,
+      "eye": [
+        168.43389129638672,
+        96.60578155517578
+      ],
+      "face": {
+        "points": [
+          [
+            166.39381408691406,
+            96.77864074707031
+          ],
+          [
+            170.47396850585938,
+            96.43292236328125
+          ],
+          [
+            172.93783569335938,
+            101.08909606933594
+          ],
+          [
+            166.62460327148438,
+            108.40347290039062
+          ],
+          [
+            169.3225860595703,
+            107.49279022216797
+          ]
+        ],
+        "eye": [
+          168.43389129638672,
+          96.60578155517578
+        ],
+        "mouth": [
+          167.97359466552734,
+          107.9481315612793
+        ],
+        "unit": 11.351686070771025,
+        "confidence": 0.9065099358558655,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            151.86614990234375,
+            87.52863311767578
+          ],
+          [
+            171.72064208984375,
+            87.52863311767578
+          ],
+          [
+            171.72064208984375,
+            115.68782806396484
+          ],
+          [
+            151.86614990234375,
+            115.68782806396484
+          ]
+        ]
+      },
+      "pose": [
+        [
+          167.84346401691437,
+          97.09697780013084,
+          0.9995386600494385
+        ],
+        [
+          164.33887243270874,
+          89.15016832947731,
+          0.9996926784515381
+        ],
+        [
+          164.71678614616394,
+          88.81154364347458,
+          0.9994742274284363
+        ],
+        [
+          164.97518837451935,
+          88.39010787010193,
+          0.999637246131897
+        ],
+        [
+          160.80128520727158,
+          89.51715806126595,
+          0.9996905326843262
+        ],
+        [
+          157.83649504184723,
+          89.43381878733635,
+          0.9995527863502502
+        ],
+        [
+          155.07838666439056,
+          89.46573838591576,
+          0.9996331930160522
+        ],
+        [
+          157.53946155309677,
+          91.53791418671608,
+          0.9994670748710632
+        ],
+        [
+          140.64018487930298,
+          94.60203862190247,
+          0.9997184872627258
+        ],
+        [
+          168.2181054353714,
+          105.5147012770176,
+          0.999017596244812
+        ],
+        [
+          163.0604049563408,
+          106.39477428793907,
+          0.9989269375801086
+        ],
+        [
+          171.79112434387207,
+          134.01316413283348,
+          0.9989920258522034
+        ],
+        [
+          118.91221880912781,
+          138.05110755562782,
+          0.9982811212539673
+        ],
+        [
+          224.03258681297302,
+          134.4770404100418,
+          0.680385410785675
+        ],
+        [
+          148.29634621739388,
+          139.66039207577705,
+          0.9868403673171997
+        ],
+        [
+          227.98693716526031,
+          91.5966999232769,
+          0.7403423190116882
+        ],
+        [
+          190.90110898017883,
+          93.79642564058304,
+          0.9699142575263977
+        ],
+        [
+          233.547220826149,
+          84.77726897597313,
+          0.5968164205551147
+        ],
+        [
+          202.3563775420189,
+          83.04680132865906,
+          0.9140543937683105
+        ],
+        [
+          229.98972713947296,
+          84.60259625315666,
+          0.5871588587760925
+        ],
+        [
+          198.7767231464386,
+          79.30197289586067,
+          0.898114025592804
+        ],
+        [
+          229.56185638904572,
+          85.4175452888012,
+          0.58503657579422
+        ],
+        [
+          194.67935532331467,
+          84.40171405673027,
+          0.8597722053527832
+        ],
+        [
+          165.29823660850525,
+          249.96054923534393,
+          0.999402642250061
+        ],
+        [
+          127.77877479791641,
+          253.15893298387527,
+          0.9989076852798462
+        ],
+        [
+          217.7460354566574,
+          324.6847577691078,
+          0.5940200686454773
+        ],
+        [
+          118.1406843662262,
+          336.16245156526566,
+          0.7717183232307434
+        ],
+        [
+          208.47667813301086,
+          416.6886895298958,
+          0.664720356464386
+        ],
+        [
+          92.37925112247467,
+          422.1115666627884,
+          0.8817653656005859
+        ],
+        [
+          196.99077725410461,
+          434.203955411911,
+          0.7084047198295593
+        ],
+        [
+          84.74235087633133,
+          443.5664761662483,
+          0.705488920211792
+        ],
+        [
+          247.31332957744598,
+          441.52993154525757,
+          0.6887574195861816
+        ],
+        [
+          97.90155798196793,
+          453.93277978897095,
+          0.8267822265625
+        ]
+      ],
+      "sole": 468,
+      "x": 88.0,
+      "contactRegions": [
+        [
+          58,
+          378,
+          119,
+          473
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 466.0997260424223,
+      "contactReviewed": true
+    },
+    {
+      "index": 11,
+      "bank": "combo1",
+      "frame": 3,
+      "rawSha256": "42004259a2d5d4c084fda2b9e5d50240c6490bbfa59d433fd620b37ff2013a0c",
+      "rawIndex": 3,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/11.png",
+      "sourceCellPixelSha256": "81ff0e8cef6ebc7810651eded7bc9506db4ab0e6838075ba80939006502a7ba6",
+      "width": 405,
+      "height": 432,
+      "eye": [
+        202.3515853881836,
+        63.45331001281738
+      ],
+      "face": {
+        "points": [
+          [
+            201.1120147705078,
+            63.963768005371094
+          ],
+          [
+            203.59115600585938,
+            62.94285202026367
+          ],
+          [
+            207.7486572265625,
+            68.55230712890625
+          ],
+          [
+            203.11041259765625,
+            75.8045883178711
+          ],
+          [
+            204.75509643554688,
+            74.33087158203125
+          ]
+        ],
+        "eye": [
+          202.3515853881836,
+          63.45331001281738
+        ],
+        "mouth": [
+          203.93275451660156,
+          75.06772994995117
+        ],
+        "unit": 11.721554772672134,
+        "confidence": 0.876983106136322,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            187.0041046142578,
+            52.5978889465332
+          ],
+          [
+            207.90277099609375,
+            52.5978889465332
+          ],
+          [
+            207.90277099609375,
+            81.74401092529297
+          ],
+          [
+            187.0041046142578,
+            81.74401092529297
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 421,
+      "x": 60.5,
+      "contactRegions": [
+        [
+          30,
+          331,
+          91,
+          426
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 466.0997260424223,
+      "contactReviewed": true
+    },
+    {
+      "index": 12,
+      "bank": "combo1",
+      "frame": 4,
+      "rawSha256": "42004259a2d5d4c084fda2b9e5d50240c6490bbfa59d433fd620b37ff2013a0c",
+      "rawIndex": 4,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/12.png",
+      "sourceCellPixelSha256": "d7d0d12c58dfb2ac1c2925fde606fc84dfb4c14b2106c86be2901dfed4ffb1dd",
+      "width": 368,
+      "height": 452,
+      "eye": [
+        225.58921813964844,
+        95.98590469360352
+      ],
+      "face": {
+        "points": [
+          [
+            224.57858276367188,
+            96.40817260742188
+          ],
+          [
+            226.599853515625,
+            95.56363677978516
+          ],
+          [
+            231.04449462890625,
+            100.4259262084961
+          ],
+          [
+            226.22509765625,
+            107.54410552978516
+          ],
+          [
+            227.75631713867188,
+            106.31913757324219
+          ]
+        ],
+        "eye": [
+          225.58921813964844,
+          95.98590469360352
+        ],
+        "mouth": [
+          226.99070739746094,
+          106.93162155151367
+        ],
+        "unit": 11.035075426715597,
+        "confidence": 0.8883327841758728,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            209.9735870361328,
+            87.14025115966797
+          ],
+          [
+            230.8056182861328,
+            87.14025115966797
+          ],
+          [
+            230.8056182861328,
+            113.49774932861328
+          ],
+          [
+            209.9735870361328,
+            113.49774932861328
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 441,
+      "x": 54.5,
+      "contactRegions": [
+        [
+          24,
+          351,
+          85,
+          446
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 466.0997260424223,
+      "contactReviewed": true
+    },
+    {
+      "index": 13,
+      "bank": "combo1",
+      "frame": 5,
+      "rawSha256": "42004259a2d5d4c084fda2b9e5d50240c6490bbfa59d433fd620b37ff2013a0c",
+      "rawIndex": 5,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/13.png",
+      "sourceCellPixelSha256": "7dcf40909e4f2222347f0892129574c9564b3fa5df61b02ae16aeabe214241e4",
+      "width": 304,
+      "height": 418,
+      "eye": [
+        191.4654769897461,
+        60.27606964111328
+      ],
+      "face": {
+        "points": [
+          [
+            189.42164611816406,
+            59.9901008605957
+          ],
+          [
+            193.50930786132812,
+            60.56203842163086
+          ],
+          [
+            196.25132751464844,
+            64.88318634033203
+          ],
+          [
+            188.3415069580078,
+            71.43087768554688
+          ],
+          [
+            191.14393615722656,
+            71.82211303710938
+          ]
+        ],
+        "eye": [
+          191.4654769897461,
+          60.27606964111328
+        ],
+        "mouth": [
+          189.7427215576172,
+          71.62649536132812
+        ],
+        "unit": 11.480420301933389,
+        "confidence": 0.9185309410095215,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            173.16004943847656,
+            49.0313835144043
+          ],
+          [
+            193.79705810546875,
+            49.0313835144043
+          ],
+          [
+            193.79705810546875,
+            79.24747467041016
+          ],
+          [
+            173.16004943847656,
+            79.24747467041016
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 406,
+      "x": 58.0,
+      "contactRegions": [
+        [
+          28,
+          316,
+          89,
+          411
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 466.0997260424223,
+      "contactReviewed": true
+    },
+    {
+      "index": 14,
+      "bank": "combo1",
+      "frame": 6,
+      "rawSha256": "42004259a2d5d4c084fda2b9e5d50240c6490bbfa59d433fd620b37ff2013a0c",
+      "rawIndex": 6,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/14.png",
+      "sourceCellPixelSha256": "5623ec1703f9f3e76c22db80b1be04362cda54d7992d9e4813bf3db8e584c97a",
+      "width": 283,
+      "height": 441,
+      "eye": [
+        154.74738311767578,
+        58.285329818725586
+      ],
+      "face": {
+        "points": [
+          [
+            153.47227478027344,
+            58.688045501708984
+          ],
+          [
+            156.02249145507812,
+            57.88261413574219
+          ],
+          [
+            159.3505401611328,
+            62.68777084350586
+          ],
+          [
+            154.53521728515625,
+            69.21087646484375
+          ],
+          [
+            156.6001434326172,
+            68.80156707763672
+          ]
+        ],
+        "eye": [
+          154.74738311767578,
+          58.285329818725586
+        ],
+        "mouth": [
+          155.56768035888672,
+          69.00622177124023
+        ],
+        "unit": 10.752228225880978,
+        "confidence": 0.9007279276847839,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            140.18338012695312,
+            48.14641571044922
+          ],
+          [
+            159.7647705078125,
+            48.14641571044922
+          ],
+          [
+            159.7647705078125,
+            76.17568969726562
+          ],
+          [
+            140.18338012695312,
+            76.17568969726562
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 430,
+      "x": 82.5,
+      "contactRegions": [
+        [
+          52,
+          340,
+          113,
+          435
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 466.0997260424223,
+      "contactReviewed": true
+    },
+    {
+      "index": 15,
+      "bank": "combo1",
+      "frame": 7,
+      "rawSha256": "42004259a2d5d4c084fda2b9e5d50240c6490bbfa59d433fd620b37ff2013a0c",
+      "rawIndex": 7,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/15.png",
+      "sourceCellPixelSha256": "91cd707a6b2ece14731a9535cf376d115f5222d81786a38c7c87dfc9b4b9c625",
+      "width": 272,
+      "height": 462,
+      "eye": [
+        160.7303695678711,
+        61.79345512390137
+      ],
+      "face": {
+        "points": [
+          [
+            157.846435546875,
+            61.73720169067383
+          ],
+          [
+            163.6143035888672,
+            61.849708557128906
+          ],
+          [
+            165.276611328125,
+            66.52555847167969
+          ],
+          [
+            158.22000122070312,
+            73.34827423095703
+          ],
+          [
+            161.88290405273438,
+            72.99962615966797
+          ]
+        ],
+        "eye": [
+          160.7303695678711,
+          61.79345512390137
+        ],
+        "mouth": [
+          160.05145263671875,
+          73.1739501953125
+        ],
+        "unit": 11.40072788333352,
+        "confidence": 0.9060177206993103,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            142.85421752929688,
+            50.26032257080078
+          ],
+          [
+            165.73365783691406,
+            50.26032257080078
+          ],
+          [
+            165.73365783691406,
+            81.8216781616211
+          ],
+          [
+            142.85421752929688,
+            81.8216781616211
+          ]
+        ]
+      },
+      "pose": [
+        [
+          157.28271675109863,
+          61.00945794582367,
+          0.9999818801879883
+        ],
+        [
+          154.79368209838867,
+          53.648766696453094,
+          0.9999700784683228
+        ],
+        [
+          156.48506355285645,
+          53.76701205968857,
+          0.9999617338180542
+        ],
+        [
+          157.45742225646973,
+          53.57510429620743,
+          0.9999662637710571
+        ],
+        [
+          149.52356147766113,
+          54.423736453056335,
+          0.9999690055847168
+        ],
+        [
+          145.86304664611816,
+          54.37598669528961,
+          0.9999619722366333
+        ],
+        [
+          143.19736099243164,
+          54.6967967748642,
+          0.9999656677246094
+        ],
+        [
+          153.4141149520874,
+          57.51615285873413,
+          0.9999452829360962
+        ],
+        [
+          135.05750465393066,
+          60.06353634595871,
+          0.9999797344207764
+        ],
+        [
+          161.0498447418213,
+          70.90958815813065,
+          0.999985933303833
+        ],
+        [
+          153.6784429550171,
+          71.47396606206894,
+          0.9999901056289673
+        ],
+        [
+          170.1116065979004,
+          110.3453599512577,
+          0.9999686479568481
+        ],
+        [
+          120.04379081726074,
+          102.85085785388947,
+          0.9999716281890869
+        ],
+        [
+          180.0136604309082,
+          166.49517166614532,
+          0.699684739112854
+        ],
+        [
+          100.76160287857056,
+          161.73016440868378,
+          0.9832530617713928
+        ],
+        [
+          205.0143814086914,
+          145.98155629634857,
+          0.9169313907623291
+        ],
+        [
+          115.9716739654541,
+          208.79985988140106,
+          0.9696758985519409
+        ],
+        [
+          213.85889625549316,
+          136.26200222969055,
+          0.8728116750717163
+        ],
+        [
+          116.12525463104248,
+          225.41158479452133,
+          0.943362832069397
+        ],
+        [
+          214.13846397399902,
+          132.4685400724411,
+          0.8797212243080139
+        ],
+        [
+          124.57352876663208,
+          222.9095002412796,
+          0.9413391351699829
+        ],
+        [
+          210.5352439880371,
+          132.96753054857254,
+          0.8565330505371094
+        ],
+        [
+          126.19356727600098,
+          216.30937671661377,
+          0.9196838140487671
+        ],
+        [
+          145.86891555786133,
+          218.57015150785446,
+          0.9990645051002502
+        ],
+        [
+          113.52467012405396,
+          215.2598871588707,
+          0.9981361627578735
+        ],
+        [
+          151.36383819580078,
+          302.03327214717865,
+          0.35938671231269836
+        ],
+        [
+          117.93900775909424,
+          298.99948275089264,
+          0.6414356827735901
+        ],
+        [
+          148.226580619812,
+          382.6427114009857,
+          0.3545913100242615
+        ],
+        [
+          98.54231929779053,
+          386.7426917552948,
+          0.5304148197174072
+        ],
+        [
+          137.1362018585205,
+          400.386234998703,
+          0.3717394173145294
+        ],
+        [
+          89.3028039932251,
+          397.64913296699524,
+          0.43673214316368103
+        ],
+        [
+          163.53928470611572,
+          419.43453311920166,
+          0.48012644052505493
+        ],
+        [
+          113.42329359054565,
+          421.4362778663635,
+          0.6200713515281677
+        ]
+      ],
+      "sole": 450,
+      "x": 109.5,
+      "contactRegions": [
+        [
+          79,
+          360,
+          140,
+          455
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 466.0997260424223,
+      "contactReviewed": true
+    },
+    {
+      "index": 16,
+      "bank": "combo2",
+      "frame": 0,
+      "rawSha256": "fb1addb207d995ae0998decb8a13821552ca0a7820f29ee7be15870268817b9e",
+      "rawIndex": 0,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/16.png",
+      "sourceCellPixelSha256": "a38eb611681adf230bcb353196404604816303c727fbdc5278e19143b8a46be3",
+      "width": 285,
+      "height": 495,
+      "eye": [
+        171.57666015625,
+        71.11963272094727
+      ],
+      "face": {
+        "points": [
+          [
+            168.83889770507812,
+            71.13790130615234
+          ],
+          [
+            174.31442260742188,
+            71.10136413574219
+          ],
+          [
+            176.19606018066406,
+            76.25946044921875
+          ],
+          [
+            168.3907470703125,
+            84.34428405761719
+          ],
+          [
+            172.19235229492188,
+            83.75257110595703
+          ]
+        ],
+        "eye": [
+          171.57666015625,
+          71.11963272094727
+        ],
+        "mouth": [
+          170.2915496826172,
+          84.04842758178711
+        ],
+        "unit": 12.992507282396247,
+        "confidence": 0.9004446864128113,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            154.16941833496094,
+            61.22863006591797
+          ],
+          [
+            175.74807739257812,
+            61.22863006591797
+          ],
+          [
+            175.74807739257812,
+            93.36390686035156
+          ],
+          [
+            154.16941833496094,
+            93.36390686035156
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 481,
+      "x": 107.5,
+      "contactRegions": [
+        [
+          75,
+          400,
+          142,
+          487
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 492.4949955812088,
+      "contactReviewed": true
+    },
+    {
+      "index": 17,
+      "bank": "combo2",
+      "frame": 1,
+      "rawSha256": "fb1addb207d995ae0998decb8a13821552ca0a7820f29ee7be15870268817b9e",
+      "rawIndex": 1,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/17.png",
+      "sourceCellPixelSha256": "fcf0da81fdb075a2cfc004a18d73a74351d8b6c0808dad011742076d6cbaf64f",
+      "width": 286,
+      "height": 489,
+      "eye": [
+        163.44344329833984,
+        69.77759170532227
+      ],
+      "face": {
+        "points": [
+          [
+            161.15597534179688,
+            69.68505859375
+          ],
+          [
+            165.7309112548828,
+            69.87012481689453
+          ],
+          [
+            167.84246826171875,
+            75.05500030517578
+          ],
+          [
+            160.1608428955078,
+            80.27407836914062
+          ],
+          [
+            163.1330108642578,
+            81.62667083740234
+          ]
+        ],
+        "eye": [
+          163.44344329833984,
+          69.77759170532227
+        ],
+        "mouth": [
+          161.6469268798828,
+          80.95037460327148
+        ],
+        "unit": 11.316295724595227,
+        "confidence": 0.9067921042442322,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            146.2811737060547,
+            59.780120849609375
+          ],
+          [
+            167.48361206054688,
+            59.780120849609375
+          ],
+          [
+            167.48361206054688,
+            89.2669677734375
+          ],
+          [
+            146.2811737060547,
+            89.2669677734375
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 478,
+      "x": 98.5,
+      "contactRegions": [
+        [
+          68,
+          388,
+          129,
+          483
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 492.4949955812088,
+      "contactReviewed": true
+    },
+    {
+      "index": 18,
+      "bank": "combo2",
+      "frame": 2,
+      "rawSha256": "fb1addb207d995ae0998decb8a13821552ca0a7820f29ee7be15870268817b9e",
+      "rawIndex": 2,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/18.png",
+      "sourceCellPixelSha256": "a451abb4c5b624ebc75f1d7cf08fce2ed1a65beb5d28c5fd231a6e8b7a73e4f5",
+      "width": 351,
+      "height": 508,
+      "eye": [
+        179.57232666015625,
+        93.75982666015625
+      ],
+      "face": {
+        "points": [
+          [
+            177.94778442382812,
+            94.05268859863281
+          ],
+          [
+            181.19686889648438,
+            93.46696472167969
+          ],
+          [
+            185.32781982421875,
+            99.19217681884766
+          ],
+          [
+            179.54595947265625,
+            106.29249572753906
+          ],
+          [
+            181.26971435546875,
+            105.56694030761719
+          ]
+        ],
+        "eye": [
+          179.57232666015625,
+          93.75982666015625
+        ],
+        "mouth": [
+          180.4078369140625,
+          105.92971801757812
+        ],
+        "unit": 12.198538151591531,
+        "confidence": 0.8768346905708313,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            161.35684204101562,
+            82.73175048828125
+          ],
+          [
+            185.11105346679688,
+            82.73175048828125
+          ],
+          [
+            185.11105346679688,
+            114.47050476074219
+          ],
+          [
+            161.35684204101562,
+            114.47050476074219
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 496,
+      "x": 99.5,
+      "contactRegions": [
+        [
+          69,
+          406,
+          130,
+          501
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 492.4949955812088,
+      "contactReviewed": true
+    },
+    {
+      "index": 19,
+      "bank": "combo2",
+      "frame": 3,
+      "rawSha256": "fb1addb207d995ae0998decb8a13821552ca0a7820f29ee7be15870268817b9e",
+      "rawIndex": 3,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/19.png",
+      "sourceCellPixelSha256": "56ba15b0742f02d6a3b1001d86edd3b2acd2146fca043542f0ab5342656b1667",
+      "width": 388,
+      "height": 496,
+      "eye": [
+        179.81865692138672,
+        90.7124252319336
+      ],
+      "face": {
+        "points": [
+          [
+            177.24130249023438,
+            90.93448638916016
+          ],
+          [
+            182.39601135253906,
+            90.49036407470703
+          ],
+          [
+            184.9044647216797,
+            95.6198501586914
+          ],
+          [
+            178.66441345214844,
+            102.15643310546875
+          ],
+          [
+            182.2797393798828,
+            101.83934783935547
+          ]
+        ],
+        "eye": [
+          179.81865692138672,
+          90.7124252319336
+        ],
+        "mouth": [
+          180.47207641601562,
+          101.99789047241211
+        ],
+        "unit": 11.304365649164481,
+        "confidence": 0.8470733761787415,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            163.5365447998047,
+            80.10511016845703
+          ],
+          [
+            184.91700744628906,
+            80.10511016845703
+          ],
+          [
+            184.91700744628906,
+            110.15260314941406
+          ],
+          [
+            163.5365447998047,
+            110.15260314941406
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 484,
+      "x": 88.5,
+      "contactRegions": [
+        [
+          58,
+          394,
+          119,
+          489
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 492.4949955812088,
+      "contactReviewed": true
+    },
+    {
+      "index": 20,
+      "bank": "combo2",
+      "frame": 4,
+      "rawSha256": "fb1addb207d995ae0998decb8a13821552ca0a7820f29ee7be15870268817b9e",
+      "rawIndex": 4,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/20.png",
+      "sourceCellPixelSha256": "59cf262ff6a8a466048b2113966f440ebfd2a2abc3fe5fbd9812dcb213902efd",
+      "width": 410,
+      "height": 462,
+      "eye": [
+        211.78534698486328,
+        73.16338348388672
+      ],
+      "face": {
+        "points": [
+          [
+            211.0438232421875,
+            73.48139190673828
+          ],
+          [
+            212.52687072753906,
+            72.84537506103516
+          ],
+          [
+            217.41799926757812,
+            77.69082641601562
+          ],
+          [
+            211.64663696289062,
+            84.30353546142578
+          ],
+          [
+            213.6255340576172,
+            84.22964477539062
+          ]
+        ],
+        "eye": [
+          211.78534698486328,
+          73.16338348388672
+        ],
+        "mouth": [
+          212.6360855102539,
+          84.2665901184082
+        ],
+        "unit": 11.13575114697997,
+        "confidence": 0.905113697052002,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            194.7519989013672,
+            62.72050094604492
+          ],
+          [
+            216.52731323242188,
+            62.72050094604492
+          ],
+          [
+            216.52731323242188,
+            91.92314147949219
+          ],
+          [
+            194.7519989013672,
+            91.92314147949219
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 450,
+      "x": 69.0,
+      "contactRegions": [
+        [
+          39,
+          360,
+          100,
+          455
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 492.4949955812088,
+      "contactReviewed": true
+    },
+    {
+      "index": 21,
+      "bank": "combo2",
+      "frame": 5,
+      "rawSha256": "fb1addb207d995ae0998decb8a13821552ca0a7820f29ee7be15870268817b9e",
+      "rawIndex": 5,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/21.png",
+      "sourceCellPixelSha256": "3b87edb56cfb73440fe525043195dcf7a2fc4d1bfa257b876336ee982b793352",
+      "width": 344,
+      "height": 473,
+      "eye": [
+        196.52059936523438,
+        73.8408088684082
+      ],
+      "face": {
+        "points": [
+          [
+            195.36256408691406,
+            74.1201171875
+          ],
+          [
+            197.6786346435547,
+            73.5615005493164
+          ],
+          [
+            201.86785888671875,
+            78.9264907836914
+          ],
+          [
+            195.8845977783203,
+            85.89274597167969
+          ],
+          [
+            198.0598907470703,
+            85.63034057617188
+          ]
+        ],
+        "eye": [
+          196.52059936523438,
+          73.8408088684082
+        ],
+        "mouth": [
+          196.9722442626953,
+          85.76154327392578
+        ],
+        "unit": 11.929287148874112,
+        "confidence": 0.9085887670516968,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            178.89401245117188,
+            63.32323455810547
+          ],
+          [
+            201.38278198242188,
+            63.32323455810547
+          ],
+          [
+            201.38278198242188,
+            93.55477142333984
+          ],
+          [
+            178.89401245117188,
+            93.55477142333984
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 461,
+      "x": 74.0,
+      "contactRegions": [
+        [
+          44,
+          371,
+          105,
+          466
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 492.4949955812088,
+      "contactReviewed": true
+    },
+    {
+      "index": 22,
+      "bank": "combo2",
+      "frame": 6,
+      "rawSha256": "fb1addb207d995ae0998decb8a13821552ca0a7820f29ee7be15870268817b9e",
+      "rawIndex": 6,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/22.png",
+      "sourceCellPixelSha256": "25125a2f9203664b891dc008a2610c2f6268d77418468d87e7daebeaaf0336e1",
+      "width": 331,
+      "height": 490,
+      "eye": [
+        177.37176513671875,
+        72.65896606445312
+      ],
+      "face": {
+        "points": [
+          [
+            175.10816955566406,
+            72.71299743652344
+          ],
+          [
+            179.63536071777344,
+            72.60493469238281
+          ],
+          [
+            182.0720672607422,
+            77.44584655761719
+          ],
+          [
+            175.81834411621094,
+            83.86004638671875
+          ],
+          [
+            178.77764892578125,
+            84.12379455566406
+          ]
+        ],
+        "eye": [
+          177.37176513671875,
+          72.65896606445312
+        ],
+        "mouth": [
+          177.2979965209961,
+          83.9919204711914
+        ],
+        "unit": 11.333194492016549,
+        "confidence": 0.909372866153717,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            160.91757202148438,
+            63.647560119628906
+          ],
+          [
+            182.59573364257812,
+            63.647560119628906
+          ],
+          [
+            182.59573364257812,
+            92.21440124511719
+          ],
+          [
+            160.91757202148438,
+            92.21440124511719
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 479,
+      "x": 106.0,
+      "contactRegions": [
+        [
+          76,
+          389,
+          137,
+          484
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 492.4949955812088,
+      "contactReviewed": true
+    },
+    {
+      "index": 23,
+      "bank": "combo2",
+      "frame": 7,
+      "rawSha256": "fb1addb207d995ae0998decb8a13821552ca0a7820f29ee7be15870268817b9e",
+      "rawIndex": 7,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/23.png",
+      "sourceCellPixelSha256": "e0d1c98b1186cc9e65e61be274926247fac48ecccf79a71bd871da033344345c",
+      "width": 292,
+      "height": 494,
+      "eye": [
+        170.33126831054688,
+        71.82207489013672
+      ],
+      "face": {
+        "points": [
+          [
+            166.8990020751953,
+            71.89860534667969
+          ],
+          [
+            173.76353454589844,
+            71.74554443359375
+          ],
+          [
+            174.56927490234375,
+            76.99526977539062
+          ],
+          [
+            166.62493896484375,
+            84.14715576171875
+          ],
+          [
+            171.7435760498047,
+            83.5422592163086
+          ]
+        ],
+        "eye": [
+          170.33126831054688,
+          71.82207489013672
+        ],
+        "mouth": [
+          169.18425750732422,
+          83.84470748901367
+        ],
+        "unit": 12.077223538143537,
+        "confidence": 0.9132452011108398,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            152.5529022216797,
+            61.55842208862305
+          ],
+          [
+            175.54669189453125,
+            61.55842208862305
+          ],
+          [
+            175.54669189453125,
+            92.76493072509766
+          ],
+          [
+            152.5529022216797,
+            92.76493072509766
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 481,
+      "x": 110.0,
+      "contactRegions": [
+        [
+          80,
+          391,
+          141,
+          486
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 492.4949955812088,
+      "contactReviewed": true
+    },
+    {
+      "index": 24,
+      "bank": "cast",
+      "frame": 0,
+      "rawSha256": "5f4aad56b7b62a1c4045512ad5172638481e9f089bec7a6c6cd725c7d0f7620d",
+      "rawIndex": 0,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/24.png",
+      "sourceCellPixelSha256": "462c2d60aabccb3cae4c85f838b86a0a2280616f3e11db51536ff80c8e19ea8b",
+      "width": 297,
+      "height": 488,
+      "eye": [
+        177.3099822998047,
+        68.54578399658203
+      ],
+      "face": {
+        "points": [
+          [
+            174.85586547851562,
+            68.51371765136719
+          ],
+          [
+            179.76409912109375,
+            68.57785034179688
+          ],
+          [
+            182.63442993164062,
+            73.43268585205078
+          ],
+          [
+            174.85630798339844,
+            82.03266906738281
+          ],
+          [
+            177.93162536621094,
+            80.6009521484375
+          ]
+        ],
+        "eye": [
+          177.3099822998047,
+          68.54578399658203
+        ],
+        "mouth": [
+          176.3939666748047,
+          81.31681060791016
+        ],
+        "unit": 12.803835571128491,
+        "confidence": 0.9005075097084045,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            158.55361938476562,
+            58.468055725097656
+          ],
+          [
+            181.25401306152344,
+            58.468055725097656
+          ],
+          [
+            181.25401306152344,
+            88.79556274414062
+          ],
+          [
+            158.55361938476562,
+            88.79556274414062
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 476,
+      "x": 108.0,
+      "contactRegions": [
+        [
+          78,
+          386,
+          139,
+          481
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 489.34007182728453,
+      "contactReviewed": true
+    },
+    {
+      "index": 25,
+      "bank": "cast",
+      "frame": 1,
+      "rawSha256": "5f4aad56b7b62a1c4045512ad5172638481e9f089bec7a6c6cd725c7d0f7620d",
+      "rawIndex": 1,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/25.png",
+      "sourceCellPixelSha256": "93c6fc69bc2335a93a946e2daf2637a69fbdb7085cc65f5bf00900792ea83219",
+      "width": 300,
+      "height": 486,
+      "eye": [
+        176.82276916503906,
+        67.40765762329102
+      ],
+      "face": {
+        "points": [
+          [
+            175.18765258789062,
+            67.39100646972656
+          ],
+          [
+            178.4578857421875,
+            67.42430877685547
+          ],
+          [
+            181.24217224121094,
+            72.4070053100586
+          ],
+          [
+            175.32681274414062,
+            79.34362030029297
+          ],
+          [
+            177.07254028320312,
+            79.53777313232422
+          ]
+        ],
+        "eye": [
+          176.82276916503906,
+          67.40765762329102
+        ],
+        "mouth": [
+          176.19967651367188,
+          79.4406967163086
+        ],
+        "unit": 12.049160728709577,
+        "confidence": 0.9031569361686707,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            160.33163452148438,
+            58.101661682128906
+          ],
+          [
+            181.65255737304688,
+            58.101661682128906
+          ],
+          [
+            181.65255737304688,
+            87.70052337646484
+          ],
+          [
+            160.33163452148438,
+            87.70052337646484
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 475,
+      "x": 107.0,
+      "contactRegions": [
+        [
+          77,
+          385,
+          138,
+          480
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 489.34007182728453,
+      "contactReviewed": true
+    },
+    {
+      "index": 26,
+      "bank": "cast",
+      "frame": 2,
+      "rawSha256": "5f4aad56b7b62a1c4045512ad5172638481e9f089bec7a6c6cd725c7d0f7620d",
+      "rawIndex": 2,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/26.png",
+      "sourceCellPixelSha256": "6c8ee5c02e49c4e69de4a168443608a5598ba32bc8767b41f968956536977b8b",
+      "width": 302,
+      "height": 488,
+      "eye": [
+        174.1049346923828,
+        68.11226272583008
+      ],
+      "face": {
+        "points": [
+          [
+            172.70567321777344,
+            68.12848663330078
+          ],
+          [
+            175.5041961669922,
+            68.09603881835938
+          ],
+          [
+            178.6630096435547,
+            73.03662109375
+          ],
+          [
+            173.05325317382812,
+            80.01910400390625
+          ],
+          [
+            174.34629821777344,
+            79.7929458618164
+          ]
+        ],
+        "eye": [
+          174.1049346923828,
+          68.11226272583008
+        ],
+        "mouth": [
+          173.69977569580078,
+          79.90602493286133
+        ],
+        "unit": 11.800719503848482,
+        "confidence": 0.8763790726661682,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            157.41006469726562,
+            58.27250671386719
+          ],
+          [
+            179.5396270751953,
+            58.27250671386719
+          ],
+          [
+            179.5396270751953,
+            87.79728698730469
+          ],
+          [
+            157.41006469726562,
+            87.79728698730469
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 476,
+      "x": 108.0,
+      "contactRegions": [
+        [
+          78,
+          386,
+          139,
+          481
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 489.34007182728453,
+      "contactReviewed": true
+    },
+    {
+      "index": 27,
+      "bank": "cast",
+      "frame": 3,
+      "rawSha256": "5f4aad56b7b62a1c4045512ad5172638481e9f089bec7a6c6cd725c7d0f7620d",
+      "rawIndex": 3,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/27.png",
+      "sourceCellPixelSha256": "bb3a1dae74cc0bb99a43d33eededae87b33657fee77dcf3a796ba0ce22db382f",
+      "width": 303,
+      "height": 487,
+      "eye": [
+        176.12279510498047,
+        66.76800155639648
+      ],
+      "face": {
+        "points": [
+          [
+            173.8099365234375,
+            66.84530639648438
+          ],
+          [
+            178.43565368652344,
+            66.6906967163086
+          ],
+          [
+            180.9048614501953,
+            71.35961151123047
+          ],
+          [
+            174.1056365966797,
+            78.25163269042969
+          ],
+          [
+            177.2667236328125,
+            78.0225830078125
+          ]
+        ],
+        "eye": [
+          176.12279510498047,
+          66.76800155639648
+        ],
+        "mouth": [
+          175.6861801147461,
+          78.1371078491211
+        ],
+        "unit": 11.37748700482526,
+        "confidence": 0.8891041278839111,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            159.17247009277344,
+            56.40177917480469
+          ],
+          [
+            180.48114013671875,
+            56.40177917480469
+          ],
+          [
+            180.48114013671875,
+            86.56820678710938
+          ],
+          [
+            159.17247009277344,
+            86.56820678710938
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 475,
+      "x": 112.0,
+      "contactRegions": [
+        [
+          82,
+          385,
+          143,
+          480
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 489.34007182728453,
+      "contactReviewed": true
+    },
+    {
+      "index": 28,
+      "bank": "cast",
+      "frame": 4,
+      "rawSha256": "5f4aad56b7b62a1c4045512ad5172638481e9f089bec7a6c6cd725c7d0f7620d",
+      "rawIndex": 4,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/28.png",
+      "sourceCellPixelSha256": "f94a7d3c110ab9698e62b74e1dbb8254cc77b3b1a5a277c18ecaa2ea921de51e",
+      "width": 303,
+      "height": 489,
+      "eye": [
+        175.28640747070312,
+        67.91041946411133
+      ],
+      "face": {
+        "points": [
+          [
+            172.78773498535156,
+            67.68653106689453
+          ],
+          [
+            177.7850799560547,
+            68.13430786132812
+          ],
+          [
+            179.23587036132812,
+            73.15424346923828
+          ],
+          [
+            172.0821533203125,
+            79.83267211914062
+          ],
+          [
+            175.58370971679688,
+            80.54656982421875
+          ]
+        ],
+        "eye": [
+          175.28640747070312,
+          67.91041946411133
+        ],
+        "mouth": [
+          173.8329315185547,
+          80.18962097167969
+        ],
+        "unit": 12.364925475187583,
+        "confidence": 0.8934831023216248,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            158.59262084960938,
+            58.73328399658203
+          ],
+          [
+            179.5400390625,
+            58.73328399658203
+          ],
+          [
+            179.5400390625,
+            88.62265014648438
+          ],
+          [
+            158.59262084960938,
+            88.62265014648438
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 478,
+      "x": 111.5,
+      "contactRegions": [
+        [
+          81,
+          388,
+          142,
+          483
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 489.34007182728453,
+      "contactReviewed": true
+    },
+    {
+      "index": 29,
+      "bank": "cast",
+      "frame": 5,
+      "rawSha256": "5f4aad56b7b62a1c4045512ad5172638481e9f089bec7a6c6cd725c7d0f7620d",
+      "rawIndex": 5,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/29.png",
+      "sourceCellPixelSha256": "7c83dcfa666115f5033f14400d12bdd60350b5ae1c45279e2e2b10e07dd6bb21",
+      "width": 303,
+      "height": 490,
+      "eye": [
+        177.45886993408203,
+        69.67828750610352
+      ],
+      "face": {
+        "points": [
+          [
+            175.31307983398438,
+            69.85395050048828
+          ],
+          [
+            179.6046600341797,
+            69.50262451171875
+          ],
+          [
+            182.255859375,
+            74.45218658447266
+          ],
+          [
+            176.07472229003906,
+            81.38398742675781
+          ],
+          [
+            178.95835876464844,
+            81.21746063232422
+          ]
+        ],
+        "eye": [
+          177.45886993408203,
+          69.67828750610352
+        ],
+        "mouth": [
+          177.51654052734375,
+          81.30072402954102
+        ],
+        "unit": 11.622579603455556,
+        "confidence": 0.8976442813873291,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            160.77609252929688,
+            61.02355194091797
+          ],
+          [
+            182.4786376953125,
+            61.02355194091797
+          ],
+          [
+            182.4786376953125,
+            89.31273651123047
+          ],
+          [
+            160.77609252929688,
+            89.31273651123047
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 478,
+      "x": 112.5,
+      "contactRegions": [
+        [
+          82,
+          388,
+          143,
+          483
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 489.34007182728453,
+      "contactReviewed": true
+    },
+    {
+      "index": 30,
+      "bank": "cast",
+      "frame": 6,
+      "rawSha256": "5f4aad56b7b62a1c4045512ad5172638481e9f089bec7a6c6cd725c7d0f7620d",
+      "rawIndex": 6,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/30.png",
+      "sourceCellPixelSha256": "c0e0404fa4a5f5adb2c121cdfb6ab12eb4f1bc105205c4946a81c8f00c7a3fd5",
+      "width": 307,
+      "height": 487,
+      "eye": [
+        180.21659088134766,
+        67.11343002319336
+      ],
+      "face": {
+        "points": [
+          [
+            178.37843322753906,
+            67.18522644042969
+          ],
+          [
+            182.05474853515625,
+            67.04163360595703
+          ],
+          [
+            185.36404418945312,
+            71.60826873779297
+          ],
+          [
+            178.16860961914062,
+            78.43721771240234
+          ],
+          [
+            180.4952392578125,
+            78.47667694091797
+          ]
+        ],
+        "eye": [
+          180.21659088134766,
+          67.11343002319336
+        ],
+        "mouth": [
+          179.33192443847656,
+          78.45694732666016
+        ],
+        "unit": 11.37796201123878,
+        "confidence": 0.8992146849632263,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            162.78297424316406,
+            57.508792877197266
+          ],
+          [
+            183.57119750976562,
+            57.508792877197266
+          ],
+          [
+            183.57119750976562,
+            86.91246032714844
+          ],
+          [
+            162.78297424316406,
+            86.91246032714844
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 476,
+      "x": 113.5,
+      "contactRegions": [
+        [
+          83,
+          386,
+          144,
+          481
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 489.34007182728453,
+      "contactReviewed": true
+    },
+    {
+      "index": 31,
+      "bank": "cast",
+      "frame": 7,
+      "rawSha256": "5f4aad56b7b62a1c4045512ad5172638481e9f089bec7a6c6cd725c7d0f7620d",
+      "rawIndex": 7,
+      "sourceCellFile": "/dev/shm/dungeon-crush-2206/elian-abyss32-v53/31.png",
+      "sourceCellPixelSha256": "ce91b09add08e2622434da321c1e1aae3016c0e7fdf7be50fbde0405c18ef8e7",
+      "width": 297,
+      "height": 487,
+      "eye": [
+        173.6913604736328,
+        67.65562438964844
+      ],
+      "face": {
+        "points": [
+          [
+            172.24835205078125,
+            67.74508666992188
+          ],
+          [
+            175.13436889648438,
+            67.566162109375
+          ],
+          [
+            178.31895446777344,
+            72.9691162109375
+          ],
+          [
+            172.0489959716797,
+            79.67009735107422
+          ],
+          [
+            173.52639770507812,
+            80.04769134521484
+          ]
+        ],
+        "eye": [
+          173.6913604736328,
+          67.65562438964844
+        ],
+        "mouth": [
+          172.7876968383789,
+          79.85889434814453
+        ],
+        "unit": 12.23668278765179,
+        "confidence": 0.8978625535964966,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            156.46192932128906,
+            57.397972106933594
+          ],
+          [
+            178.78089904785156,
+            57.397972106933594
+          ],
+          [
+            178.78089904785156,
+            87.9930191040039
+          ],
+          [
+            156.46192932128906,
+            87.9930191040039
+          ]
+        ]
+      },
+      "pose": null,
+      "sole": 476,
+      "x": 108.0,
+      "contactRegions": [
+        [
+          78,
+          386,
+          139,
+          481
+        ]
+      ],
+      "reviewed": false,
+      "referenceProposal": 489.34007182728453,
+      "contactReviewed": true
+    }
+  ]
+}

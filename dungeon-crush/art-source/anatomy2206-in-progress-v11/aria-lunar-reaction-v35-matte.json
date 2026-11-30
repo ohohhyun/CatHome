@@ -1,0 +1,30 @@
+{
+  "id": "aria-lunar-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 200,
+  "targetAsset": "aria-lunar-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-58d69151-7f5d-40c4-b2df-9d42e289fa34.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/aria-lunar.png",
+  "referenceFile": "art/key-art/aria-lunar.webp",
+  "referenceSha256": "6990ea1a91dd281c557cab27483e74bb1764cc7d23b24c25e5db30f4e10dd5c9",
+  "approved": false,
+  "repairReason": "Remove opaque white silhouette halo; preserve source adult proportions/poses; full-native edge/head/contact QA pending",
+  "editedFromSha256": "80ff288a1463b17c63aae7baf0df1b317b19481df2908baf5e4e7f797670efd1",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-53a35e3e-b78f-4ba1-84e8-fdc85ce97577.png",
+  "generationInputs": "Only image input was the existing eight-pose sprite sheet; canonical reference retained as authoring metadata, not a generation input for this edge cleanup.",
+  "rawSha256": "e978159905126bc9a3f8b02b20328d874382b541575d34144e9fd9f0e1c9f397",
+  "rawBytes": 2688190,
+  "guideSha256": "80ff288a1463b17c63aae7baf0df1b317b19481df2908baf5e4e7f797670efd1",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-53a35e3e-b78f-4ba1-84e8-fdc85ce97577.png",
+      "sha256": "80ff288a1463b17c63aae7baf0df1b317b19481df2908baf5e4e7f797670efd1"
+    }
+  ]
+}

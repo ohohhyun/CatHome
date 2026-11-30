@@ -1,0 +1,30 @@
+{
+  "id": "aria-noel-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 200,
+  "targetAsset": "aria-noel-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-5c9ec2e7-7834-4778-82c2-d0d909b7d9f8.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/aria-noel.png",
+  "referenceFile": "art/key-art/aria-noel.webp",
+  "referenceSha256": "c5dfa5a0ebd68f07402e610f6faa3b4b520a6710b1035a110f417f7249991435",
+  "approved": false,
+  "repairReason": "Clean opaque white silhouette fringe at unchanged native anatomy; all8source poses/edges/contacts pending",
+  "editedFromSha256": "b0a69596314421fbe7b866fadd2badfc78b1d22169b53c524e90aaf97ab1f246",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-20641533-3d3c-49ea-afea-5400d24f5c18.png",
+  "generationInputs": "Only image input was the preceding eight-pose sheet; retained canonical reference is authoring metadata, not an input for this edge cleanup.",
+  "rawSha256": "8fa834b48bcb1b14b3cdb37fff37f11b43c301620fa9c1861ed3859af906e085",
+  "rawBytes": 3035961,
+  "guideSha256": "b0a69596314421fbe7b866fadd2badfc78b1d22169b53c524e90aaf97ab1f246",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-20641533-3d3c-49ea-afea-5400d24f5c18.png",
+      "sha256": "b0a69596314421fbe7b866fadd2badfc78b1d22169b53c524e90aaf97ab1f246"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "sera-aurora-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 200,
+  "targetAsset": "sera-aurora-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-cd213eec-aabc-4df1-8cee-e216b86cc19a.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/sera-aurora.png",
+  "referencePolicy": "canonical high-resolution selection painting anatomy; independent visual approval required",
+  "mattePolicy": "color-aware-v2",
+  "approved": false,
+  "repairReason": "Correct visually oversized cranium near12percent on actual neutral/painting comparison; full-source anatomy/edge/contact QA pending",
+  "editedFromSha256": "f6a92dc4782871280aa76ba90922780147778dd78c66a33fb110e6675ee74ff0",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-384c6bb7-cff0-4852-a109-96f05a4d8f06.png",
+  "generationInputs": "Only image input was the preceding eight-pose sheet; retained canonical reference is authoring metadata, not an input to this head correction.",
+  "rawSha256": "efd127f09db9a57ae5b3d7f3c3014340db14fdbe9dd1134e59576c1df2c384cb",
+  "rawBytes": 2521654,
+  "referenceSha256": "27fa99c494555fd853cd92ea1a1bdfddd411507444491a1b15b40637f27dec41",
+  "guideSha256": "f6a92dc4782871280aa76ba90922780147778dd78c66a33fb110e6675ee74ff0",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-384c6bb7-cff0-4852-a109-96f05a4d8f06.png",
+      "sha256": "f6a92dc4782871280aa76ba90922780147778dd78c66a33fb110e6675ee74ff0"
+    }
+  ]
+}

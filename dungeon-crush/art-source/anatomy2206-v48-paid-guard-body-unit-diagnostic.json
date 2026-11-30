@@ -1,0 +1,4356 @@
+{
+  "approved": false,
+  "scope": "Body-unit diagnosis only. Upright guard pose, actual foot/eye semantics and source pixels must be visually reviewed before any calibration change. Not a skull fitting or runtime change.",
+  "looks": [
+    {
+      "id": "kael-noel",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "2feba981bf12df4cfa8c407c489f37e021e1402f99344348753054625ec3bcde",
+              "eye": [
+                172.6873321533203,
+                43.291748046875
+              ],
+              "sole": 401,
+              "reference": 429.726745,
+              "bodyRatio": 0.9986065285613118,
+              "headScale": 0.925,
+              "headScore": 0.6764,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "2feba981bf12df4cfa8c407c489f37e021e1402f99344348753054625ec3bcde",
+              "eye": [
+                169.90044403076172,
+                44.29344367980957
+              ],
+              "sole": 403,
+              "reference": 429.726745,
+              "bodyRatio": 1.0013934736569297,
+              "headScale": 0.925,
+              "headScore": 0.6587,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 429.7267454766189,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "4416478b8b2b1005018b189e5c0604b82afe3b4fec1e1599cf652d2a32ae5a63",
+              "eye": [
+                146.67591094970703,
+                43.291311264038086
+              ],
+              "sole": 398,
+              "reference": 425.7253,
+              "bodyRatio": 0.9995400319584266,
+              "headScale": 0.925,
+              "headScore": 0.7085,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "4416478b8b2b1005018b189e5c0604b82afe3b4fec1e1599cf652d2a32ae5a63",
+              "eye": [
+                141.58639526367188,
+                41.96485137939453
+              ],
+              "sole": 397,
+              "reference": 425.7253,
+              "bodyRatio": 1.0004599691742095,
+              "headScale": 0.925,
+              "headScore": 0.7024,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 425.72530024109597,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "866c86ee67ca5fe2c6c431cb1c8fa2e9c2e2e26ec2fa3f5cec678b0706e60789",
+              "eye": [
+                153.29187774658203,
+                42.391937255859375
+              ],
+              "sole": 366,
+              "reference": 389.20615,
+              "bodyRatio": 0.9974645397786407,
+              "headScale": 1.025,
+              "headScore": 0.7016,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "866c86ee67ca5fe2c6c431cb1c8fa2e9c2e2e26ec2fa3f5cec678b0706e60789",
+              "eye": [
+                154.01625061035156,
+                42.746774673461914
+              ],
+              "sole": 368,
+              "reference": 389.20615,
+              "bodyRatio": 1.0025354620671547,
+              "headScale": 1.025,
+              "headScore": 0.703,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 389.20615035919747,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "3f6a9782cf65a47d5bfce6da78d0e69ec0e946a3e8bae042c03fa99fbf44248a",
+              "eye": [
+                157.6109619140625,
+                45.69341850280762
+              ],
+              "sole": 410,
+              "reference": 437.40482,
+              "bodyRatio": 0.9991743544277036,
+              "headScale": 1.025,
+              "headScore": 0.6549,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "3f6a9782cf65a47d5bfce6da78d0e69ec0e946a3e8bae042c03fa99fbf44248a",
+              "eye": [
+                158.85230255126953,
+                46.09134483337402
+              ],
+              "sole": 411,
+              "reference": 437.40482,
+              "bodyRatio": 1.0008256465001717,
+              "headScale": 0.975,
+              "headScore": 0.6375,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 437.40482020292853,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "kael-ember",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "565cdf0459dab82bead8d3e06f5a58e690d8794ea2e91145f1ec6cb0ac71f290",
+              "eye": [
+                163.17339324951172,
+                50.93880081176758
+              ],
+              "sole": 392,
+              "reference": 408.178426,
+              "bodyRatio": 1.0023977748207353,
+              "headScale": 1.05,
+              "headScore": 0.7658,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "565cdf0459dab82bead8d3e06f5a58e690d8794ea2e91145f1ec6cb0ac71f290",
+              "eye": [
+                157.95169067382812,
+                51.570465087890625
+              ],
+              "sole": 391,
+              "reference": 408.178426,
+              "bodyRatio": 0.9976022230443001,
+              "headScale": 1.025,
+              "headScore": 0.7899,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 408.1784255642768,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "f84a9ba35143b7c72d734d3d856af3071a1defd8e3470ccaf1b7bc16b9e1ff94",
+              "eye": [
+                154.76847076416016,
+                62.667062759399414
+              ],
+              "sole": 425,
+              "reference": 435.337354,
+              "bodyRatio": 0.9984807747532526,
+              "headScale": 1.05,
+              "headScore": 0.7433,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "f84a9ba35143b7c72d734d3d856af3071a1defd8e3470ccaf1b7bc16b9e1ff94",
+              "eye": [
+                153.6209487915039,
+                63.564456939697266
+              ],
+              "sole": 427,
+              "reference": 435.337354,
+              "bodyRatio": 1.001519225305079,
+              "headScale": 1.025,
+              "headScore": 0.794,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 435.33735401269695,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "d6834f4dc4edf8ad216db0f2e11c155db58e59b27370645ca034e1d1efdddb8f",
+              "eye": [
+                157.34827423095703,
+                57.40397834777832
+              ],
+              "sole": 401,
+              "reference": 415.932908,
+              "bodyRatio": 0.9910205724811871,
+              "headScale": 1.05,
+              "headScore": 0.7509,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "d6834f4dc4edf8ad216db0f2e11c155db58e59b27370645ca034e1d1efdddb8f",
+              "eye": [
+                160.42896270751953,
+                57.17747688293457
+              ],
+              "sole": 407,
+              "reference": 415.932908,
+              "bodyRatio": 1.0089794272332662,
+              "headScale": 1.05,
+              "headScore": 0.7817,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 415.93290794061585,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "de7189154c3e6f3912a349feebdfbb93683af64f948bc6e31167dd41f203bbf3",
+              "eye": [
+                156.05840301513672,
+                56.538578033447266
+              ],
+              "sole": 421,
+              "reference": 436.343744,
+              "bodyRatio": 1.0020297997298462,
+              "headScale": 1.025,
+              "headScore": 0.7176,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "de7189154c3e6f3912a349feebdfbb93683af64f948bc6e31167dd41f203bbf3",
+              "eye": [
+                153.10032653808594,
+                55.0151481628418
+              ],
+              "sole": 418,
+              "reference": 436.343744,
+              "bodyRatio": 0.9979702006011898,
+              "headScale": 1.025,
+              "headScore": 0.7241,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 436.34374407222276,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "kael-lunar",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "41b923b5e10f0e4c1d959880103db56404eced4bc24a457e2cd47b90cc7ef0e0",
+              "eye": [
+                164.35167694091797,
+                91.78171920776367
+              ],
+              "sole": 451,
+              "reference": 433.525591,
+              "bodyRatio": 0.9940346353865925,
+              "headScale": 0.95,
+              "headScore": 0.7176,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "41b923b5e10f0e4c1d959880103db56404eced4bc24a457e2cd47b90cc7ef0e0",
+              "eye": [
+                162.67804718017578,
+                88.47026443481445
+              ],
+              "sole": 452,
+              "reference": 433.525591,
+              "bodyRatio": 1.0059653627531464,
+              "headScale": 0.975,
+              "headScore": 0.7208,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 433.5255905967647,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "47f2d4db3f98453a54d7a6730c5f28e07e830f3a6a3b97ceb7973af0ccd46a08",
+              "eye": [
+                168.79798126220703,
+                86.62413787841797
+              ],
+              "sole": 452,
+              "reference": 438.04261,
+              "bodyRatio": 1.0006479753173214,
+              "headScale": 0.95,
+              "headScore": 0.7048,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "47f2d4db3f98453a54d7a6730c5f28e07e830f3a6a3b97ceb7973af0ccd46a08",
+              "eye": [
+                165.81768798828125,
+                85.09733963012695
+              ],
+              "sole": 450,
+              "reference": 438.04261,
+              "bodyRatio": 0.9993520266139377,
+              "headScale": 0.95,
+              "headScore": 0.697,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 438.04261042298697,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "a6a70d386741f30521bce34acebc930e5580a313737d1a6bd24449b4cdc31674",
+              "eye": [
+                152.64983367919922,
+                81.83734512329102
+              ],
+              "sole": 423,
+              "reference": 409.688598,
+              "bodyRatio": 0.9989998749846307,
+              "headScale": 1.025,
+              "headScore": 0.7457,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "a6a70d386741f30521bce34acebc930e5580a313737d1a6bd24449b4cdc31674",
+              "eye": [
+                155.92733001708984,
+                82.15425109863281
+              ],
+              "sole": 424,
+              "reference": 409.688598,
+              "bodyRatio": 1.0010001257022332,
+              "headScale": 1.025,
+              "headScore": 0.7032,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 409.68859814070015,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "82d192f94e0ea8a4d4e5a9f842b679daed1a35e8d0dc6d6b7801979f36afe60b",
+              "eye": [
+                170.7354965209961,
+                87.56209945678711
+              ],
+              "sole": 440,
+              "reference": 422.419448,
+              "bodyRatio": 1.0009134532471304,
+              "headScale": 0.975,
+              "headScore": 0.6908,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "82d192f94e0ea8a4d4e5a9f842b679daed1a35e8d0dc6d6b7801979f36afe60b",
+              "eye": [
+                168.2426300048828,
+                86.20538330078125
+              ],
+              "sole": 438,
+              "reference": 422.419448,
+              "bodyRatio": 0.9990865457189735,
+              "headScale": 0.975,
+              "headScore": 0.7162,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 422.4194477816311,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "kael-aurora",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "2e581ec3285dfec83c3354c0747c71c16974b60de3602c810798db20c29cadbf",
+              "eye": [
+                85.57711029052734,
+                41.57107416788737
+              ],
+              "sole": 175,
+              "reference": 163.600335,
+              "bodyRatio": 0.9784161821898895,
+              "headScale": 1.3,
+              "headScore": 0.5742,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "2e581ec3285dfec83c3354c0747c71c16974b60de3602c810798db20c29cadbf",
+              "eye": [
+                83.58899943033855,
+                36.684201558430985
+              ],
+              "sole": 176,
+              "reference": 163.600335,
+              "bodyRatio": 1.021583819099669,
+              "headScale": 1.275,
+              "headScore": 0.6407,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 163.6003351054861,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "2e581ec3285dfec83c3354c0747c71c16974b60de3602c810798db20c29cadbf",
+              "eye": [
+                83.12781270345052,
+                40.8887939453125
+              ],
+              "sole": 177,
+              "reference": 164.891811,
+              "bodyRatio": 0.9902677147162358,
+              "headScale": 1.3,
+              "headScore": 0.5544,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "2e581ec3285dfec83c3354c0747c71c16974b60de3602c810798db20c29cadbf",
+              "eye": [
+                83.31558481852214,
+                37.213410695393875
+              ],
+              "sole": 176,
+              "reference": 164.891811,
+              "bodyRatio": 1.0097322814751442,
+              "headScale": 1.25,
+              "headScore": 0.6254,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 164.89181068599487,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "2e581ec3285dfec83c3354c0747c71c16974b60de3602c810798db20c29cadbf",
+              "eye": [
+                84.4745101928711,
+                36.79486592610677
+              ],
+              "sole": 174,
+              "reference": 165.017913,
+              "bodyRatio": 0.9974636964181818,
+              "headScale": 1.275,
+              "headScore": 0.5901,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "2e581ec3285dfec83c3354c0747c71c16974b60de3602c810798db20c29cadbf",
+              "eye": [
+                83.5010732014974,
+                37.0971082051595
+              ],
+              "sole": 175,
+              "reference": 165.017913,
+              "bodyRatio": 1.002536305400624,
+              "headScale": 1.225,
+              "headScore": 0.6422,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 165.01791315006778,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "2e581ec3285dfec83c3354c0747c71c16974b60de3602c810798db20c29cadbf",
+              "eye": [
+                82.71697998046875,
+                42.228800455729164
+              ],
+              "sole": 174,
+              "reference": 161.510736,
+              "bodyRatio": 0.9787616154024062,
+              "headScale": 0.7,
+              "headScore": 0.4299,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "2e581ec3285dfec83c3354c0747c71c16974b60de3602c810798db20c29cadbf",
+              "eye": [
+                83.48611450195312,
+                38.51013056437174
+              ],
+              "sole": 176,
+              "reference": 161.510736,
+              "bodyRatio": 1.0212383827094962,
+              "headScale": 1.275,
+              "headScore": 0.6084,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 161.51073584752598,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "kael-abyss",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "6b91c25db8374050d1a7aba11d4e6447024fee59e138c367d91f70822daa60ac",
+              "eye": [
+                170.28543853759766,
+                57.974992752075195
+              ],
+              "sole": 426,
+              "reference": 436.907972,
+              "bodyRatio": 1.0105206358208874,
+              "headScale": 1.1,
+              "headScore": 0.8025,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "6b91c25db8374050d1a7aba11d4e6447024fee59e138c367d91f70822daa60ac",
+              "eye": [
+                168.44225311279297,
+                60.63808631896973
+              ],
+              "sole": 421,
+              "reference": 436.907972,
+              "bodyRatio": 0.989479364083729,
+              "headScale": 1.1,
+              "headScore": 0.8213,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 436.90797197916305,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "dcec40f45d0cdd723613562c64609015eef0f5b1d324334605fae897bcd28dd5",
+              "eye": [
+                172.09502410888672,
+                63.64616584777832
+              ],
+              "sole": 388,
+              "reference": 389.714085,
+              "bodyRatio": 0.9984602036891882,
+              "headScale": 1.125,
+              "headScore": 0.7582,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "dcec40f45d0cdd723613562c64609015eef0f5b1d324334605fae897bcd28dd5",
+              "eye": [
+                168.70855712890625,
+                64.64574813842773
+              ],
+              "sole": 390,
+              "reference": 389.714085,
+              "bodyRatio": 1.0015397950634146,
+              "headScale": 1.15,
+              "headScore": 0.7464,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 389.7140847569359,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "5e465894119da38a946d5d001da3eafea7315191863f0085d55aced27145ceb6",
+              "eye": [
+                164.67089080810547,
+                68.37444686889648
+              ],
+              "sole": 433,
+              "reference": 436.960435,
+              "bodyRatio": 1.0010662311947252,
+              "headScale": 1.125,
+              "headScore": 0.7539,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "5e465894119da38a946d5d001da3eafea7315191863f0085d55aced27145ceb6",
+              "eye": [
+                165.13300323486328,
+                69.15116882324219
+              ],
+              "sole": 433,
+              "reference": 436.960435,
+              "bodyRatio": 0.9989337692406847,
+              "headScale": 1.1,
+              "headScore": 0.7809,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 436.96043509512845,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "efd5db10fe0aeb57331260b5133293be3f518e4df50387cf4becaf15e0d95d4c",
+              "eye": [
+                175.4911880493164,
+                66.45418548583984
+              ],
+              "sole": 451,
+              "reference": 463.566118,
+              "bodyRatio": 0.995163018387157,
+              "headScale": 1.125,
+              "headScore": 0.7972,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "efd5db10fe0aeb57331260b5133293be3f518e4df50387cf4becaf15e0d95d4c",
+              "eye": [
+                177.75791931152344,
+                68.71602249145508
+              ],
+              "sole": 457,
+              "reference": 463.566118,
+              "bodyRatio": 1.0048369803139436,
+              "headScale": 1.125,
+              "headScore": 0.7965,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 463.5661176989372,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "rin-noel",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "c5587b2c66ce54eef451f0b782adfb7ec541a9e2daf04d66f81eceffb4f2e53c",
+              "eye": [
+                164.6241912841797,
+                61.048885345458984
+              ],
+              "sole": 423,
+              "reference": 433.542393,
+              "bodyRatio": 1.0015581604019401,
+              "headScale": 1.025,
+              "headScore": 0.7684,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "c5587b2c66ce54eef451f0b782adfb7ec541a9e2daf04d66f81eceffb4f2e53c",
+              "eye": [
+                162.97061157226562,
+                59.175086975097656
+              ],
+              "sole": 420,
+              "reference": 433.542393,
+              "bodyRatio": 0.9984418378192643,
+              "headScale": 1.025,
+              "headScore": 0.7614,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 433.5423926144083,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "feffc7abd10d2ce42d51aa294b40287d56aa7a1c06be607fbac90f27cfd647ed",
+              "eye": [
+                175.24935913085938,
+                52.20096206665039
+              ],
+              "sole": 397,
+              "reference": 413.529018,
+              "bodyRatio": 1.0002714681071063,
+              "headScale": 1.05,
+              "headScore": 0.7691,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "feffc7abd10d2ce42d51aa294b40287d56aa7a1c06be607fbac90f27cfd647ed",
+              "eye": [
+                165.40357971191406,
+                51.38811492919922
+              ],
+              "sole": 396,
+              "reference": 413.529018,
+              "bodyRatio": 0.9997285325185842,
+              "headScale": 1.025,
+              "headScore": 0.7747,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 413.52901812937057,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "cd34cb29ec9880a307fb5bc84d11ed5b3f88da6888c399bc0280a10f6f019591",
+              "eye": [
+                175.86029052734375,
+                52.802146911621094
+              ],
+              "sole": 408,
+              "reference": 425.76338,
+              "bodyRatio": 1.0008289355415714,
+              "headScale": 1.075,
+              "headScore": 0.7445,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "cd34cb29ec9880a307fb5bc84d11ed5b3f88da6888c399bc0280a10f6f019591",
+              "eye": [
+                186.05784606933594,
+                52.39053153991699
+              ],
+              "sole": 407,
+              "reference": 425.76338,
+              "bodyRatio": 0.9991710641436835,
+              "headScale": 1.05,
+              "headScore": 0.728,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 425.76337993299654,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "7cf3113aac163e986313f21a8da69bef5259c2f6eae78e541f98bb5480ea6e18",
+              "eye": [
+                169.6204376220703,
+                55.66444969177246
+              ],
+              "sole": 425,
+              "reference": 443.157357,
+              "bodyRatio": 0.999818054406418,
+              "headScale": 1.05,
+              "headScore": 0.7467,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "7cf3113aac163e986313f21a8da69bef5259c2f6eae78e541f98bb5480ea6e18",
+              "eye": [
+                163.86931610107422,
+                55.53002738952637
+              ],
+              "sole": 425,
+              "reference": 443.157357,
+              "bodyRatio": 1.0001819453034313,
+              "headScale": 1.025,
+              "headScore": 0.7423,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 443.1573569357088,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "rin-ember",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "80f398218e73c8ea2e8d51d84a0f016f11b47258e46408c6699b11d892d43441",
+              "eye": null,
+              "sole": 175,
+              "reference": 170.000423,
+              "bodyRatio": null,
+              "headScale": 1.225,
+              "headScore": 0.5297,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "80f398218e73c8ea2e8d51d84a0f016f11b47258e46408c6699b11d892d43441",
+              "eye": null,
+              "sole": 173,
+              "reference": 170.000423,
+              "bodyRatio": null,
+              "headScale": 0.85,
+              "headScore": 0.5468,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": null,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "80f398218e73c8ea2e8d51d84a0f016f11b47258e46408c6699b11d892d43441",
+              "eye": null,
+              "sole": 174,
+              "reference": 170.000481,
+              "bodyRatio": null,
+              "headScale": 0.7,
+              "headScore": 0.5383,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "80f398218e73c8ea2e8d51d84a0f016f11b47258e46408c6699b11d892d43441",
+              "eye": [
+                88.71822611490884,
+                31.292667388916016
+              ],
+              "sole": 173,
+              "reference": 170.000481,
+              "bodyRatio": 0.999999997571914,
+              "headScale": 1.15,
+              "headScore": 0.7186,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": null,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "80f398218e73c8ea2e8d51d84a0f016f11b47258e46408c6699b11d892d43441",
+              "eye": null,
+              "sole": 174,
+              "reference": 170.000423,
+              "bodyRatio": null,
+              "headScale": 1.2,
+              "headScore": 0.5836,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "80f398218e73c8ea2e8d51d84a0f016f11b47258e46408c6699b11d892d43441",
+              "eye": null,
+              "sole": 172,
+              "reference": 170.000423,
+              "bodyRatio": null,
+              "headScale": 0.875,
+              "headScore": 0.5149,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": null,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "80f398218e73c8ea2e8d51d84a0f016f11b47258e46408c6699b11d892d43441",
+              "eye": null,
+              "sole": 176,
+              "reference": 170.000423,
+              "bodyRatio": null,
+              "headScale": 0.725,
+              "headScore": 0.5087,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "80f398218e73c8ea2e8d51d84a0f016f11b47258e46408c6699b11d892d43441",
+              "eye": null,
+              "sole": 173,
+              "reference": 170.000423,
+              "bodyRatio": null,
+              "headScale": 0.85,
+              "headScore": 0.5242,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": null,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "rin-lunar",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "33cd909c171730e4735e084823710c24f710c106f95dffb9780cc497745dd8da",
+              "eye": [
+                85.42814127604166,
+                39.929022471110024
+              ],
+              "sole": 176,
+              "reference": 164.359294,
+              "bodyRatio": 0.9931825111169211,
+              "headScale": 1.075,
+              "headScore": 0.7548,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "33cd909c171730e4735e084823710c24f710c106f95dffb9780cc497745dd8da",
+              "eye": [
+                78.74279022216797,
+                39.0609614054362
+              ],
+              "sole": 177,
+              "reference": 164.359294,
+              "bodyRatio": 1.0068174949600537,
+              "headScale": 1.05,
+              "headScore": 0.7673,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 164.35929449940363,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "33cd909c171730e4735e084823710c24f710c106f95dffb9780cc497745dd8da",
+              "eye": [
+                87.60701497395834,
+                39.61349105834961
+              ],
+              "sole": 175,
+              "reference": 161.690952,
+              "bodyRatio": 1.004494348092984,
+              "headScale": 1.1,
+              "headScore": 0.7724,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "33cd909c171730e4735e084823710c24f710c106f95dffb9780cc497745dd8da",
+              "eye": [
+                78.38054911295572,
+                39.82499440511068
+              ],
+              "sole": 174,
+              "reference": 161.690952,
+              "bodyRatio": 0.9955056514050318,
+              "headScale": 1.075,
+              "headScore": 0.7747,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 161.69095195941685,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "33cd909c171730e4735e084823710c24f710c106f95dffb9780cc497745dd8da",
+              "eye": [
+                85.4873021443685,
+                40.01139450073242
+              ],
+              "sole": 173,
+              "reference": 159.531776,
+              "bodyRatio": 1.0000576995654546,
+              "headScale": 1.1,
+              "headScore": 0.7735,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "33cd909c171730e4735e084823710c24f710c106f95dffb9780cc497745dd8da",
+              "eye": [
+                79.48413340250652,
+                40.02673975626628
+              ],
+              "sole": 173,
+              "reference": 159.531776,
+              "bodyRatio": 0.9999423051608676,
+              "headScale": 1.075,
+              "headScore": 0.7994,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 159.53177637699932,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "33cd909c171730e4735e084823710c24f710c106f95dffb9780cc497745dd8da",
+              "eye": [
+                86.70695495605469,
+                40.3056526184082
+              ],
+              "sole": 172,
+              "reference": 160.043996,
+              "bodyRatio": 0.9871555099235484,
+              "headScale": 1.075,
+              "headScore": 0.7561,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "33cd909c171730e4735e084823710c24f710c106f95dffb9780cc497745dd8da",
+              "eye": [
+                80.27798970540364,
+                38.8785400390625
+              ],
+              "sole": 174,
+              "reference": 160.043996,
+              "bodyRatio": 1.0128444869608597,
+              "headScale": 1.05,
+              "headScore": 0.7675,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 160.0439957506841,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "rin-aurora",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "d9938c71ceb973f155cfd0cb38fd5caebdf7866762f3d915f63d6cb1f67d3348",
+              "eye": [
+                98.3896993001302,
+                31.674800872802734
+              ],
+              "sole": 179,
+              "reference": 174.795475,
+              "bodyRatio": 1.0111246006737389,
+              "headScale": 1.275,
+              "headScore": 0.6765,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "d9938c71ceb973f155cfd0cb38fd5caebdf7866762f3d915f63d6cb1f67d3348",
+              "eye": [
+                93.40598551432292,
+                31.916605631510418
+              ],
+              "sole": 176,
+              "reference": 174.795475,
+              "bodyRatio": 0.9888753957751221,
+              "headScale": 1.275,
+              "headScore": 0.6607,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 174.7954746896385,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "d9938c71ceb973f155cfd0cb38fd5caebdf7866762f3d915f63d6cb1f67d3348",
+              "eye": [
+                93.44059244791666,
+                32.076132456461586
+              ],
+              "sole": 178,
+              "reference": 173.916505,
+              "bodyRatio": 1.006568552976001,
+              "headScale": 1.275,
+              "headScore": 0.6891,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "d9938c71ceb973f155cfd0cb38fd5caebdf7866762f3d915f63d6cb1f67d3348",
+              "eye": [
+                96.56714884440105,
+                33.9806391398112
+              ],
+              "sole": 178,
+              "reference": 173.916505,
+              "bodyRatio": 0.9934314523175333,
+              "headScale": 1.275,
+              "headScore": 0.6944,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 173.91650546031647,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "d9938c71ceb973f155cfd0cb38fd5caebdf7866762f3d915f63d6cb1f67d3348",
+              "eye": [
+                96.6228993733724,
+                32.564230600992836
+              ],
+              "sole": 177,
+              "reference": 172.930899,
+              "bodyRatio": 1.0019821524558672,
+              "headScale": 1.275,
+              "headScore": 0.694,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "d9938c71ceb973f155cfd0cb38fd5caebdf7866762f3d915f63d6cb1f67d3348",
+              "eye": [
+                94.91879272460938,
+                32.135684967041016
+              ],
+              "sole": 176,
+              "reference": 172.930899,
+              "bodyRatio": 0.9980178499973711,
+              "headScale": 1.275,
+              "headScore": 0.6807,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 172.93089921212038,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "d9938c71ceb973f155cfd0cb38fd5caebdf7866762f3d915f63d6cb1f67d3348",
+              "eye": [
+                95.67024230957031,
+                32.66148122151693
+              ],
+              "sole": 179,
+              "reference": 174.784468,
+              "bodyRatio": 1.004416049560244,
+              "headScale": 1.3,
+              "headScore": 0.695,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "d9938c71ceb973f155cfd0cb38fd5caebdf7866762f3d915f63d6cb1f67d3348",
+              "eye": [
+                96.27489725748698,
+                33.94827524820964
+              ],
+              "sole": 179,
+              "reference": 174.784468,
+              "bodyRatio": 0.9955839485954605,
+              "headScale": 1.275,
+              "headScore": 0.6937,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 174.78446783882293,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "rin-abyss",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "c4732bb6b424671c91cc7b0b80e1523c85011e22d0de77cf432b2de5f8f7c6f4",
+              "eye": [
+                83.72504170735678,
+                39.573099772135414
+              ],
+              "sole": 176,
+              "reference": 165.568907,
+              "bodyRatio": 0.9885054216045047,
+              "headScale": 1.15,
+              "headScore": 0.7292,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "c4732bb6b424671c91cc7b0b80e1523c85011e22d0de77cf432b2de5f8f7c6f4",
+              "eye": [
+                84.45973459879556,
+                36.40029017130534
+              ],
+              "sole": 176,
+              "reference": 165.568907,
+              "bodyRatio": 1.0114945790719903,
+              "headScale": 1.15,
+              "headScore": 0.7296,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 165.56890705600324,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "c4732bb6b424671c91cc7b0b80e1523c85011e22d0de77cf432b2de5f8f7c6f4",
+              "eye": [
+                83.75259908040364,
+                37.48899459838867
+              ],
+              "sole": 176,
+              "reference": 165.93482,
+              "bodyRatio": 1.0013930638609103,
+              "headScale": 1.15,
+              "headScore": 0.7214,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "c4732bb6b424671c91cc7b0b80e1523c85011e22d0de77cf432b2de5f8f7c6f4",
+              "eye": [
+                83.71151733398438,
+                37.874366760253906
+              ],
+              "sole": 176,
+              "reference": 165.93482,
+              "bodyRatio": 0.9986069386084225,
+              "headScale": 1.2,
+              "headScore": 0.7302,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 165.93482020487414,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "c4732bb6b424671c91cc7b0b80e1523c85011e22d0de77cf432b2de5f8f7c6f4",
+              "eye": [
+                85.55293528238933,
+                38.079856872558594
+              ],
+              "sole": 176,
+              "reference": 166.007165,
+              "bodyRatio": 0.9966867667477073,
+              "headScale": 1.175,
+              "headScore": 0.7385,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "c4732bb6b424671c91cc7b0b80e1523c85011e22d0de77cf432b2de5f8f7c6f4",
+              "eye": [
+                83.68324534098306,
+                37.16289520263672
+              ],
+              "sole": 176,
+              "reference": 166.007165,
+              "bodyRatio": 1.0033132358138068,
+              "headScale": 1.15,
+              "headScore": 0.7101,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 166.0071652126148,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "c4732bb6b424671c91cc7b0b80e1523c85011e22d0de77cf432b2de5f8f7c6f4",
+              "eye": [
+                84.92598215738931,
+                37.249552408854164
+              ],
+              "sole": 176,
+              "reference": 165.924251,
+              "bodyRatio": 1.0031880558848398,
+              "headScale": 1.15,
+              "headScore": 0.7234,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "c4732bb6b424671c91cc7b0b80e1523c85011e22d0de77cf432b2de5f8f7c6f4",
+              "eye": [
+                83.72236124674478,
+                39.131429036458336
+              ],
+              "sole": 177,
+              "reference": 165.924251,
+              "bodyRatio": 0.9968119460060204,
+              "headScale": 1.175,
+              "headScore": 0.7306,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 165.9242511568698,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "bane-noel",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "cbaf79629739568e67a75ed3bbeef3317563761e317f1006381d2884b406a104",
+              "eye": [
+                90.11859639485678,
+                29.981660207112633
+              ],
+              "sole": 178,
+              "reference": 179.361287,
+              "bodyRatio": 0.9900215385647144,
+              "headScale": 1.4,
+              "headScore": 0.7275,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "cbaf79629739568e67a75ed3bbeef3317563761e317f1006381d2884b406a104",
+              "eye": [
+                90.90624491373697,
+                29.997896830240887
+              ],
+              "sole": 181,
+              "reference": 179.361287,
+              "bodyRatio": 1.00997845750609,
+              "headScale": 1.4,
+              "headScore": 0.7327,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 179.3612866476272,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "cbaf79629739568e67a75ed3bbeef3317563761e317f1006381d2884b406a104",
+              "eye": [
+                87.85268147786459,
+                28.53453826904297
+              ],
+              "sole": 178,
+              "reference": 179.628886,
+              "bodyRatio": 0.9982113356150768,
+              "headScale": 1.4,
+              "headScore": 0.7345,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "cbaf79629739568e67a75ed3bbeef3317563761e317f1006381d2884b406a104",
+              "eye": [
+                89.0149892171224,
+                30.99889246622721
+              ],
+              "sole": 181,
+              "reference": 179.628886,
+              "bodyRatio": 1.0017886685055861,
+              "headScale": 1.4,
+              "headScore": 0.6969,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 179.62888637009507,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "cbaf79629739568e67a75ed3bbeef3317563761e317f1006381d2884b406a104",
+              "eye": [
+                88.27076212565103,
+                30.180444081624348
+              ],
+              "sole": 179,
+              "reference": 178.41895,
+              "bodyRatio": 1.0006376759376523,
+              "headScale": 1.4,
+              "headScore": 0.7172,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "cbaf79629739568e67a75ed3bbeef3317563761e317f1006381d2884b406a104",
+              "eye": [
+                89.79666137695312,
+                31.370119730631508
+              ],
+              "sole": 180,
+              "reference": 178.41895,
+              "bodyRatio": 0.9993623287601041,
+              "headScale": 1.4,
+              "headScore": 0.6987,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 178.41895041908438,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "cbaf79629739568e67a75ed3bbeef3317563761e317f1006381d2884b406a104",
+              "eye": [
+                88.17590840657552,
+                29.694011688232422
+              ],
+              "sole": 179,
+              "reference": 179.661693,
+              "bodyRatio": 0.9969642025047847,
+              "headScale": 1.4,
+              "headScore": 0.7285,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "cbaf79629739568e67a75ed3bbeef3317563761e317f1006381d2884b406a104",
+              "eye": [
+                90.40243530273438,
+                30.784725189208984
+              ],
+              "sole": 181,
+              "reference": 179.661693,
+              "bodyRatio": 1.0030358015049154,
+              "headScale": 1.4,
+              "headScore": 0.6923,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 179.66169336019476,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "bane-ember",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "fa67b0d393cade40a4cad6012b089290c8c48da91095803e8b34b0080803af25",
+              "eye": [
+                73.9212646484375,
+                36.03203201293945
+              ],
+              "sole": 173,
+              "reference": 164.538286,
+              "bodyRatio": 0.9986420974356953,
+              "headScale": 1.4,
+              "headScore": 0.5106,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "fa67b0d393cade40a4cad6012b089290c8c48da91095803e8b34b0080803af25",
+              "eye": [
+                74.39982096354167,
+                32.65954844156901
+              ],
+              "sole": 170,
+              "reference": 164.538286,
+              "bodyRatio": 1.0013578986587146,
+              "headScale": 1.4,
+              "headScore": 0.479,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 164.53828567869047,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "fa67b0d393cade40a4cad6012b089290c8c48da91095803e8b34b0080803af25",
+              "eye": [
+                74.0492197672526,
+                35.14549255371094
+              ],
+              "sole": 173,
+              "reference": 163.913543,
+              "bodyRatio": 1.0089367911685916,
+              "headScale": 1.4,
+              "headScore": 0.48,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "fa67b0d393cade40a4cad6012b089290c8c48da91095803e8b34b0080803af25",
+              "eye": [
+                72.30613962809244,
+                32.58762105305989
+              ],
+              "sole": 168,
+              "reference": 163.913543,
+              "bodyRatio": 0.9910632131666937,
+              "headScale": 1.375,
+              "headScore": 0.5072,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 163.913543355306,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "fa67b0d393cade40a4cad6012b089290c8c48da91095803e8b34b0080803af25",
+              "eye": [
+                73.76653544108072,
+                35.10938390096029
+              ],
+              "sole": 172,
+              "reference": 163.469325,
+              "bodyRatio": 1.0046047669731821,
+              "headScale": 1.4,
+              "headScore": 0.507,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "fa67b0d393cade40a4cad6012b089290c8c48da91095803e8b34b0080803af25",
+              "eye": [
+                69.09867604573567,
+                33.36430358886719
+              ],
+              "sole": 169,
+              "reference": 163.469325,
+              "bodyRatio": 0.9953952364986632,
+              "headScale": 1.325,
+              "headScore": 0.5003,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 163.46932528377008,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "fa67b0d393cade40a4cad6012b089290c8c48da91095803e8b34b0080803af25",
+              "eye": [
+                73.68872324625652,
+                36.462392171223954
+              ],
+              "sole": 173,
+              "reference": 163.323836,
+              "bodyRatio": 1.002906725698561,
+              "headScale": 1.4,
+              "headScore": 0.496,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "fa67b0d393cade40a4cad6012b089290c8c48da91095803e8b34b0080803af25",
+              "eye": [
+                69.81461334228516,
+                33.2538464864095
+              ],
+              "sole": 169,
+              "reference": 163.323836,
+              "bodyRatio": 0.9970932735046563,
+              "headScale": 1.325,
+              "headScore": 0.4867,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 163.32383593493321,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "bane-lunar",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "d589c8ea318b6ff19701def9a7ea2c4d9c3eb216f1853dc66ffeaeba6de4feda",
+              "eye": [
+                90.06135559082031,
+                23.34541575113932
+              ],
+              "sole": 179,
+              "reference": 186.32485,
+              "bodyRatio": 1.002187453253922,
+              "headScale": 1.075,
+              "headScore": 0.8331,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "d589c8ea318b6ff19701def9a7ea2c4d9c3eb216f1853dc66ffeaeba6de4feda",
+              "eye": [
+                89.98739624023438,
+                23.024903615315758
+              ],
+              "sole": 178,
+              "reference": 186.32485,
+              "bodyRatio": 0.9978125470126307,
+              "headScale": 1.075,
+              "headScore": 0.8355,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 186.3248500248327,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "d589c8ea318b6ff19701def9a7ea2c4d9c3eb216f1853dc66ffeaeba6de4feda",
+              "eye": [
+                90.17680867513022,
+                24.224449157714844
+              ],
+              "sole": 178,
+              "reference": 185.125718,
+              "bodyRatio": 0.996502428222661,
+              "headScale": 1.1,
+              "headScore": 0.8327,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "d589c8ea318b6ff19701def9a7ea2c4d9c3eb216f1853dc66ffeaeba6de4feda",
+              "eye": [
+                91.31787109375,
+                24.144991556803383
+              ],
+              "sole": 179,
+              "reference": 185.125718,
+              "bodyRatio": 1.0034975722138857,
+              "headScale": 1.125,
+              "headScore": 0.8368,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 185.12571804040803,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "d589c8ea318b6ff19701def9a7ea2c4d9c3eb216f1853dc66ffeaeba6de4feda",
+              "eye": [
+                89.35546366373697,
+                24.733540852864582
+              ],
+              "sole": 179,
+              "reference": 184.698147,
+              "bodyRatio": 1.0019978711113513,
+              "headScale": 1.125,
+              "headScore": 0.8324,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "d589c8ea318b6ff19701def9a7ea2c4d9c3eb216f1853dc66ffeaeba6de4feda",
+              "eye": [
+                90.07982381184897,
+                24.34872055053711
+              ],
+              "sole": 178,
+              "reference": 184.698147,
+              "bodyRatio": 0.9980021305542232,
+              "headScale": 1.075,
+              "headScore": 0.8549,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 184.69814715381426,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "d589c8ea318b6ff19701def9a7ea2c4d9c3eb216f1853dc66ffeaeba6de4feda",
+              "eye": [
+                90.18472290039062,
+                24.168179829915367
+              ],
+              "sole": 178,
+              "reference": 184.204452,
+              "bodyRatio": 1.001852721347002,
+              "headScale": 1.125,
+              "headScore": 0.8351,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "d589c8ea318b6ff19701def9a7ea2c4d9c3eb216f1853dc66ffeaeba6de4feda",
+              "eye": [
+                89.94001770019531,
+                23.737140655517578
+              ],
+              "sole": 177,
+              "reference": 184.204452,
+              "bodyRatio": 0.9981472789304776,
+              "headScale": 1.075,
+              "headScore": 0.8274,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 184.2044520255565,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "bane-aurora",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "91f4c1240bcb2cf6b1d366dbbeb629e531838ebc54d70eb961550b8d1b98b86a",
+              "eye": [
+                76.88783009847006,
+                39.694374084472656
+              ],
+              "sole": 174,
+              "reference": 162.622416,
+              "bodyRatio": 0.9907672036041113,
+              "headScale": 1.375,
+              "headScore": 0.6308,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "91f4c1240bcb2cf6b1d366dbbeb629e531838ebc54d70eb961550b8d1b98b86a",
+              "eye": [
+                74.96405792236328,
+                39.19122950236003
+              ],
+              "sole": 176,
+              "reference": 162.622416,
+              "bodyRatio": 1.009232800565748,
+              "headScale": 1.375,
+              "headScore": 0.6256,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 162.6224163390563,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "91f4c1240bcb2cf6b1d366dbbeb629e531838ebc54d70eb961550b8d1b98b86a",
+              "eye": [
+                75.25801086425781,
+                40.04405212402344
+              ],
+              "sole": 177,
+              "reference": 164.784804,
+              "bodyRatio": 0.9970606209827542,
+              "headScale": 1.375,
+              "headScore": 0.613,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "91f4c1240bcb2cf6b1d366dbbeb629e531838ebc54d70eb961550b8d1b98b86a",
+              "eye": [
+                74.75892893473306,
+                38.236548105875656
+              ],
+              "sole": 176,
+              "reference": 164.784804,
+              "bodyRatio": 1.0029393759420464,
+              "headScale": 1.35,
+              "headScore": 0.6096,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 164.78480374662695,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "91f4c1240bcb2cf6b1d366dbbeb629e531838ebc54d70eb961550b8d1b98b86a",
+              "eye": [
+                76.65255482991536,
+                39.52054977416992
+              ],
+              "sole": 177,
+              "reference": 165.069244,
+              "bodyRatio": 0.9991471416915463,
+              "headScale": 1.375,
+              "headScore": 0.6136,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "91f4c1240bcb2cf6b1d366dbbeb629e531838ebc54d70eb961550b8d1b98b86a",
+              "eye": [
+                74.90562693277994,
+                38.28584798177083
+              ],
+              "sole": 176,
+              "reference": 165.069244,
+              "bodyRatio": 1.0008528629803661,
+              "headScale": 1.325,
+              "headScore": 0.6199,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 165.06924438559452,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "91f4c1240bcb2cf6b1d366dbbeb629e531838ebc54d70eb961550b8d1b98b86a",
+              "eye": [
+                75.55092112223306,
+                38.606190999348954
+              ],
+              "sole": 175,
+              "reference": 164.492727,
+              "bodyRatio": 0.9947312991487515,
+              "headScale": 1.375,
+              "headScore": 0.598,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "91f4c1240bcb2cf6b1d366dbbeb629e531838ebc54d70eb961550b8d1b98b86a",
+              "eye": [
+                74.80096435546875,
+                38.16134262084961
+              ],
+              "sole": 176,
+              "reference": 164.492727,
+              "bodyRatio": 1.0052686975479028,
+              "headScale": 1.325,
+              "headScore": 0.6214,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 164.49272672831182,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "bane-abyss",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "e0f41dfae51de5f4b2b63f11901a1cdaf0161e4aa0b6f9629e855651923709fe",
+              "eye": [
+                67.30375162760416,
+                35.55425262451172
+              ],
+              "sole": 177,
+              "reference": 169.69475,
+              "bodyRatio": 0.9999523703492829,
+              "headScale": 1.25,
+              "headScore": 0.806,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "e0f41dfae51de5f4b2b63f11901a1cdaf0161e4aa0b6f9629e855651923709fe",
+              "eye": [
+                66.16763305664062,
+                34.54077784220378
+              ],
+              "sole": 176,
+              "reference": 169.69475,
+              "bodyRatio": 1.0000476304808792,
+              "headScale": 1.2,
+              "headScore": 0.7959,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 169.69475007043707,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "e0f41dfae51de5f4b2b63f11901a1cdaf0161e4aa0b6f9629e855651923709fe",
+              "eye": [
+                65.49452209472656,
+                34.592201232910156
+              ],
+              "sole": 175,
+              "reference": 167.932353,
+              "bodyRatio": 1.0030317569715688,
+              "headScale": 1.25,
+              "headScore": 0.802,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "e0f41dfae51de5f4b2b63f11901a1cdaf0161e4aa0b6f9629e855651923709fe",
+              "eye": [
+                62.44239552815755,
+                34.440992991129555
+              ],
+              "sole": 174,
+              "reference": 167.932353,
+              "bodyRatio": 0.9969682398733339,
+              "headScale": 1.25,
+              "headScore": 0.7511,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 167.93235273507855,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "e0f41dfae51de5f4b2b63f11901a1cdaf0161e4aa0b6f9629e855651923709fe",
+              "eye": [
+                67.01566823323567,
+                34.729026794433594
+              ],
+              "sole": 175,
+              "reference": 168.462656,
+              "bodyRatio": 0.9988999524150896,
+              "headScale": 1.225,
+              "headScore": 0.7905,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "e0f41dfae51de5f4b2b63f11901a1cdaf0161e4aa0b6f9629e855651923709fe",
+              "eye": [
+                68.3879623413086,
+                34.42007700602214
+              ],
+              "sole": 175,
+              "reference": 168.462656,
+              "bodyRatio": 1.001100050709771,
+              "headScale": 1.275,
+              "headScore": 0.8055,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 168.46265626321116,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "e0f41dfae51de5f4b2b63f11901a1cdaf0161e4aa0b6f9629e855651923709fe",
+              "eye": [
+                66.99466705322266,
+                34.68176396687826
+              ],
+              "sole": 175,
+              "reference": 167.923267,
+              "bodyRatio": 1.0024461847790314,
+              "headScale": 1.225,
+              "headScore": 0.8263,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "e0f41dfae51de5f4b2b63f11901a1cdaf0161e4aa0b6f9629e855651923709fe",
+              "eye": [
+                68.38986460367838,
+                34.3665771484375
+              ],
+              "sole": 174,
+              "reference": 167.923267,
+              "bodyRatio": 0.9975538173965166,
+              "headScale": 1.25,
+              "headScore": 0.7972,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 167.92326718266256,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "sera-noel",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "48dc6a0d151b352eed1bd788f1f0f16abc22caf80f45c61c049958e81afb38e7",
+              "eye": [
+                181.70367431640625,
+                54.51103401184082
+              ],
+              "sole": 478,
+              "reference": 507.87227283308084,
+              "bodyRatio": 1.0003349021896357,
+              "headScale": 0.975,
+              "headScore": 0.8769,
+              "bootReviewed": true
+            },
+            {
+              "frame": 7,
+              "rawSha256": "48dc6a0d151b352eed1bd788f1f0f16abc22caf80f45c61c049958e81afb38e7",
+              "eye": [
+                178.63131713867188,
+                54.794593811035156
+              ],
+              "sole": 478,
+              "reference": 507.87227283308084,
+              "bodyRatio": 0.9996650978103644,
+              "headScale": 0.975,
+              "headScore": 0.8279,
+              "bootReviewed": true
+            }
+          ],
+          "wholeBankReferenceProposal": 507.87227283308084,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "c9f7013a778562a185ef8cbec8370b96d3bd0fa66b81a59ebef358e282db9e19",
+              "eye": [
+                175.8679428100586,
+                58.09894561767578
+              ],
+              "sole": 477,
+              "reference": 503.62154656675824,
+              "bodyRatio": 0.9978493458584302,
+              "headScale": 0.975,
+              "headScore": 0.8623,
+              "bootReviewed": true
+            },
+            {
+              "frame": 7,
+              "rawSha256": "c9f7013a778562a185ef8cbec8370b96d3bd0fa66b81a59ebef358e282db9e19",
+              "eye": [
+                174.68965911865234,
+                55.29323959350586
+              ],
+              "sole": 476,
+              "reference": 503.62154656675824,
+              "bodyRatio": 1.0021506541415697,
+              "headScale": 1.0,
+              "headScore": 0.8934,
+              "bootReviewed": true
+            }
+          ],
+          "wholeBankReferenceProposal": 503.62154656675824,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "a8fec62e31bba9c68afa5cbde8ed6a8a661f0e3414c4fe186b00881b67800ce5",
+              "eye": [
+                185.99475860595703,
+                52.78149223327637
+              ],
+              "sole": 461,
+              "reference": 490.9658495157072,
+              "bodyRatio": 0.9974685974984036,
+              "headScale": 1.025,
+              "headScore": 0.8786,
+              "bootReviewed": true
+            },
+            {
+              "frame": 7,
+              "rawSha256": "a8fec62e31bba9c68afa5cbde8ed6a8a661f0e3414c4fe186b00881b67800ce5",
+              "eye": [
+                183.9169464111328,
+                50.709516525268555
+              ],
+              "sole": 461,
+              "reference": 490.9658495157072,
+              "bodyRatio": 1.0025314025015966,
+              "headScale": 1.025,
+              "headScore": 0.879,
+              "bootReviewed": true
+            }
+          ],
+          "wholeBankReferenceProposal": 490.9658495157072,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "c387eaca94d44061f836ba2f7abfc006c085d091c7f7e6d3e82b8595089a0fa7",
+              "eye": [
+                182.33795166015625,
+                54.54232406616211
+              ],
+              "sole": 478,
+              "reference": 508.71947962099637,
+              "bodyRatio": 0.9985951852122809,
+              "headScale": 1.0,
+              "headScore": 0.8463,
+              "bootReviewed": true
+            },
+            {
+              "frame": 7,
+              "rawSha256": "c387eaca94d44061f836ba2f7abfc006c085d091c7f7e6d3e82b8595089a0fa7",
+              "eye": [
+                185.4698257446289,
+                52.35089111328125
+              ],
+              "sole": 477,
+              "reference": 508.71947962099637,
+              "bodyRatio": 1.0014048147877193,
+              "headScale": 1.0,
+              "headScore": 0.8882,
+              "bootReviewed": true
+            }
+          ],
+          "wholeBankReferenceProposal": 508.71947962099637,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "sera-ember",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "456638d535d742b963dab700e842650263e3f8e5e1919ee882d016cfaea77ae5",
+              "eye": [
+                178.36197662353516,
+                48.1402473449707
+              ],
+              "sole": 479,
+              "reference": 516.8081889770666,
+              "bodyRatio": 1.0001482216147954,
+              "headScale": 1.0,
+              "headScore": 0.8863,
+              "bootReviewed": true
+            },
+            {
+              "frame": 7,
+              "rawSha256": "456638d535d742b963dab700e842650263e3f8e5e1919ee882d016cfaea77ae5",
+              "eye": [
+                177.76160430908203,
+                48.267953872680664
+              ],
+              "sole": 479,
+              "reference": 516.8081889770666,
+              "bodyRatio": 0.9998517783852047,
+              "headScale": 0.975,
+              "headScore": 0.8823,
+              "bootReviewed": true
+            }
+          ],
+          "wholeBankReferenceProposal": 516.8081889770666,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "813aa34cea46f97b2ba3c2f91d275af80b1b10e12a2288ca896a75fa9b016585",
+              "eye": [
+                171.55154418945312,
+                43.31422996520996
+              ],
+              "sole": 452,
+              "reference": 491.0760442544642,
+              "bodyRatio": 0.9983862549794572,
+              "headScale": 1.025,
+              "headScore": 0.886,
+              "bootReviewed": true
+            },
+            {
+              "frame": 7,
+              "rawSha256": "813aa34cea46f97b2ba3c2f91d275af80b1b10e12a2288ca896a75fa9b016585",
+              "eye": [
+                166.58634185791016,
+                42.99306869506836
+              ],
+              "sole": 453,
+              "reference": 491.0760442544642,
+              "bodyRatio": 1.0016137450205427,
+              "headScale": 0.975,
+              "headScore": 0.8719,
+              "bootReviewed": true
+            }
+          ],
+          "wholeBankReferenceProposal": 491.0760442544642,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "46a86b409a9cda903f588739f7249b43698fdb7b4e511e6ad909e1bb841cc0f1",
+              "eye": [
+                177.62557983398438,
+                44.88807678222656
+              ],
+              "sole": 472,
+              "reference": 515.6643143430999,
+              "bodyRatio": 0.9936477267436776,
+              "headScale": 0.975,
+              "headScore": 0.8522,
+              "bootReviewed": true
+            },
+            {
+              "frame": 7,
+              "rawSha256": "46a86b409a9cda903f588739f7249b43698fdb7b4e511e6ad909e1bb841cc0f1",
+              "eye": [
+                182.61901092529297,
+                44.4271240234375
+              ],
+              "sole": 477,
+              "reference": 515.6643143430999,
+              "bodyRatio": 1.0063522732563224,
+              "headScale": 0.975,
+              "headScore": 0.8648,
+              "bootReviewed": true
+            }
+          ],
+          "wholeBankReferenceProposal": 515.6643143430999,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "0224334581932c7c2e5c2a507b064a145d1f59edd6f74a82218da926028faa6a",
+              "eye": [
+                187.52500915527344,
+                51.021339416503906
+              ],
+              "sole": 481,
+              "reference": 516.6671726153136,
+              "bodyRatio": 0.9983753727842754,
+              "headScale": 1.0,
+              "headScore": 0.9099,
+              "bootReviewed": true
+            },
+            {
+              "frame": 7,
+              "rawSha256": "0224334581932c7c2e5c2a507b064a145d1f59edd6f74a82218da926028faa6a",
+              "eye": [
+                184.0634994506836,
+                48.62195587158203
+              ],
+              "sole": 480,
+              "reference": 516.6671726153136,
+              "bodyRatio": 1.0016246272157248,
+              "headScale": 1.0,
+              "headScore": 0.8757,
+              "bootReviewed": true
+            }
+          ],
+          "wholeBankReferenceProposal": 516.6671726153136,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "sera-lunar",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "bc58c91bd205ea951f0ff6b1ee8fc073c0d939442e896f79be60e6b0606131f7",
+              "eye": [
+                174.12073516845703,
+                51.18857002258301
+              ],
+              "sole": 465,
+              "reference": 496.87961171004014,
+              "bodyRatio": 0.9991003962471537,
+              "headScale": 1.0,
+              "headScore": 0.872,
+              "bootReviewed": true
+            },
+            {
+              "frame": 7,
+              "rawSha256": "bc58c91bd205ea951f0ff6b1ee8fc073c0d939442e896f79be60e6b0606131f7",
+              "eye": [
+                184.3683853149414,
+                50.44336700439453
+              ],
+              "sole": 465,
+              "reference": 496.87961171004014,
+              "bodyRatio": 1.0008996037528461,
+              "headScale": 0.975,
+              "headScore": 0.8466,
+              "bootReviewed": true
+            }
+          ],
+          "wholeBankReferenceProposal": 496.87961171004014,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "fa6dc9497fafc636189e928ef252202685ff3c8d0adc13b0ee1fd8e92c38192a",
+              "eye": [
+                172.6454849243164,
+                53.314016342163086
+              ],
+              "sole": 467,
+              "reference": 500.5316719968981,
+              "bodyRatio": 0.99150993214306,
+              "headScale": 0.975,
+              "headScore": 0.8687,
+              "bootReviewed": true
+            },
+            {
+              "frame": 7,
+              "rawSha256": "fa6dc9497fafc636189e928ef252202685ff3c8d0adc13b0ee1fd8e92c38192a",
+              "eye": [
+                171.63636016845703,
+                53.22942352294922
+              ],
+              "sole": 474,
+              "reference": 500.5316719968981,
+              "bodyRatio": 1.00849006785694,
+              "headScale": 1.0,
+              "headScore": 0.8466,
+              "bootReviewed": true
+            }
+          ],
+          "wholeBankReferenceProposal": 500.5316719968981,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "bb2a7d9b8e91d4148273693f7ca0a5092e977cfba1896657392726535bcca781",
+              "eye": [
+                174.50980377197266,
+                52.97139358520508
+              ],
+              "sole": 473,
+              "reference": 504.38556586285233,
+              "bodyRatio": 0.9990196843017172,
+              "headScale": 1.0,
+              "headScore": 0.9015,
+              "bootReviewed": true
+            },
+            {
+              "frame": 7,
+              "rawSha256": "bb2a7d9b8e91d4148273693f7ca0a5092e977cfba1896657392726535bcca781",
+              "eye": [
+                175.21025848388672,
+                52.147064208984375
+              ],
+              "sole": 473,
+              "reference": 504.38556586285233,
+              "bodyRatio": 1.000980315698283,
+              "headScale": 0.975,
+              "headScore": 0.8763,
+              "bootReviewed": true
+            }
+          ],
+          "wholeBankReferenceProposal": 504.38556586285233,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "28bbedfb15e329da17538e86bda4ae46daa3431aab89da285628c70ce3b88f43",
+              "eye": [
+                182.1863021850586,
+                51.191837310791016
+              ],
+              "sole": 467,
+              "reference": 502.77228271580833,
+              "bodyRatio": 0.9921549626242673,
+              "headScale": 1.0,
+              "headScore": 0.8798,
+              "bootReviewed": true
+            },
+            {
+              "frame": 7,
+              "rawSha256": "28bbedfb15e329da17538e86bda4ae46daa3431aab89da285628c70ce3b88f43",
+              "eye": [
+                184.18364715576172,
+                52.61618995666504
+              ],
+              "sole": 475,
+              "reference": 502.77228271580833,
+              "bodyRatio": 1.0078450373757328,
+              "headScale": 1.0,
+              "headScore": 0.8896,
+              "bootReviewed": true
+            }
+          ],
+          "wholeBankReferenceProposal": 502.77228271580833,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "sera-aurora",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "5732739ba682a05f40698e37529a6eb46889f1cac1fc426f506c56dc9b43a795",
+              "eye": [
+                142.4747314453125,
+                77.58948516845703
+              ],
+              "sole": 470,
+              "reference": 472.5021368104831,
+              "bodyRatio": 0.9963104486881517,
+              "headScale": 1.025,
+              "headScore": 0.8367,
+              "bootReviewed": true
+            },
+            {
+              "frame": 7,
+              "rawSha256": "5732739ba682a05f40698e37529a6eb46889f1cac1fc426f506c56dc9b43a795",
+              "eye": [
+                142.29483032226562,
+                79.68312454223633
+              ],
+              "sole": 475,
+              "reference": 472.5021368104831,
+              "bodyRatio": 1.0036895513118482,
+              "headScale": 1.05,
+              "headScore": 0.8192,
+              "bootReviewed": true
+            }
+          ],
+          "wholeBankReferenceProposal": 472.5021368104831,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "9834acaaad95540eb8c43263f18e51194a783e9ffd676dfa8429605f2cd40f17",
+              "eye": [
+                153.83668518066406,
+                79.44511413574219
+              ],
+              "sole": 472,
+              "reference": 471.2287347063048,
+              "bodyRatio": 0.9993703211620399,
+              "headScale": 1.1,
+              "headScore": 0.8171,
+              "bootReviewed": true
+            },
+            {
+              "frame": 7,
+              "rawSha256": "9834acaaad95540eb8c43263f18e51194a783e9ffd676dfa8429605f2cd40f17",
+              "eye": [
+                151.37078857421875,
+                79.95043563842773
+              ],
+              "sole": 473,
+              "reference": 471.2287347063048,
+              "bodyRatio": 1.00062967883796,
+              "headScale": 1.075,
+              "headScore": 0.8192,
+              "bootReviewed": true
+            }
+          ],
+          "wholeBankReferenceProposal": 471.2287347063048,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "d8af4d49d55d3b03efec148e63d08ba7f084db9bbe9d114abbc16db6e8be9c79",
+              "eye": [
+                146.88253021240234,
+                76.30202102661133
+              ],
+              "sole": 486,
+              "reference": 489.96238487897284,
+              "bodyRatio": 1.003133900664477,
+              "headScale": 1.025,
+              "headScore": 0.8385,
+              "bootReviewed": true
+            },
+            {
+              "frame": 7,
+              "rawSha256": "d8af4d49d55d3b03efec148e63d08ba7f084db9bbe9d114abbc16db6e8be9c79",
+              "eye": [
+                146.46688079833984,
+                77.86190414428711
+              ],
+              "sole": 485,
+              "reference": 489.96238487897284,
+              "bodyRatio": 0.996866099335523,
+              "headScale": 1.025,
+              "headScore": 0.8291,
+              "bootReviewed": true
+            }
+          ],
+          "wholeBankReferenceProposal": 489.96238487897284,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "4cbe1b56c93f87b2d69b665e9b0838cfb23980d877082b4b7d1f4c71c47366e8",
+              "eye": [
+                161.02230834960938,
+                80.3657455444336
+              ],
+              "sole": 495,
+              "reference": 496.1953682472753,
+              "bodyRatio": 1.0024674908101898,
+              "headScale": 1.025,
+              "headScore": 0.7552,
+              "bootReviewed": true
+            },
+            {
+              "frame": 7,
+              "rawSha256": "4cbe1b56c93f87b2d69b665e9b0838cfb23980d877082b4b7d1f4c71c47366e8",
+              "eye": [
+                158.95059967041016,
+                81.40692138671875
+              ],
+              "sole": 494,
+              "reference": 496.1953682472753,
+              "bodyRatio": 0.9975325091898103,
+              "headScale": 1.025,
+              "headScore": 0.7534,
+              "bootReviewed": true
+            }
+          ],
+          "wholeBankReferenceProposal": 496.1953682472753,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "sera-abyss",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "768f91c891e39a742c13310b85d374bd86e05fc24bf98c360dcf621ac172815c",
+              "eye": [
+                156.7375946044922,
+                72.62619400024414
+              ],
+              "sole": 493,
+              "reference": 496.7153704430599,
+              "bodyRatio": 1.0152800991896354,
+              "headScale": 1.0,
+              "headScore": 0.9309,
+              "bootReviewed": true
+            },
+            {
+              "frame": 7,
+              "rawSha256": "768f91c891e39a742c13310b85d374bd86e05fc24bf98c360dcf621ac172815c",
+              "eye": [
+                157.05686950683594,
+                74.27955627441406
+              ],
+              "sole": 482,
+              "reference": 496.7153704430599,
+              "bodyRatio": 0.9847199008103646,
+              "headScale": 0.975,
+              "headScore": 0.9416,
+              "bootReviewed": true
+            }
+          ],
+          "wholeBankReferenceProposal": 496.7153704430599,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "229b3e3fe8f46eca46dc7cdc857d824aea123133acfe50dcdf6a600a1fd7e247",
+              "eye": [
+                140.5065155029297,
+                70.67284393310547
+              ],
+              "sole": 485,
+              "reference": 496.7056434408805,
+              "bodyRatio": 1.0006959231657484,
+              "headScale": 0.925,
+              "headScore": 0.9495,
+              "bootReviewed": true
+            },
+            {
+              "frame": 7,
+              "rawSha256": "229b3e3fe8f46eca46dc7cdc857d824aea123133acfe50dcdf6a600a1fd7e247",
+              "eye": [
+                146.32051849365234,
+                72.2491226196289
+              ],
+              "sole": 486,
+              "reference": 496.7056434408805,
+              "bodyRatio": 0.9993040768342514,
+              "headScale": 0.95,
+              "headScore": 0.9459,
+              "bootReviewed": true
+            }
+          ],
+          "wholeBankReferenceProposal": 496.7056434408805,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "811569ae1f146e2305b741d15d3b8835337274f118bfa36d16557b14f5a988f1",
+              "eye": [
+                159.54618072509766,
+                74.69672393798828
+              ],
+              "sole": 476,
+              "reference": 471.85417110731674,
+              "bodyRatio": 1.020287891227686,
+              "headScale": 0.975,
+              "headScore": 0.9533,
+              "bootReviewed": true
+            },
+            {
+              "frame": 7,
+              "rawSha256": "811569ae1f146e2305b741d15d3b8835337274f118bfa36d16557b14f5a988f1",
+              "eye": [
+                159.5983428955078,
+                75.65613555908203
+              ],
+              "sole": 461,
+              "reference": 471.85417110731674,
+              "bodyRatio": 0.9797121087723138,
+              "headScale": 0.975,
+              "headScore": 0.9597,
+              "bootReviewed": true
+            }
+          ],
+          "wholeBankReferenceProposal": 471.85417110731674,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "b285062953106a2a779488007bee5f531a705067719dfe6c6ca90fd5a56be730",
+              "eye": [
+                146.73194122314453,
+                69.53223419189453
+              ],
+              "sole": 462,
+              "reference": 470.0242476460312,
+              "bodyRatio": 1.0017089542518771,
+              "headScale": 0.925,
+              "headScore": 0.9307,
+              "bootReviewed": true
+            },
+            {
+              "frame": 7,
+              "rawSha256": "b285062953106a2a779488007bee5f531a705067719dfe6c6ca90fd5a56be730",
+              "eye": [
+                146.32843780517578,
+                68.87136459350586
+              ],
+              "sole": 460,
+              "reference": 470.0242476460312,
+              "bodyRatio": 0.9982910457481228,
+              "headScale": 0.95,
+              "headScore": 0.9521,
+              "bootReviewed": true
+            }
+          ],
+          "wholeBankReferenceProposal": 470.0242476460312,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "aria-noel",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "34d94e259d6aaf4a6d96152238dd9214c8a982b8d5b190b4118941ecd0e5dced",
+              "eye": [
+                90.97624715169272,
+                33.815241495768234
+              ],
+              "sole": 183,
+              "reference": 176.667964,
+              "bodyRatio": 1.0130350630496856,
+              "headScale": 1.35,
+              "headScore": 0.7066,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "34d94e259d6aaf4a6d96152238dd9214c8a982b8d5b190b4118941ecd0e5dced",
+              "eye": [
+                86.58702596028645,
+                33.65446217854817
+              ],
+              "sole": 179,
+              "reference": 176.667964,
+              "bodyRatio": 0.9869649389603584,
+              "headScale": 1.3,
+              "headScore": 0.6906,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 176.6679641775552,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "34d94e259d6aaf4a6d96152238dd9214c8a982b8d5b190b4118941ecd0e5dced",
+              "eye": [
+                89.01405843098959,
+                33.75623194376628
+              ],
+              "sole": 181,
+              "reference": 176.616341,
+              "bodyRatio": 1.00014706645797,
+              "headScale": 1.325,
+              "headScore": 0.6976,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "34d94e259d6aaf4a6d96152238dd9214c8a982b8d5b190b4118941ecd0e5dced",
+              "eye": [
+                88.02468872070312,
+                30.799535115559898
+              ],
+              "sole": 178,
+              "reference": 176.616341,
+              "bodyRatio": 0.999852931495184,
+              "headScale": 1.3,
+              "headScore": 0.6967,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 176.61634081924677,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "34d94e259d6aaf4a6d96152238dd9214c8a982b8d5b190b4118941ecd0e5dced",
+              "eye": [
+                88.98243204752605,
+                33.34895324707031
+              ],
+              "sole": 179,
+              "reference": 174.656452,
+              "bodyRatio": 1.0004302208808011,
+              "headScale": 1.375,
+              "headScore": 0.7096,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "34d94e259d6aaf4a6d96152238dd9214c8a982b8d5b190b4118941ecd0e5dced",
+              "eye": [
+                86.60488891601562,
+                32.47422409057617
+              ],
+              "sole": 178,
+              "reference": 174.656452,
+              "bodyRatio": 0.9995697757248452,
+              "headScale": 1.275,
+              "headScore": 0.7025,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 174.65645170357712,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "34d94e259d6aaf4a6d96152238dd9214c8a982b8d5b190b4118941ecd0e5dced",
+              "eye": [
+                88.21859741210938,
+                33.54341379801433
+              ],
+              "sole": 179,
+              "reference": 174.536712,
+              "bodyRatio": 0.9997799574539787,
+              "headScale": 1.325,
+              "headScore": 0.6999,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "34d94e259d6aaf4a6d96152238dd9214c8a982b8d5b190b4118941ecd0e5dced",
+              "eye": [
+                88.00721232096355,
+                32.47938664754231
+              ],
+              "sole": 178,
+              "reference": 174.536712,
+              "bodyRatio": 1.0002200410792466,
+              "headScale": 1.325,
+              "headScore": 0.7044,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 174.53671187199697,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "aria-ember",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "477e38e085af98c83847fbbc826595248787f690737d27541348c991b2b8071a",
+              "eye": [
+                88.436279296875,
+                38.81752268473308
+              ],
+              "sole": 180,
+              "reference": 170.705632,
+              "bodyRatio": 0.9921806984925058,
+              "headScale": 1.15,
+              "headScore": 0.742,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "477e38e085af98c83847fbbc826595248787f690737d27541348c991b2b8071a",
+              "eye": [
+                84.10404713948569,
+                37.5922253926595
+              ],
+              "sole": 181,
+              "reference": 170.705632,
+              "bodyRatio": 1.0078193036762972,
+              "headScale": 1.3,
+              "headScore": 0.7677,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 170.70563218511344,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "477e38e085af98c83847fbbc826595248787f690737d27541348c991b2b8071a",
+              "eye": [
+                88.67315165201822,
+                38.120182037353516
+              ],
+              "sole": 179,
+              "reference": 167.738807,
+              "bodyRatio": 1.0075649647982436,
+              "headScale": 1.175,
+              "headScore": 0.7499,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "477e38e085af98c83847fbbc826595248787f690737d27541348c991b2b8071a",
+              "eye": [
+                82.83260854085287,
+                37.235679626464844
+              ],
+              "sole": 176,
+              "reference": 167.738807,
+              "bodyRatio": 0.9924350385623306,
+              "headScale": 1.2,
+              "headScore": 0.7702,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 167.73880728184938,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "477e38e085af98c83847fbbc826595248787f690737d27541348c991b2b8071a",
+              "eye": [
+                88.33021545410156,
+                38.108786265055336
+              ],
+              "sole": 178,
+              "reference": 169.03192,
+              "bodyRatio": 0.9928406255194864,
+              "headScale": 1.3,
+              "headScore": 0.7552,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "477e38e085af98c83847fbbc826595248787f690737d27541348c991b2b8071a",
+              "eye": [
+                85.09812672932944,
+                37.09127553304036
+              ],
+              "sole": 179,
+              "reference": 169.03192,
+              "bodyRatio": 1.0071593705191637,
+              "headScale": 1.175,
+              "headScore": 0.7547,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 169.0319196652027,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "477e38e085af98c83847fbbc826595248787f690737d27541348c991b2b8071a",
+              "eye": [
+                87.13655090332031,
+                38.51198832194011
+              ],
+              "sole": 180,
+              "reference": 170.935712,
+              "bodyRatio": 0.9929895178976855,
+              "headScale": 1.15,
+              "headScore": 0.7481,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "477e38e085af98c83847fbbc826595248787f690737d27541348c991b2b8071a",
+              "eye": [
+                81.96803029378256,
+                38.514184315999344
+              ],
+              "sole": 182,
+              "reference": 170.935712,
+              "bodyRatio": 1.0070104827355202,
+              "headScale": 1.325,
+              "headScore": 0.7501,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 170.9357120541187,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "aria-lunar",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "b3d02c941150b05de0500c76dac02e856d635862bc0a118737b7ecbb67c8879d",
+              "eye": [
+                80.11588287353516,
+                35.96215057373047
+              ],
+              "sole": 177,
+              "reference": 167.186586,
+              "bodyRatio": 1.0120269400198667,
+              "headScale": 0.75,
+              "headScore": 0.421,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "b3d02c941150b05de0500c76dac02e856d635862bc0a118737b7ecbb67c8879d",
+              "eye": [
+                78.1877466837565,
+                39.31434122721354
+              ],
+              "sole": 177,
+              "reference": 167.186586,
+              "bodyRatio": 0.987973061836045,
+              "headScale": 1.15,
+              "headScore": 0.5178,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 167.18658615514178,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "b3d02c941150b05de0500c76dac02e856d635862bc0a118737b7ecbb67c8879d",
+              "eye": null,
+              "sole": 179,
+              "reference": 164.582689,
+              "bodyRatio": null,
+              "headScale": 0.7,
+              "headScore": 0.5177,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "b3d02c941150b05de0500c76dac02e856d635862bc0a118737b7ecbb67c8879d",
+              "eye": [
+                77.8181406656901,
+                38.80877685546875
+              ],
+              "sole": 176,
+              "reference": 164.582689,
+              "bodyRatio": 1.0000000006332852,
+              "headScale": 1.125,
+              "headScore": 0.5028,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": null,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "b3d02c941150b05de0500c76dac02e856d635862bc0a118737b7ecbb67c8879d",
+              "eye": null,
+              "sole": 177,
+              "reference": 164.083792,
+              "bodyRatio": null,
+              "headScale": 0.75,
+              "headScore": 0.4854,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "b3d02c941150b05de0500c76dac02e856d635862bc0a118737b7ecbb67c8879d",
+              "eye": [
+                78.16246795654297,
+                40.22464243570963
+              ],
+              "sole": 177,
+              "reference": 164.083792,
+              "bodyRatio": 1.0000000012638497,
+              "headScale": 1.15,
+              "headScore": 0.5104,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": null,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "b3d02c941150b05de0500c76dac02e856d635862bc0a118737b7ecbb67c8879d",
+              "eye": null,
+              "sole": 177,
+              "reference": 165.843784,
+              "bodyRatio": null,
+              "headScale": 0.7,
+              "headScore": 0.5086,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "b3d02c941150b05de0500c76dac02e856d635862bc0a118737b7ecbb67c8879d",
+              "eye": [
+                78.00618998209634,
+                38.75756581624349
+              ],
+              "sole": 177,
+              "reference": 165.843784,
+              "bodyRatio": 0.9999999994901362,
+              "headScale": 1.25,
+              "headScore": 0.5151,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": null,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "aria-aurora",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "c2467721a6b797e39770c2af30cc63e374e6345800858849906d25ff4c7dd3d8",
+              "eye": [
+                83.89199829101562,
+                37.393220265706375
+              ],
+              "sole": 175,
+              "reference": 168.305079,
+              "bodyRatio": 0.9808451194622705,
+              "headScale": 1.25,
+              "headScore": 0.5522,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "c2467721a6b797e39770c2af30cc63e374e6345800858849906d25ff4c7dd3d8",
+              "eye": [
+                76.79991912841797,
+                35.01858774820963
+              ],
+              "sole": 178,
+              "reference": 168.305079,
+              "bodyRatio": 1.019154874867266,
+              "headScale": 1.325,
+              "headScore": 0.5198,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 168.30507852281607,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "c2467721a6b797e39770c2af30cc63e374e6345800858849906d25ff4c7dd3d8",
+              "eye": [
+                85.388916015625,
+                36.21109390258789
+              ],
+              "sole": 175,
+              "reference": 166.287777,
+              "bodyRatio": 1.0012724139008655,
+              "headScale": 1.325,
+              "headScore": 0.5314,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "c2467721a6b797e39770c2af30cc63e374e6345800858849906d25ff4c7dd3d8",
+              "eye": [
+                83.38180033365884,
+                36.563838958740234
+              ],
+              "sole": 175,
+              "reference": 166.287777,
+              "bodyRatio": 0.9987275859041859,
+              "headScale": 1.3,
+              "headScore": 0.5553,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 166.28777698379122,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "c2467721a6b797e39770c2af30cc63e374e6345800858849906d25ff4c7dd3d8",
+              "eye": [
+                85.53600056966147,
+                35.723256429036454
+              ],
+              "sole": 174,
+              "reference": 165.570561,
+              "bodyRatio": 1.0018987824863048,
+              "headScale": 1.325,
+              "headScore": 0.5439,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "c2467721a6b797e39770c2af30cc63e374e6345800858849906d25ff4c7dd3d8",
+              "eye": [
+                86.89711507161459,
+                33.247376759847
+              ],
+              "sole": 171,
+              "reference": 165.570561,
+              "bodyRatio": 0.998101213149955,
+              "headScale": 1.35,
+              "headScore": 0.5226,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 165.57056063874654,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "c2467721a6b797e39770c2af30cc63e374e6345800858849906d25ff4c7dd3d8",
+              "eye": [
+                84.26690928141275,
+                36.98389561971028
+              ],
+              "sole": 175,
+              "reference": 165.678825,
+              "bodyRatio": 0.999356829841765,
+              "headScale": 1.05,
+              "headScore": 0.5415,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "c2467721a6b797e39770c2af30cc63e374e6345800858849906d25ff4c7dd3d8",
+              "eye": [
+                84.41270955403647,
+                35.80624643961589
+              ],
+              "sole": 174,
+              "reference": 165.678825,
+              "bodyRatio": 1.0006431646665324,
+              "headScale": 1.325,
+              "headScore": 0.5337,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 165.67882454507057,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "aria-abyss",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "f77036adad2613be4b64538d27b7087f762deb55fb9efd38937df393a7d90b86",
+              "eye": [
+                92.97093709309897,
+                38.85380935668945
+              ],
+              "sole": 179,
+              "reference": 166.473341,
+              "bodyRatio": 1.0099373360630062,
+              "headScale": 1.25,
+              "headScore": 0.6815,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "f77036adad2613be4b64538d27b7087f762deb55fb9efd38937df393a7d90b86",
+              "eye": [
+                96.58654276529947,
+                38.61176300048828
+              ],
+              "sole": 176,
+              "reference": 166.473341,
+              "bodyRatio": 0.990062658462296,
+              "headScale": 1.225,
+              "headScore": 0.6798,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 166.4733405443044,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "f77036adad2613be4b64538d27b7087f762deb55fb9efd38937df393a7d90b86",
+              "eye": [
+                94.87376912434897,
+                37.71991856892903
+              ],
+              "sole": 177,
+              "reference": 167.923891,
+              "bodyRatio": 0.9950258167926035,
+              "headScale": 1.25,
+              "headScore": 0.6793,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "f77036adad2613be4b64538d27b7087f762deb55fb9efd38937df393a7d90b86",
+              "eye": [
+                89.514404296875,
+                37.327382405598954
+              ],
+              "sole": 178,
+              "reference": 167.923891,
+              "bodyRatio": 1.0049741842769842,
+              "headScale": 1.225,
+              "headScore": 0.6673,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 167.92389108980467,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "f77036adad2613be4b64538d27b7087f762deb55fb9efd38937df393a7d90b86",
+              "eye": [
+                93.40552266438803,
+                40.17893727620442
+              ],
+              "sole": 178,
+              "reference": 167.409123,
+              "bodyRatio": 0.9876300578929066,
+              "headScale": 1.225,
+              "headScore": 0.6567,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "f77036adad2613be4b64538d27b7087f762deb55fb9efd38937df393a7d90b86",
+              "eye": [
+                93.15756225585938,
+                38.72655359903971
+              ],
+              "sole": 180,
+              "reference": 167.409123,
+              "bodyRatio": 1.0123699475988797,
+              "headScale": 1.225,
+              "headScore": 0.6624,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 167.40912345968755,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "f77036adad2613be4b64538d27b7087f762deb55fb9efd38937df393a7d90b86",
+              "eye": [
+                94.75193786621094,
+                38.4595209757487
+              ],
+              "sole": 177,
+              "reference": 167.070472,
+              "bodyRatio": 0.9947977886746581,
+              "headScale": 1.225,
+              "headScore": 0.6829,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "f77036adad2613be4b64538d27b7087f762deb55fb9efd38937df393a7d90b86",
+              "eye": [
+                95.28048197428386,
+                37.01055018107096
+              ],
+              "sole": 177,
+              "reference": 167.070472,
+              "bodyRatio": 1.0052022058713626,
+              "headScale": 1.225,
+              "headScore": 0.6907,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 167.07047154440053,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "elian-noel",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "4c8270cc6368bc850a71e56fb680f448a8c053565aef601204bd78451b20aded",
+              "eye": [
+                95.90091959635416,
+                30.377487182617188
+              ],
+              "sole": 179,
+              "reference": 177.954156,
+              "bodyRatio": 1.0019228712852364,
+              "headScale": 1.4,
+              "headScore": 0.7219,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "4c8270cc6368bc850a71e56fb680f448a8c053565aef601204bd78451b20aded",
+              "eye": [
+                95.82173665364584,
+                28.947954813639324
+              ],
+              "sole": 177,
+              "reference": 177.954156,
+              "bodyRatio": 0.9980771243925615,
+              "headScale": 1.4,
+              "headScore": 0.8433,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 177.95415561542313,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "4c8270cc6368bc850a71e56fb680f448a8c053565aef601204bd78451b20aded",
+              "eye": [
+                95.02425130208334,
+                29.170954386393227
+              ],
+              "sole": 180,
+              "reference": 180.85045,
+              "bodyRatio": 1.000514103898266,
+              "headScale": 1.4,
+              "headScore": 0.7965,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "4c8270cc6368bc850a71e56fb680f448a8c053565aef601204bd78451b20aded",
+              "eye": [
+                93.7950439453125,
+                29.325958251953125
+              ],
+              "sole": 180,
+              "reference": 180.85045,
+              "bodyRatio": 0.9994858964132916,
+              "headScale": 1.4,
+              "headScore": 0.7951,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 180.85045002817267,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "4c8270cc6368bc850a71e56fb680f448a8c053565aef601204bd78451b20aded",
+              "eye": [
+                96.317626953125,
+                27.292235056559242
+              ],
+              "sole": 177,
+              "reference": 179.098548,
+              "bodyRatio": 1.0027902149432384,
+              "headScale": 1.4,
+              "headScore": 0.8267,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "4c8270cc6368bc850a71e56fb680f448a8c053565aef601204bd78451b20aded",
+              "eye": [
+                95.43134562174478,
+                29.12534459431966
+              ],
+              "sole": 178,
+              "reference": 179.098548,
+              "bodyRatio": 0.9972097823400419,
+              "headScale": 1.4,
+              "headScore": 0.8295,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 179.0985477567197,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "4c8270cc6368bc850a71e56fb680f448a8c053565aef601204bd78451b20aded",
+              "eye": [
+                95.69622294108072,
+                27.86391321818034
+              ],
+              "sole": 178,
+              "reference": 179.26257,
+              "bodyRatio": 1.0047390908447604,
+              "headScale": 1.4,
+              "headScore": 0.8386,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "4c8270cc6368bc850a71e56fb680f448a8c053565aef601204bd78451b20aded",
+              "eye": [
+                95.87631734212239,
+                29.280218760172527
+              ],
+              "sole": 178,
+              "reference": 179.26257,
+              "bodyRatio": 0.9952609062648761,
+              "headScale": 1.4,
+              "headScore": 0.8327,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 179.262569740933,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "elian-ember",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "f495386a4a4a7a38677ea6751add1f41a5110d12a20c34cdfadc13d809132cef",
+              "eye": [
+                97.10248311360678,
+                30.795214335123696
+              ],
+              "sole": 175,
+              "reference": 173.56528,
+              "bodyRatio": 0.9967233808782948,
+              "headScale": 1.375,
+              "headScore": 0.8068,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "f495386a4a4a7a38677ea6751add1f41a5110d12a20c34cdfadc13d809132cef",
+              "eye": [
+                93.49577840169272,
+                31.84709930419922
+              ],
+              "sole": 177,
+              "reference": 173.56528,
+              "bodyRatio": 1.0032766198344605,
+              "headScale": 1.4,
+              "headScore": 0.7645,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 173.5652800618548,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "f495386a4a4a7a38677ea6751add1f41a5110d12a20c34cdfadc13d809132cef",
+              "eye": [
+                97.63428751627603,
+                31.593494415283203
+              ],
+              "sole": 174,
+              "reference": 170.597718,
+              "bodyRatio": 1.0014157971071445,
+              "headScale": 1.375,
+              "headScore": 0.7887,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "f495386a4a4a7a38677ea6751add1f41a5110d12a20c34cdfadc13d809132cef",
+              "eye": [
+                96.85447692871094,
+                31.99616241455078
+              ],
+              "sole": 174,
+              "reference": 170.597718,
+              "bodyRatio": 0.9985841982711194,
+              "headScale": 1.35,
+              "headScore": 0.7992,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 170.59771760577115,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "f495386a4a4a7a38677ea6751add1f41a5110d12a20c34cdfadc13d809132cef",
+              "eye": [
+                97.28204345703125,
+                29.479793548583984
+              ],
+              "sole": 174,
+              "reference": 173.178838,
+              "bodyRatio": 1.001132540675561,
+              "headScale": 1.375,
+              "headScore": 0.7966,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "f495386a4a4a7a38677ea6751add1f41a5110d12a20c34cdfadc13d809132cef",
+              "eye": [
+                95.06463623046875,
+                29.80677286783854
+              ],
+              "sole": 174,
+              "reference": 173.178838,
+              "bodyRatio": 0.998867462008214,
+              "headScale": 1.3,
+              "headScore": 0.8085,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 173.17883823238654,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "f495386a4a4a7a38677ea6751add1f41a5110d12a20c34cdfadc13d809132cef",
+              "eye": [
+                96.64378865559897,
+                31.011488596598305
+              ],
+              "sole": 176,
+              "reference": 174.252659,
+              "bodyRatio": 0.9981872146964037,
+              "headScale": 1.35,
+              "headScore": 0.7963,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "f495386a4a4a7a38677ea6751add1f41a5110d12a20c34cdfadc13d809132cef",
+              "eye": [
+                95.14967346191406,
+                29.484868367513023
+              ],
+              "sole": 175,
+              "reference": 174.252659,
+              "bodyRatio": 1.0018127818160691,
+              "headScale": 1.275,
+              "headScore": 0.8037,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 174.25265869614455,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "elian-lunar",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "0181797e62de8be8bb4437b8d1fb62e5987d80cd20c3c4bfcb0c02600ef91fc2",
+              "eye": [
+                85.71843719482422,
+                31.60130564371745
+              ],
+              "sole": 176,
+              "reference": 173.509218,
+              "bodyRatio": 0.9983861318337113,
+              "headScale": 1.225,
+              "headScore": 0.7116,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "0181797e62de8be8bb4437b8d1fb62e5987d80cd20c3c4bfcb0c02600ef91fc2",
+              "eye": [
+                83.35465240478516,
+                29.134471893310547
+              ],
+              "sole": 174,
+              "reference": 173.509218,
+              "bodyRatio": 1.0016138642197685,
+              "headScale": 1.15,
+              "headScore": 0.7363,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 173.50921765762118,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "0181797e62de8be8bb4437b8d1fb62e5987d80cd20c3c4bfcb0c02600ef91fc2",
+              "eye": [
+                85.04842122395833,
+                31.623291015625
+              ],
+              "sole": 175,
+              "reference": 172.419579,
+              "bodyRatio": 0.9975848683685741,
+              "headScale": 1.175,
+              "headScore": 0.714,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "0181797e62de8be8bb4437b8d1fb62e5987d80cd20c3c4bfcb0c02600ef91fc2",
+              "eye": [
+                83.70252482096355,
+                29.929066975911457
+              ],
+              "sole": 174,
+              "reference": 172.419579,
+              "bodyRatio": 1.0024151326575348,
+              "headScale": 1.175,
+              "headScore": 0.7393,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 172.4195790884606,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "0181797e62de8be8bb4437b8d1fb62e5987d80cd20c3c4bfcb0c02600ef91fc2",
+              "eye": [
+                84.0767084757487,
+                29.434268951416016
+              ],
+              "sole": 175,
+              "reference": 173.845787,
+              "bodyRatio": 1.0045066153823863,
+              "headScale": 1.15,
+              "headScore": 0.7149,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "0181797e62de8be8bb4437b8d1fb62e5987d80cd20c3c4bfcb0c02600ef91fc2",
+              "eye": [
+                84.4501241048177,
+                28.74040095011393
+              ],
+              "sole": 173,
+              "reference": 173.845787,
+              "bodyRatio": 0.9954933797547182,
+              "headScale": 1.125,
+              "headScore": 0.739,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 173.84578657730307,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "0181797e62de8be8bb4437b8d1fb62e5987d80cd20c3c4bfcb0c02600ef91fc2",
+              "eye": [
+                84.79620107014973,
+                30.413247426350914
+              ],
+              "sole": 174,
+              "reference": 172.634293,
+              "bodyRatio": 0.9978037429015422,
+              "headScale": 1.175,
+              "headScore": 0.7169,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "0181797e62de8be8bb4437b8d1fb62e5987d80cd20c3c4bfcb0c02600ef91fc2",
+              "eye": [
+                83.2513656616211,
+                29.781152089436848
+              ],
+              "sole": 174,
+              "reference": 172.634293,
+              "bodyRatio": 1.0021962587969062,
+              "headScale": 1.15,
+              "headScore": 0.6984,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 172.63429314660522,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "elian-aurora",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "2f94a21f0413a5dd537673c859dd5ae9373482250d92248a678ac9b770edd973",
+              "eye": [
+                89.63522847493489,
+                40.53091939290364
+              ],
+              "sole": 180,
+              "reference": 167.879187,
+              "bodyRatio": 0.9966413607224132,
+              "headScale": 1.4,
+              "headScore": 0.517,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "2f94a21f0413a5dd537673c859dd5ae9373482250d92248a678ac9b770edd973",
+              "eye": [
+                94.08562215169272,
+                39.59090932210286
+              ],
+              "sole": 180,
+              "reference": 167.879187,
+              "bodyRatio": 1.003358641082889,
+              "headScale": 1.3,
+              "headScore": 0.5723,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 167.87918715153634,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "2f94a21f0413a5dd537673c859dd5ae9373482250d92248a678ac9b770edd973",
+              "eye": [
+                88.14176432291666,
+                39.7822380065918
+              ],
+              "sole": 178,
+              "reference": 168.035684,
+              "bodyRatio": 0.9867796039060666,
+              "headScale": 1.3,
+              "headScore": 0.5567,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "2f94a21f0413a5dd537673c859dd5ae9373482250d92248a678ac9b770edd973",
+              "eye": [
+                88.84270731608072,
+                37.07868830362956
+              ],
+              "sole": 179,
+              "reference": 168.035684,
+              "bodyRatio": 1.0132203974497342,
+              "headScale": 1.3,
+              "headScore": 0.5881,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 168.03568411391146,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "2f94a21f0413a5dd537673c859dd5ae9373482250d92248a678ac9b770edd973",
+              "eye": [
+                87.93804423014322,
+                40.13657251993815
+              ],
+              "sole": 179,
+              "reference": 166.656942,
+              "bodyRatio": 0.9995909089002054,
+              "headScale": 1.325,
+              "headScore": 0.5201,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "2f94a21f0413a5dd537673c859dd5ae9373482250d92248a678ac9b770edd973",
+              "eye": [
+                90.34507751464844,
+                40.022911071777344
+              ],
+              "sole": 179,
+              "reference": 166.656942,
+              "bodyRatio": 1.0004090865322552,
+              "headScale": 1.275,
+              "headScore": 0.5729,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 166.65694161939393,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "2f94a21f0413a5dd537673c859dd5ae9373482250d92248a678ac9b770edd973",
+              "eye": [
+                88.21392822265625,
+                39.12867736816406
+              ],
+              "sole": 179,
+              "reference": 168.885257,
+              "bodyRatio": 0.99356153180489,
+              "headScale": 1.325,
+              "headScore": 0.5393,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "2f94a21f0413a5dd537673c859dd5ae9373482250d92248a678ac9b770edd973",
+              "eye": [
+                89.14785766601562,
+                37.31589126586914
+              ],
+              "sole": 179,
+              "reference": 168.885257,
+              "bodyRatio": 1.0064384711427097,
+              "headScale": 1.275,
+              "headScore": 0.5925,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 168.88525724890306,
+          "approved": false
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "elian-abyss",
+      "banks": [
+        {
+          "bank": "combo0",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "a2bf6e571bbf33e0bd1dddf8bbeb52686e863baafcff4309128c7bb7874df0c4",
+              "eye": [
+                90.47420756022136,
+                37.54931004842122
+              ],
+              "sole": 178,
+              "reference": 171.65633,
+              "bodyRatio": 0.9815713634245741,
+              "headScale": 1.4,
+              "headScore": 0.843,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "a2bf6e571bbf33e0bd1dddf8bbeb52686e863baafcff4309128c7bb7874df0c4",
+              "eye": [
+                86.40884399414062,
+                32.27549107869466
+              ],
+              "sole": 178,
+              "reference": 171.65633,
+              "bodyRatio": 1.0184286382329326,
+              "headScale": 1.4,
+              "headScore": 0.7707,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 171.65633014226074,
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "a2bf6e571bbf33e0bd1dddf8bbeb52686e863baafcff4309128c7bb7874df0c4",
+              "eye": [
+                88.9165547688802,
+                37.201080322265625
+              ],
+              "sole": 178,
+              "reference": 171.453218,
+              "bodyRatio": 0.9851707467665544,
+              "headScale": 1.375,
+              "headScore": 0.831,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "a2bf6e571bbf33e0bd1dddf8bbeb52686e863baafcff4309128c7bb7874df0c4",
+              "eye": [
+                84.97361755371094,
+                33.962337493896484
+              ],
+              "sole": 179,
+              "reference": 171.453218,
+              "bodyRatio": 1.0148292515841604,
+              "headScale": 1.4,
+              "headScore": 0.828,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 171.45321785861236,
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "a2bf6e571bbf33e0bd1dddf8bbeb52686e863baafcff4309128c7bb7874df0c4",
+              "eye": [
+                86.35054016113281,
+                36.30277506510417
+              ],
+              "sole": 179,
+              "reference": 172.584507,
+              "bodyRatio": 0.9919083515882645,
+              "headScale": 1.375,
+              "headScore": 0.8327,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "a2bf6e571bbf33e0bd1dddf8bbeb52686e863baafcff4309128c7bb7874df0c4",
+              "eye": [
+                85.43973541259766,
+                32.97462463378906
+              ],
+              "sole": 178,
+              "reference": 172.584507,
+              "bodyRatio": 1.008091650581142,
+              "headScale": 1.4,
+              "headScore": 0.801,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 172.58450718720297,
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "guards": [
+            {
+              "frame": 0,
+              "rawSha256": "a2bf6e571bbf33e0bd1dddf8bbeb52686e863baafcff4309128c7bb7874df0c4",
+              "eye": [
+                87.59425862630209,
+                36.59539159138997
+              ],
+              "sole": 178,
+              "reference": 170.124146,
+              "bodyRatio": 0.9971383766146981,
+              "headScale": 1.4,
+              "headScore": 0.8335,
+              "bootReviewed": false
+            },
+            {
+              "frame": 7,
+              "rawSha256": "a2bf6e571bbf33e0bd1dddf8bbeb52686e863baafcff4309128c7bb7874df0c4",
+              "eye": [
+                85.78316243489583,
+                36.783775329589844
+              ],
+              "sole": 179,
+              "reference": 170.124146,
+              "bodyRatio": 1.0028616251766325,
+              "headScale": 1.375,
+              "headScore": 0.8317,
+              "bootReviewed": false
+            }
+          ],
+          "wholeBankReferenceProposal": 170.1241461523743,
+          "approved": false
+        }
+      ],
+      "approved": false
+    }
+  ]
+}

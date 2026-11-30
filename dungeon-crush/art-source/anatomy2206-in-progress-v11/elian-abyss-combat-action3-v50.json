@@ -1,0 +1,33 @@
+{
+  "id": "elian-abyss-combat-action3",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 200,
+  "targetAsset": "elian-abyss-combat",
+  "offset": 24,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-d619e19c-3d3d-4f6d-a6ea-df04f2eb6176.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/elian-abyss.png",
+  "guide": "art-source/anatomy2206-in-progress-v11/guides/elian-combat-guide8-3-v11.png",
+  "weaponFamily": "wheel-and-pearl-staff",
+  "approved": false,
+  "generationInputs": "Actual two image inputs, in order: canonical adult abyss Elian painting; eight-pose skeleton guide. No old chibi combat reference.",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/elian-abyss.png",
+      "sha256": "0c61ea40b7b9572b035c9370a5d72c6b783d504973c5bd80660156b5392c04e8"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/elian-combat-guide8-3-v11.png",
+      "sha256": "923c55fc5b2f1e8a884a4bd87f375d3dc8c9c233685717edf6b658ba89cc5e38"
+    }
+  ],
+  "repairReason": "Actual all1920-pose diagnosis found1.4head at body ratio~1.0 in old attacks; native adult source replacement. All8pose/body/weapon/contact/head/motion review required.",
+  "rawSha256": "5f4aad56b7b62a1c4045512ad5172638481e9f089bec7a6c6cd725c7d0f7620d",
+  "rawBytes": 2891818,
+  "referenceSha256": "0c61ea40b7b9572b035c9370a5d72c6b783d504973c5bd80660156b5392c04e8",
+  "guideSha256": "923c55fc5b2f1e8a884a4bd87f375d3dc8c9c233685717edf6b658ba89cc5e38"
+}

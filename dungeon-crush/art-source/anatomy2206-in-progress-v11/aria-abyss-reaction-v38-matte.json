@@ -1,0 +1,30 @@
+{
+  "id": "aria-abyss-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 200,
+  "targetAsset": "aria-abyss-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-28692c70-7dfc-463d-a18c-4517704d4285.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/aria-abyss.png",
+  "referenceFile": "art/key-art/aria-abyss.webp",
+  "referenceSha256": "1e8ab13ce3e529d427f8d23fda133ea5e2957ca9efa0683df3974f1d04c19371",
+  "approved": false,
+  "repairReason": "Clean opaque white silhouette fringe at unchanged native anatomy; all8source poses/edges/contacts pending",
+  "editedFromSha256": "a5205a7e3595bfc0189b2ec875294af925c908dbb1d40713304903eb074ed1f2",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-f7c48de0-d03d-4b92-b2ef-93e66cb5a66f.png",
+  "generationInputs": "Only image input was the preceding eight-pose sheet; retained canonical reference is authoring metadata, not an input for this edge cleanup.",
+  "rawSha256": "3c172de1405f5da7422d078d5f5d2295b15f0b55ddde4f0cff9ae59422e0238d",
+  "rawBytes": 2910563,
+  "guideSha256": "a5205a7e3595bfc0189b2ec875294af925c908dbb1d40713304903eb074ed1f2",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-f7c48de0-d03d-4b92-b2ef-93e66cb5a66f.png",
+      "sha256": "a5205a7e3595bfc0189b2ec875294af925c908dbb1d40713304903eb074ed1f2"
+    }
+  ]
+}

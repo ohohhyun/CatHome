@@ -1,0 +1,84 @@
+{
+  "approved": false,
+  "createdAt": "2026-11-30T15:38:08.268708+00:00",
+  "candidates": [
+    {
+      "id": "rin-noel",
+      "approved": false,
+      "scope": "HD selection cutout candidate only. Pixel/body/head/alpha QA pending; not integrated.",
+      "input": {
+        "file": "art/key-art/rin-noel.webp",
+        "authoringFile": "/workspace/work/polish2206/keyart-references/rin-noel.png",
+        "authoringSha256": "29368dca9178bdbc7732878893132ba4d305d8c9905856b0ba3338e4913b7289"
+      },
+      "raw": {
+        "file": "art-source/anatomy2206-selection-candidates/exec-b1f62a8c-7fd2-427b-b9ba-f860fcf3b857.png",
+        "sha256": "21f8e64a8078a923c5570d840d5be53a5897421e17ec2ae9f117c1861d9f7414",
+        "width": 1024,
+        "height": 1536
+      },
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "nonzeroFraction": 0.5374221801757812
+      },
+      "proposedLandmarks": {
+        "eye": [
+          589.81298828125,
+          197.24679565429688
+        ],
+        "mouth": [
+          586.072021484375,
+          236.8729705810547
+        ],
+        "soleY": 1378,
+        "bootSearchRegion": [
+          200,
+          1250,
+          940,
+          1420
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "sera-aurora",
+      "approved": false,
+      "scope": "HD selection cutout candidate only. Pixel/body/head/alpha QA pending; not integrated.",
+      "input": {
+        "file": "art/key-art/sera-aurora.webp",
+        "authoringFile": "/workspace/work/polish2206/keyart-references/sera-aurora.png",
+        "authoringSha256": "27fa99c494555fd853cd92ea1a1bdfddd411507444491a1b15b40637f27dec41"
+      },
+      "raw": {
+        "file": "art-source/anatomy2206-selection-candidates/exec-e77df970-200c-4213-9fe6-3d0a44e5b940.png",
+        "sha256": "708b7eb08ab0c137c0f18adfa2f7c36830343185ced6ffd0bead5c8f7bc95702",
+        "width": 1024,
+        "height": 1536
+      },
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "nonzeroFraction": 0.3946081797281901
+      },
+      "proposedLandmarks": {
+        "eye": [
+          553.35791015625,
+          188.73773193359375
+        ],
+        "mouth": [
+          550.1644897460938,
+          237.87081909179688
+        ],
+        "soleY": 1464,
+        "bootSearchRegion": [
+          180,
+          1300,
+          900,
+          1510
+        ],
+        "reviewed": false
+      }
+    }
+  ]
+}

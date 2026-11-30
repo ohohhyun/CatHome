@@ -1,0 +1,30 @@
+{
+  "id": "bane-noel-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 200,
+  "targetAsset": "bane-noel-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-ecccc46c-5c60-465c-b48b-7c8952b933e7.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/bane-noel.png",
+  "repairedSource": "/workspace/generated_images/exec-23639643-67cd-41fa-b5de-f5f20bf595e8.png",
+  "approved": false,
+  "repairReason": "Reduce borderline oversized adult skull by6percent at unchanged native body units; full-source QA pending",
+  "editedFromSha256": "2f906197d1178c6643ce2043a1d8ca2be4ec812b068c8756246eb0c04186d34e",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-fb9872ab-d039-49c4-ae96-3db98cc21aff.png",
+  "generationInputs": "Only image input was the preceding eight-pose sheet; retained canonical reference is authoring metadata, not an input to this head correction.",
+  "rawSha256": "b6a756fa3886ff5f95208a095d9a4ce9bd3eceefcf69bd4037c9e85beaf5398c",
+  "rawBytes": 2930847,
+  "referenceSha256": "99695a1f0a05115a311dc7afe622a6577722c2f22a2450132c7482b37c604074",
+  "guideSha256": "2f906197d1178c6643ce2043a1d8ca2be4ec812b068c8756246eb0c04186d34e",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-fb9872ab-d039-49c4-ae96-3db98cc21aff.png",
+      "sha256": "2f906197d1178c6643ce2043a1d8ca2be4ec812b068c8756246eb0c04186d34e"
+    }
+  ]
+}

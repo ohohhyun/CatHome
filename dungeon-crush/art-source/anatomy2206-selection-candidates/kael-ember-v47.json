@@ -1,0 +1,15 @@
+{
+  "id": "kael-ember",
+  "approved": false,
+  "raw": {
+    "file": "art-source/anatomy2206-selection-candidates/exec-729e8937-614c-4bd9-ad21-da2b52e617d6.png",
+    "sha256": "6a9ce2890f2e65466fbc4c14005169932afb026b897cbb32074f9b359f9764d7"
+  },
+  "actualImageInputs": [
+    {
+      "file": "art-source/anatomy2206-selection-candidates/kael-ember-canonical.png",
+      "sha256": "1b4ec81dd49a6e63081d75c5bd43b05781de1fa01fe06e1c3009d4ba659318cf"
+    }
+  ],
+  "scope": "Native HD selection cutout candidate; actual head/body/boots/alpha/edge clipping and real desktop/phone rendering pending. KaelNoel original cape touches left edge: inspect/repair before approval."
+}

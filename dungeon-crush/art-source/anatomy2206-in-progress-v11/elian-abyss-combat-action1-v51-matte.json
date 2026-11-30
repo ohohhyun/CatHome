@@ -1,0 +1,30 @@
+{
+  "id": "elian-abyss-combat-action1",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 210,
+  "targetAsset": "elian-abyss-combat",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-658cc3b8-da74-4448-ad2b-eb3d704602b5.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/elian-abyss.png",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-70d51944-1797-4f6f-8cbb-9d639b03dec3.png",
+  "weaponFamily": "wheel-and-pearl-staff",
+  "approved": false,
+  "generationInputs": "Only actual image input was the preceding V49 eight-pose action sheet. Canonical painting retained as metadata only.",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-70d51944-1797-4f6f-8cbb-9d639b03dec3.png",
+      "sha256": "18a059e28d5a93d45872ffc619093f07ff608167d4b7024adf2080ef82d2443a"
+    }
+  ],
+  "repairReason": "Edge-only cleanup after actual opaque white outline measured70.31percent; new16pose re-review required",
+  "editedFromSha256": "18a059e28d5a93d45872ffc619093f07ff608167d4b7024adf2080ef82d2443a",
+  "rawSha256": "42004259a2d5d4c084fda2b9e5d50240c6490bbfa59d433fd620b37ff2013a0c",
+  "rawBytes": 2447481,
+  "referenceSha256": "0c61ea40b7b9572b035c9370a5d72c6b783d504973c5bd80660156b5392c04e8",
+  "guideSha256": "18a059e28d5a93d45872ffc619093f07ff608167d4b7024adf2080ef82d2443a"
+}

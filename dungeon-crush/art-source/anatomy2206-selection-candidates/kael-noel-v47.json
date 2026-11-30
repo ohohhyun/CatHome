@@ -1,0 +1,15 @@
+{
+  "id": "kael-noel",
+  "approved": false,
+  "raw": {
+    "file": "art-source/anatomy2206-selection-candidates/exec-d80abb43-7a8f-4a05-a506-941a34f9c319.png",
+    "sha256": "1274337f369c7425b28ac94bc40e52b82c74300dcfe395289c316e401c2d6a20"
+  },
+  "actualImageInputs": [
+    {
+      "file": "art-source/anatomy2206-selection-candidates/kael-noel-canonical.png",
+      "sha256": "42e2a2cd50730292c25ce38c2949cfff34e019402cb24b53569ffe7370d3d8c0"
+    }
+  ],
+  "scope": "Native HD selection cutout candidate; actual head/body/boots/alpha/edge clipping and real desktop/phone rendering pending. KaelNoel original cape touches left edge: inspect/repair before approval."
+}

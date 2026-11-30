@@ -1,10 +1,19 @@
 {
   "version": "2.20.6",
   "releaseApproved": false,
-  "runtimeAssetsUpdatedByThisCheckpoint": false,
+  "runtimeAssetsUpdatedByThisCheckpoint": true,
   "sourceSnapshot": "f9eb54715b4f968decb6693a6d82d40ae9b04484",
   "purpose": "Unapproved source candidates and measured remaining issues; generation or a diagnostic pass is not final anatomy/identity approval.",
   "sourceRecords": [
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/aria-abyss-reaction-v38-matte.json",
+      "id": "aria-abyss-reaction",
+      "rawSha256": "3c172de1405f5da7422d078d5f5d2295b15f0b55ddde4f0cff9ae59422e0238d",
+      "rawBytes": 2910563,
+      "approved": false,
+      "rejected": false,
+      "preferred": 200
+    },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/aria-abyss-reaction.json",
       "id": "aria-abyss-reaction",
@@ -22,6 +31,15 @@
       "approved": false,
       "rejected": false,
       "preferred": 140
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/aria-aurora-reaction-v38-matte.json",
+      "id": "aria-aurora-reaction",
+      "rawSha256": "f71a38e691d9f0440e46792ed7e3490ea2d29ce0a19c4e70c89756a6eea55151",
+      "rawBytes": 2734348,
+      "approved": false,
+      "rejected": false,
+      "preferred": 200
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/aria-aurora-reaction.json",
@@ -114,6 +132,15 @@
       "preferred": 150
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/aria-ember-reaction-v37-matte.json",
+      "id": "aria-ember-reaction",
+      "rawSha256": "9c5e0dcd243c982756d0ae26e4db8939a40856ee45a3f1094cd7faf02787b84d",
+      "rawBytes": 2752351,
+      "approved": false,
+      "rejected": false,
+      "preferred": 200
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/aria-ember-reaction.json",
       "id": "aria-ember-reaction",
       "rawSha256": "c51f09bc4daeee1b4120f123c895484bbb87cb4f75360c6950257fe91a136b65",
@@ -186,6 +213,15 @@
       "preferred": 200
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/aria-lunar-reaction-v35-matte.json",
+      "id": "aria-lunar-reaction",
+      "rawSha256": "e978159905126bc9a3f8b02b20328d874382b541575d34144e9fd9f0e1c9f397",
+      "rawBytes": 2688190,
+      "approved": false,
+      "rejected": false,
+      "preferred": 200
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/aria-lunar-reaction.json",
       "id": "aria-lunar-reaction",
       "rawSha256": "80ff288a1463b17c63aae7baf0df1b317b19481df2908baf5e4e7f797670efd1",
@@ -211,6 +247,15 @@
       "approved": false,
       "rejected": false,
       "preferred": 250
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/aria-noel-reaction-v37-matte.json",
+      "id": "aria-noel-reaction",
+      "rawSha256": "8fa834b48bcb1b14b3cdb37fff37f11b43c301620fa9c1861ed3859af906e085",
+      "rawBytes": 3035961,
+      "approved": false,
+      "rejected": false,
+      "preferred": 200
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/aria-noel-reaction.json",
@@ -402,6 +447,15 @@
       "preferred": 140
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-noel-reaction-v36-head.json",
+      "id": "bane-noel-reaction",
+      "rawSha256": "b6a756fa3886ff5f95208a095d9a4ce9bd3eceefcf69bd4037c9e85beaf5398c",
+      "rawBytes": 2930847,
+      "approved": false,
+      "rejected": false,
+      "preferred": 200
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/bane-noel-reaction.json",
       "id": "bane-noel-reaction",
       "rawSha256": "531e4a2911c977e1aa7ab84984f253bf90c263ef56edadef78ff3db86678df13",
@@ -418,6 +472,60 @@
       "approved": false,
       "rejected": false,
       "preferred": 130
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-abyss-combat-action0-v49.json",
+      "id": "elian-abyss-combat-action0",
+      "rawSha256": "bde2de1c23cbe99636dfd05c42eb17894013b0f0ee07e393dec0570043350efe",
+      "rawBytes": 2380556,
+      "approved": false,
+      "rejected": true,
+      "preferred": 200
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-abyss-combat-action0-v51-matte.json",
+      "id": "elian-abyss-combat-action0",
+      "rawSha256": "2a210f927579935017e1c38f140e153c9ee17d5369e2989ac8ccb2b825130e4a",
+      "rawBytes": 2505642,
+      "approved": false,
+      "rejected": false,
+      "preferred": 210
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-abyss-combat-action1-v49.json",
+      "id": "elian-abyss-combat-action1",
+      "rawSha256": "18a059e28d5a93d45872ffc619093f07ff608167d4b7024adf2080ef82d2443a",
+      "rawBytes": 2406703,
+      "approved": false,
+      "rejected": true,
+      "preferred": 200
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-abyss-combat-action1-v51-matte.json",
+      "id": "elian-abyss-combat-action1",
+      "rawSha256": "42004259a2d5d4c084fda2b9e5d50240c6490bbfa59d433fd620b37ff2013a0c",
+      "rawBytes": 2447481,
+      "approved": false,
+      "rejected": false,
+      "preferred": 210
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-abyss-combat-action2-v50.json",
+      "id": "elian-abyss-combat-action2",
+      "rawSha256": "fb1addb207d995ae0998decb8a13821552ca0a7820f29ee7be15870268817b9e",
+      "rawBytes": 2866509,
+      "approved": false,
+      "rejected": false,
+      "preferred": 200
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-abyss-combat-action3-v50.json",
+      "id": "elian-abyss-combat-action3",
+      "rawSha256": "5f4aad56b7b62a1c4045512ad5172638481e9f089bec7a6c6cd725c7d0f7620d",
+      "rawBytes": 2891818,
+      "approved": false,
+      "rejected": false,
+      "preferred": 200
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/elian-abyss-reaction-v12.json",
@@ -589,6 +697,15 @@
       "approved": false,
       "rejected": false,
       "preferred": 160
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-lunar-reaction-v39-matte.json",
+      "id": "elian-lunar-reaction",
+      "rawSha256": "0cec9c48a5e59088baced0069aa154ebaa4afe387e81daeb84819fc632b221aa",
+      "rawBytes": 2627696,
+      "approved": false,
+      "rejected": false,
+      "preferred": 200
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/elian-lunar-reaction.json",
@@ -843,6 +960,15 @@
       "preferred": 220
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-lunar-reaction-v35-matte.json",
+      "id": "kael-lunar-reaction",
+      "rawSha256": "de6de2e5a6efb92b87beeebfd1f9bf756a1db62d9f21d10d42ff899ef5549e44",
+      "rawBytes": 2837117,
+      "approved": false,
+      "rejected": false,
+      "preferred": 200
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-lunar-reaction.json",
       "id": "kael-lunar-reaction",
       "rawSha256": "7cf0ed559d4d0fcfa042384393023dfedfb0d11e5c93dc1a7fe38dea68a764be",
@@ -1077,6 +1203,33 @@
       "preferred": 210
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-reaction-v39-matte.json",
+      "id": "rin-lunar-reaction",
+      "rawSha256": "afee6f4e967a385d43b80ddc06b1989664dff93afe22846b6fef230fb4d344c6",
+      "rawBytes": 3158653,
+      "approved": false,
+      "rejected": false,
+      "preferred": 200
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-reaction-v41-head.json",
+      "id": "rin-lunar-reaction",
+      "rawSha256": "5a59ebbd5a39b7702f34e75c2f9eea47200b798a03abbd432400f64c3d41d845",
+      "rawBytes": 2612569,
+      "approved": false,
+      "rejected": false,
+      "preferred": 210
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-reaction-v44-head.json",
+      "id": "rin-lunar-reaction",
+      "rawSha256": "1ffe3d07cd152fc71b69e86b45aa7203dcc77ac2c53bd5b66114392d2f2d813f",
+      "rawBytes": 2607376,
+      "approved": false,
+      "rejected": true,
+      "preferred": 220
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-reaction.json",
       "id": "rin-lunar-reaction",
       "rawSha256": "7889b293e1491866f33a6f149ce575687341eaed69347e665ca8b8fec65eea05",
@@ -1210,6 +1363,15 @@
       "approved": false,
       "rejected": false,
       "preferred": 180
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-aurora-reaction-v36-head.json",
+      "id": "sera-aurora-reaction",
+      "rawSha256": "efd127f09db9a57ae5b3d7f3c3014340db14fdbe9dd1134e59576c1df2c384cb",
+      "rawBytes": 2521654,
+      "approved": false,
+      "rejected": false,
+      "preferred": 200
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/sera-combat-action0.json",
@@ -8893,24 +9055,84 @@
     },
     "sourceDensityPassed": true,
     "actualNeighborCellIsolationControlPassed": true,
-    "actualPostureBeforeAfterControlPassed": true
+    "actualPostureBeforeAfterControlPassed": true,
+    "sourceHeadControls": 7,
+    "sourceHeadControlsPassed": true,
+    "sourceHeadSemanticControls": 4,
+    "sourceContactControls": 5,
+    "selectionFour": {
+      "report": "art-source/anatomy2206-selection-four-v45.json",
+      "looks": 4,
+      "actualRenders": 16,
+      "sizes": [
+        [
+          1280,
+          591
+        ],
+        [
+          1024,
+          768
+        ],
+        [
+          1920,
+          1080
+        ],
+        [
+          2560,
+          1440
+        ]
+      ],
+      "passed": true,
+      "scope": "Selection only; remaining26paid alpha/fullbody screen checks required."
+    },
+    "paidAll1920Diagnostic": {
+      "report": "art-source/anatomy2206-paid-all-source-diagnostic-v46.json",
+      "looks": 30,
+      "poses": 1920,
+      "highConfidenceSizeFailures": 253,
+      "manualReviewFlags": 1471,
+      "approved": false,
+      "scope": "Immutable prerepair mixed baseline with native units and source SHAs; not253independent confirmed art defects or a coherent final build."
+    },
+    "paidElianAbyssRepair": {
+      "report": "art-source/anatomy2206-v53-elian-abyss-anatomy-audit.json",
+      "attacks": 32,
+      "neutral": 8,
+      "headGuardPoses": 8,
+      "standingHeadWithinTenPercent": true,
+      "standingBodyWithinThreePercent": true,
+      "manualHeadFlags": 12,
+      "approved": false,
+      "sourceEdgeImprovement": {
+        "action0": [
+          0.6094,
+          0.026
+        ],
+        "action1": [
+          0.7031,
+          0.03
+        ]
+      },
+      "actualWeaponGroundAndOrbFaceFalsePositivesFixed": true,
+      "scope": "Whole source edge/body/boot/head grids viewed. Back-facing eyes remain unknown; roots/manual head dispositions/continuous game motion and remaining gait/jump/dash sources not approved."
+    }
   },
   "pending": [
-    "Four paid running loops still fail actual composed gait head continuity in both directions: KaelAurora, RinLunar, ElianLunar, ElianAurora.",
-    "Formal source-bound manual dispositions for current low-confidence/rotated head poses and guards; Aria new contact profile is low confidence.",
-    "Other paid neutral/attack/jump/dash body/weapon/source-identity corrections and PC/tablet source resolution and actual state-transition inspection.",
-    "RinNoel native component-ownership candidate: every affected pose/edge plus pixel-variant-bound contact evidence before integration.",
-    "Remaining BaneAuroraV22 neutral and RinAuroraV22 attack0/1 pilots must be reviewed; no approval from generation.",
-    "Only hash-bound approved sources may be integrated into production. Full74 exact-source checks including native54-to55 upgrade, signing and anonymous full-download verification are still pending.",
-    "Physical hardware Wi-Fi2to4, touch/keyboard/audio and sustained FPS/heat remain outside automated test evidence."
+    "Remaining26paid HD selection cutouts; two Kael candidates require native edge/head/boot/alpha/browser review.",
+    "Paid sources: read-only1920pose baseline exposed actual oversized heads in old attacks despite correct body units; remaining costume sources and all gait/jump/dash transitions need repair. New ElianAbyss32 source poses are still unapproved pending semantic roots/manual head dispositions/continuous motion.",
+    "Four paid running loops still fail actual composed head continuity: KaelAurora/RinLunar/ElianLunar/ElianAurora.",
+    "Formal source-bound manual review of low-confidence heads, source guard pose and original canonical boot/eye markers; no blind resizing from weak NCC.",
+    "RinNoel isolation variant requires new cell-variant contact/edge proofs.",
+    "Only exact hash-bound fully reviewed motion sources may be integrated. Full74exact-source checks/native54to55/signing/public complete download remain pending.",
+    "Physical Wi-Fi2to4, system keyboard/touch/audio and sustained FPS/heat remain outside automated evidence."
   ],
-  "runtimeCharacterArtUpdatedByThisCheckpoint": false,
-  "runtimeChangeScope": "This checkpoint changes source-pixel evidence and verification tooling only. Production hero art/banks remain F9; candidate33 is isolated in disposable RAM and must not be packaged.",
-  "updatedAt": "2026-11-30T07:38:54.974347+00:00",
+  "runtimeCharacterArtUpdatedByThisCheckpoint": true,
+  "runtimeChangeScope": "Only four source/pixel/browser-reviewed HD selection cutouts added (RinNoel/RinLunar/SeraAurora/ElianLunar), with exact native lossless RGBA and actual eye/boot markers. Gameplay hero PNG/WebP/banks remain F9; no new APK/tag/release.",
+  "updatedAt": "2026-11-30T16:17:28.554844+00:00",
   "latestSourceCandidates": {
-    "records": 160,
+    "records": 178,
     "allApproved": false,
-    "scope": "Actual retained source PNGs verified against original generated_images files. Basic contact-pair corrections and native gait continuity improved. Paid motion/anatomy and manual head dispositions remain incomplete."
+    "scope": "Actual retained motion candidate PNGs rechecked against original generated_images; no motion source approved by generation. Six separate HDselection candidates exist; four selection-only sources reviewed and integrated."
   },
   "knownRejectedPackingSources": [
     {
@@ -8928,5 +9150,6 @@
       "rawSha256": "3049c16dcd8c8e2d48611e2d800ef3504377a142c724d7cae16830f863a59bb3",
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-locomotion-run-v23-gait.json"
     }
-  ]
+  ],
+  "runtimeGameplayArtUpdatedByThisCheckpoint": false
 }

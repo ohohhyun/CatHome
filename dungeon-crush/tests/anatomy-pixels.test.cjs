@@ -28,9 +28,9 @@ for(const spec of read('tests/fixtures/anatomy2206/contact-region-controls.json'
  assert(im.data[(spec.previousPoseSole*im.width+spec.previousPoseX)*4+3]>200,'the old contact really lies on opaque cloth, so alpha alone cannot validate it');
  if(spec.excludePreviousPoint!==false)assert(!spec.review.bootRegions.some(([l,t,r,b])=>spec.previousPoseX>=l&&spec.previousPoseX<r&&spec.previousPoseSole>=t&&spec.previousPoseSole<b),'reviewed boot region excludes the robe label');
  const output=require('node:child_process').execFileSync('python3',['tools/anatomy_boot_pixels.py','--width',String(im.width),'--height',String(im.height),'--review',JSON.stringify(spec.review)],{input:Buffer.from(im.data)});
- assert.equal(JSON.parse(output).sole,spec.expectedSole);assert(spec.expectedSole-spec.previousPoseSole>(spec.minimumCorrection??70),'real cloth/ankle labels must not pull the body above its actual toe');
+ assert.equal(JSON.parse(output).sole,spec.expectedSole);const direction=spec.correctionDirection==='upward'?-1:1;assert(direction*(spec.expectedSole-spec.previousPoseSole)>(spec.minimumCorrection??70),'actual cloth/ankle/weapon false positives must be corrected toward the reviewed body contact');
 }
-console.log('PASS: actual robe-as-boot and two ankle-as-sole false positives corrected using native toe pixels.');
+console.log('PASS: actual robe/ankle false positives and weapon-as-ground corrected using native toe and grounded-hand pixels.');
 // The secondary pose model placed this real opaque root on Rin's hair.
 // Opacity alone must never approve a pelvic root or shift the whole sprite.
 for(const spec of read('tests/fixtures/anatomy2206/root-region-controls.json').cases){
@@ -44,17 +44,17 @@ for(const spec of read('tests/fixtures/anatomy2206/root-region-controls.json').c
  assert.throws(()=>locate({...spec.review,reviewed:false}),/explicit semantic pelvis review/);
 }
 console.log('PASS: real opaque hair/skirt-as-pelvis false positives and stale/unreviewed source-root rejection.');
-// Real down-state eyes are hair-occluded. Armor and knees must not become faces.
+// Actual occluded eyes stay unknown; armor, knees and weapon orbs are not faces.
 for(const spec of read('tests/fixtures/anatomy2206/head-region-controls.json').cases){
  assert.equal(sha(spec.file),spec.sha256);const im=pixels(fs.readFileSync(spec.file));
  const check=(review,face)=>JSON.parse(require('node:child_process').execFileSync('python3',['tools/anatomy_head_pixels.py','--width',String(im.width),'--height',String(im.height),'--review',JSON.stringify(review),'--face',JSON.stringify(face)],{input:Buffer.from(im.data),stdio:['pipe','pipe','pipe']}).toString());
- const[x,y]=spec.falseFace.eye.map(Math.round);assert(im.data[(y*im.width+x)*4+3]>200,'the rejected face really lies on opaque armor/knee pixels');
+ const[x,y]=spec.falseFace.eye.map(Math.round);assert(im.data[(y*im.width+x)*4+3]>200,'the rejected face really lies on opaque armor/knee/weapon pixels');
  assert.equal(check(spec.review,null),null);
  assert.throws(()=>check(spec.review,spec.falseFace),/outside the actual reviewed head region/);
  assert.throws(()=>check({...spec.review,sourceCellPixelSha256:'0'.repeat(64)},null),/exact source pixels/);
- assert.throws(()=>check({...spec.review,rawIndex:0},null),/restricted to the reviewed down-state/);
+ assert.throws(()=>check({...spec.review,rawIndex:0},null),/allowed reviewed pose/);
 }
-console.log('PASS: three actual armor/knee-as-face false positives rejected; occluded down-state eyes stay unknown.');
+console.log('PASS: actual armor/knee/weapon-as-face false positives rejected; occluded eyes remain unknown and upright guard occlusion is rejected.');
 // These19 actual opaque pixels belong to the next generator row's hat, not Rin's foot.
 const neighborControl=read('tests/fixtures/anatomy2206/neighbor-cell-controls.json');assert.equal(sha(neighborControl.rawFile),neighborControl.rawSha256);
 const neighborImages={};for(const key of ['before','after']){const q=neighborControl[key];assert.equal(sha(q.file),q.sha256);const im=pixels(fs.readFileSync(q.file));assert.equal(im.width,q.width);assert.equal(im.height,q.height);assert.equal(crypto.createHash('sha256').update(im.data).digest('hex'),q.sourceCellPixelSha256);neighborImages[key]=im;}
@@ -72,13 +72,13 @@ console.log('PASS: actual old/corrected Kael source pixels and real Canvas coord
 const coreData=read('art-source/anatomy2206-head-core-diagnostic.json'),core=new Map(coreData.records.map(q=>[q.id,q]));assert.equal(core.size,36);assert.equal(coreData.version,3);assert.equal(coreData.toolSha256,sha('tools/audit-head-core.py'),'main head measurements use this exact diagnostic algorithm');
 function validHead(q){return !!q&&!q.estimatedAnchor&&q.score>=.75&&q.anchorErrorWorld<=4&&q.scale>=.9&&q.scale<=1.1;}
 function validBody(ratio){return ratio>=.97&&ratio<=1.03;}
-const actualControls=read('art-source/anatomy2206-head-core-controls.json'),controlSpec=read('tests/fixtures/anatomy2206/head-core-controls.json');assert.equal(actualControls.toolSha256,sha('tools/audit-head-core.py'));assert.equal(actualControls.cases.length,5);
+const actualControls=read('art-source/anatomy2206-head-core-controls.json'),controlSpec=read('tests/fixtures/anatomy2206/head-core-controls.json');assert.equal(actualControls.toolSha256,sha('tools/audit-head-core.py'));assert.equal(actualControls.cases.length,7);assert.equal(actualControls.cases.length,controlSpec.controls.length);
 for(const spec of controlSpec.controls){
  for(const q of [spec.canonical,spec.candidate])assert.equal(sha(q.file),q.sha256,'real control PNG pixels');
  const actual=actualControls.cases.find(q=>q.id===spec.id);assert(actual);assert.equal(actual.sourceSha256.movement,spec.canonical.sha256);assert.equal(actual.sourceSha256.combat,spec.candidate.sha256);
  const ratio=((spec.candidate.sole-spec.candidate.eye[1])/spec.candidate.reference)/((spec.canonical.sole-spec.canonical.eye[1])/spec.canonical.reference);assert(Math.abs(ratio-actual.bodyRatio)<1e-9);assert.equal(validHead(actual.head),spec.expectedHeadAccept,spec.id);assert.equal(validBody(ratio),spec.expectedBodyAccept,spec.id);assert.equal(validHead(actual.head)&&validBody(ratio),spec.expectedAccept,spec.id);
 }
-console.log('PASS: same head/stature policy on five actual source-pixel controls, including complete heads near crop edges.');
+console.log('PASS: same head/stature policy on seven actual source-pixel controls, including complete heads near crop edges.');
 const context={Image:class{set src(v){}}};context.window=context;vm.createContext(context);for(const file of ['actors','premium-art-data'])vm.runInContext(fs.readFileSync(root+file+'.js','utf8'),context);
 let sourceFrames=0,bodyFrames=0,headSamples=0;const sourceImages=new Map();
 for(const entry of M.assets.filter(q=>q.originalFile?.startsWith('art-source/anatomy2206/')&&q.cells)){

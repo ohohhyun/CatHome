@@ -1,0 +1,30 @@
+{
+  "id": "aria-aurora-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 200,
+  "targetAsset": "aria-aurora-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-148d8671-00df-49a3-adb6-f621c6d93002.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/aria-aurora.png",
+  "repairedSource": "/workspace/generated_images/exec-83876dd5-dbc5-4a02-b7da-00770033f6fd.png",
+  "approved": false,
+  "repairReason": "Clean opaque white silhouette fringe at unchanged native anatomy; all8source poses/edges/contacts pending",
+  "editedFromSha256": "5f69640bd97697b7e59015762e3fc7f87597e0833cc2811bac38446319194030",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-ccbc58df-2afd-490b-aad2-023f3eb3b3ad.png",
+  "generationInputs": "Only image input was the preceding eight-pose sheet; retained canonical reference is authoring metadata, not an input for this edge cleanup.",
+  "rawSha256": "f71a38e691d9f0440e46792ed7e3490ea2d29ce0a19c4e70c89756a6eea55151",
+  "rawBytes": 2734348,
+  "referenceSha256": "e4423267e7a0efdc96301c9785df14a83c7f231f91a214f9f1c3404ff6c32262",
+  "guideSha256": "5f69640bd97697b7e59015762e3fc7f87597e0833cc2811bac38446319194030",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-ccbc58df-2afd-490b-aad2-023f3eb3b3ad.png",
+      "sha256": "5f69640bd97697b7e59015762e3fc7f87597e0833cc2811bac38446319194030"
+    }
+  ]
+}

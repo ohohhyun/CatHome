@@ -20,8 +20,17 @@ def reviewed_face(pixels, width, height, review, face):
             if not any(l <= x < r and t <= y < b for l,t,r,b in regions):
                 raise ValueError('Face label lies outside the actual reviewed head region')
     if review.get('occludedEyes'):
-        if review.get('bank') != 'reaction' or review.get('rawIndex') != 7:
-            raise ValueError('This occlusion proof is restricted to the reviewed down-state source')
+        kind = review.get('occlusionKind', 'down-state')
+        if kind == 'down-state':
+            allowed = review.get('bank') == 'reaction' and review.get('rawIndex') == 7
+        elif kind == 'back-facing-attack':
+            # A source-bound intermediate attack may show the back of the head.
+            # Upright calibration guards must retain actual visible eye labels.
+            allowed = review.get('bank') in ('combo0', 'combo1', 'combo2', 'cast') and review.get('rawIndex') in range(1, 7)
+        else:
+            allowed = False
+        if not allowed:
+            raise ValueError('Occlusion proof does not match an allowed reviewed pose')
         if face is not None:
             raise ValueError('Occluded eyes must remain unknown; do not invent facial landmarks')
     elif face is None:

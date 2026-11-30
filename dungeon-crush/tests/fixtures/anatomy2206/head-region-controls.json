@@ -233,6 +233,85 @@
           ]
         ]
       }
+    },
+    {
+      "file": "tests/fixtures/anatomy2206/elian-abyss-orb-not-face.png",
+      "sha256": "184e00cb47b5a2ffe0b20149288753041bda519474e8e26ec4e0a3c4c44daf2c",
+      "review": {
+        "reviewed": true,
+        "id": "elian-abyss",
+        "bank": "combo0",
+        "rawSha256": "2a210f927579935017e1c38f140e153c9ee17d5369e2989ac8ccb2b825130e4a",
+        "rawIndex": 4,
+        "width": 376,
+        "height": 464,
+        "sourceCellPixelSha256": "c261656e4436d1934338ed924a018e4bec0792da4566c9c38b1ee7f826429915",
+        "headRegions": [
+          [
+            110,
+            82,
+            205,
+            170
+          ]
+        ],
+        "occludedEyes": true,
+        "occlusionKind": "back-facing-attack",
+        "face": null,
+        "note": "Actual native6xheadcrop andcompletefigure viewed: back of head under fan hat; eye line occluded. Previous eye/mouth were on the pearl staff head at327,42. No fabricated facial coordinates; anatomy and continuous motion independently unapproved."
+      },
+      "falseFace": {
+        "points": [
+          [
+            324.55535888671875,
+            41.517333984375
+          ],
+          [
+            329.5848693847656,
+            41.611473083496094
+          ],
+          [
+            324.4966735839844,
+            45.98488235473633
+          ],
+          [
+            324.97406005859375,
+            51.231117248535156
+          ],
+          [
+            327.9095764160156,
+            50.687076568603516
+          ]
+        ],
+        "eye": [
+          327.0701141357422,
+          41.56440353393555
+        ],
+        "mouth": [
+          326.4418182373047,
+          50.959096908569336
+        ],
+        "unit": 9.415679441197081,
+        "confidence": 0.5199453830718994,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            320.7349853515625,
+            33.26816177368164
+          ],
+          [
+            339.78369140625,
+            33.26816177368164
+          ],
+          [
+            339.78369140625,
+            56.577884674072266
+          ],
+          [
+            320.7349853515625,
+            56.577884674072266
+          ]
+        ]
+      }
     }
   ]
 }

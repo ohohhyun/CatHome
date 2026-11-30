@@ -1,0 +1,30 @@
+{
+  "id": "aria-ember-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 200,
+  "targetAsset": "aria-ember-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-9f08c266-1550-431e-adbf-4152778f44dd.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/aria-ember.png",
+  "referenceFile": "art/key-art/aria-ember.webp",
+  "referenceSha256": "70316a01d255705ca00e49498b18e6f28a4afd0f33a7b04d133012d8d6f99e7c",
+  "approved": false,
+  "repairReason": "Clean opaque white silhouette fringe at unchanged native anatomy; all8source poses/edges/contacts pending",
+  "editedFromSha256": "c51f09bc4daeee1b4120f123c895484bbb87cb4f75360c6950257fe91a136b65",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-5a9328c2-35be-45da-be57-1fc3bd320a11.png",
+  "generationInputs": "Only image input was the preceding eight-pose sheet; retained canonical reference is authoring metadata, not an input for this edge cleanup.",
+  "rawSha256": "9c5e0dcd243c982756d0ae26e4db8939a40856ee45a3f1094cd7faf02787b84d",
+  "rawBytes": 2752351,
+  "guideSha256": "c51f09bc4daeee1b4120f123c895484bbb87cb4f75360c6950257fe91a136b65",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-5a9328c2-35be-45da-be57-1fc3bd320a11.png",
+      "sha256": "c51f09bc4daeee1b4120f123c895484bbb87cb4f75360c6950257fe91a136b65"
+    }
+  ]
+}

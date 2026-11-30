@@ -109,13 +109,13 @@
       "sha256": "bbd6b34b5e8e3de711c450564376e0f85320dcebc0d532443956e14a3e8ed494"
     },
     "rin-noel": {
-      "src": "art/key-art/rin-noel.webp",
+      "src": "art/selection/rin-noel.webp",
       "cls": 1,
-      "eyeY": 216,
-      "soleY": 1405,
+      "eyeY": 197.24679565429688,
+      "soleY": 1378,
       "width": 1024,
       "height": 1536,
-      "sha256": "677ed4b30f1abe79128b4713692bd778524b3c4e91fc84a5f63406bb309f3fc6"
+      "sha256": "86d737a487533273ed5a464c6a9314d8c6bda68df9a4a9d73e535e9dd31c2380"
     },
     "rin-ember": {
       "src": "art/key-art/rin-ember.webp",
@@ -127,13 +127,13 @@
       "sha256": "002362c84494a1e3ccaef1bfb47a979b17fb8b8c4c27b094372e84550ffd8c6c"
     },
     "rin-lunar": {
-      "src": "art/key-art/rin-lunar.webp",
+      "src": "art/selection/rin-lunar.webp",
       "cls": 1,
-      "eyeY": 280,
-      "soleY": 1440,
+      "eyeY": 281.26751708984375,
+      "soleY": 1431,
       "width": 1024,
       "height": 1536,
-      "sha256": "8df082f0fb0f0dbaaa28831d79a4eec2dec6458dd5170b652fda353812d733e8"
+      "sha256": "329499def4dcfb4dfdf04cc616dce051552f033ea9d8c2d49444f6ca307128dd"
     },
     "rin-aurora": {
       "src": "art/key-art/rin-aurora.webp",
@@ -226,13 +226,13 @@
       "sha256": "f72cebedba3d6689ec1c30410829d2a7ab1e4180f2250cbf45222ae6cf4c8b61"
     },
     "sera-aurora": {
-      "src": "art/key-art/sera-aurora.webp",
+      "src": "art/selection/sera-aurora.webp",
       "cls": 3,
-      "eyeY": 190,
-      "soleY": 1400,
+      "eyeY": 188.73773193359375,
+      "soleY": 1464,
       "width": 1024,
       "height": 1536,
-      "sha256": "bcb57c2af9d27b51212669d16632685499f2c1993deaef82e47897ef4e5c2dd9"
+      "sha256": "0d1b668e54ebfd2619fc56cb52a7b5327a4fed961b5391d0d0dd110647a996b2"
     },
     "sera-abyss": {
       "src": "art/key-art/sera-abyss.webp",
@@ -307,13 +307,13 @@
       "sha256": "1bbb89904183da592c4534374af0e989b6d2fdeed3092cb085a2f0c233c76ffa"
     },
     "elian-lunar": {
-      "src": "art/key-art/elian-lunar.webp",
+      "src": "art/selection/elian-lunar.webp",
       "cls": 5,
-      "eyeY": 185,
-      "soleY": 1455,
+      "eyeY": 179.2373046875,
+      "soleY": 1442,
       "width": 1024,
       "height": 1536,
-      "sha256": "522adf84b9bddf62946d8a2fcd60bf22bb4ada0cd005fe93b4e84355749b8682"
+      "sha256": "d4fea297dd30797b9e06b132e1dac9a887a745c7f7227062b66cb6a7c489dc63"
     },
     "elian-aurora": {
       "src": "art/key-art/elian-aurora.webp",
@@ -374,5 +374,6 @@
     165,
     160,
     190
-  ]
+  ],
+  "selectionCutoutReview": "art-source/anatomy2206-selection-four-v45.json"
 }

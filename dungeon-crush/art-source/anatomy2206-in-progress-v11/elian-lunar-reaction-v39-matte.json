@@ -1,0 +1,30 @@
+{
+  "id": "elian-lunar-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 200,
+  "targetAsset": "elian-lunar-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-206205bc-bf55-492d-8ee7-094cda5e19ac.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/elian-lunar.png",
+  "referenceFile": "art/key-art/elian-lunar.webp",
+  "referenceSha256": "b318f7ccd0aa75df50987ca2c1c15c89038617f463cb507910772aa7edad03c9",
+  "approved": false,
+  "repairReason": "Clean opaque white silhouette fringe at unchanged native anatomy; all8source poses/edges/contacts pending",
+  "editedFromSha256": "66742e1572a2cbc9d9d15034fa674bc84120993ac07eedeb00596de37e0063cf",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-551b5fb9-faa4-456e-8c06-2d617bc5b960.png",
+  "generationInputs": "Only image input was the preceding eight-pose sheet; retained canonical reference is authoring metadata, not an input for this edge cleanup.",
+  "rawSha256": "0cec9c48a5e59088baced0069aa154ebaa4afe387e81daeb84819fc632b221aa",
+  "rawBytes": 2627696,
+  "guideSha256": "66742e1572a2cbc9d9d15034fa674bc84120993ac07eedeb00596de37e0063cf",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-551b5fb9-faa4-456e-8c06-2d617bc5b960.png",
+      "sha256": "66742e1572a2cbc9d9d15034fa674bc84120993ac07eedeb00596de37e0063cf"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "rin-lunar-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 210,
+  "targetAsset": "rin-lunar-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-7b499e4b-eb3c-4f5d-8d49-f4b1801403a9.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/rin-lunar.png",
+  "referenceFile": "art/key-art/rin-lunar.webp",
+  "referenceSha256": "63c98731f632eb1098d29f8c8cefedb88ceed1f287798e2be749b2ea1fe8a19a",
+  "approved": false,
+  "repairReason": "Correct newly confirmed upright skull1.125 after matte cleanup at unchanged body units; all8poses review pending",
+  "editedFromSha256": "afee6f4e967a385d43b80ddc06b1989664dff93afe22846b6fef230fb4d344c6",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-7260b19e-9663-4885-9f62-019cf7c16879.png",
+  "generationInputs": "Only image input was the preceding matte-cleaned eight-pose sheet; retained canonical reference is authoring metadata, not an input to this head correction.",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-7260b19e-9663-4885-9f62-019cf7c16879.png",
+      "sha256": "afee6f4e967a385d43b80ddc06b1989664dff93afe22846b6fef230fb4d344c6"
+    }
+  ],
+  "rawSha256": "5a59ebbd5a39b7702f34e75c2f9eea47200b798a03abbd432400f64c3d41d845",
+  "rawBytes": 2612569,
+  "guideSha256": "afee6f4e967a385d43b80ddc06b1989664dff93afe22846b6fef230fb4d344c6"
+}

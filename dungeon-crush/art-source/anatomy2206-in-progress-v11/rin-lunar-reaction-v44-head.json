@@ -1,0 +1,32 @@
+{
+  "id": "rin-lunar-reaction",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 220,
+  "targetAsset": "rin-lunar-movement",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-6644a092-1171-442d-a75e-27363ed3f33c.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/rin-lunar.png",
+  "referenceFile": "art/key-art/rin-lunar.webp",
+  "referenceSha256": "63c98731f632eb1098d29f8c8cefedb88ceed1f287798e2be749b2ea1fe8a19a",
+  "approved": false,
+  "repairReason": "Further localized adult skull correction after actual fixed-unit1.125 failure; source/body/motion approval pending",
+  "editedFromSha256": "5a59ebbd5a39b7702f34e75c2f9eea47200b798a03abbd432400f64c3d41d845",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-7b499e4b-eb3c-4f5d-8d49-f4b1801403a9.png",
+  "generationInputs": "Only actual image input was preceding V41 eight-pose sheet. Canonical painting retained as metadata only.",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-7b499e4b-eb3c-4f5d-8d49-f4b1801403a9.png",
+      "sha256": "5a59ebbd5a39b7702f34e75c2f9eea47200b798a03abbd432400f64c3d41d845"
+    }
+  ],
+  "rawSha256": "1ffe3d07cd152fc71b69e86b45aa7203dcc77ac2c53bd5b66114392d2f2d813f",
+  "rawBytes": 2607376,
+  "guideSha256": "5a59ebbd5a39b7702f34e75c2f9eea47200b798a03abbd432400f64c3d41d845",
+  "rejected": true,
+  "rejectionReason": "All8 frames failed normal native isolation: background alpha100..250 covers most sheet; no relaxed matte threshold or integration allowed."
+}

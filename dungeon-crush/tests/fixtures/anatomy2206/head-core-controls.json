@@ -217,6 +217,76 @@
       "expectedBodyAccept": true,
       "expectedAccept": true,
       "note": "Only fully transparent rows were removed from the exact valid source PNG. All actual skull/body pixels and physical dimensions remain intact; the diagnostic must pad its normalized sampling canvas instead of indexing beyond its top edge."
+    },
+    {
+      "id": "actual-elian-abyss-combat-before",
+      "canonical": {
+        "file": "tests/fixtures/anatomy2206/elian-abyss-neutral.png",
+        "sha256": "dfb0d40e948f3e993ccebfcef45faa27520f7dd5a67485fd3c8d37b0cf4088c3",
+        "reference": 454.29574461433606,
+        "eye": [
+          175.20455932617188,
+          61.3126106262207
+        ],
+        "mouth": [
+          174.26111602783203,
+          73.22645568847656
+        ],
+        "sole": 440
+      },
+      "candidate": {
+        "file": "tests/fixtures/anatomy2206/elian-abyss-combat-before.png",
+        "sha256": "b966ba7aa8571c996b583439222d251ef4288aae616ccec66c8cf7a334794765",
+        "reference": 171.65633,
+        "eye": [
+          90.47420756022136,
+          37.54931004842122
+        ],
+        "mouth": [
+          89.50656127929688,
+          44.166412353515625
+        ],
+        "sole": 178
+      },
+      "expectedHeadAccept": false,
+      "expectedBodyAccept": true,
+      "expectedAccept": false,
+      "scope": "Actual oldnative chibi combat compared with new source; only source-head/body diagnostic, not motion/release approval."
+    },
+    {
+      "id": "actual-elian-abyss-combat-after",
+      "canonical": {
+        "file": "tests/fixtures/anatomy2206/elian-abyss-neutral.png",
+        "sha256": "dfb0d40e948f3e993ccebfcef45faa27520f7dd5a67485fd3c8d37b0cf4088c3",
+        "reference": 454.29574461433606,
+        "eye": [
+          175.20455932617188,
+          61.3126106262207
+        ],
+        "mouth": [
+          174.26111602783203,
+          73.22645568847656
+        ],
+        "sole": 440
+      },
+      "candidate": {
+        "file": "tests/fixtures/anatomy2206/elian-abyss-combat-after.png",
+        "sha256": "c2d582e24eb195fc1d5cf80cb7cff816439018984bd8de0195a826faa95a7185",
+        "reference": 450.6589441198879,
+        "eye": [
+          157.243896484375,
+          67.6642837524414
+        ],
+        "mouth": [
+          156.13778686523438,
+          79.29475784301758
+        ],
+        "sole": 443
+      },
+      "expectedHeadAccept": true,
+      "expectedBodyAccept": true,
+      "expectedAccept": true,
+      "scope": "Actual oldnative chibi combat compared with new source; only source-head/body diagnostic, not motion/release approval."
     }
   ]
 }
