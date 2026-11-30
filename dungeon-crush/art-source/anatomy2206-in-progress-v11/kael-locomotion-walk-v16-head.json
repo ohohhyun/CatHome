@@ -1,0 +1,38 @@
+{
+  "id": "kael-locomotion-walk",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 220,
+  "targetAsset": "kael-locomotion",
+  "offset": 0,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-013553f2-9c2d-4d9c-9fb5-07da9016389e.png",
+  "approved": false,
+  "role": "kael",
+  "bank": "walk",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-aa7e5721-29bc-471a-9a86-53063f0f755a.png",
+  "repairReason": "Source-pixel audit found remaining oversized skull; corrected head only. Whole-source physical density, contacts, anatomy and continuous playback require fresh review.",
+  "rawSha256": "7ebf1ee210fe68be66027ee305ad79e3e4aab6a6f2c66e584427d83814f922d8",
+  "rawBytes": 1294669,
+  "referenceSha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b",
+  "guideSha256": "37b9294c2f31bfb002ea8c7c3cece7763ee3ee1c279060cf3f7257d7353f0afe",
+  "editedFromSha256": "37b9294c2f31bfb002ea8c7c3cece7763ee3ee1c279060cf3f7257d7353f0afe",
+  "generationInputs": "Existing sprite sheet edited with the exact canonical neutral as the second reference; older pose guides were not supplied to this edit."
+}

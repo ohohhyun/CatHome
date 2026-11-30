@@ -1,0 +1,2194 @@
+{
+  "version": 2,
+  "scope": "Reviewed source-pixel pelvic roots only; not artwork, body-proportion, continuity or release approval. No image resizing/deformation.",
+  "secondaryProposalModelSha256": "04f6d2416266f2aba6c5ba8b26de33ed9eba3279f972ac02e33f9f1366547586",
+  "evidence": [
+    {
+      "file": "art-source/anatomy2206-source-root-review-0.png",
+      "sha256": "dccffb7f29638c7251f494c4987de4368ab72f60c0e7c8c9c603e7b4ead298c0"
+    },
+    {
+      "file": "art-source/anatomy2206-source-root-review-1.png",
+      "sha256": "cda95eb6f512cae6829136215a1e79d0c7dfc9a699c2b3f8bb36cbc842b44635"
+    },
+    {
+      "file": "art-source/anatomy2206-source-root-review-2.png",
+      "sha256": "6a5fcdf9552cdee280e93922c81d0eec775b85900c6101898b238f6c0a0ecaf4"
+    },
+    {
+      "file": "art-source/anatomy2206-source-root-correction.png",
+      "sha256": "e4b246bff718d87df6bc90d83d48a57207a53470ecb80d6ca7211337d4e951bb"
+    },
+    {
+      "file": "art-source/anatomy2206-source-root-review-14be463bfdcc9ffe.png",
+      "sha256": "14be463bfdcc9ffed7592450bdf4e0cb8221d9e95d7164b647b5ffa2f579d978"
+    },
+    {
+      "file": "art-source/anatomy2206-source-root-review-72e5b2f349713cfe.png",
+      "sha256": "72e5b2f349713cfee1499d748584b2bb559e00091794565f2aaed6b085236529"
+    },
+    {
+      "file": "art-source/anatomy2206-source-root-correction.png",
+      "sha256": "e4b246bff718d87df6bc90d83d48a57207a53470ecb80d6ca7211337d4e951bb"
+    },
+    {
+      "file": "art-source/anatomy2206-source-root-review-1a4fb9d9f7d30db0.png",
+      "sha256": "1a4fb9d9f7d30db06b49a17c4fbfb86f9de904a52dc121abb7e4191e75b518ab"
+    },
+    {
+      "file": "art-source/anatomy2206-source-root-review-72e5b2f349713cfe.png",
+      "sha256": "72e5b2f349713cfee1499d748584b2bb559e00091794565f2aaed6b085236529"
+    },
+    {
+      "file": "art-source/anatomy2206-source-root-correction.png",
+      "sha256": "e4b246bff718d87df6bc90d83d48a57207a53470ecb80d6ca7211337d4e951bb"
+    }
+  ],
+  "sources": {
+    "0b3f972fde39448165d9ccfc59a393984c79e5c8d097c801770827aed18fc7ca": {
+      "id": "bane",
+      "kind": "movement",
+      "frames": {
+        "7": {
+          "reviewed": true,
+          "rawSha256": "0b3f972fde39448165d9ccfc59a393984c79e5c8d097c801770827aed18fc7ca",
+          "rawIndex": 7,
+          "width": 376,
+          "height": 280,
+          "sourceCellPixelSha256": "0517eb4d94cc629889c7c7ab6e7fb657e09a69cbb5ba86b2a93cd469e59a81ec",
+          "root": [
+            145.83868408203125,
+            152.04052734375
+          ],
+          "pelvisRegions": [
+            [
+              121,
+              130,
+              170,
+              175
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        }
+      }
+    },
+    "c30d6bebd3a3998a8c01f82ea4f1981401e571622e6146ef7cf6df784f3453d8": {
+      "id": "bane",
+      "kind": "movement",
+      "frames": {
+        "3": {
+          "reviewed": true,
+          "rawSha256": "c30d6bebd3a3998a8c01f82ea4f1981401e571622e6146ef7cf6df784f3453d8",
+          "rawIndex": 3,
+          "width": 263,
+          "height": 312,
+          "sourceCellPixelSha256": "bd79f64f57b54e6146ac0a8dbe0447b0e8d12af79b953367b6af9dcb192b072b",
+          "root": [
+            124.89901733398438,
+            150.13546752929688
+          ],
+          "pelvisRegions": [
+            [
+              100,
+              128,
+              149,
+              173
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        }
+      }
+    },
+    "d63c12f511a3cdefc700675fd29a68919c93136d313792f5b8a0fecda134c338": {
+      "id": "bane",
+      "kind": "movement",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "rawSha256": "d63c12f511a3cdefc700675fd29a68919c93136d313792f5b8a0fecda134c338",
+          "rawIndex": 0,
+          "width": 287,
+          "height": 325,
+          "sourceCellPixelSha256": "c1a04f00454f736c6a2b890fb73db5ab4380a31af50db7bafdc300841e566ac3",
+          "root": [
+            143.3397979736328,
+            140.46083068847656
+          ],
+          "pelvisRegions": [
+            [
+              119,
+              118,
+              168,
+              163
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "3": {
+          "reviewed": true,
+          "rawSha256": "d63c12f511a3cdefc700675fd29a68919c93136d313792f5b8a0fecda134c338",
+          "rawIndex": 3,
+          "width": 287,
+          "height": 364,
+          "sourceCellPixelSha256": "5a64e002c17ced718facfcf5eff5d1d3ef1b31c9f05ea28c58e3eee5f712c1b7",
+          "root": [
+            147.76480102539062,
+            157.9506072998047
+          ],
+          "pelvisRegions": [
+            [
+              123,
+              135,
+              172,
+              180
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "5": {
+          "reviewed": true,
+          "rawSha256": "d63c12f511a3cdefc700675fd29a68919c93136d313792f5b8a0fecda134c338",
+          "rawIndex": 5,
+          "width": 348,
+          "height": 398,
+          "sourceCellPixelSha256": "c673224d89b80dd7564c07d56192f8df03ab3f159eea4d09134b03fcdd8d8694",
+          "root": [
+            174.59503173828125,
+            181.2254180908203
+          ],
+          "pelvisRegions": [
+            [
+              150,
+              159,
+              199,
+              204
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        }
+      }
+    },
+    "f63e4868f23d14bb9e522f708420acbb4f8de80bfe5630050e3272cde75544db": {
+      "id": "elian",
+      "kind": "movement",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "rawSha256": "f63e4868f23d14bb9e522f708420acbb4f8de80bfe5630050e3272cde75544db",
+          "rawIndex": 0,
+          "width": 323,
+          "height": 478,
+          "sourceCellPixelSha256": "dfea1070a67b6e9f313f42231459e16661aeab5e26cdbfd03d20d833c5039c1d",
+          "root": [
+            168.80743408203125,
+            220.32403564453125
+          ],
+          "pelvisRegions": [
+            [
+              144,
+              198,
+              193,
+              243
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "1": {
+          "reviewed": true,
+          "rawSha256": "f63e4868f23d14bb9e522f708420acbb4f8de80bfe5630050e3272cde75544db",
+          "rawIndex": 1,
+          "width": 331,
+          "height": 477,
+          "sourceCellPixelSha256": "21e8a69a504ba6e0249c95b6c3981c48665f3a697cdb919d92cb27918c6ca525",
+          "root": [
+            154.48678588867188,
+            210.9232635498047
+          ],
+          "pelvisRegions": [
+            [
+              130,
+              188,
+              179,
+              233
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "2": {
+          "reviewed": true,
+          "rawSha256": "f63e4868f23d14bb9e522f708420acbb4f8de80bfe5630050e3272cde75544db",
+          "rawIndex": 2,
+          "width": 323,
+          "height": 478,
+          "sourceCellPixelSha256": "8e17404618610f940ff5e4d111eec0b1ee7a0ee019095494ca829784b692848c",
+          "root": [
+            165.0570068359375,
+            216.7156982421875
+          ],
+          "pelvisRegions": [
+            [
+              141,
+              194,
+              190,
+              239
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "3": {
+          "reviewed": true,
+          "rawSha256": "f63e4868f23d14bb9e522f708420acbb4f8de80bfe5630050e3272cde75544db",
+          "rawIndex": 3,
+          "width": 307,
+          "height": 477,
+          "sourceCellPixelSha256": "d77bb32b8acdb74cbdb90f429424cd3135cbaf8898a5f852dcaa46bc3a8c9a66",
+          "root": [
+            167.8449249267578,
+            218.3470458984375
+          ],
+          "pelvisRegions": [
+            [
+              143,
+              196,
+              192,
+              241
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "4": {
+          "reviewed": true,
+          "rawSha256": "f63e4868f23d14bb9e522f708420acbb4f8de80bfe5630050e3272cde75544db",
+          "rawIndex": 4,
+          "width": 357,
+          "height": 458,
+          "sourceCellPixelSha256": "3768075e2ff80d47d893d396e9e2fe054380c5f931ca0bb1435cf39b2f2cbf05",
+          "root": [
+            178.8271484375,
+            221.1474609375
+          ],
+          "pelvisRegions": [
+            [
+              154,
+              199,
+              203,
+              244
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "5": {
+          "reviewed": true,
+          "rawSha256": "f63e4868f23d14bb9e522f708420acbb4f8de80bfe5630050e3272cde75544db",
+          "rawIndex": 5,
+          "width": 365,
+          "height": 449,
+          "sourceCellPixelSha256": "95584cc56d252f380feefa74e067fd55faf2d900379f067864b5e1bf672e0f06",
+          "root": [
+            185.07452392578125,
+            200.7059326171875
+          ],
+          "pelvisRegions": [
+            [
+              161,
+              178,
+              210,
+              223
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "6": {
+          "reviewed": true,
+          "rawSha256": "f63e4868f23d14bb9e522f708420acbb4f8de80bfe5630050e3272cde75544db",
+          "rawIndex": 6,
+          "width": 356,
+          "height": 406,
+          "sourceCellPixelSha256": "fa3474972d30e1b6bfd1e08a96c09628b0e93c2ba080d776a847b3ab912e24a4",
+          "root": [
+            210.18673706054688,
+            181.50643920898438
+          ],
+          "pelvisRegions": [
+            [
+              186,
+              159,
+              235,
+              204
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "7": {
+          "reviewed": true,
+          "rawSha256": "f63e4868f23d14bb9e522f708420acbb4f8de80bfe5630050e3272cde75544db",
+          "rawIndex": 7,
+          "width": 383,
+          "height": 301,
+          "sourceCellPixelSha256": "fc450b8cf77d61e9c37b662fc136bea2ef36677685ba26c55a5b8f12fabf8343",
+          "root": [
+            183.95480346679688,
+            137.92526245117188
+          ],
+          "pelvisRegions": [
+            [
+              159,
+              115,
+              208,
+              160
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        }
+      }
+    },
+    "37dd2e8ec9941845373e070502b5bf0ad940d44dfc4a5ddaf413d4341b310097": {
+      "id": "elian",
+      "kind": "movement",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "rawSha256": "37dd2e8ec9941845373e070502b5bf0ad940d44dfc4a5ddaf413d4341b310097",
+          "rawIndex": 0,
+          "width": 296,
+          "height": 307,
+          "sourceCellPixelSha256": "3c9a6767020ddb73258a201e97aa6eab4cc4f9fff20158401e38ff44c1c500e2",
+          "root": [
+            143.08599853515625,
+            144.63612365722656
+          ],
+          "pelvisRegions": [
+            [
+              119,
+              122,
+              168,
+              167
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "1": {
+          "reviewed": true,
+          "rawSha256": "37dd2e8ec9941845373e070502b5bf0ad940d44dfc4a5ddaf413d4341b310097",
+          "rawIndex": 1,
+          "width": 339,
+          "height": 349,
+          "sourceCellPixelSha256": "bec6f60dac9279736bbe92db477a14871e6972c6168c553bdfcf90b10b759760",
+          "root": [
+            181.9959716796875,
+            161.42373657226562
+          ],
+          "pelvisRegions": [
+            [
+              157,
+              139,
+              206,
+              184
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "2": {
+          "reviewed": true,
+          "rawSha256": "37dd2e8ec9941845373e070502b5bf0ad940d44dfc4a5ddaf413d4341b310097",
+          "rawIndex": 2,
+          "width": 330,
+          "height": 351,
+          "sourceCellPixelSha256": "e290e98de106b0e1bcac473c235af841fdbd82be048d76ab18b96edff88cffe9",
+          "root": [
+            157.2220916748047,
+            163.9188232421875
+          ],
+          "pelvisRegions": [
+            [
+              133,
+              141,
+              182,
+              186
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "3": {
+          "reviewed": true,
+          "rawSha256": "37dd2e8ec9941845373e070502b5bf0ad940d44dfc4a5ddaf413d4341b310097",
+          "rawIndex": 3,
+          "width": 333,
+          "height": 285,
+          "sourceCellPixelSha256": "389d0daaba976f7c7005df02f272d81c427a07793149dfcf0741a002674410e8",
+          "root": [
+            196.27398681640625,
+            143.87503051757812
+          ],
+          "pelvisRegions": [
+            [
+              172,
+              121,
+              221,
+              166
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "4": {
+          "reviewed": true,
+          "rawSha256": "37dd2e8ec9941845373e070502b5bf0ad940d44dfc4a5ddaf413d4341b310097",
+          "rawIndex": 4,
+          "width": 359,
+          "height": 320,
+          "sourceCellPixelSha256": "0a29005fd0db3a9ba5d235e687040c81de9e63144a6303551141fa9c2ff3ccad",
+          "root": [
+            187.85687255859375,
+            155.0574951171875
+          ],
+          "pelvisRegions": [
+            [
+              163,
+              133,
+              212,
+              178
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "5": {
+          "reviewed": true,
+          "rawSha256": "37dd2e8ec9941845373e070502b5bf0ad940d44dfc4a5ddaf413d4341b310097",
+          "rawIndex": 5,
+          "width": 374,
+          "height": 332,
+          "sourceCellPixelSha256": "0b36aed414456e8de3de821f88bfd154b8638fdfb9671e94462e2663e63a2c83",
+          "root": [
+            199.79745483398438,
+            150.689453125
+          ],
+          "pelvisRegions": [
+            [
+              175,
+              128,
+              224,
+              173
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "6": {
+          "reviewed": true,
+          "rawSha256": "37dd2e8ec9941845373e070502b5bf0ad940d44dfc4a5ddaf413d4341b310097",
+          "rawIndex": 6,
+          "width": 369,
+          "height": 312,
+          "sourceCellPixelSha256": "41296cb2023f73bd6ab9d7a41e8511ad2ce0988ed2e6391642c7ccf4c881cb7d",
+          "root": [
+            199.89315795898438,
+            141.00735473632812
+          ],
+          "pelvisRegions": [
+            [
+              175,
+              119,
+              224,
+              164
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "7": {
+          "reviewed": true,
+          "rawSha256": "37dd2e8ec9941845373e070502b5bf0ad940d44dfc4a5ddaf413d4341b310097",
+          "rawIndex": 7,
+          "width": 344,
+          "height": 384,
+          "sourceCellPixelSha256": "ae27d4d09a93a86add809667d575ad629d8cb4012973e8b7e8cce0c93dd3182e",
+          "root": [
+            164.98092651367188,
+            159.31097412109375
+          ],
+          "pelvisRegions": [
+            [
+              140,
+              137,
+              189,
+              182
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "8": {
+          "reviewed": true,
+          "rawSha256": "37dd2e8ec9941845373e070502b5bf0ad940d44dfc4a5ddaf413d4341b310097",
+          "rawIndex": 8,
+          "width": 317,
+          "height": 447,
+          "sourceCellPixelSha256": "e039dc3cd63ba836ad812688e68baf1bfcfd1028473db7f50c8553c94843f1a2",
+          "root": [
+            152.53028869628906,
+            198.82769775390625
+          ],
+          "pelvisRegions": [
+            [
+              128,
+              176,
+              177,
+              221
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        }
+      }
+    },
+    "38255c42add3561a911ed139b2c9e08e74345e57dc26b5680a5b81d3af10441a": {
+      "id": "elian",
+      "kind": "movement",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "rawSha256": "38255c42add3561a911ed139b2c9e08e74345e57dc26b5680a5b81d3af10441a",
+          "rawIndex": 0,
+          "width": 296,
+          "height": 292,
+          "sourceCellPixelSha256": "93a52e380caa628b4b070c3219431495986fa9d3450d8492d3db7164f16d14b4",
+          "root": [
+            149.818359375,
+            134.07931518554688
+          ],
+          "pelvisRegions": [
+            [
+              125,
+              112,
+              174,
+              157
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "1": {
+          "reviewed": true,
+          "rawSha256": "38255c42add3561a911ed139b2c9e08e74345e57dc26b5680a5b81d3af10441a",
+          "rawIndex": 1,
+          "width": 324,
+          "height": 332,
+          "sourceCellPixelSha256": "7b8bc585b02917bf7443f17dbd64aaf5863d584075dce8fff50cea775d8baec2",
+          "root": [
+            155.19732666015625,
+            148.07879638671875
+          ],
+          "pelvisRegions": [
+            [
+              131,
+              126,
+              180,
+              171
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "2": {
+          "reviewed": true,
+          "rawSha256": "38255c42add3561a911ed139b2c9e08e74345e57dc26b5680a5b81d3af10441a",
+          "rawIndex": 2,
+          "width": 347,
+          "height": 345,
+          "sourceCellPixelSha256": "f4956a75166dc942b6591409cdb69102f5c3bf4fb34d5e165cb764992f7bc4a5",
+          "root": [
+            173.79295349121094,
+            147.44918823242188
+          ],
+          "pelvisRegions": [
+            [
+              149,
+              125,
+              198,
+              170
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "3": {
+          "reviewed": true,
+          "rawSha256": "38255c42add3561a911ed139b2c9e08e74345e57dc26b5680a5b81d3af10441a",
+          "rawIndex": 3,
+          "width": 347,
+          "height": 316,
+          "sourceCellPixelSha256": "3a6acf7c7c147a4490d18c67403fa064c880a3a89e50d0436997766a55a8b31c",
+          "root": [
+            181.66348266601562,
+            145.59457397460938
+          ],
+          "pelvisRegions": [
+            [
+              157,
+              123,
+              206,
+              168
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "4": {
+          "reviewed": true,
+          "rawSha256": "38255c42add3561a911ed139b2c9e08e74345e57dc26b5680a5b81d3af10441a",
+          "rawIndex": 4,
+          "width": 323,
+          "height": 333,
+          "sourceCellPixelSha256": "2e412802f86d9bee75383c9934e46f1ef53e9a44aba485b0bb4842cd99e3c7cc",
+          "root": [
+            183.81788635253906,
+            148.79598999023438
+          ],
+          "pelvisRegions": [
+            [
+              159,
+              126,
+              208,
+              171
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "5": {
+          "reviewed": true,
+          "rawSha256": "38255c42add3561a911ed139b2c9e08e74345e57dc26b5680a5b81d3af10441a",
+          "rawIndex": 5,
+          "width": 352,
+          "height": 296,
+          "sourceCellPixelSha256": "88da09574e8bf50ca681c1c2a4c19318537a52a086ba8ba0a0607ae34273c9bf",
+          "root": [
+            187.25119018554688,
+            128.21182250976562
+          ],
+          "pelvisRegions": [
+            [
+              163,
+              106,
+              212,
+              151
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "6": {
+          "reviewed": true,
+          "rawSha256": "38255c42add3561a911ed139b2c9e08e74345e57dc26b5680a5b81d3af10441a",
+          "rawIndex": 6,
+          "width": 294,
+          "height": 366,
+          "sourceCellPixelSha256": "f6e95e060b31705efd043bc28dffb2215d87e9ea825bb20d9fdf035bee32502e",
+          "root": [
+            181.6374053955078,
+            162.0956573486328
+          ],
+          "pelvisRegions": [
+            [
+              157,
+              140,
+              206,
+              185
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "7": {
+          "reviewed": true,
+          "rawSha256": "38255c42add3561a911ed139b2c9e08e74345e57dc26b5680a5b81d3af10441a",
+          "rawIndex": 7,
+          "width": 298,
+          "height": 428,
+          "sourceCellPixelSha256": "3a1179be814d00c23eaae1b86de664159b445b7f4ecc0ecae69a2e59b94f3a41",
+          "root": [
+            160.05313110351562,
+            186.17892456054688
+          ],
+          "pelvisRegions": [
+            [
+              136,
+              164,
+              185,
+              209
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "8": {
+          "reviewed": true,
+          "rawSha256": "38255c42add3561a911ed139b2c9e08e74345e57dc26b5680a5b81d3af10441a",
+          "rawIndex": 8,
+          "width": 307,
+          "height": 428,
+          "sourceCellPixelSha256": "71ef7276d9472e5a24a39b4487c89295b575a570d7b1273d4808b171649d1c97",
+          "root": [
+            152.0213165283203,
+            203.12216186523438
+          ],
+          "pelvisRegions": [
+            [
+              128,
+              181,
+              177,
+              226
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        }
+      }
+    },
+    "3f55d5f7f65577bb851cc91bbf5b0752a449e638fdd9d331ff6be791614470ab": {
+      "id": "rin",
+      "kind": "combat",
+      "frames": {
+        "6": {
+          "reviewed": true,
+          "rawSha256": "3f55d5f7f65577bb851cc91bbf5b0752a449e638fdd9d331ff6be791614470ab",
+          "rawIndex": 6,
+          "width": 340,
+          "height": 433,
+          "sourceCellPixelSha256": "5498a6261071025da63085f27510df81de92fb59d64f9bba219607add6514399",
+          "root": [
+            175.67893981933594,
+            199.14212036132812
+          ],
+          "pelvisRegions": [
+            [
+              151,
+              177,
+              200,
+              222
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        }
+      }
+    },
+    "d1650ac73efdd71a2a99b1cf993a9582112f2bc5921b67c10978e9d854fcb051": {
+      "id": "rin",
+      "kind": "combat",
+      "frames": {
+        "1": {
+          "reviewed": true,
+          "rawSha256": "d1650ac73efdd71a2a99b1cf993a9582112f2bc5921b67c10978e9d854fcb051",
+          "rawIndex": 1,
+          "width": 353,
+          "height": 467,
+          "sourceCellPixelSha256": "de92095d4913c53c8c6ed50476f6bdba0d1b024267d0efa755ae536397cbbcd0",
+          "root": [
+            182.0,
+            235.0
+          ],
+          "pelvisRegions": [
+            [
+              150,
+              210,
+              220,
+              265
+            ]
+          ],
+          "note": "Rejected secondary model opaque hair point [74.5,144.9]; manually selected actual pelvic center between upper thighs."
+        },
+        "6": {
+          "reviewed": true,
+          "rawSha256": "d1650ac73efdd71a2a99b1cf993a9582112f2bc5921b67c10978e9d854fcb051",
+          "rawIndex": 6,
+          "width": 348,
+          "height": 474,
+          "sourceCellPixelSha256": "ff0ede5030e08bd7eba0c7b9ac348be046fe6a4960f6df509708c2265fd26199",
+          "root": [
+            186.55078125,
+            206.20022583007812
+          ],
+          "pelvisRegions": [
+            [
+              162,
+              184,
+              211,
+              229
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "7": {
+          "reviewed": true,
+          "rawSha256": "d1650ac73efdd71a2a99b1cf993a9582112f2bc5921b67c10978e9d854fcb051",
+          "rawIndex": 7,
+          "width": 318,
+          "height": 486,
+          "sourceCellPixelSha256": "23ae65ba4a6fc518bc6cac6e501ed8c934351dab08e84fa02f60510857d47e6c",
+          "root": [
+            161.47662353515625,
+            218.29493713378906
+          ],
+          "pelvisRegions": [
+            [
+              137,
+              196,
+              186,
+              241
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        }
+      }
+    },
+    "7d3f75eae49bea9a6a478bf3be8bb9919e63bb5c0ca89271015527e7fe2c2a33": {
+      "id": "bane",
+      "kind": "combat",
+      "frames": {
+        "3": {
+          "reviewed": true,
+          "rawSha256": "7d3f75eae49bea9a6a478bf3be8bb9919e63bb5c0ca89271015527e7fe2c2a33",
+          "rawIndex": 3,
+          "width": 244,
+          "height": 466,
+          "sourceCellPixelSha256": "e3dcf42451157c86c1c27a146869a6acdc61c9a30f6951150267309197b6ca77",
+          "root": [
+            121.1439437866211,
+            209.21217346191406
+          ],
+          "pelvisRegions": [
+            [
+              97,
+              187,
+              146,
+              232
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        }
+      }
+    },
+    "1fb2539cdefe22fcf7dac0a9c50a31d624489228bb75ec5488ae682dcfd3d462": {
+      "id": "aria",
+      "kind": "combat",
+      "frames": {
+        "7": {
+          "reviewed": true,
+          "rawSha256": "1fb2539cdefe22fcf7dac0a9c50a31d624489228bb75ec5488ae682dcfd3d462",
+          "rawIndex": 7,
+          "width": 244,
+          "height": 441,
+          "sourceCellPixelSha256": "a9677f2f491137c41627a3014af6bcb7e0097e9f4e05bf19234fc1cf89063d90",
+          "root": [
+            147.23416137695312,
+            198.29151916503906
+          ],
+          "pelvisRegions": [
+            [
+              123,
+              176,
+              172,
+              221
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        }
+      }
+    },
+    "6695299ea1961aadffc91bf7834897bf9807f3c0ed75c5588e57b63f6965971e": {
+      "id": "aria",
+      "kind": "combat",
+      "frames": {
+        "7": {
+          "reviewed": true,
+          "rawSha256": "6695299ea1961aadffc91bf7834897bf9807f3c0ed75c5588e57b63f6965971e",
+          "rawIndex": 7,
+          "width": 258,
+          "height": 490,
+          "sourceCellPixelSha256": "5a7a5d9ec799484e28cf92980baaa60cb4361b9afca773d7a82f29171c182016",
+          "root": [
+            126.9788818359375,
+            162.85928344726562
+          ],
+          "pelvisRegions": [
+            [
+              102,
+              140,
+              151,
+              185
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        }
+      }
+    },
+    "277fc9b9bc6d812cca50f776d20ec33af7a6f071e278b28fbba49f41cbce79aa": {
+      "id": "elian",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "rawSha256": "277fc9b9bc6d812cca50f776d20ec33af7a6f071e278b28fbba49f41cbce79aa",
+          "rawIndex": 0,
+          "width": 290,
+          "height": 463,
+          "sourceCellPixelSha256": "06d1993af67366d9d95963f12c66125cc26894a701ac906c66a0bc38a7e55242",
+          "root": [
+            152.99539184570312,
+            199.98915100097656
+          ],
+          "pelvisRegions": [
+            [
+              128,
+              177,
+              177,
+              222
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "1": {
+          "reviewed": true,
+          "rawSha256": "277fc9b9bc6d812cca50f776d20ec33af7a6f071e278b28fbba49f41cbce79aa",
+          "rawIndex": 1,
+          "width": 281,
+          "height": 453,
+          "sourceCellPixelSha256": "218641f69c63acf7702d28bfba838822fd5a5f80eddccb50be5c8211fef2dd77",
+          "root": [
+            151.5594482421875,
+            192.75897216796875
+          ],
+          "pelvisRegions": [
+            [
+              127,
+              170,
+              176,
+              215
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "2": {
+          "reviewed": true,
+          "rawSha256": "277fc9b9bc6d812cca50f776d20ec33af7a6f071e278b28fbba49f41cbce79aa",
+          "rawIndex": 2,
+          "width": 281,
+          "height": 445,
+          "sourceCellPixelSha256": "aa1e906ff5b6f7e324b342636b4a89373e630a5e3a7742223c0a34715ea63835",
+          "root": [
+            157.95248413085938,
+            193.02151489257812
+          ],
+          "pelvisRegions": [
+            [
+              133,
+              171,
+              182,
+              216
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "3": {
+          "reviewed": true,
+          "rawSha256": "277fc9b9bc6d812cca50f776d20ec33af7a6f071e278b28fbba49f41cbce79aa",
+          "rawIndex": 3,
+          "width": 317,
+          "height": 423,
+          "sourceCellPixelSha256": "1925d114efd6b747c189eb3a98da252d71673869549440eeea316ba1ad727bf2",
+          "root": [
+            176.96884155273438,
+            178.656982421875
+          ],
+          "pelvisRegions": [
+            [
+              152,
+              156,
+              201,
+              201
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "4": {
+          "reviewed": true,
+          "rawSha256": "277fc9b9bc6d812cca50f776d20ec33af7a6f071e278b28fbba49f41cbce79aa",
+          "rawIndex": 4,
+          "width": 394,
+          "height": 410,
+          "sourceCellPixelSha256": "0513534cd4013968bf04ff0cbf76cf4fc22dd500b9713930aacd330a38a16951",
+          "root": [
+            169.14627075195312,
+            176.0323028564453
+          ],
+          "pelvisRegions": [
+            [
+              145,
+              154,
+              194,
+              199
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "5": {
+          "reviewed": true,
+          "rawSha256": "277fc9b9bc6d812cca50f776d20ec33af7a6f071e278b28fbba49f41cbce79aa",
+          "rawIndex": 5,
+          "width": 396,
+          "height": 406,
+          "sourceCellPixelSha256": "3094802a620f97928564866e58cab1001ca53336782e0332cd7ee81c65240789",
+          "root": [
+            162.0579376220703,
+            183.4501190185547
+          ],
+          "pelvisRegions": [
+            [
+              138,
+              161,
+              187,
+              206
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "6": {
+          "reviewed": true,
+          "rawSha256": "277fc9b9bc6d812cca50f776d20ec33af7a6f071e278b28fbba49f41cbce79aa",
+          "rawIndex": 6,
+          "width": 344,
+          "height": 430,
+          "sourceCellPixelSha256": "5bbc23db6271c0450e94b0b894fd506e4af673dcf1bcd8ea117cfebb79d56b82",
+          "root": [
+            161.20950317382812,
+            183.8973388671875
+          ],
+          "pelvisRegions": [
+            [
+              137,
+              161,
+              186,
+              206
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "7": {
+          "reviewed": true,
+          "rawSha256": "277fc9b9bc6d812cca50f776d20ec33af7a6f071e278b28fbba49f41cbce79aa",
+          "rawIndex": 7,
+          "width": 289,
+          "height": 463,
+          "sourceCellPixelSha256": "c159c9c4014bb30120b901be05b895a980b3eafd0e70bafa1bd2ff2fe2658492",
+          "root": [
+            158.66293334960938,
+            205.36729431152344
+          ],
+          "pelvisRegions": [
+            [
+              134,
+              183,
+              183,
+              228
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        }
+      }
+    },
+    "645279a73ab4e7894e12bb52b5dfd612d8e8e2bb5caa7fc769abde70e9b597f6": {
+      "id": "elian",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "rawSha256": "645279a73ab4e7894e12bb52b5dfd612d8e8e2bb5caa7fc769abde70e9b597f6",
+          "rawIndex": 0,
+          "width": 322,
+          "height": 452,
+          "sourceCellPixelSha256": "67c002c6c3565f90d645431c9e06d822765336c3d213d51efed7dcc0f9d5d1e4",
+          "root": [
+            169.86233520507812,
+            198.46163940429688
+          ],
+          "pelvisRegions": [
+            [
+              145,
+              176,
+              194,
+              221
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "1": {
+          "reviewed": true,
+          "rawSha256": "645279a73ab4e7894e12bb52b5dfd612d8e8e2bb5caa7fc769abde70e9b597f6",
+          "rawIndex": 1,
+          "width": 330,
+          "height": 443,
+          "sourceCellPixelSha256": "422e63b2dbcf214166a5ae7971b5d818c8a92e0fbb64faff63ce6de19bbba749",
+          "root": [
+            162.15472412109375,
+            199.20962524414062
+          ],
+          "pelvisRegions": [
+            [
+              138,
+              177,
+              187,
+              222
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "2": {
+          "reviewed": true,
+          "rawSha256": "645279a73ab4e7894e12bb52b5dfd612d8e8e2bb5caa7fc769abde70e9b597f6",
+          "rawIndex": 2,
+          "width": 321,
+          "height": 445,
+          "sourceCellPixelSha256": "a0f34691e1954914dc0787f1b798009b41bb5d8580953f0535ab526d8aad0df7",
+          "root": [
+            151.22869873046875,
+            184.85397338867188
+          ],
+          "pelvisRegions": [
+            [
+              127,
+              162,
+              176,
+              207
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "3": {
+          "reviewed": true,
+          "rawSha256": "645279a73ab4e7894e12bb52b5dfd612d8e8e2bb5caa7fc769abde70e9b597f6",
+          "rawIndex": 3,
+          "width": 329,
+          "height": 493,
+          "sourceCellPixelSha256": "a6707aace5f4604d2da38f36d01b3176aa9f67f03892ae6ba45e3e2336c1fbcb",
+          "root": [
+            186.96401977539062,
+            244.38418579101562
+          ],
+          "pelvisRegions": [
+            [
+              162,
+              222,
+              211,
+              267
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "4": {
+          "reviewed": true,
+          "rawSha256": "645279a73ab4e7894e12bb52b5dfd612d8e8e2bb5caa7fc769abde70e9b597f6",
+          "rawIndex": 4,
+          "width": 341,
+          "height": 503,
+          "sourceCellPixelSha256": "6522c06620f14714514a42e0e923ee0098bf6c27813ba040f3bbc1d405a29328",
+          "root": [
+            206.52142333984375,
+            268.11810302734375
+          ],
+          "pelvisRegions": [
+            [
+              182,
+              246,
+              231,
+              291
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "5": {
+          "reviewed": true,
+          "rawSha256": "645279a73ab4e7894e12bb52b5dfd612d8e8e2bb5caa7fc769abde70e9b597f6",
+          "rawIndex": 5,
+          "width": 347,
+          "height": 488,
+          "sourceCellPixelSha256": "92048a6b0b26ccceeeb7084532df358e8f726fb71316dbbed7feeb9ff5f1cfa8",
+          "root": [
+            201.67835998535156,
+            239.8958740234375
+          ],
+          "pelvisRegions": [
+            [
+              177,
+              217,
+              226,
+              262
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "6": {
+          "reviewed": true,
+          "rawSha256": "645279a73ab4e7894e12bb52b5dfd612d8e8e2bb5caa7fc769abde70e9b597f6",
+          "rawIndex": 6,
+          "width": 403,
+          "height": 431,
+          "sourceCellPixelSha256": "3cb86de8c4a026985622c3d345807105840420db2a44ca5b740aefd2ae898294",
+          "root": [
+            155.47393798828125,
+            182.80581665039062
+          ],
+          "pelvisRegions": [
+            [
+              131,
+              160,
+              180,
+              205
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "7": {
+          "reviewed": true,
+          "rawSha256": "645279a73ab4e7894e12bb52b5dfd612d8e8e2bb5caa7fc769abde70e9b597f6",
+          "rawIndex": 7,
+          "width": 333,
+          "height": 459,
+          "sourceCellPixelSha256": "4fc635df02d1944c9de730c8f12aac010589a67aa8b6fec83b45ae9c8e140d14",
+          "root": [
+            163.33993530273438,
+            199.22674560546875
+          ],
+          "pelvisRegions": [
+            [
+              139,
+              177,
+              188,
+              222
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        }
+      }
+    },
+    "6d85e41370835bc3d33b4a7fc2d40365fac450778537984cab877005989ac9b4": {
+      "id": "elian",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "rawSha256": "6d85e41370835bc3d33b4a7fc2d40365fac450778537984cab877005989ac9b4",
+          "rawIndex": 0,
+          "width": 309,
+          "height": 455,
+          "sourceCellPixelSha256": "40dd183d83025d1da3cf0ca9263a314cdf7329cd73fd58e53f0f580785b5283f",
+          "root": [
+            153.00674438476562,
+            202.0173797607422
+          ],
+          "pelvisRegions": [
+            [
+              129,
+              180,
+              178,
+              225
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "1": {
+          "reviewed": true,
+          "rawSha256": "6d85e41370835bc3d33b4a7fc2d40365fac450778537984cab877005989ac9b4",
+          "rawIndex": 1,
+          "width": 341,
+          "height": 439,
+          "sourceCellPixelSha256": "6c042e0c23383df69335fd86c7b99de995d206df054add3db5adeb45d9e30377",
+          "root": [
+            161.72789001464844,
+            192.94325256347656
+          ],
+          "pelvisRegions": [
+            [
+              137,
+              170,
+              186,
+              215
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "2": {
+          "reviewed": true,
+          "rawSha256": "6d85e41370835bc3d33b4a7fc2d40365fac450778537984cab877005989ac9b4",
+          "rawIndex": 2,
+          "width": 343,
+          "height": 437,
+          "sourceCellPixelSha256": "2c478c1706f517c691aa9c2f2516b9a1793f3f9b83eb2ed595295b7ad8395967",
+          "root": [
+            159.82171630859375,
+            185.94900512695312
+          ],
+          "pelvisRegions": [
+            [
+              135,
+              163,
+              184,
+              208
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "3": {
+          "reviewed": true,
+          "rawSha256": "6d85e41370835bc3d33b4a7fc2d40365fac450778537984cab877005989ac9b4",
+          "rawIndex": 3,
+          "width": 352,
+          "height": 472,
+          "sourceCellPixelSha256": "6a068be684d7826b2fa3333de5517837d0c4c815c97b8cf029de41c22036f8b0",
+          "root": [
+            170.83233642578125,
+            224.81796264648438
+          ],
+          "pelvisRegions": [
+            [
+              146,
+              202,
+              195,
+              247
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "4": {
+          "reviewed": true,
+          "rawSha256": "6d85e41370835bc3d33b4a7fc2d40365fac450778537984cab877005989ac9b4",
+          "rawIndex": 4,
+          "width": 368,
+          "height": 431,
+          "sourceCellPixelSha256": "997291988f03ac6318bf24a7668730e22321b7aaa8ad667835dcbb632040cb4a",
+          "root": [
+            158.02613830566406,
+            190.25177001953125
+          ],
+          "pelvisRegions": [
+            [
+              134,
+              168,
+              183,
+              213
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "5": {
+          "reviewed": true,
+          "rawSha256": "6d85e41370835bc3d33b4a7fc2d40365fac450778537984cab877005989ac9b4",
+          "rawIndex": 5,
+          "width": 386,
+          "height": 396,
+          "sourceCellPixelSha256": "83b45113bc7703f1ce925656d8bcce96c23df6e48f890b9fb143671fbd59e9a4",
+          "root": [
+            176.29449462890625,
+            175.21279907226562
+          ],
+          "pelvisRegions": [
+            [
+              152,
+              153,
+              201,
+              198
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "6": {
+          "reviewed": true,
+          "rawSha256": "6d85e41370835bc3d33b4a7fc2d40365fac450778537984cab877005989ac9b4",
+          "rawIndex": 6,
+          "width": 363,
+          "height": 413,
+          "sourceCellPixelSha256": "0cc2ce9e887e37cd73aafc81e9ad5f2a89630b4fa1820973efc22ad676f82de6",
+          "root": [
+            159.40716552734375,
+            176.17581176757812
+          ],
+          "pelvisRegions": [
+            [
+              135,
+              154,
+              184,
+              199
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "7": {
+          "reviewed": true,
+          "rawSha256": "6d85e41370835bc3d33b4a7fc2d40365fac450778537984cab877005989ac9b4",
+          "rawIndex": 7,
+          "width": 318,
+          "height": 455,
+          "sourceCellPixelSha256": "0da6370b7e1d89f6a8ca3e3a9fc64bf9e5d5549930270897642f01213ba439e0",
+          "root": [
+            151.06744384765625,
+            195.34945678710938
+          ],
+          "pelvisRegions": [
+            [
+              127,
+              173,
+              176,
+              218
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        }
+      }
+    },
+    "d6a167714c7d40e940c05a6d9d750989d653e3c6ca6f58a3af9654d2e23a2d75": {
+      "id": "elian",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "rawSha256": "d6a167714c7d40e940c05a6d9d750989d653e3c6ca6f58a3af9654d2e23a2d75",
+          "rawIndex": 0,
+          "width": 268,
+          "height": 485,
+          "sourceCellPixelSha256": "96389d86803f1175bed9b30e643086a709b9da5db81091ef172169d26af606f9",
+          "root": [
+            126.033447265625,
+            214.44696044921875
+          ],
+          "pelvisRegions": [
+            [
+              102,
+              192,
+              151,
+              237
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "1": {
+          "reviewed": true,
+          "rawSha256": "d6a167714c7d40e940c05a6d9d750989d653e3c6ca6f58a3af9654d2e23a2d75",
+          "rawIndex": 1,
+          "width": 270,
+          "height": 481,
+          "sourceCellPixelSha256": "a6f50aa40f786de1deeb3335e372d1bb13193168648d1992c4ec1efaea676f37",
+          "root": [
+            123.97709655761719,
+            214.59999084472656
+          ],
+          "pelvisRegions": [
+            [
+              99,
+              192,
+              148,
+              237
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "2": {
+          "reviewed": true,
+          "rawSha256": "d6a167714c7d40e940c05a6d9d750989d653e3c6ca6f58a3af9654d2e23a2d75",
+          "rawIndex": 2,
+          "width": 272,
+          "height": 470,
+          "sourceCellPixelSha256": "aec6241130acdd5601766c0135e44ff882491af03a914c0a53431d0e2efd2a40",
+          "root": [
+            123.45307159423828,
+            210.04107666015625
+          ],
+          "pelvisRegions": [
+            [
+              99,
+              188,
+              148,
+              233
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "3": {
+          "reviewed": true,
+          "rawSha256": "d6a167714c7d40e940c05a6d9d750989d653e3c6ca6f58a3af9654d2e23a2d75",
+          "rawIndex": 3,
+          "width": 272,
+          "height": 454,
+          "sourceCellPixelSha256": "edc38b49aff7db071676d2e4af4c24800a64c66c70d8f9739ab63afe481b71f1",
+          "root": [
+            118.13406372070312,
+            209.96958923339844
+          ],
+          "pelvisRegions": [
+            [
+              94,
+              187,
+              143,
+              232
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "4": {
+          "reviewed": true,
+          "rawSha256": "d6a167714c7d40e940c05a6d9d750989d653e3c6ca6f58a3af9654d2e23a2d75",
+          "rawIndex": 4,
+          "width": 265,
+          "height": 444,
+          "sourceCellPixelSha256": "078d901d8c11cf638475cf3cb7fabe33e851e7136a2c7314eb2e0e246bee6e07",
+          "root": [
+            118.2840805053711,
+            213.9876251220703
+          ],
+          "pelvisRegions": [
+            [
+              94,
+              191,
+              143,
+              236
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "5": {
+          "reviewed": true,
+          "rawSha256": "d6a167714c7d40e940c05a6d9d750989d653e3c6ca6f58a3af9654d2e23a2d75",
+          "rawIndex": 5,
+          "width": 269,
+          "height": 458,
+          "sourceCellPixelSha256": "d0b3575c658531fabb2e5559d83940dff8df17be56a0f52df970ccd2f37b937d",
+          "root": [
+            123.8792724609375,
+            207.32952880859375
+          ],
+          "pelvisRegions": [
+            [
+              99,
+              185,
+              148,
+              230
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "6": {
+          "reviewed": true,
+          "rawSha256": "d6a167714c7d40e940c05a6d9d750989d653e3c6ca6f58a3af9654d2e23a2d75",
+          "rawIndex": 6,
+          "width": 278,
+          "height": 478,
+          "sourceCellPixelSha256": "a1d1baa1b3a5259c1396cb20eb5a36f7cc499cbbc3d38af4c6ed6a68d251b81e",
+          "root": [
+            123.27052307128906,
+            214.4552001953125
+          ],
+          "pelvisRegions": [
+            [
+              99,
+              192,
+              148,
+              237
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "7": {
+          "reviewed": true,
+          "rawSha256": "d6a167714c7d40e940c05a6d9d750989d653e3c6ca6f58a3af9654d2e23a2d75",
+          "rawIndex": 7,
+          "width": 269,
+          "height": 484,
+          "sourceCellPixelSha256": "ba40ef43bbef3e9abd0fb17fd88a1ef91e90e1b6f9cf4c6981d729853faf6113",
+          "root": [
+            123.36904907226562,
+            214.46298217773438
+          ],
+          "pelvisRegions": [
+            [
+              99,
+              192,
+              148,
+              237
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        }
+      }
+    },
+    "4d582c3e210430f7cb117add113224d8dfc83434ff7d8542093e96d1bfc4a1e1": {
+      "id": "elian",
+      "kind": "movement",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "rawSha256": "4d582c3e210430f7cb117add113224d8dfc83434ff7d8542093e96d1bfc4a1e1",
+          "rawIndex": 0,
+          "width": 300,
+          "height": 310,
+          "sourceCellPixelSha256": "ae6cd8131ffbd84f02e1688f762348ee5b35ca3e98270420da688d07df256cb9",
+          "root": [
+            158.537353515625,
+            140.44430541992188
+          ],
+          "pelvisRegions": [
+            [
+              134,
+              118,
+              183,
+              163
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "1": {
+          "reviewed": true,
+          "rawSha256": "4d582c3e210430f7cb117add113224d8dfc83434ff7d8542093e96d1bfc4a1e1",
+          "rawIndex": 1,
+          "width": 341,
+          "height": 354,
+          "sourceCellPixelSha256": "ae9dccff3f55117eda367367942b8eee31f796f0016e7329a4f266fce2cacc03",
+          "root": [
+            154.84152221679688,
+            158.02206420898438
+          ],
+          "pelvisRegions": [
+            [
+              130,
+              136,
+              179,
+              181
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "2": {
+          "reviewed": true,
+          "rawSha256": "4d582c3e210430f7cb117add113224d8dfc83434ff7d8542093e96d1bfc4a1e1",
+          "rawIndex": 2,
+          "width": 338,
+          "height": 348,
+          "sourceCellPixelSha256": "42ce2c182e537f4e3241bf39b02853b4fb193618c4176d97237f880165da937e",
+          "root": [
+            195.76739501953125,
+            168.90196228027344
+          ],
+          "pelvisRegions": [
+            [
+              171,
+              146,
+              220,
+              191
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "3": {
+          "reviewed": true,
+          "rawSha256": "4d582c3e210430f7cb117add113224d8dfc83434ff7d8542093e96d1bfc4a1e1",
+          "rawIndex": 3,
+          "width": 338,
+          "height": 284,
+          "sourceCellPixelSha256": "229423ed08f6859b3765f393b3c0549ceb27d1fd3d0756be941b29e55d164b70",
+          "root": [
+            188.29515075683594,
+            150.3551025390625
+          ],
+          "pelvisRegions": [
+            [
+              164,
+              128,
+              213,
+              173
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "4": {
+          "reviewed": true,
+          "rawSha256": "4d582c3e210430f7cb117add113224d8dfc83434ff7d8542093e96d1bfc4a1e1",
+          "rawIndex": 4,
+          "width": 363,
+          "height": 325,
+          "sourceCellPixelSha256": "7af7888470a9d9f3ee5590abd8ddc8d0a9f966fa87694c454b8dff14aac35d58",
+          "root": [
+            211.06771850585938,
+            155.45465087890625
+          ],
+          "pelvisRegions": [
+            [
+              187,
+              133,
+              236,
+              178
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "5": {
+          "reviewed": true,
+          "rawSha256": "4d582c3e210430f7cb117add113224d8dfc83434ff7d8542093e96d1bfc4a1e1",
+          "rawIndex": 5,
+          "width": 379,
+          "height": 338,
+          "sourceCellPixelSha256": "8dcc5cbfa69a78c8c2e35cdd629215cd3913c9e178c50b92cb16412d57dbcbbe",
+          "root": [
+            208.07406616210938,
+            152.391357421875
+          ],
+          "pelvisRegions": [
+            [
+              184,
+              130,
+              233,
+              175
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "6": {
+          "reviewed": true,
+          "rawSha256": "4d582c3e210430f7cb117add113224d8dfc83434ff7d8542093e96d1bfc4a1e1",
+          "rawIndex": 6,
+          "width": 372,
+          "height": 319,
+          "sourceCellPixelSha256": "80136de7702a3e99231484b8e4fe57853dbb5167f8d14faefd9c4f499cefe564",
+          "root": [
+            209.50167846679688,
+            148.84259033203125
+          ],
+          "pelvisRegions": [
+            [
+              185,
+              126,
+              234,
+              171
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "7": {
+          "reviewed": true,
+          "rawSha256": "4d582c3e210430f7cb117add113224d8dfc83434ff7d8542093e96d1bfc4a1e1",
+          "rawIndex": 7,
+          "width": 356,
+          "height": 387,
+          "sourceCellPixelSha256": "c00ce325f0629ac3c1398adcb23a1fbae0d4e684304a1207aa124481d6922bed",
+          "root": [
+            198.95799255371094,
+            164.38876342773438
+          ],
+          "pelvisRegions": [
+            [
+              174,
+              142,
+              223,
+              187
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "8": {
+          "reviewed": true,
+          "rawSha256": "4d582c3e210430f7cb117add113224d8dfc83434ff7d8542093e96d1bfc4a1e1",
+          "rawIndex": 8,
+          "width": 331,
+          "height": 446,
+          "sourceCellPixelSha256": "300cf95ff739de60e4a318998ecb1a2d477cc943bbeb02d01657e6e543d9edd3",
+          "root": [
+            163.7513427734375,
+            194.80599975585938
+          ],
+          "pelvisRegions": [
+            [
+              139,
+              172,
+              188,
+              217
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        }
+      }
+    },
+    "035b0533e2c966d51f2dcf7d94a5bb2ced25e7d9942e1990f054bc453d130569": {
+      "id": "elian",
+      "kind": "movement",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "rawSha256": "035b0533e2c966d51f2dcf7d94a5bb2ced25e7d9942e1990f054bc453d130569",
+          "rawIndex": 0,
+          "width": 298,
+          "height": 289,
+          "sourceCellPixelSha256": "d52421d2bc30181685dce7323a1c7b45a47cdf60dda7d4d5e66231e4c8ca3f15",
+          "root": [
+            153.9552764892578,
+            140.3583526611328
+          ],
+          "pelvisRegions": [
+            [
+              129,
+              118,
+              178,
+              163
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "1": {
+          "reviewed": true,
+          "rawSha256": "035b0533e2c966d51f2dcf7d94a5bb2ced25e7d9942e1990f054bc453d130569",
+          "rawIndex": 1,
+          "width": 327,
+          "height": 329,
+          "sourceCellPixelSha256": "f7d0604cd5196c8e001d2cb62b2a1f3390de8f67053a556a43a1d74a06480c47",
+          "root": [
+            181.64471435546875,
+            134.88516235351562
+          ],
+          "pelvisRegions": [
+            [
+              157,
+              112,
+              206,
+              157
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "2": {
+          "reviewed": true,
+          "rawSha256": "035b0533e2c966d51f2dcf7d94a5bb2ced25e7d9942e1990f054bc453d130569",
+          "rawIndex": 2,
+          "width": 348,
+          "height": 343,
+          "sourceCellPixelSha256": "7781fa30b1b3b1c8990cf91f4cd4ddbbbebbdb6663ee3e21e8a892b930f8fa6e",
+          "root": [
+            187.61141967773438,
+            144.2279052734375
+          ],
+          "pelvisRegions": [
+            [
+              163,
+              122,
+              212,
+              167
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "3": {
+          "reviewed": true,
+          "rawSha256": "035b0533e2c966d51f2dcf7d94a5bb2ced25e7d9942e1990f054bc453d130569",
+          "rawIndex": 3,
+          "width": 345,
+          "height": 312,
+          "sourceCellPixelSha256": "b3af5de669202264f351d3c6f0efb890b270fa408caf21eb9a48d55faf36f587",
+          "root": [
+            192.12432861328125,
+            148.80255126953125
+          ],
+          "pelvisRegions": [
+            [
+              168,
+              126,
+              217,
+              171
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "4": {
+          "reviewed": true,
+          "rawSha256": "035b0533e2c966d51f2dcf7d94a5bb2ced25e7d9942e1990f054bc453d130569",
+          "rawIndex": 4,
+          "width": 323,
+          "height": 331,
+          "sourceCellPixelSha256": "cc0d9ba0a0b04ea60134cfbd7dee21e0f5d7f94816ad81f916acf272d6420a4f",
+          "root": [
+            186.28956604003906,
+            140.3228759765625
+          ],
+          "pelvisRegions": [
+            [
+              162,
+              118,
+              211,
+              163
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "5": {
+          "reviewed": true,
+          "rawSha256": "035b0533e2c966d51f2dcf7d94a5bb2ced25e7d9942e1990f054bc453d130569",
+          "rawIndex": 5,
+          "width": 354,
+          "height": 294,
+          "sourceCellPixelSha256": "66fd1f6aa2bf131ba2725c89990b1d2d0445b6de3b376424227ca06674cc780a",
+          "root": [
+            183.30516052246094,
+            129.09710693359375
+          ],
+          "pelvisRegions": [
+            [
+              159,
+              107,
+              208,
+              152
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "6": {
+          "reviewed": true,
+          "rawSha256": "035b0533e2c966d51f2dcf7d94a5bb2ced25e7d9942e1990f054bc453d130569",
+          "rawIndex": 6,
+          "width": 296,
+          "height": 358,
+          "sourceCellPixelSha256": "0fe191f0cbdc7b4084d15dc69bda2bbfb86606887199950d5859931e4563d9fa",
+          "root": [
+            174.98892211914062,
+            148.5109100341797
+          ],
+          "pelvisRegions": [
+            [
+              150,
+              126,
+              199,
+              171
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "7": {
+          "reviewed": true,
+          "rawSha256": "035b0533e2c966d51f2dcf7d94a5bb2ced25e7d9942e1990f054bc453d130569",
+          "rawIndex": 7,
+          "width": 300,
+          "height": 418,
+          "sourceCellPixelSha256": "542e4a4ac39f86db0175aec2f51b3666e1bc3966d82b7363deccc8aa0aaed073",
+          "root": [
+            159.00396728515625,
+            181.77731323242188
+          ],
+          "pelvisRegions": [
+            [
+              135,
+              159,
+              184,
+              204
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "8": {
+          "reviewed": true,
+          "rawSha256": "035b0533e2c966d51f2dcf7d94a5bb2ced25e7d9942e1990f054bc453d130569",
+          "rawIndex": 8,
+          "width": 308,
+          "height": 421,
+          "sourceCellPixelSha256": "00effdf9e50e2321ccf8398ddb982e14909da4a1af10f907683293eda32fc8c7",
+          "root": [
+            152.99346923828125,
+            182.6302490234375
+          ],
+          "pelvisRegions": [
+            [
+              128,
+              160,
+              177,
+              205
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        }
+      }
+    },
+    "69dfbdb420bf29ae084439c3f64770b6a43da132069ebe8ac226b96dc874d4aa": {
+      "id": "elian",
+      "kind": "movement",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "rawSha256": "69dfbdb420bf29ae084439c3f64770b6a43da132069ebe8ac226b96dc874d4aa",
+          "rawIndex": 0,
+          "width": 294,
+          "height": 305,
+          "sourceCellPixelSha256": "5bc209bb1006b199b7728edf344bf088a0b999f784419abe55b95dab9a3914f5",
+          "root": [
+            143.4735107421875,
+            145.97802734375
+          ],
+          "pelvisRegions": [
+            [
+              119,
+              123,
+              168,
+              168
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "1": {
+          "reviewed": true,
+          "rawSha256": "69dfbdb420bf29ae084439c3f64770b6a43da132069ebe8ac226b96dc874d4aa",
+          "rawIndex": 1,
+          "width": 338,
+          "height": 346,
+          "sourceCellPixelSha256": "704337e3ace447ce81b7f925f7578f7adc05f885c00301431789db05a599237d",
+          "root": [
+            195.7368927001953,
+            154.97772216796875
+          ],
+          "pelvisRegions": [
+            [
+              171,
+              132,
+              220,
+              177
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "2": {
+          "reviewed": true,
+          "rawSha256": "69dfbdb420bf29ae084439c3f64770b6a43da132069ebe8ac226b96dc874d4aa",
+          "rawIndex": 2,
+          "width": 336,
+          "height": 338,
+          "sourceCellPixelSha256": "c814ca07eadfe8fbe4f5fef011fde771812a3bda0664434f7fa0624a12871af4",
+          "root": [
+            217.0,
+            151.0
+          ],
+          "pelvisRegions": [
+            [
+              200,
+              135,
+              237,
+              172
+            ]
+          ],
+          "note": "Low-confidence proposal rechecked at native3x: pelvic center under the belt, independent of the hanging hip pouch."
+        },
+        "3": {
+          "reviewed": true,
+          "rawSha256": "69dfbdb420bf29ae084439c3f64770b6a43da132069ebe8ac226b96dc874d4aa",
+          "rawIndex": 3,
+          "width": 337,
+          "height": 277,
+          "sourceCellPixelSha256": "7083714e9e06f02204aceadfea3b36509fde2cbe7164fd85aea862fa23f583da",
+          "root": [
+            197.88644409179688,
+            139.15744018554688
+          ],
+          "pelvisRegions": [
+            [
+              173,
+              117,
+              222,
+              162
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "4": {
+          "reviewed": true,
+          "rawSha256": "69dfbdb420bf29ae084439c3f64770b6a43da132069ebe8ac226b96dc874d4aa",
+          "rawIndex": 4,
+          "width": 361,
+          "height": 318,
+          "sourceCellPixelSha256": "8100da1a42635cffe8a53e05ca97ea8647525e942d3fcc2d501d3baa2f5bab0c",
+          "root": [
+            221.67831420898438,
+            144.56317138671875
+          ],
+          "pelvisRegions": [
+            [
+              197,
+              122,
+              246,
+              167
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "5": {
+          "reviewed": true,
+          "rawSha256": "69dfbdb420bf29ae084439c3f64770b6a43da132069ebe8ac226b96dc874d4aa",
+          "rawIndex": 5,
+          "width": 377,
+          "height": 331,
+          "sourceCellPixelSha256": "fd9dbe57e763a427b08cbfbed75d5321f8e0f92331076d4691dcc6bfaba2cbff",
+          "root": [
+            212.8341064453125,
+            143.34994506835938
+          ],
+          "pelvisRegions": [
+            [
+              188,
+              121,
+              237,
+              166
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "6": {
+          "reviewed": true,
+          "rawSha256": "69dfbdb420bf29ae084439c3f64770b6a43da132069ebe8ac226b96dc874d4aa",
+          "rawIndex": 6,
+          "width": 366,
+          "height": 320,
+          "sourceCellPixelSha256": "22ec3b68eb2a6b02e814c0c1bd88e81fce3dbf7cbd73ebfaaa040516f46c2f61",
+          "root": [
+            206.82728576660156,
+            154.91741943359375
+          ],
+          "pelvisRegions": [
+            [
+              182,
+              132,
+              231,
+              177
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "7": {
+          "reviewed": true,
+          "rawSha256": "69dfbdb420bf29ae084439c3f64770b6a43da132069ebe8ac226b96dc874d4aa",
+          "rawIndex": 7,
+          "width": 349,
+          "height": 380,
+          "sourceCellPixelSha256": "8573862334ac3e2e5afc72e340edc257de9bd89b6fb61e6e5f5bb114c71c13f5",
+          "root": [
+            197.18423461914062,
+            165.65682983398438
+          ],
+          "pelvisRegions": [
+            [
+              173,
+              143,
+              222,
+              188
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        },
+        "8": {
+          "reviewed": true,
+          "rawSha256": "69dfbdb420bf29ae084439c3f64770b6a43da132069ebe8ac226b96dc874d4aa",
+          "rawIndex": 8,
+          "width": 326,
+          "height": 447,
+          "sourceCellPixelSha256": "c68a37dc0fafb36368f52238016d4329bc30703efc49cef126352364bb2d7351",
+          "root": [
+            176.8948516845703,
+            202.03854370117188
+          ],
+          "pelvisRegions": [
+            [
+              152,
+              180,
+              201,
+              225
+            ]
+          ],
+          "note": "Whole native figure and magnified waist/pelvis reviewed; secondary model proposal checked against visible body."
+        }
+      }
+    }
+  }
+}

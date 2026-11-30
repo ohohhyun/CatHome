@@ -1,0 +1,40 @@
+{
+  "id": "rin-movement-dash",
+  "kind": "movement-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 260,
+  "targetAsset": "rin-movement",
+  "offset": 24,
+  "includeIndices": [
+    0,
+    2,
+    5,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/rin-neutral-reference-v11.png",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-dec38067-908a-4794-a2da-57bb26a71ea0.png",
+  "approved": false,
+  "role": "rin",
+  "bank": "dash",
+  "targetIndices": [
+    24,
+    26,
+    29,
+    31
+  ],
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-80fda87a-feb7-4283-b17c-a13986e0381f.png",
+  "repairReason": "Source-pixel audit found remaining oversized skull; corrected head only. Whole-source physical density, contacts, anatomy and continuous playback require fresh review.",
+  "rawSha256": "527bb70ce3e6aee6f1a534075de547efd71c78b3ab5f78900cc9d042fa27cb8b",
+  "rawBytes": 2425686,
+  "referenceSha256": "3bbd7684e8525a843b01fcc30ba935502d14ee22af2ebf5b413ffb40eb2ac825",
+  "guideSha256": "c3ed9ac751a567af0b1b3eca23cb5e1bffe9fc77396c9926e01681a22957d4ee",
+  "editedFromSha256": "c3ed9ac751a567af0b1b3eca23cb5e1bffe9fc77396c9926e01681a22957d4ee",
+  "generationInputs": "Existing sprite sheet edited with the exact canonical neutral as the second reference; older pose guides were not supplied to this edit."
+}

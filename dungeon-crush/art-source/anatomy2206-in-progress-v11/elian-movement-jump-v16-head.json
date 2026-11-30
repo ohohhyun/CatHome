@@ -1,0 +1,38 @@
+{
+  "id": "elian-movement-jump",
+  "kind": "movement-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 260,
+  "targetAsset": "elian-movement",
+  "offset": 16,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/elian-neutral-reference-v11.png",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-a67401f0-3eb1-41ec-ae60-525597e1afb4.png",
+  "approved": false,
+  "role": "elian",
+  "bank": "jump",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-65e44872-9128-433f-894d-d85c13cc3638.png",
+  "repairReason": "Source-pixel audit found remaining oversized skull; corrected head only. Whole-source physical density, contacts, anatomy and continuous playback require fresh review.",
+  "rawSha256": "4d582c3e210430f7cb117add113224d8dfc83434ff7d8542093e96d1bfc4a1e1",
+  "rawBytes": 1903662,
+  "referenceSha256": "9e58be2d35514d302829dd9c54229eeb97daa4246b6327fb332414c3e6da1161",
+  "guideSha256": "37dd2e8ec9941845373e070502b5bf0ad940d44dfc4a5ddaf413d4341b310097",
+  "editedFromSha256": "37dd2e8ec9941845373e070502b5bf0ad940d44dfc4a5ddaf413d4341b310097",
+  "generationInputs": "Existing sprite sheet edited with the exact canonical neutral as the second reference; older pose guides were not supplied to this edit."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "elian-movement-jump",
+  "kind": "movement-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 270,
+  "targetAsset": "elian-movement",
+  "offset": 16,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/elian-neutral-reference-v11.png",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-65e44872-9128-433f-894d-d85c13cc3638.png",
+  "approved": false,
+  "role": "elian",
+  "bank": "jump",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-73fac5fd-3ec9-45f7-87f4-83f462acdc83.png",
+  "repairReason": "Actual fixed-density audit still finds enlarged airborne skulls; localized first-eight-head correction, standing guard preserved. New contact, unit, anatomy and motion QA pending.",
+  "rawSha256": "69dfbdb420bf29ae084439c3f64770b6a43da132069ebe8ac226b96dc874d4aa",
+  "rawBytes": 1610160,
+  "referenceSha256": "9e58be2d35514d302829dd9c54229eeb97daa4246b6327fb332414c3e6da1161",
+  "guideSha256": "4d582c3e210430f7cb117add113224d8dfc83434ff7d8542093e96d1bfc4a1e1",
+  "editedFromSha256": "4d582c3e210430f7cb117add113224d8dfc83434ff7d8542093e96d1bfc4a1e1",
+  "generationInputs": "Existing sprite sheet edited with the exact canonical neutral as the second reference; older pose guides were not supplied to this edit."
+}

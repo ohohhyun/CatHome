@@ -1,0 +1,33 @@
+{
+  "cases": [
+    {
+      "file": "tests/fixtures/anatomy2206/rin-hair-not-pelvis.png",
+      "sha256": "a279d6e155be721ef454152e54e9cb48aa15f0e6649857f3a87641cada9ee19b",
+      "review": {
+        "reviewed": true,
+        "rawSha256": "d1650ac73efdd71a2a99b1cf993a9582112f2bc5921b67c10978e9d854fcb051",
+        "rawIndex": 1,
+        "width": 353,
+        "height": 467,
+        "sourceCellPixelSha256": "de92095d4913c53c8c6ed50476f6bdba0d1b024267d0efa755ae536397cbbcd0",
+        "root": [
+          182.0,
+          235.0
+        ],
+        "pelvisRegions": [
+          [
+            150,
+            210,
+            220,
+            265
+          ]
+        ],
+        "note": "Rejected secondary model opaque hair point [74.5,144.9]; manually selected actual pelvic center between upper thighs."
+      },
+      "rejectedHairRoot": [
+        74.51246643066406,
+        144.88079833984375
+      ]
+    }
+  ]
+}

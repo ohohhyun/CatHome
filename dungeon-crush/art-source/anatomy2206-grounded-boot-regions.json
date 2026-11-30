@@ -1,9 +1,9 @@
 {
-  "version": 1,
-  "scope": "Only actual boot contacts of192 grounded basic attacks and6 upright neutrals; full source, anatomy, weapon, matte and continuous motion approvals remain pending.",
-  "reviewedAt": "2026-11-29T16:56:24.352934+00:00",
-  "evidenceFile": "art-source/anatomy2206-grounded-boots-review.png",
-  "evidenceSha256": "075b5306f7c50d459b99c94167e88249dfac832409cdd220d9ce43f4cb887332",
+  "version": 3,
+  "scope": "Native boot/body contact semantics only. Updated basic reaction48 and four9-pose movement sources per class, including24 upright density guards. Existing reviewed contacts retained. Anatomy and continuous animation remain unapproved.",
+  "reviewedAt": "2026-11-30T06:03:29.560421+00:00",
+  "evidenceFile": "art-source/anatomy2206-motion-support-review-abb497786cd4e2dd.png",
+  "evidenceSha256": "abb497786cd4e2dd606370e3f36a258781fd8c5a5e45f502135b6f84f14f96dc",
   "sources": {
     "ab56907c2e703937d4c51a6a53071a2a1411b774dd51b1bc8d116a7e92c347c1": {
       "id": "kael",
@@ -3419,9 +3419,9 @@
       "frames": {
         "0": {
           "reviewed": true,
-          "sourceCellPixelSha256": "78809257af28e4af4b400ac66af6ade254fae4ba603006c07e2a1b9c52b2eb03",
           "width": 342,
           "height": 490,
+          "sourceCellPixelSha256": "78809257af28e4af4b400ac66af6ade254fae4ba603006c07e2a1b9c52b2eb03",
           "bootRegions": [
             [
               96,
@@ -3431,10 +3431,138 @@
             ]
           ],
           "rawIndex": 0,
-          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
           "sole": 479
+        },
+        "1": {
+          "reviewed": true,
+          "width": 335,
+          "height": 490,
+          "sourceCellPixelSha256": "0c1f7fc40d27556a1638edc427dd37f74b48b0e780bd7d0b2b4eb0775e707f6c",
+          "bootRegions": [
+            [
+              94,
+              388,
+              175,
+              490
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 478
+        },
+        "2": {
+          "reviewed": true,
+          "width": 339,
+          "height": 490,
+          "sourceCellPixelSha256": "d9dfd296586fd2938f28181b091292457f85077f6321f8b0917549e892f0c10f",
+          "bootRegions": [
+            [
+              88,
+              388,
+              169,
+              490
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 478
+        },
+        "3": {
+          "reviewed": true,
+          "width": 349,
+          "height": 490,
+          "sourceCellPixelSha256": "fbea0513638a7bcc8330498c0dafc69d50dbcce97324f92a86b2dfc073397212",
+          "bootRegions": [
+            [
+              96,
+              385,
+              177,
+              490
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 478
+        },
+        "4": {
+          "reviewed": true,
+          "width": 332,
+          "height": 485,
+          "sourceCellPixelSha256": "3f3d45fd7025ed55580b1b49f4cca0d93161071900a49642b0d8420a36214fb6",
+          "bootRegions": [
+            [
+              96,
+              384,
+              177,
+              485
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 474
+        },
+        "5": {
+          "reviewed": true,
+          "width": 386,
+          "height": 472,
+          "sourceCellPixelSha256": "d7be595abc4d5f33522b6be4a90def9b4fa9397cf0136fac09d796bfbb9379ba",
+          "bootRegions": [
+            [
+              96,
+              371,
+              177,
+              472
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 461
+        },
+        "6": {
+          "reviewed": true,
+          "width": 366,
+          "height": 435,
+          "sourceCellPixelSha256": "91dfcd09a257014da382e70a5470839e52db24fd5e3671fb5bf34acdb0bf225f",
+          "bootRegions": [
+            [
+              92,
+              333,
+              173,
+              435
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 423
+        },
+        "7": {
+          "reviewed": true,
+          "width": 383,
+          "height": 313,
+          "sourceCellPixelSha256": "816c5a0f51943c9f791ebfd737f1cc2ce3fe864a815aa8635a564ed86c3425f3",
+          "bootRegions": [
+            [
+              180,
+              210,
+              285,
+              280
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "grounded-body",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 262
         }
-      }
+      },
+      "bank": "reaction"
     },
     "d9a8baeea3a6ab046c6fee55a97606028e9b7879f7da080b7a99c8c2d291a2bd": {
       "id": "rin",
@@ -3442,9 +3570,9 @@
       "frames": {
         "0": {
           "reviewed": true,
-          "sourceCellPixelSha256": "ccf28d95276a444b1c88ebd184b273cc832cfc02317da3a3bc6e7f783ff456cc",
           "width": 312,
           "height": 475,
+          "sourceCellPixelSha256": "ccf28d95276a444b1c88ebd184b273cc832cfc02317da3a3bc6e7f783ff456cc",
           "bootRegions": [
             [
               72,
@@ -3454,10 +3582,138 @@
             ]
           ],
           "rawIndex": 0,
-          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
           "sole": 463
+        },
+        "1": {
+          "reviewed": true,
+          "width": 318,
+          "height": 475,
+          "sourceCellPixelSha256": "7405ff967e265a5cd1943f40cde4c1606cabb213773c0d2b2798a48e4de3d59a",
+          "bootRegions": [
+            [
+              0,
+              372,
+              318,
+              475
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 463
+        },
+        "2": {
+          "reviewed": true,
+          "width": 311,
+          "height": 475,
+          "sourceCellPixelSha256": "c4b54e0ab58606a047bf49218af42f9f28eba61abefbeda2a2626eb6af40c68e",
+          "bootRegions": [
+            [
+              0,
+              372,
+              311,
+              475
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 463
+        },
+        "3": {
+          "reviewed": true,
+          "width": 309,
+          "height": 474,
+          "sourceCellPixelSha256": "6364ef039a7b6210d82259f758e10c7bdbaacb5b5ed044bdaf227ce6544e6aff",
+          "bootRegions": [
+            [
+              0,
+              371,
+              309,
+              474
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 461
+        },
+        "4": {
+          "reviewed": true,
+          "width": 329,
+          "height": 477,
+          "sourceCellPixelSha256": "a457788e6a954e1ce718721f5787c276f69d8efa955f6876ab06286cadc0fe58",
+          "bootRegions": [
+            [
+              0,
+              374,
+              329,
+              477
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 464
+        },
+        "5": {
+          "reviewed": true,
+          "width": 358,
+          "height": 470,
+          "sourceCellPixelSha256": "5e0a76a6070593272499d69ec1edc08d2e83b1d8875c39d0d933c5fb5d6283ea",
+          "bootRegions": [
+            [
+              0,
+              368,
+              358,
+              470
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 458
+        },
+        "6": {
+          "reviewed": true,
+          "width": 371,
+          "height": 446,
+          "sourceCellPixelSha256": "960b4366dc836fb82ba0159c2b55c293114e6f3db6554de3b9aead51b495d649",
+          "bootRegions": [
+            [
+              0,
+              344,
+              371,
+              446
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 434
+        },
+        "7": {
+          "reviewed": true,
+          "width": 387,
+          "height": 347,
+          "sourceCellPixelSha256": "2d36adfb25c9c14467ea7c3f895a925439c2e4e9ad559702ef4efac57124929c",
+          "bootRegions": [
+            [
+              0,
+              245,
+              387,
+              347
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "grounded-body",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 335
         }
-      }
+      },
+      "bank": "reaction"
     },
     "0b3f972fde39448165d9ccfc59a393984c79e5c8d097c801770827aed18fc7ca": {
       "id": "bane",
@@ -3465,9 +3721,9 @@
       "frames": {
         "0": {
           "reviewed": true,
-          "sourceCellPixelSha256": "c52b9d5426675684b9421860503a8c5e03eb8255b93f4ed6f4f0058c9c4438ff",
           "width": 255,
           "height": 486,
+          "sourceCellPixelSha256": "c52b9d5426675684b9421860503a8c5e03eb8255b93f4ed6f4f0058c9c4438ff",
           "bootRegions": [
             [
               20,
@@ -3477,10 +3733,138 @@
             ]
           ],
           "rawIndex": 0,
-          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
           "sole": 475
+        },
+        "1": {
+          "reviewed": true,
+          "width": 254,
+          "height": 484,
+          "sourceCellPixelSha256": "da49b75879807e0254919920e9b94adf5fca0646daa2a1cf7f22ff8bc427fc88",
+          "bootRegions": [
+            [
+              0,
+              383,
+              254,
+              484
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 473
+        },
+        "2": {
+          "reviewed": true,
+          "width": 256,
+          "height": 483,
+          "sourceCellPixelSha256": "226f271c470973faa6d96207df0463e3f4db420d8fea901396979cba8f5279cc",
+          "bootRegions": [
+            [
+              0,
+              382,
+              256,
+              483
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 472
+        },
+        "3": {
+          "reviewed": true,
+          "width": 255,
+          "height": 487,
+          "sourceCellPixelSha256": "600902cb3c722f9a95d8e116e8a5777e7e810cd178110d6a0019b9b16a4b0a28",
+          "bootRegions": [
+            [
+              0,
+              386,
+              255,
+              487
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 476
+        },
+        "4": {
+          "reviewed": true,
+          "width": 270,
+          "height": 484,
+          "sourceCellPixelSha256": "537de3955cbd4fb0fe1100586a34adfaf12f4d6092b61855cd5fdce238ae16d3",
+          "bootRegions": [
+            [
+              0,
+              382,
+              270,
+              484
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 472
+        },
+        "5": {
+          "reviewed": true,
+          "width": 294,
+          "height": 459,
+          "sourceCellPixelSha256": "ecc5dd0e6f2862417c082ca35125e16046f66e9c60da453f94012d2c18abbc42",
+          "bootRegions": [
+            [
+              0,
+              358,
+              294,
+              459
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 448
+        },
+        "6": {
+          "reviewed": true,
+          "width": 279,
+          "height": 420,
+          "sourceCellPixelSha256": "1217494821b6e63538714092d873d2ee6d12aa91b7bd64c0a7d49d443831fcf2",
+          "bootRegions": [
+            [
+              0,
+              319,
+              279,
+              420
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 409
+        },
+        "7": {
+          "reviewed": true,
+          "width": 376,
+          "height": 280,
+          "sourceCellPixelSha256": "0517eb4d94cc629889c7c7ab6e7fb657e09a69cbb5ba86b2a93cd469e59a81ec",
+          "bootRegions": [
+            [
+              0,
+              178,
+              376,
+              280
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "grounded-body",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 268
         }
-      }
+      },
+      "bank": "reaction"
     },
     "feaac45d33bae124130f60718c1e11c48f8a4d39496cbc47ccddec3869c42df2": {
       "id": "sera",
@@ -3488,9 +3872,9 @@
       "frames": {
         "0": {
           "reviewed": true,
-          "sourceCellPixelSha256": "a1188aeff639c13d0d4c18ee80277990e097e181f559a741e1ae679d90e9f61c",
           "width": 304,
           "height": 481,
+          "sourceCellPixelSha256": "a1188aeff639c13d0d4c18ee80277990e097e181f559a741e1ae679d90e9f61c",
           "bootRegions": [
             [
               233,
@@ -3500,10 +3884,138 @@
             ]
           ],
           "rawIndex": 0,
-          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
           "sole": 469
+        },
+        "1": {
+          "reviewed": true,
+          "width": 294,
+          "height": 481,
+          "sourceCellPixelSha256": "b1d020c35d7486c11deb08fc452f7f2546e98d5340da1c08cbfe2f51a0a26c74",
+          "bootRegions": [
+            [
+              0,
+              379,
+              294,
+              481
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 469
+        },
+        "2": {
+          "reviewed": true,
+          "width": 295,
+          "height": 481,
+          "sourceCellPixelSha256": "7c1cd79ab5c8f29a4aa267c6364373b28cf42405c99ca23d96cdb6000b453c6f",
+          "bootRegions": [
+            [
+              0,
+              379,
+              295,
+              481
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 469
+        },
+        "3": {
+          "reviewed": true,
+          "width": 299,
+          "height": 480,
+          "sourceCellPixelSha256": "00475736db89744dcf9fd1a81e056bb9b6b2149f1d46d3f7fa25975d6702a9e5",
+          "bootRegions": [
+            [
+              0,
+              378,
+              299,
+              480
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 468
+        },
+        "4": {
+          "reviewed": true,
+          "width": 307,
+          "height": 488,
+          "sourceCellPixelSha256": "c22df52674f335a3f7c7781d5137afd8b201ae78a1b8d3693fce616c69290dbf",
+          "bootRegions": [
+            [
+              0,
+              386,
+              307,
+              488
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 476
+        },
+        "5": {
+          "reviewed": true,
+          "width": 331,
+          "height": 470,
+          "sourceCellPixelSha256": "1f2434ece0a7644ee40fbd82565e3f5eec65dac1b961cc256523c5d73402710b",
+          "bootRegions": [
+            [
+              0,
+              369,
+              331,
+              470
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 459
+        },
+        "6": {
+          "reviewed": true,
+          "width": 308,
+          "height": 432,
+          "sourceCellPixelSha256": "5e30f15e9e39132be1c3fe3b56da14c9e88b5fa63f751f860313e8749609f570",
+          "bootRegions": [
+            [
+              0,
+              331,
+              308,
+              432
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 421
+        },
+        "7": {
+          "reviewed": true,
+          "width": 386,
+          "height": 307,
+          "sourceCellPixelSha256": "3bf666be11d2173fd5fcb0c9ab3f7aa3a805cfdeec860683fa097bdcc392503a",
+          "bootRegions": [
+            [
+              0,
+              206,
+              386,
+              307
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "grounded-body",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 296
         }
-      }
+      },
+      "bank": "reaction"
     },
     "ad3df3646e517a081093692c5db61b5bece49b90a7b8533e37b9ad688bdf3b32": {
       "id": "aria",
@@ -3511,9 +4023,9 @@
       "frames": {
         "0": {
           "reviewed": true,
-          "sourceCellPixelSha256": "dbb8c18baea21572f00455571741b76e799e0b63c03725f748237d5187677e36",
           "width": 312,
           "height": 495,
+          "sourceCellPixelSha256": "dbb8c18baea21572f00455571741b76e799e0b63c03725f748237d5187677e36",
           "bootRegions": [
             [
               84,
@@ -3523,10 +4035,138 @@
             ]
           ],
           "rawIndex": 0,
-          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
           "sole": 482
+        },
+        "1": {
+          "reviewed": true,
+          "width": 315,
+          "height": 495,
+          "sourceCellPixelSha256": "f9da7d8d2c0a7f7738017f7c3405e27e37dcfc02b23093b6778923b860775d41",
+          "bootRegions": [
+            [
+              82,
+              391,
+              163,
+              495
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 481
+        },
+        "2": {
+          "reviewed": true,
+          "width": 312,
+          "height": 492,
+          "sourceCellPixelSha256": "6ae2307b76d53d71c23f37e4fd80b6176662a1d0e97514d272c24b8cdac87fe8",
+          "bootRegions": [
+            [
+              78,
+              390,
+              159,
+              492
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 480
+        },
+        "3": {
+          "reviewed": true,
+          "width": 307,
+          "height": 491,
+          "sourceCellPixelSha256": "b62343a70acdb6f344042361c0d26679fe76e074fc2f5ef52511281d386ef614",
+          "bootRegions": [
+            [
+              76,
+              389,
+              157,
+              491
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 479
+        },
+        "4": {
+          "reviewed": true,
+          "width": 300,
+          "height": 477,
+          "sourceCellPixelSha256": "2265f7030123bcd27207e110746f3669970a6a7df03e2800cceb3bbdd87e5d2a",
+          "bootRegions": [
+            [
+              72,
+              375,
+              153,
+              477
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 465
+        },
+        "5": {
+          "reviewed": true,
+          "width": 301,
+          "height": 466,
+          "sourceCellPixelSha256": "7e28b5edfc074f2b3ffb8652f522ec18b21c4d8d1cebfcef083efa26905b719f",
+          "bootRegions": [
+            [
+              76,
+              363,
+              157,
+              466
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 453
+        },
+        "6": {
+          "reviewed": true,
+          "width": 335,
+          "height": 431,
+          "sourceCellPixelSha256": "47c2552a92218fede1e280f9674e23d2534816481fbceab52301bca0d9dc3231",
+          "bootRegions": [
+            [
+              91,
+              329,
+              172,
+              431
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 419
+        },
+        "7": {
+          "reviewed": true,
+          "width": 346,
+          "height": 321,
+          "sourceCellPixelSha256": "bc22fecb32ec23a30746f85b7ecae917c6aca3f711ccea4563154a0b3651a0d9",
+          "bootRegions": [
+            [
+              0,
+              219,
+              346,
+              321
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "grounded-body",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 309
         }
-      }
+      },
+      "bank": "reaction"
     },
     "f63e4868f23d14bb9e522f708420acbb4f8de80bfe5630050e3272cde75544db": {
       "id": "elian",
@@ -3534,9 +4174,9 @@
       "frames": {
         "0": {
           "reviewed": true,
-          "sourceCellPixelSha256": "dfea1070a67b6e9f313f42231459e16661aeab5e26cdbfd03d20d833c5039c1d",
           "width": 323,
           "height": 478,
+          "sourceCellPixelSha256": "dfea1070a67b6e9f313f42231459e16661aeab5e26cdbfd03d20d833c5039c1d",
           "bootRegions": [
             [
               96,
@@ -3546,11 +4186,3918 @@
             ]
           ],
           "rawIndex": 0,
-          "note": "Actual boot silhouette and opposite foot visually checked in the198-source contact matrix; ROI excludes weapon, cloak and shadow. Review covers contact only, not full anatomy or motion.",
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
           "sole": 466
+        },
+        "1": {
+          "reviewed": true,
+          "width": 331,
+          "height": 477,
+          "sourceCellPixelSha256": "21e8a69a504ba6e0249c95b6c3981c48665f3a697cdb919d92cb27918c6ca525",
+          "bootRegions": [
+            [
+              0,
+              376,
+              331,
+              477
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 466
+        },
+        "2": {
+          "reviewed": true,
+          "width": 323,
+          "height": 478,
+          "sourceCellPixelSha256": "8e17404618610f940ff5e4d111eec0b1ee7a0ee019095494ca829784b692848c",
+          "bootRegions": [
+            [
+              0,
+              376,
+              323,
+              478
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 466
+        },
+        "3": {
+          "reviewed": true,
+          "width": 307,
+          "height": 477,
+          "sourceCellPixelSha256": "d77bb32b8acdb74cbdb90f429424cd3135cbaf8898a5f852dcaa46bc3a8c9a66",
+          "bootRegions": [
+            [
+              0,
+              375,
+              307,
+              477
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 465
+        },
+        "4": {
+          "reviewed": true,
+          "width": 357,
+          "height": 458,
+          "sourceCellPixelSha256": "3768075e2ff80d47d893d396e9e2fe054380c5f931ca0bb1435cf39b2f2cbf05",
+          "bootRegions": [
+            [
+              0,
+              356,
+              357,
+              458
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 446
+        },
+        "5": {
+          "reviewed": true,
+          "width": 365,
+          "height": 449,
+          "sourceCellPixelSha256": "95584cc56d252f380feefa74e067fd55faf2d900379f067864b5e1bf672e0f06",
+          "bootRegions": [
+            [
+              0,
+              348,
+              365,
+              449
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 438
+        },
+        "6": {
+          "reviewed": true,
+          "width": 356,
+          "height": 406,
+          "sourceCellPixelSha256": "fa3474972d30e1b6bfd1e08a96c09628b0e93c2ba080d776a847b3ab912e24a4",
+          "bootRegions": [
+            [
+              0,
+              304,
+              356,
+              406
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 394
+        },
+        "7": {
+          "reviewed": true,
+          "width": 383,
+          "height": 301,
+          "sourceCellPixelSha256": "fc450b8cf77d61e9c37b662fc136bea2ef36677685ba26c55a5b8f12fabf8343",
+          "bootRegions": [
+            [
+              145,
+              225,
+              190,
+              275
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "grounded-body",
+          "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+          "sole": 269
+        }
+      },
+      "bank": "reaction"
+    },
+    "676ea6efedaab8c7ebf30b5a5b429abef0d51e182f4062d9bebc8362ebc22ffd": {
+      "id": "sera-noel",
+      "bank": "reaction",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 298,
+          "height": 481,
+          "sourceCellPixelSha256": "f3008ae47ff13f70816e199653cefd4b3847a0b8800ce5524ed0aac51eabbb05",
+          "bootRegions": [
+            [
+              74,
+              390,
+              165,
+              481
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 470
+        },
+        "1": {
+          "reviewed": true,
+          "width": 297,
+          "height": 480,
+          "sourceCellPixelSha256": "b1ffe1e79c8c97aa84da3ad5503a31694b542c94c3a33961c14fe00e4d02ae4a",
+          "bootRegions": [
+            [
+              73,
+              388,
+              164,
+              480
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 468
+        },
+        "2": {
+          "reviewed": true,
+          "width": 297,
+          "height": 480,
+          "sourceCellPixelSha256": "9ca2ce01787f040c9a71f36b4deb76e32bbd0f0c3f5bae237cdcf33098a8be62",
+          "bootRegions": [
+            [
+              73,
+              388,
+              164,
+              480
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 468
+        },
+        "3": {
+          "reviewed": true,
+          "width": 294,
+          "height": 480,
+          "sourceCellPixelSha256": "caaca9b81e84bc10070c92bc06ae3d342158d7c20af89d68ea426144c5414d95",
+          "bootRegions": [
+            [
+              73,
+              388,
+              164,
+              480
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 468
+        },
+        "4": {
+          "reviewed": true,
+          "width": 280,
+          "height": 469,
+          "sourceCellPixelSha256": "62169c383ca23aabded832285fdc61008b68112c350d53e27abaccd0defb0e84",
+          "bootRegions": [
+            [
+              79,
+              378,
+              170,
+              469
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 458
+        },
+        "5": {
+          "reviewed": true,
+          "width": 302,
+          "height": 465,
+          "sourceCellPixelSha256": "5c7e2d7ea91fd321b562c3b7b3e6cceedee982319212b52c2da2ebfb866dd29d",
+          "bootRegions": [
+            [
+              97,
+              374,
+              188,
+              465
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 454
+        },
+        "6": {
+          "reviewed": true,
+          "width": 330,
+          "height": 429,
+          "sourceCellPixelSha256": "1fe449516c22d6d3f518df8a75ab0cadac041d2b6d97a816cfa86a575cae0de2",
+          "bootRegions": [
+            [
+              75,
+              338,
+              166,
+              429
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 418
+        },
+        "7": {
+          "reviewed": true,
+          "width": 377,
+          "height": 333,
+          "sourceCellPixelSha256": "1c54dd92efbaec753ba47939b9761e27b2ee3fb65ea25bf5ab1d3e3adb39388e",
+          "bootRegions": [
+            [
+              0,
+              230,
+              377,
+              333
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "grounded-body",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 321
+        }
+      }
+    },
+    "48dc6a0d151b352eed1bd788f1f0f16abc22caf80f45c61c049958e81afb38e7": {
+      "id": "sera-noel",
+      "bank": "combo0",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 289,
+          "height": 489,
+          "sourceCellPixelSha256": "94dd67df6114bfeb29c109870d23830ac9ed0280ea02dd3dfb3a691642073fcd",
+          "bootRegions": [
+            [
+              75,
+              398,
+              166,
+              489
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 478
+        },
+        "1": {
+          "reviewed": true,
+          "width": 296,
+          "height": 488,
+          "sourceCellPixelSha256": "d7f827ed7d444b5bb52ffa64ed1c4d9a187586d0e6df87f7d160c4695c6624c2",
+          "bootRegions": [
+            [
+              77,
+              397,
+              168,
+              488
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 477
+        },
+        "2": {
+          "reviewed": true,
+          "width": 309,
+          "height": 481,
+          "sourceCellPixelSha256": "6b5c70b164a09f602762202b81205c59b1daa4b5a2f8504443f333032a889a6d",
+          "bootRegions": [
+            [
+              84,
+              389,
+              175,
+              481
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 469
+        },
+        "3": {
+          "reviewed": true,
+          "width": 363,
+          "height": 474,
+          "sourceCellPixelSha256": "c98e1adc3dad580c79d40ad85a1561c2f85063d235fce59da8e7964e9bcd9797",
+          "bootRegions": [
+            [
+              100,
+              381,
+              191,
+              474
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 461
+        },
+        "4": {
+          "reviewed": true,
+          "width": 375,
+          "height": 468,
+          "sourceCellPixelSha256": "5843f2b76552d921081b12dac915bc203c1878be96cc39f301511ba5ae9898cd",
+          "bootRegions": [
+            [
+              109,
+              375,
+              200,
+              468
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 455
+        },
+        "5": {
+          "reviewed": true,
+          "width": 357,
+          "height": 475,
+          "sourceCellPixelSha256": "552a7ad7bf0bdb9f06a64f76280f294344147a2db51de05ed145169c8dd12a7b",
+          "bootRegions": [
+            [
+              101,
+              383,
+              192,
+              475
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 463
+        },
+        "6": {
+          "reviewed": true,
+          "width": 304,
+          "height": 485,
+          "sourceCellPixelSha256": "a3eef10ddbcc0166ac1b2ebc65a8ca7ede6c8f7268cbaca4786a42a7daa9ce02",
+          "bootRegions": [
+            [
+              77,
+              394,
+              168,
+              485
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 474
+        },
+        "7": {
+          "reviewed": true,
+          "width": 288,
+          "height": 490,
+          "sourceCellPixelSha256": "19b3cd229de1b3f67c69fe68387e20ceb3910de765d99a9e0413a0010e4f80b1",
+          "bootRegions": [
+            [
+              72,
+              398,
+              163,
+              490
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 478
+        }
+      }
+    },
+    "c9f7013a778562a185ef8cbec8370b96d3bd0fa66b81a59ebef358e282db9e19": {
+      "id": "sera-noel",
+      "bank": "combo1",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 285,
+          "height": 490,
+          "sourceCellPixelSha256": "afa3adcd4f43cdbab714a77b6feac304cc6bda5202ec77745e6052965e85c6c7",
+          "bootRegions": [
+            [
+              68,
+              397,
+              159,
+              490
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 477
+        },
+        "1": {
+          "reviewed": true,
+          "width": 264,
+          "height": 478,
+          "sourceCellPixelSha256": "2a01ff2352a35a2b2c0a7b4f45023f92262ca6acf5a6c94d6802a8dacf1318fe",
+          "bootRegions": [
+            [
+              69,
+              385,
+              160,
+              478
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 465
+        },
+        "2": {
+          "reviewed": true,
+          "width": 325,
+          "height": 476,
+          "sourceCellPixelSha256": "d717b66c20c4dae70fbbac71ee8496a634dacf1e6ff93a098261ac60daf0d098",
+          "bootRegions": [
+            [
+              76,
+              384,
+              167,
+              476
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 464
+        },
+        "3": {
+          "reviewed": true,
+          "width": 347,
+          "height": 456,
+          "sourceCellPixelSha256": "d7b3bd5ea6a5c548495cbcd17160fd27bbb38ab06925d191146ceefdaf1f0b8b",
+          "bootRegions": [
+            [
+              86,
+              364,
+              177,
+              456
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 444
+        },
+        "4": {
+          "reviewed": true,
+          "width": 345,
+          "height": 471,
+          "sourceCellPixelSha256": "9dbd9d120de1a38585c8f19738f30d2b660dfee2128b70f3772a2e9b02c07815",
+          "bootRegions": [
+            [
+              90,
+              379,
+              181,
+              471
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 459
+        },
+        "5": {
+          "reviewed": true,
+          "width": 330,
+          "height": 477,
+          "sourceCellPixelSha256": "8223fe7f7b00f83397fd30e257b36544c0c05467c7e82afa4c4e3e4ba43fd428",
+          "bootRegions": [
+            [
+              83,
+              385,
+              174,
+              477
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 465
+        },
+        "6": {
+          "reviewed": true,
+          "width": 272,
+          "height": 486,
+          "sourceCellPixelSha256": "47facfa2198234686aadbab81fbadad446bda93782d8caa96c2c6bd597cd817a",
+          "bootRegions": [
+            [
+              73,
+              393,
+              164,
+              486
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 473
+        },
+        "7": {
+          "reviewed": true,
+          "width": 286,
+          "height": 489,
+          "sourceCellPixelSha256": "f2576c8c7d1f76fd06f0a647b6354c5ead2aa41ee9642a1a32b98fde82724433",
+          "bootRegions": [
+            [
+              73,
+              396,
+              164,
+              489
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 476
+        }
+      }
+    },
+    "a8fec62e31bba9c68afa5cbde8ed6a8a661f0e3414c4fe186b00881b67800ce5": {
+      "id": "sera-noel",
+      "bank": "combo2",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 286,
+          "height": 473,
+          "sourceCellPixelSha256": "0574d496a9574619293f2e115fe9d0d1fe967b979b7e3285b8353de51cbd7b04",
+          "bootRegions": [
+            [
+              76,
+              381,
+              167,
+              473
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 461
+        },
+        "1": {
+          "reviewed": true,
+          "width": 297,
+          "height": 467,
+          "sourceCellPixelSha256": "4150c45cc83831ef93adfde68d23134a39c9601396eb1a0541762da9d0befcba",
+          "bootRegions": [
+            [
+              84,
+              376,
+              175,
+              467
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 456
+        },
+        "2": {
+          "reviewed": true,
+          "width": 322,
+          "height": 451,
+          "sourceCellPixelSha256": "cbd91223c54a9470e33c52e6a9af9c864d9cf4e531059673131a7a6772508a74",
+          "bootRegions": [
+            [
+              100,
+              360,
+              191,
+              451
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 440
+        },
+        "3": {
+          "reviewed": true,
+          "width": 368,
+          "height": 435,
+          "sourceCellPixelSha256": "15f942fc35a51d2471396e27beccc61801b176943ce8501a517775f6b16a7600",
+          "bootRegions": [
+            [
+              113,
+              343,
+              204,
+              435
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 423
+        },
+        "4": {
+          "reviewed": true,
+          "width": 387,
+          "height": 436,
+          "sourceCellPixelSha256": "5cb15e62e74a2c6367ef09c8d3409deafcdfabd7b9851dadd0d8c931e174df56",
+          "bootRegions": [
+            [
+              121,
+              344,
+              212,
+              436
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 424
+        },
+        "5": {
+          "reviewed": true,
+          "width": 362,
+          "height": 445,
+          "sourceCellPixelSha256": "b79d292ab2048027db695961205031992baef4525b1e8a81080029396d8a99bf",
+          "bootRegions": [
+            [
+              116,
+              353,
+              207,
+              445
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 433
+        },
+        "6": {
+          "reviewed": true,
+          "width": 310,
+          "height": 463,
+          "sourceCellPixelSha256": "2909c93485bd7207d1456072d2bfae263d0540cebe43d232f7d78c19036e4ac6",
+          "bootRegions": [
+            [
+              106,
+              371,
+              197,
+              463
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 451
+        },
+        "7": {
+          "reviewed": true,
+          "width": 285,
+          "height": 473,
+          "sourceCellPixelSha256": "a11976591ae647982d9c37760c592d78c86af995988fafe7ab344a3936f0d5fe",
+          "bootRegions": [
+            [
+              75,
+              381,
+              166,
+              473
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 461
+        }
+      }
+    },
+    "c387eaca94d44061f836ba2f7abfc006c085d091c7f7e6d3e82b8595089a0fa7": {
+      "id": "sera-noel",
+      "bank": "cast",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 283,
+          "height": 489,
+          "sourceCellPixelSha256": "34f5b33bfc16d4128506a4b695b21f59a03d9a67da5ca03f007606d24b9f6086",
+          "bootRegions": [
+            [
+              71,
+              398,
+              162,
+              489
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 478
+        },
+        "1": {
+          "reviewed": true,
+          "width": 294,
+          "height": 481,
+          "sourceCellPixelSha256": "5557e6e83f8b988e632df76e6d77d2549300c4ff0f447e61b106a13499175e25",
+          "bootRegions": [
+            [
+              78,
+              390,
+              169,
+              481
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 470
+        },
+        "2": {
+          "reviewed": true,
+          "width": 315,
+          "height": 467,
+          "sourceCellPixelSha256": "36d3580b85e7d438ec7b953acc3bd4a6a3db47d1b50528c2b282ff0bbb540cff",
+          "bootRegions": [
+            [
+              87,
+              376,
+              178,
+              467
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 456
+        },
+        "3": {
+          "reviewed": true,
+          "width": 342,
+          "height": 446,
+          "sourceCellPixelSha256": "cee30352e8622a214b4759be6e10e17c2b161cc7236b90fc51ba3e482726d0fe",
+          "bootRegions": [
+            [
+              99,
+              355,
+              190,
+              446
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 435
+        },
+        "4": {
+          "reviewed": true,
+          "width": 351,
+          "height": 447,
+          "sourceCellPixelSha256": "b0f38f07c472ee18f33eca243f5469f569b36492a2b33144a56682a1c729cca5",
+          "bootRegions": [
+            [
+              99,
+              355,
+              190,
+              447
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 435
+        },
+        "5": {
+          "reviewed": true,
+          "width": 324,
+          "height": 461,
+          "sourceCellPixelSha256": "6da93dae82894fc9b9df8ceac3ed6c9ddc861456db957a64bf6bb253f360c282",
+          "bootRegions": [
+            [
+              93,
+              369,
+              184,
+              461
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 449
+        },
+        "6": {
+          "reviewed": true,
+          "width": 310,
+          "height": 480,
+          "sourceCellPixelSha256": "249f891f31a40619f1053cc2bd4d823c6bd34004ae854e70d1f792761a639355",
+          "bootRegions": [
+            [
+              86,
+              388,
+              177,
+              480
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 468
+        },
+        "7": {
+          "reviewed": true,
+          "width": 287,
+          "height": 489,
+          "sourceCellPixelSha256": "782ada596873af1347563884a2984376ade95dfc87e536eee7a01156fe386d56",
+          "bootRegions": [
+            [
+              74,
+              397,
+              165,
+              489
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 477
+        }
+      }
+    },
+    "9307c44019202409cb01f17351a345912ab97ce13b18bf415791455fffa91f3f": {
+      "id": "sera-ember",
+      "bank": "reaction",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 328,
+          "height": 508,
+          "sourceCellPixelSha256": "7f3977df9b6c81e9a88117dcd7b90c54b67b71cd50463e7e7ee366c5436731bc",
+          "bootRegions": [
+            [
+              62,
+              417,
+              153,
+              508
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 497
+        },
+        "1": {
+          "reviewed": true,
+          "width": 326,
+          "height": 508,
+          "sourceCellPixelSha256": "6cb51b2ad4f7d08374031ebcd0b84807fc16a3e95e156c6ccdb9cae5844992c3",
+          "bootRegions": [
+            [
+              60,
+              417,
+              151,
+              508
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 497
+        },
+        "2": {
+          "reviewed": true,
+          "width": 330,
+          "height": 505,
+          "sourceCellPixelSha256": "8de9dc6078382d709c172b38e7b747d8bdec123dd969f79e6c42022e7db0f486",
+          "bootRegions": [
+            [
+              63,
+              413,
+              154,
+              505
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 493
+        },
+        "3": {
+          "reviewed": true,
+          "width": 321,
+          "height": 507,
+          "sourceCellPixelSha256": "18785969ff50d98495770392be0c483adcad02d59b1073fd61a3290049ae7b65",
+          "bootRegions": [
+            [
+              54,
+              415,
+              145,
+              507
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 495
+        },
+        "4": {
+          "reviewed": true,
+          "width": 311,
+          "height": 482,
+          "sourceCellPixelSha256": "2b47498a663aaae36a633a28ec0a824b73ebde8dcdf3517c6101eab5bdca8765",
+          "bootRegions": [
+            [
+              67,
+              391,
+              158,
+              482
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 471
+        },
+        "5": {
+          "reviewed": true,
+          "width": 321,
+          "height": 457,
+          "sourceCellPixelSha256": "5a3ae94a3da2064e0a33a1a2849349cedcb2dc99d22a513feb17823e3dde3044",
+          "bootRegions": [
+            [
+              87,
+              366,
+              178,
+              457
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 446
+        },
+        "6": {
+          "reviewed": true,
+          "width": 344,
+          "height": 446,
+          "sourceCellPixelSha256": "a92c7580ceb9788f564fb05e9f1f3ed37da55cf3f152e296a28d15020d224123",
+          "bootRegions": [
+            [
+              91,
+              355,
+              182,
+              446
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 435
+        },
+        "7": {
+          "reviewed": true,
+          "width": 384,
+          "height": 284,
+          "sourceCellPixelSha256": "7c8d5a28581f27ff5ee48bdd68952ed66c728ef7c148295c14285bd63146d67e",
+          "bootRegions": [
+            [
+              0,
+              183,
+              384,
+              284
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "grounded-body",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 273
+        }
+      }
+    },
+    "456638d535d742b963dab700e842650263e3f8e5e1919ee882d016cfaea77ae5": {
+      "id": "sera-ember",
+      "bank": "combo0",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 302,
+          "height": 491,
+          "sourceCellPixelSha256": "e3f7a34cd971db5b224a297374742e7615d1c164de3ff49435f91d5cfff84648",
+          "bootRegions": [
+            [
+              40,
+              394,
+              131,
+              491
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 479
+        },
+        "1": {
+          "reviewed": true,
+          "width": 322,
+          "height": 482,
+          "sourceCellPixelSha256": "018e2c549b3c8365a82c0615fb07121e714a4ac3fe26bd98cc840383b9e1e719",
+          "bootRegions": [
+            [
+              57,
+              390,
+              148,
+              482
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 470
+        },
+        "2": {
+          "reviewed": true,
+          "width": 326,
+          "height": 470,
+          "sourceCellPixelSha256": "7f728ce6582375cf485f9d726d66eabed5b73848383c0930d3dec82e1972f583",
+          "bootRegions": [
+            [
+              50,
+              377,
+              141,
+              470
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 457
+        },
+        "3": {
+          "reviewed": true,
+          "width": 367,
+          "height": 452,
+          "sourceCellPixelSha256": "55b888051816e1837848f52e0587465827078047289be06f89ec517acbb176c2",
+          "bootRegions": [
+            [
+              61,
+              360,
+              152,
+              452
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 440
+        },
+        "4": {
+          "reviewed": true,
+          "width": 366,
+          "height": 462,
+          "sourceCellPixelSha256": "f514856c5e6b8f12219189a5e4243470855691c2eb6243ae143fbe1b49c58f0a",
+          "bootRegions": [
+            [
+              59,
+              370,
+              150,
+              462
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 450
+        },
+        "5": {
+          "reviewed": true,
+          "width": 331,
+          "height": 468,
+          "sourceCellPixelSha256": "e7914c6281aa620b0de3e3cc10cdf377ac470c98768264c612b27174e60b53ed",
+          "bootRegions": [
+            [
+              59,
+              373,
+              150,
+              468
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 453
+        },
+        "6": {
+          "reviewed": true,
+          "width": 319,
+          "height": 478,
+          "sourceCellPixelSha256": "50164c4adfb866b9cd5ce351489fca816545fbab2871ca263baefafaf539050b",
+          "bootRegions": [
+            [
+              57,
+              385,
+              148,
+              478
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 465
+        },
+        "7": {
+          "reviewed": true,
+          "width": 306,
+          "height": 494,
+          "sourceCellPixelSha256": "0a9ad8f6b634b1310ce87c1ef2d003741844d474d077be5509672db50fd96e83",
+          "bootRegions": [
+            [
+              56,
+              399,
+              147,
+              494
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 479
+        }
+      }
+    },
+    "813aa34cea46f97b2ba3c2f91d275af80b1b10e12a2288ca896a75fa9b016585": {
+      "id": "sera-ember",
+      "bank": "combo1",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 282,
+          "height": 463,
+          "sourceCellPixelSha256": "f3747cf0f2e77f7ec69fecdf6ca16ae09a78c5de388ec4af56a542c2acd7afea",
+          "bootRegions": [
+            [
+              51,
+              372,
+              142,
+              463
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 452
+        },
+        "1": {
+          "reviewed": true,
+          "width": 262,
+          "height": 452,
+          "sourceCellPixelSha256": "dfc3a69dd3301974d47ae1f2598dbc5dbbe9e0412cccd4a304a06c218d0adbd1",
+          "bootRegions": [
+            [
+              52,
+              361,
+              143,
+              452
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 441
+        },
+        "2": {
+          "reviewed": true,
+          "width": 287,
+          "height": 442,
+          "sourceCellPixelSha256": "5a463be20fe56f7dc922d38ed8a203e91a63f9f675e6ece861e22f86faa6e63c",
+          "bootRegions": [
+            [
+              55,
+              351,
+              146,
+              442
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 431
+        },
+        "3": {
+          "reviewed": true,
+          "width": 331,
+          "height": 447,
+          "sourceCellPixelSha256": "c8363b3c6d2f4c4cd228bc464a3320c192bb5b34de3a225cd87d245585de8ed5",
+          "bootRegions": [
+            [
+              67,
+              356,
+              158,
+              447
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 436
+        },
+        "4": {
+          "reviewed": true,
+          "width": 330,
+          "height": 449,
+          "sourceCellPixelSha256": "990e4f93efde35fc45fc579e2d3a8de1f30c485827e647104758cefa47d3129b",
+          "bootRegions": [
+            [
+              78,
+              357,
+              169,
+              449
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 437
+        },
+        "5": {
+          "reviewed": true,
+          "width": 295,
+          "height": 447,
+          "sourceCellPixelSha256": "0643f59a9aa7d58f8ef2aa7e1711ce3f70eb564962fd8cd1c3b994afaf7ca297",
+          "bootRegions": [
+            [
+              60,
+              355,
+              151,
+              447
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 435
+        },
+        "6": {
+          "reviewed": true,
+          "width": 286,
+          "height": 458,
+          "sourceCellPixelSha256": "57a74f04600c8d0180269c9951e58aa6677e8e5ff627885b59c980dabad4c8e4",
+          "bootRegions": [
+            [
+              54,
+              360,
+              145,
+              458
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 447
+        },
+        "7": {
+          "reviewed": true,
+          "width": 289,
+          "height": 464,
+          "sourceCellPixelSha256": "3ddcb1711a2774fedad0f9bf4f920abaed80223d28e6cfc7463bc72645c88ef2",
+          "bootRegions": [
+            [
+              48,
+              371,
+              139,
+              464
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 453
+        }
+      }
+    },
+    "46a86b409a9cda903f588739f7249b43698fdb7b4e511e6ad909e1bb841cc0f1": {
+      "id": "sera-ember",
+      "bank": "combo2",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 294,
+          "height": 489,
+          "sourceCellPixelSha256": "a69fe277737fec148934ff1752cb7d4ec1a7d01198e4f5cfccd7dbd06c460572",
+          "bootRegions": [
+            [
+              185,
+              392,
+              276,
+              489
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 472
+        },
+        "1": {
+          "reviewed": true,
+          "width": 316,
+          "height": 482,
+          "sourceCellPixelSha256": "1506e19d71994fce1858ba3b0ab6e72a8f5cc9e97da06669acb9af7794c1e4b8",
+          "bootRegions": [
+            [
+              58,
+              390,
+              149,
+              482
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 470
+        },
+        "2": {
+          "reviewed": true,
+          "width": 323,
+          "height": 468,
+          "sourceCellPixelSha256": "df78ebc0d92328b55b4442571bad18d6f04b1999315aa364804839aca4c1f0b5",
+          "bootRegions": [
+            [
+              61,
+              376,
+              152,
+              468
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 456
+        },
+        "3": {
+          "reviewed": true,
+          "width": 360,
+          "height": 450,
+          "sourceCellPixelSha256": "76199f1a73b71548a13fbe3f092c652d7f8938201634784895a8f3f32e79e107",
+          "bootRegions": [
+            [
+              57,
+              358,
+              148,
+              450
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 438
+        },
+        "4": {
+          "reviewed": true,
+          "width": 359,
+          "height": 454,
+          "sourceCellPixelSha256": "29c7bfd5c6dcd3925625f7967c5d0c158d6bb62f881acc11bb8680d4f4904eee",
+          "bootRegions": [
+            [
+              57,
+              362,
+              148,
+              454
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 442
+        },
+        "5": {
+          "reviewed": true,
+          "width": 315,
+          "height": 469,
+          "sourceCellPixelSha256": "46a87f6223cee5299cc42b0e7ec31527d798eb902e021433f08d33c5a8460434",
+          "bootRegions": [
+            [
+              66,
+              378,
+              157,
+              469
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 458
+        },
+        "6": {
+          "reviewed": true,
+          "width": 298,
+          "height": 482,
+          "sourceCellPixelSha256": "e7b1fba0d9e2d61a186040d10a8b4a6332ce9bbe28f94dc72d4587a7802cdb89",
+          "bootRegions": [
+            [
+              60,
+              391,
+              151,
+              482
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 471
+        },
+        "7": {
+          "reviewed": true,
+          "width": 308,
+          "height": 488,
+          "sourceCellPixelSha256": "2ff0ecc04569d2d27188b38fb7df9f6063772327f947f4696be2f5465f73110e",
+          "bootRegions": [
+            [
+              62,
+              397,
+              153,
+              488
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 477
+        }
+      }
+    },
+    "0224334581932c7c2e5c2a507b064a145d1f59edd6f74a82218da926028faa6a": {
+      "id": "sera-ember",
+      "bank": "cast",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 316,
+          "height": 493,
+          "sourceCellPixelSha256": "6988118d5bca97ec7179ab160f3a7da6dec170bb677547fbe5f8ac24682dd618",
+          "bootRegions": [
+            [
+              64,
+              401,
+              155,
+              493
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 481
+        },
+        "1": {
+          "reviewed": true,
+          "width": 315,
+          "height": 480,
+          "sourceCellPixelSha256": "e130e09a18bc783e146e4c525b529450e6153a0f6adf7f46c4cc7571b97b5058",
+          "bootRegions": [
+            [
+              63,
+              388,
+              154,
+              480
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 468
+        },
+        "2": {
+          "reviewed": true,
+          "width": 319,
+          "height": 454,
+          "sourceCellPixelSha256": "02161618e718933ff6f3412a930757dde75162a99111f86871d46329e488a3e8",
+          "bootRegions": [
+            [
+              73,
+              363,
+              164,
+              454
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 443
+        },
+        "3": {
+          "reviewed": true,
+          "width": 314,
+          "height": 431,
+          "sourceCellPixelSha256": "3a4cf90f4448878992b5e458e8a62192a935b4b8ba69721924a0e2d7f664f522",
+          "bootRegions": [
+            [
+              73,
+              338,
+              164,
+              431
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 418
+        },
+        "4": {
+          "reviewed": true,
+          "width": 319,
+          "height": 456,
+          "sourceCellPixelSha256": "5014d0328096459b863bd0b9fef0c1e423aff625718a5d3f463c297ab386045e",
+          "bootRegions": [
+            [
+              71,
+              364,
+              162,
+              456
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 444
+        },
+        "5": {
+          "reviewed": true,
+          "width": 321,
+          "height": 475,
+          "sourceCellPixelSha256": "371f3815296410e78bebf042c01e4db82e2e97387832e35d0b9e0c293df6d96f",
+          "bootRegions": [
+            [
+              71,
+              384,
+              162,
+              475
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 464
+        },
+        "6": {
+          "reviewed": true,
+          "width": 319,
+          "height": 485,
+          "sourceCellPixelSha256": "49daf1809732fe97cbaa966832d1beeab9bce9fbf57459179a6b64339db0275d",
+          "bootRegions": [
+            [
+              55,
+              391,
+              146,
+              485
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 473
+        },
+        "7": {
+          "reviewed": true,
+          "width": 312,
+          "height": 491,
+          "sourceCellPixelSha256": "39240f7cd72a0f52891744190f08a1def63aeb757187b9d318db1d327d05990b",
+          "bootRegions": [
+            [
+              62,
+              400,
+              153,
+              491
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 480
+        }
+      }
+    },
+    "d08c95fc9e2959e9c6082b2975f428f455f34e6f465120f1cb64f3162ca8f1c3": {
+      "id": "sera-lunar",
+      "bank": "reaction",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 315,
+          "height": 488,
+          "sourceCellPixelSha256": "b8433c8b6ae608b4ff670f05a390a52c3abf43b4a4861228d26e9a6fac8c586e",
+          "bootRegions": [
+            [
+              63,
+              395,
+              154,
+              488
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 477
+        },
+        "1": {
+          "reviewed": true,
+          "width": 315,
+          "height": 488,
+          "sourceCellPixelSha256": "06abe9fb619ab9c6491a666f57c9a509909f2fb025aa22c0fe475fe2251729ea",
+          "bootRegions": [
+            [
+              60,
+              396,
+              151,
+              488
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 477
+        },
+        "2": {
+          "reviewed": true,
+          "width": 314,
+          "height": 488,
+          "sourceCellPixelSha256": "38c2be8ab7e912cfd9877a5b049b079482b33759bfd3be7e3150542128ed1790",
+          "bootRegions": [
+            [
+              53,
+              397,
+              144,
+              488
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 477
+        },
+        "3": {
+          "reviewed": true,
+          "width": 314,
+          "height": 488,
+          "sourceCellPixelSha256": "369cd42355259f5fbba05fc54e1e286f7e02e42dcc380273e6c74b00e2089fe2",
+          "bootRegions": [
+            [
+              52,
+              396,
+              143,
+              488
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 477
+        },
+        "4": {
+          "reviewed": true,
+          "width": 292,
+          "height": 488,
+          "sourceCellPixelSha256": "ce82b96fc32c2fbfb730a23436f5fc7b7c297366645717eeb5fd064b3773e593",
+          "bootRegions": [
+            [
+              57,
+              397,
+              148,
+              488
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 477
+        },
+        "5": {
+          "reviewed": true,
+          "width": 305,
+          "height": 462,
+          "sourceCellPixelSha256": "6cf2a5f70635d6484a8722eee42c35ba3b06a0691a81ea9954fd1418c74e163a",
+          "bootRegions": [
+            [
+              73,
+              371,
+              164,
+              462
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 451
+        },
+        "6": {
+          "reviewed": true,
+          "width": 353,
+          "height": 429,
+          "sourceCellPixelSha256": "8fcc4d42c16c0340bd82eedf1db77eb84acb456fbb6f42414ccd72d6b41b1d00",
+          "bootRegions": [
+            [
+              67,
+              338,
+              158,
+              429
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 418
+        },
+        "7": {
+          "reviewed": true,
+          "width": 422,
+          "height": 278,
+          "sourceCellPixelSha256": "0da49ba028978b5a95439ca2a10a517babc344fcc198cf5f409397ab65fe086e",
+          "bootRegions": [
+            [
+              0,
+              176,
+              422,
+              278
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "grounded-body",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 266
+        }
+      }
+    },
+    "bc58c91bd205ea951f0ff6b1ee8fc073c0d939442e896f79be60e6b0606131f7": {
+      "id": "sera-lunar",
+      "bank": "combo0",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 290,
+          "height": 477,
+          "sourceCellPixelSha256": "29bef91890c31af420e304ff9f64cad3c2a2049c59ac199a2fa994487c9d3f44",
+          "bootRegions": [
+            [
+              54,
+              385,
+              145,
+              477
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 465
+        },
+        "1": {
+          "reviewed": true,
+          "width": 284,
+          "height": 471,
+          "sourceCellPixelSha256": "e5429ca1734691f6e54b3757bdf0cfe2a8b7aef22b96db846e8dc7c07e4cb173",
+          "bootRegions": [
+            [
+              55,
+              380,
+              146,
+              471
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 460
+        },
+        "2": {
+          "reviewed": true,
+          "width": 304,
+          "height": 460,
+          "sourceCellPixelSha256": "4372e0d37ad89c8b735e631840bc8d3118e3c2a8a37b462543c682ce92fff660",
+          "bootRegions": [
+            [
+              61,
+              369,
+              152,
+              460
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 449
+        },
+        "3": {
+          "reviewed": true,
+          "width": 375,
+          "height": 446,
+          "sourceCellPixelSha256": "28dbc179531413ede9aaf508ad35b61d546e275d591eb9fa24ab608a477828c6",
+          "bootRegions": [
+            [
+              84,
+              354,
+              175,
+              446
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 434
+        },
+        "4": {
+          "reviewed": true,
+          "width": 388,
+          "height": 444,
+          "sourceCellPixelSha256": "89dc148bcb084f4f74188dc0cca8d669830f454357414488c569dd872e5ab7b0",
+          "bootRegions": [
+            [
+              86,
+              352,
+              177,
+              444
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 432
+        },
+        "5": {
+          "reviewed": true,
+          "width": 367,
+          "height": 446,
+          "sourceCellPixelSha256": "a4035fe5b664b13b28c57267c0685f33a8804f94a7c0b325e8bc5d2ceba6f79a",
+          "bootRegions": [
+            [
+              82,
+              354,
+              173,
+              446
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 434
+        },
+        "6": {
+          "reviewed": true,
+          "width": 295,
+          "height": 469,
+          "sourceCellPixelSha256": "af633d1c4aa34f515f5d72879d3f063848b58948930cc19f4d180bb86fa9573d",
+          "bootRegions": [
+            [
+              68,
+              377,
+              159,
+              469
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 457
+        },
+        "7": {
+          "reviewed": true,
+          "width": 303,
+          "height": 477,
+          "sourceCellPixelSha256": "3a01af36745b6847ef8390935e312dd229b8636e49746b8b998aa8c6d6d64c25",
+          "bootRegions": [
+            [
+              59,
+              385,
+              150,
+              477
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 465
+        }
+      }
+    },
+    "fa6dc9497fafc636189e928ef252202685ff3c8d0adc13b0ee1fd8e92c38192a": {
+      "id": "sera-lunar",
+      "bank": "combo1",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 288,
+          "height": 485,
+          "sourceCellPixelSha256": "beb619abb0d46593c94464e9cb1ce32f6c9c44f720ebcb0e0aef864fea4b1042",
+          "bootRegions": [
+            [
+              168,
+              387,
+              259,
+              485
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 467
+        },
+        "1": {
+          "reviewed": true,
+          "width": 279,
+          "height": 484,
+          "sourceCellPixelSha256": "fcc269a5b4f05bfaef316cd6faf4de4cc44679be6bacff55ace9e5a05f99b953",
+          "bootRegions": [
+            [
+              43,
+              393,
+              134,
+              484
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 473
+        },
+        "2": {
+          "reviewed": true,
+          "width": 302,
+          "height": 485,
+          "sourceCellPixelSha256": "b693d0820f6880faf446bbaf7c4e81d0c86eb72e9c91de596471cc77d1aeda3e",
+          "bootRegions": [
+            [
+              46,
+              394,
+              137,
+              485
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 474
+        },
+        "3": {
+          "reviewed": true,
+          "width": 351,
+          "height": 477,
+          "sourceCellPixelSha256": "a15f37f44428417eb1e144d70075b16678367c5c7bdfd10a43c971fabee7e008",
+          "bootRegions": [
+            [
+              57,
+              385,
+              148,
+              477
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 465
+        },
+        "4": {
+          "reviewed": true,
+          "width": 324,
+          "height": 488,
+          "sourceCellPixelSha256": "624416ac5666d3d45cceb17231dc75c2189084c993991587c42cc3c0cfee2d0f",
+          "bootRegions": [
+            [
+              60,
+              397,
+              151,
+              488
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 477
+        },
+        "5": {
+          "reviewed": true,
+          "width": 300,
+          "height": 473,
+          "sourceCellPixelSha256": "0fa7e7d4fb720ffb5967f7bdf3103f4d153860e7331fead8c1585bd74c153cf1",
+          "bootRegions": [
+            [
+              60,
+              382,
+              151,
+              473
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 462
+        },
+        "6": {
+          "reviewed": true,
+          "width": 272,
+          "height": 479,
+          "sourceCellPixelSha256": "58bf31a38880b6d74b243d54889708f7f10e6e3018df9939f6060db075699f66",
+          "bootRegions": [
+            [
+              49,
+              388,
+              140,
+              479
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 468
+        },
+        "7": {
+          "reviewed": true,
+          "width": 289,
+          "height": 485,
+          "sourceCellPixelSha256": "9b199babb7f98b62de8cb8615488d0d147cee9c32f318c6492caa4428dc9a458",
+          "bootRegions": [
+            [
+              49,
+              388,
+              140,
+              485
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 474
+        }
+      }
+    },
+    "bb2a7d9b8e91d4148273693f7ca0a5092e977cfba1896657392726535bcca781": {
+      "id": "sera-lunar",
+      "bank": "combo2",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 298,
+          "height": 486,
+          "sourceCellPixelSha256": "c18089c74d383ae49a8dc34fab32a1573bd1b4f051ecbffde49a25c6c089dab1",
+          "bootRegions": [
+            [
+              47,
+              393,
+              138,
+              486
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 473
+        },
+        "1": {
+          "reviewed": true,
+          "width": 294,
+          "height": 472,
+          "sourceCellPixelSha256": "5077c58570832b19c61c26fa2169a09461ee3ddbcd6b36f634428cb864c4c2f0",
+          "bootRegions": [
+            [
+              48,
+              380,
+              139,
+              472
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 460
+        },
+        "2": {
+          "reviewed": true,
+          "width": 295,
+          "height": 458,
+          "sourceCellPixelSha256": "db73aa180c2d77d2c3375878a0226bd46b47f23ac2a2a42253dda9edc43c6d6a",
+          "bootRegions": [
+            [
+              29,
+              366,
+              120,
+              458
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 446
+        },
+        "3": {
+          "reviewed": true,
+          "width": 382,
+          "height": 435,
+          "sourceCellPixelSha256": "283072a2ace01ffadadb4b818c37a8081173aff45fa31027b079da76a7ad167c",
+          "bootRegions": [
+            [
+              30,
+              343,
+              121,
+              435
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 423
+        },
+        "4": {
+          "reviewed": true,
+          "width": 386,
+          "height": 433,
+          "sourceCellPixelSha256": "f5b5ea6e0870cf69f4f30146639e9cd838ee1d69f16d90e745d7c0e0bc078025",
+          "bootRegions": [
+            [
+              26,
+              341,
+              117,
+              433
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 421
+        },
+        "5": {
+          "reviewed": true,
+          "width": 351,
+          "height": 462,
+          "sourceCellPixelSha256": "204e027450891685bb2d79b223908b62f7483fd9a764fea06c4cc0c837365c13",
+          "bootRegions": [
+            [
+              36,
+              370,
+              127,
+              462
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 450
+        },
+        "6": {
+          "reviewed": true,
+          "width": 301,
+          "height": 479,
+          "sourceCellPixelSha256": "ae4880fcd2dac0ce2ef33c4ec1ccb4051895e95793dfa6e30dc395be7247d918",
+          "bootRegions": [
+            [
+              39,
+              387,
+              130,
+              479
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 467
+        },
+        "7": {
+          "reviewed": true,
+          "width": 300,
+          "height": 485,
+          "sourceCellPixelSha256": "5ac1d8fe469e5189ed3947052e118b2ba4c27d382d0d19907ac42436a6432f93",
+          "bootRegions": [
+            [
+              50,
+              393,
+              141,
+              485
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 473
+        }
+      }
+    },
+    "28bbedfb15e329da17538e86bda4ae46daa3431aab89da285628c70ce3b88f43": {
+      "id": "sera-lunar",
+      "bank": "cast",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 292,
+          "height": 485,
+          "sourceCellPixelSha256": "4c24da648d17dec6f51d1104986d0d5899190cea665403e5656471c5ca1e73b6",
+          "bootRegions": [
+            [
+              167,
+              387,
+              258,
+              485
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 467
+        },
+        "1": {
+          "reviewed": true,
+          "width": 295,
+          "height": 477,
+          "sourceCellPixelSha256": "d00ce1e1475670681100857ff9d34d2ce91f3cd83d316ba2a61fbcb02db2eb99",
+          "bootRegions": [
+            [
+              55,
+              385,
+              146,
+              477
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 465
+        },
+        "2": {
+          "reviewed": true,
+          "width": 298,
+          "height": 466,
+          "sourceCellPixelSha256": "be6d7198099778603eb7b7d58eea85326a9ce65ae7ce853f41f36411c2362d9a",
+          "bootRegions": [
+            [
+              53,
+              375,
+              144,
+              466
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 455
+        },
+        "3": {
+          "reviewed": true,
+          "width": 349,
+          "height": 457,
+          "sourceCellPixelSha256": "a0800a7c72cdb3d9b3710395b55c167542028075a5f980866985db7f3bd4d094",
+          "bootRegions": [
+            [
+              53,
+              366,
+              144,
+              457
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 446
+        },
+        "4": {
+          "reviewed": true,
+          "width": 375,
+          "height": 456,
+          "sourceCellPixelSha256": "37a3c6c26246a7182f9e997d43556cdd01763c996516582e975e50372118384d",
+          "bootRegions": [
+            [
+              54,
+              364,
+              145,
+              456
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 444
+        },
+        "5": {
+          "reviewed": true,
+          "width": 344,
+          "height": 461,
+          "sourceCellPixelSha256": "a6ce3269f4a226aa7c2e2bd203719765aa18c001bacbbd1d8e7105eb0506d467",
+          "bootRegions": [
+            [
+              56,
+              370,
+              147,
+              461
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 450
+        },
+        "6": {
+          "reviewed": true,
+          "width": 303,
+          "height": 474,
+          "sourceCellPixelSha256": "2e5c5132e3cea7b48a1fef46715f4a55e6c61106aa12423e6873c9f45b253700",
+          "bootRegions": [
+            [
+              59,
+              383,
+              150,
+              474
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 463
+        },
+        "7": {
+          "reviewed": true,
+          "width": 294,
+          "height": 487,
+          "sourceCellPixelSha256": "e62262859ebbab8ac498204afde5048e8710423fd276f63120bfea879643e631",
+          "bootRegions": [
+            [
+              58,
+              395,
+              149,
+              487
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 475
+        }
+      }
+    },
+    "f6a92dc4782871280aa76ba90922780147778dd78c66a33fb110e6675ee74ff0": {
+      "id": "sera-aurora",
+      "bank": "reaction",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 291,
+          "height": 495,
+          "sourceCellPixelSha256": "967e5d960f8ef8c340c12e2843773ca7090ab58c2f5b070632ba0db15141839d",
+          "bootRegions": [
+            [
+              32,
+              403,
+              123,
+              495
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 483
+        },
+        "1": {
+          "reviewed": true,
+          "width": 291,
+          "height": 496,
+          "sourceCellPixelSha256": "e1f941774d4d20f1b1b0f3290d9f9eabb20cc043df0332318b12f7527e4ba31b",
+          "bootRegions": [
+            [
+              34,
+              404,
+              125,
+              496
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 484
+        },
+        "2": {
+          "reviewed": true,
+          "width": 289,
+          "height": 495,
+          "sourceCellPixelSha256": "8468437285ccd5d77202742fdb6797e32bfda46068461c8e8d7e92e0f8996d69",
+          "bootRegions": [
+            [
+              35,
+              403,
+              126,
+              495
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 483
+        },
+        "3": {
+          "reviewed": true,
+          "width": 285,
+          "height": 494,
+          "sourceCellPixelSha256": "f4b339463501f8838b9e161251a44d8bc67b4bb8abcdb187c1a60f4a01c3fef4",
+          "bootRegions": [
+            [
+              31,
+              402,
+              122,
+              494
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 482
+        },
+        "4": {
+          "reviewed": true,
+          "width": 268,
+          "height": 497,
+          "sourceCellPixelSha256": "dbdd4083f26e239bb54bea2ec064aadd0e8fa77ba7b1a30600a72f45da32f147",
+          "bootRegions": [
+            [
+              25,
+              405,
+              116,
+              497
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 485
+        },
+        "5": {
+          "reviewed": true,
+          "width": 274,
+          "height": 485,
+          "sourceCellPixelSha256": "1cef8711aaf4101b927cb8aefeeeefd35a07d93096cfd4b43e8f268747af7923",
+          "bootRegions": [
+            [
+              36,
+              394,
+              127,
+              485
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 474
+        },
+        "6": {
+          "reviewed": true,
+          "width": 304,
+          "height": 453,
+          "sourceCellPixelSha256": "e42e881ca3400b6f9239ac14f5e5c6b892659574e62562d794126995d3cbdfa8",
+          "bootRegions": [
+            [
+              41,
+              362,
+              132,
+              453
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 442
+        },
+        "7": {
+          "reviewed": true,
+          "width": 368,
+          "height": 274,
+          "sourceCellPixelSha256": "7bfc98901ce856db5b752dd81dcbfab0b59a8314e275ac25e7cc0179e8820755",
+          "bootRegions": [
+            [
+              0,
+              173,
+              368,
+              274
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "grounded-body",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 263
+        }
+      }
+    },
+    "5732739ba682a05f40698e37529a6eb46889f1cac1fc426f506c56dc9b43a795": {
+      "id": "sera-aurora",
+      "bank": "combo0",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 252,
+          "height": 485,
+          "sourceCellPixelSha256": "aa431b627e236dd09ed9bb695211b15e51806a59f538f6448d8c0518b05dfd38",
+          "bootRegions": [
+            [
+              2,
+              390,
+              93,
+              485
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 470
+        },
+        "1": {
+          "reviewed": true,
+          "width": 247,
+          "height": 475,
+          "sourceCellPixelSha256": "b542daf93f747a1a1324d6e9f4a1c77052cab2134f8428c33b807b67ab67d60c",
+          "bootRegions": [
+            [
+              1,
+              380,
+              92,
+              475
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 460
+        },
+        "2": {
+          "reviewed": true,
+          "width": 291,
+          "height": 464,
+          "sourceCellPixelSha256": "cec4f36dc3d31029f167e7fc8d6a7ec61bc75a56be7f8d30d394fb8a81c3bdfe",
+          "bootRegions": [
+            [
+              2,
+              369,
+              93,
+              464
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 449
+        },
+        "3": {
+          "reviewed": true,
+          "width": 332,
+          "height": 439,
+          "sourceCellPixelSha256": "67994dc16917665de1d6aaf69828e71f672b8aeaa06a9c318595bf02f49abc64",
+          "bootRegions": [
+            [
+              0,
+              346,
+              87,
+              439
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 426
+        },
+        "4": {
+          "reviewed": true,
+          "width": 324,
+          "height": 455,
+          "sourceCellPixelSha256": "36182238d1483bcb7f7c4409538e4e98d943d6e67ae2c844338ecf9d730e17ef",
+          "bootRegions": [
+            [
+              15,
+              360,
+              106,
+              455
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 440
+        },
+        "5": {
+          "reviewed": true,
+          "width": 269,
+          "height": 466,
+          "sourceCellPixelSha256": "fcca42cb105f7713585ed559bdd9f6b2fd9bba2bf6ab861e9a62dd3dc1d6513e",
+          "bootRegions": [
+            [
+              14,
+              371,
+              105,
+              466
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 451
+        },
+        "6": {
+          "reviewed": true,
+          "width": 246,
+          "height": 484,
+          "sourceCellPixelSha256": "27d2a6682c9cb44a6e1cb58060af221bfb7b497f0572d62ebdde500f547a8c3e",
+          "bootRegions": [
+            [
+              6,
+              389,
+              97,
+              484
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 469
+        },
+        "7": {
+          "reviewed": true,
+          "width": 255,
+          "height": 490,
+          "sourceCellPixelSha256": "5ba8d77d3d4a06b8bff90391227ce5b183f84eebb586c7f837bd917304250ae4",
+          "bootRegions": [
+            [
+              5,
+              395,
+              96,
+              490
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 475
+        }
+      }
+    },
+    "9834acaaad95540eb8c43263f18e51194a783e9ffd676dfa8429605f2cd40f17": {
+      "id": "sera-aurora",
+      "bank": "combo1",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 255,
+          "height": 484,
+          "sourceCellPixelSha256": "399d2134da7da5fcd5c7bb0ac15b423b97ac2f0c19649d4b868cf7f8c168cad5",
+          "bootRegions": [
+            [
+              172,
+              392,
+              255,
+              484
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 472
+        },
+        "1": {
+          "reviewed": true,
+          "width": 247,
+          "height": 482,
+          "sourceCellPixelSha256": "e15ab9c08275d8c55eccc3e27df93a68e1fc2c43de95fab2c8a60a3e91946fe5",
+          "bootRegions": [
+            [
+              4,
+              391,
+              95,
+              482
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 471
+        },
+        "2": {
+          "reviewed": true,
+          "width": 247,
+          "height": 482,
+          "sourceCellPixelSha256": "fd2f5afa8a3a8d20d5c2b9e3f8b232b1fbd10bde4d4186c63145131e716ec238",
+          "bootRegions": [
+            [
+              0,
+              391,
+              87,
+              482
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 471
+        },
+        "3": {
+          "reviewed": true,
+          "width": 298,
+          "height": 478,
+          "sourceCellPixelSha256": "fe388ebcd5e32588e3bb21f56609c4bd9567037db5759c1bf8e2296dee332b2a",
+          "bootRegions": [
+            [
+              0,
+              386,
+              87,
+              478
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 466
+        },
+        "4": {
+          "reviewed": true,
+          "width": 315,
+          "height": 479,
+          "sourceCellPixelSha256": "e831bb1065a97d42d3e90e9313a7c4ab61d0ae817c89f01bbb9a894609e5456a",
+          "bootRegions": [
+            [
+              0,
+              387,
+              90,
+              479
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 467
+        },
+        "5": {
+          "reviewed": true,
+          "width": 295,
+          "height": 481,
+          "sourceCellPixelSha256": "1d3b0618a609f4d286c2635e524d305530d1467481bb434853ee2f29d73820a6",
+          "bootRegions": [
+            [
+              4,
+              390,
+              95,
+              481
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 470
+        },
+        "6": {
+          "reviewed": true,
+          "width": 266,
+          "height": 484,
+          "sourceCellPixelSha256": "d4e04cdcba369a7d593659fd218895cebba5dd901dd19c41ec146691e54fab2e",
+          "bootRegions": [
+            [
+              13,
+              393,
+              104,
+              484
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 473
+        },
+        "7": {
+          "reviewed": true,
+          "width": 255,
+          "height": 486,
+          "sourceCellPixelSha256": "b1a32fb3d5714c89c457333da7e954d11de5a338aad8804210328f1c6c8e65e9",
+          "bootRegions": [
+            [
+              13,
+              393,
+              104,
+              486
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 473
+        }
+      }
+    },
+    "d8af4d49d55d3b03efec148e63d08ba7f084db9bbe9d114abbc16db6e8be9c79": {
+      "id": "sera-aurora",
+      "bank": "combo2",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 245,
+          "height": 497,
+          "sourceCellPixelSha256": "7b89ae263d0087e61543c701de0ab44fbc2d56a07dd81e5fbe50ced287acc71e",
+          "bootRegions": [
+            [
+              14,
+              406,
+              105,
+              497
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 486
+        },
+        "1": {
+          "reviewed": true,
+          "width": 240,
+          "height": 492,
+          "sourceCellPixelSha256": "3dea773bde485cd47ff19ebe7412a17d86d7a18652b9b93589c3b5a1bd94f23e",
+          "bootRegions": [
+            [
+              11,
+              400,
+              102,
+              492
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 480
+        },
+        "2": {
+          "reviewed": true,
+          "width": 273,
+          "height": 484,
+          "sourceCellPixelSha256": "c45bdcc30097b81665abb92bc3ef781dd169865585e1a88977054e90b50e0b25",
+          "bootRegions": [
+            [
+              8,
+              392,
+              99,
+              484
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 472
+        },
+        "3": {
+          "reviewed": true,
+          "width": 327,
+          "height": 463,
+          "sourceCellPixelSha256": "30df14b71eeb55f5e4331682fdaf8b127f419e0e0d729f35b35a0cdcce2d469a",
+          "bootRegions": [
+            [
+              204,
+              371,
+              295,
+              463
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 451
+        },
+        "4": {
+          "reviewed": true,
+          "width": 354,
+          "height": 457,
+          "sourceCellPixelSha256": "cde5cf0fc9b79b99c9ce1242eec14a2e88724baba7a194a863b55717b4fc9c33",
+          "bootRegions": [
+            [
+              0,
+              365,
+              81,
+              457
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 445
+        },
+        "5": {
+          "reviewed": true,
+          "width": 284,
+          "height": 466,
+          "sourceCellPixelSha256": "929cd05a56fe7752420e68f9942573c14173430b37ec23a22ddaae2125dfa3b8",
+          "bootRegions": [
+            [
+              0,
+              375,
+              84,
+              466
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 455
+        },
+        "6": {
+          "reviewed": true,
+          "width": 260,
+          "height": 486,
+          "sourceCellPixelSha256": "6b990da082000b3fcba3968e6c681ee26d2cfaa3481986a0985a7e26329de062",
+          "bootRegions": [
+            [
+              7,
+              394,
+              98,
+              486
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 474
+        },
+        "7": {
+          "reviewed": true,
+          "width": 246,
+          "height": 497,
+          "sourceCellPixelSha256": "91bcb3a9fdbb450816641882ac587919428c4c31007873b87c74465681191ed8",
+          "bootRegions": [
+            [
+              14,
+              405,
+              105,
+              497
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 485
+        }
+      }
+    },
+    "4cbe1b56c93f87b2d69b665e9b0838cfb23980d877082b4b7d1f4c71c47366e8": {
+      "id": "sera-aurora",
+      "bank": "cast",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 267,
+          "height": 506,
+          "sourceCellPixelSha256": "7ad83af02be696c6dc47b4efa94015ab4e9c367bb0ea6374951c5f14e3c8b2bf",
+          "bootRegions": [
+            [
+              18,
+              415,
+              109,
+              506
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 495
+        },
+        "1": {
+          "reviewed": true,
+          "width": 263,
+          "height": 498,
+          "sourceCellPixelSha256": "099acca1340094d46f4aa19a1304d5dc8cba565b474f28a11705a6bf4f9a5699",
+          "bootRegions": [
+            [
+              15,
+              406,
+              106,
+              498
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 486
+        },
+        "2": {
+          "reviewed": true,
+          "width": 282,
+          "height": 489,
+          "sourceCellPixelSha256": "50f80be8f5237572aedb47185a149805373a5f963f5d36140aafd547fde7d58b",
+          "bootRegions": [
+            [
+              18,
+              397,
+              109,
+              489
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 477
+        },
+        "3": {
+          "reviewed": true,
+          "width": 315,
+          "height": 472,
+          "sourceCellPixelSha256": "c0016ea8bbf6f82520d78aef2ce65e5533211a256e8c983d426f040a61688a32",
+          "bootRegions": [
+            [
+              36,
+              380,
+              127,
+              472
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 460
+        },
+        "4": {
+          "reviewed": true,
+          "width": 274,
+          "height": 471,
+          "sourceCellPixelSha256": "668799703d1d58510725a813713685bdbf53cd0d4feac796c8135c62a0be9537",
+          "bootRegions": [
+            [
+              15,
+              380,
+              106,
+              471
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 460
+        },
+        "5": {
+          "reviewed": true,
+          "width": 277,
+          "height": 491,
+          "sourceCellPixelSha256": "c4a7385a54e520002b979c1a4c2dc32146c20ddf0a838745db522aa8d94db919",
+          "bootRegions": [
+            [
+              13,
+              400,
+              104,
+              491
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 480
+        },
+        "6": {
+          "reviewed": true,
+          "width": 269,
+          "height": 500,
+          "sourceCellPixelSha256": "ebb3219643050ff7ba053a5c156e2cf9d4e1a76e68283cd20d1c4f084356dd42",
+          "bootRegions": [
+            [
+              13,
+              409,
+              104,
+              500
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 489
+        },
+        "7": {
+          "reviewed": true,
+          "width": 265,
+          "height": 506,
+          "sourceCellPixelSha256": "5491617ff937919d8c95335fe7131fd2f69090756973024708c218d53f6df6e8",
+          "bootRegions": [
+            [
+              15,
+              414,
+              106,
+              506
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 494
+        }
+      }
+    },
+    "2139b2d0c0bc2f02271fd7be29d7f8eef8b162b2d92c08236723f05ad723d4e0": {
+      "id": "sera-abyss",
+      "bank": "reaction",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 289,
+          "height": 490,
+          "sourceCellPixelSha256": "e3ee9dc019bf80be5c79318fb37368e8ae8d3db07a91ec7a8bb604f32285aeca",
+          "bootRegions": [
+            [
+              47,
+              398,
+              138,
+              490
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 478
+        },
+        "1": {
+          "reviewed": true,
+          "width": 287,
+          "height": 490,
+          "sourceCellPixelSha256": "d9117414ee25e5b824ba36ed3afd05d50ccc9a170ce88b5e8a44559c3fe26e31",
+          "bootRegions": [
+            [
+              46,
+              398,
+              137,
+              490
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 478
+        },
+        "2": {
+          "reviewed": true,
+          "width": 287,
+          "height": 490,
+          "sourceCellPixelSha256": "f37152f447b82aa888b7edd1ee5cc9edb0e1fc815fe0be9594bb77c34d1ee4f4",
+          "bootRegions": [
+            [
+              165,
+              387,
+              256,
+              490
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 467
+        },
+        "3": {
+          "reviewed": true,
+          "width": 288,
+          "height": 489,
+          "sourceCellPixelSha256": "b6749192a8408a3307b4175a58348781fbc2c57b9670ff7b703ff8731bd2de5d",
+          "bootRegions": [
+            [
+              47,
+              398,
+              138,
+              489
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 478
+        },
+        "4": {
+          "reviewed": true,
+          "width": 275,
+          "height": 483,
+          "sourceCellPixelSha256": "4a61a9ed3631cf8a79ba1bcd284bb8dbeb63a0f08b2022437434666666cb18f6",
+          "bootRegions": [
+            [
+              28,
+              392,
+              119,
+              483
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 472
+        },
+        "5": {
+          "reviewed": true,
+          "width": 325,
+          "height": 468,
+          "sourceCellPixelSha256": "11a7cb9e94f37dd4988189c37757bf6049945b21524b1ab5a7e7a36f45b166e6",
+          "bootRegions": [
+            [
+              66,
+              377,
+              157,
+              468
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 457
+        },
+        "6": {
+          "reviewed": true,
+          "width": 312,
+          "height": 465,
+          "sourceCellPixelSha256": "e56baa7f04145848d1ff02654390389c0a0f3c14dbadf81a0cfb501798b92b17",
+          "bootRegions": [
+            [
+              41,
+              373,
+              132,
+              465
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 453
+        },
+        "7": {
+          "reviewed": true,
+          "width": 370,
+          "height": 357,
+          "sourceCellPixelSha256": "39785bb7eff196645ff77f10566b300d1f7ffa2ed0f23ac122b56d021f2f5dbd",
+          "bootRegions": [
+            [
+              65,
+              285,
+              135,
+              345
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "grounded-body",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 336
+        }
+      }
+    },
+    "768f91c891e39a742c13310b85d374bd86e05fc24bf98c360dcf621ac172815c": {
+      "id": "sera-abyss",
+      "bank": "combo0",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 263,
+          "height": 505,
+          "sourceCellPixelSha256": "ce68d48e47317a6650f9caf5758cafa463a90db214a730c0fdd9e31e34a4cd56",
+          "bootRegions": [
+            [
+              31,
+              413,
+              122,
+              505
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 493
+        },
+        "1": {
+          "reviewed": true,
+          "width": 291,
+          "height": 492,
+          "sourceCellPixelSha256": "3da4312f7287e5cebe0dec0ea4e6ffbd9e641d9eb605a62da5a76d557a5eff8e",
+          "bootRegions": [
+            [
+              36,
+              401,
+              127,
+              492
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 481
+        },
+        "2": {
+          "reviewed": true,
+          "width": 344,
+          "height": 480,
+          "sourceCellPixelSha256": "ae95e7615d371c0bc2886c55f56224f67a5a4111fa643c3bce8862c0130873b0",
+          "bootRegions": [
+            [
+              48,
+              388,
+              139,
+              480
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 468
+        },
+        "3": {
+          "reviewed": true,
+          "width": 373,
+          "height": 461,
+          "sourceCellPixelSha256": "0f82a45099d0a93c36b5074833be90fc6ae5cca1d7731746a85b15e3e8620241",
+          "bootRegions": [
+            [
+              54,
+              369,
+              145,
+              461
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 449
+        },
+        "4": {
+          "reviewed": true,
+          "width": 364,
+          "height": 464,
+          "sourceCellPixelSha256": "5726e441810cb3cc951f9e9a1c38a236b4609d0be8a13ab32adebf806743a731",
+          "bootRegions": [
+            [
+              57,
+              373,
+              148,
+              464
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 453
+        },
+        "5": {
+          "reviewed": true,
+          "width": 295,
+          "height": 478,
+          "sourceCellPixelSha256": "8b679a80e771fc65188a045d18c8bc7131c35cd07654eec001c015617b7dd367",
+          "bootRegions": [
+            [
+              51,
+              386,
+              142,
+              478
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 466
+        },
+        "6": {
+          "reviewed": true,
+          "width": 273,
+          "height": 492,
+          "sourceCellPixelSha256": "85a7d9a0a2bd3232dabaf8e2c8c48472d6e050419a9034f720ba90d4e8494d2f",
+          "bootRegions": [
+            [
+              30,
+              401,
+              121,
+              492
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 481
+        },
+        "7": {
+          "reviewed": true,
+          "width": 265,
+          "height": 504,
+          "sourceCellPixelSha256": "aa39d28f120daaa7bc77d4cf8dc6b58f137ba03d19686f54468b34c3b0cf5193",
+          "bootRegions": [
+            [
+              150,
+              402,
+              241,
+              504
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 482
+        }
+      }
+    },
+    "229b3e3fe8f46eca46dc7cdc857d824aea123133acfe50dcdf6a600a1fd7e247": {
+      "id": "sera-abyss",
+      "bank": "combo1",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 249,
+          "height": 497,
+          "sourceCellPixelSha256": "1329c4fe0c23f2dd98b390c12f6167edd618d285bb5a3282d0d917d46c7f247f",
+          "bootRegions": [
+            [
+              27,
+              405,
+              118,
+              497
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 485
+        },
+        "1": {
+          "reviewed": true,
+          "width": 272,
+          "height": 484,
+          "sourceCellPixelSha256": "7c1a470fde6de5b2667666dffe69b768f1b78e49ea6f83cb87e679284332738d",
+          "bootRegions": [
+            [
+              23,
+              392,
+              114,
+              484
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 472
+        },
+        "2": {
+          "reviewed": true,
+          "width": 331,
+          "height": 473,
+          "sourceCellPixelSha256": "e0b0a63035e97ec0d83fb8f8b1dd831ce0fe8ade46019c50fac0a603e361e44b",
+          "bootRegions": [
+            [
+              38,
+              381,
+              129,
+              473
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 461
+        },
+        "3": {
+          "reviewed": true,
+          "width": 364,
+          "height": 463,
+          "sourceCellPixelSha256": "db8d91a41f6de41f399b8477c4666927d98dae61b8bd12e5cc266f2bafb9af6e",
+          "bootRegions": [
+            [
+              48,
+              370,
+              139,
+              463
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 450
+        },
+        "4": {
+          "reviewed": true,
+          "width": 359,
+          "height": 473,
+          "sourceCellPixelSha256": "03db60c04beb5d27b25a668869139aa391e50856ebcca56f571a46e1ecc21530",
+          "bootRegions": [
+            [
+              54,
+              381,
+              145,
+              473
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 461
+        },
+        "5": {
+          "reviewed": true,
+          "width": 320,
+          "height": 479,
+          "sourceCellPixelSha256": "b7a63f6ed5b22ad2b5b2475c6a012faaf28eea5dfedb3c566cc4f680787a6c9a",
+          "bootRegions": [
+            [
+              35,
+              387,
+              126,
+              479
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 467
+        },
+        "6": {
+          "reviewed": true,
+          "width": 265,
+          "height": 492,
+          "sourceCellPixelSha256": "88657c4c4ccc5a406fc2457ef17d5c507301fa5ca5e313ac51d09e3e85cdc556",
+          "bootRegions": [
+            [
+              24,
+              400,
+              115,
+              492
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 480
+        },
+        "7": {
+          "reviewed": true,
+          "width": 254,
+          "height": 498,
+          "sourceCellPixelSha256": "968d4c02f0299c5349df9a59fc68a937aef8ef244ec2744d346c71c3321a3957",
+          "bootRegions": [
+            [
+              31,
+              406,
+              122,
+              498
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 486
+        }
+      }
+    },
+    "811569ae1f146e2305b741d15d3b8835337274f118bfa36d16557b14f5a988f1": {
+      "id": "sera-abyss",
+      "bank": "combo2",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 269,
+          "height": 489,
+          "sourceCellPixelSha256": "ff108c7fbf6cfef83f08ec66f70fff74439afc4e69965de59171ec5b80c5bb4b",
+          "bootRegions": [
+            [
+              35,
+              395,
+              126,
+              489
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 476
+        },
+        "1": {
+          "reviewed": true,
+          "width": 253,
+          "height": 485,
+          "sourceCellPixelSha256": "154616a1461fd218e0e213d1eb506013fd5fe6c259074948dbd9be3c31c7aee3",
+          "bootRegions": [
+            [
+              141,
+              376,
+              232,
+              485
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 456
+        },
+        "2": {
+          "reviewed": true,
+          "width": 261,
+          "height": 477,
+          "sourceCellPixelSha256": "121dd3a0115eda4977788996ec6c86396e4f0c4b42509cfc1375899637b34ba8",
+          "bootRegions": [
+            [
+              22,
+              384,
+              113,
+              477
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 464
+        },
+        "3": {
+          "reviewed": true,
+          "width": 302,
+          "height": 476,
+          "sourceCellPixelSha256": "2609e9536c1bac703ce049e7f6d455833976f5d717b427c15effcc0758400437",
+          "bootRegions": [
+            [
+              26,
+              383,
+              117,
+              476
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 463
+        },
+        "4": {
+          "reviewed": true,
+          "width": 366,
+          "height": 471,
+          "sourceCellPixelSha256": "32fd803aadfdf40fff8222e73ae6eb5d0f8e10626c071e65dd7aa82e2e96416e",
+          "bootRegions": [
+            [
+              22,
+              378,
+              113,
+              471
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 458
+        },
+        "5": {
+          "reviewed": true,
+          "width": 334,
+          "height": 474,
+          "sourceCellPixelSha256": "3de53757d01c5fa8c44aebd8f1b0544e2802f2735863021898e992d32068d3e2",
+          "bootRegions": [
+            [
+              32,
+              381,
+              123,
+              474
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 461
+        },
+        "6": {
+          "reviewed": true,
+          "width": 284,
+          "height": 487,
+          "sourceCellPixelSha256": "5f244d445fbc48eb9445fa2233a60c68dc715d686ed3f8a3dba9a0aefa4744eb",
+          "bootRegions": [
+            [
+              25,
+              395,
+              116,
+              487
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 475
+        },
+        "7": {
+          "reviewed": true,
+          "width": 269,
+          "height": 489,
+          "sourceCellPixelSha256": "3afdf1b611b8bee40b3afae7f50cba5eea5772542413565929a80b1969c3bd54",
+          "bootRegions": [
+            [
+              158,
+              381,
+              249,
+              489
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 461
+        }
+      }
+    },
+    "b285062953106a2a779488007bee5f531a705067719dfe6c6ca90fd5a56be730": {
+      "id": "sera-abyss",
+      "bank": "cast",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 247,
+          "height": 481,
+          "sourceCellPixelSha256": "cffaef06ab9c1d45194bd22082905da307b14a60f714cdb3a3712c056a20fc64",
+          "bootRegions": [
+            [
+              137,
+              382,
+              228,
+              481
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 462
+        },
+        "1": {
+          "reviewed": true,
+          "width": 263,
+          "height": 469,
+          "sourceCellPixelSha256": "6f4fe600733e30f72a2214d6f4d7601900de926e79e669b28753ac328157e2b3",
+          "bootRegions": [
+            [
+              29,
+              378,
+              120,
+              469
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 458
+        },
+        "2": {
+          "reviewed": true,
+          "width": 280,
+          "height": 461,
+          "sourceCellPixelSha256": "b9b98145731d88c0876cbc11bdcf8667945b9a0992972d3bbddc2aec48e70d43",
+          "bootRegions": [
+            [
+              38,
+              370,
+              129,
+              461
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 450
+        },
+        "3": {
+          "reviewed": true,
+          "width": 302,
+          "height": 451,
+          "sourceCellPixelSha256": "cd263f6d0c94ecab54b9e8146e982dbf52212c29f4a78a8322d9a4dd0bebdae4",
+          "bootRegions": [
+            [
+              48,
+              360,
+              139,
+              451
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 440
+        },
+        "4": {
+          "reviewed": true,
+          "width": 305,
+          "height": 448,
+          "sourceCellPixelSha256": "c37e871940172a4f7f42ec3ee84e05c07565d24761f87dd9a60f0fd6a8b2f38d",
+          "bootRegions": [
+            [
+              48,
+              356,
+              139,
+              448
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 436
+        },
+        "5": {
+          "reviewed": true,
+          "width": 274,
+          "height": 454,
+          "sourceCellPixelSha256": "35d97984f64e7e920d2ea45134be821dffd967c97fc114e76cfc13066b385b04",
+          "bootRegions": [
+            [
+              41,
+              362,
+              132,
+              454
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 442
+        },
+        "6": {
+          "reviewed": true,
+          "width": 265,
+          "height": 468,
+          "sourceCellPixelSha256": "75b8f5ed0e7baa891251fc77001369379442288ab927a6a83db7f6df8f011844",
+          "bootRegions": [
+            [
+              36,
+              377,
+              127,
+              468
+            ]
+          ],
+          "rawIndex": 6,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 457
+        },
+        "7": {
+          "reviewed": true,
+          "width": 247,
+          "height": 479,
+          "sourceCellPixelSha256": "b5effa57e25f9bcea7db438a86e2b507f7d0313313c95b93b6c1edd5a02f5fea",
+          "bootRegions": [
+            [
+              138,
+              380,
+              229,
+              479
+            ]
+          ],
+          "rawIndex": 7,
+          "supportKind": "boot",
+          "note": "Five complete40-pose native body/contact sheets and magnified heel corrections visually checked; pistol excluded from Abyss down-state contact. Contact-only approval; anatomy and continuous motion remain unapproved.",
+          "sole": 460
         }
       }
     }
   },
-  "reviewNote": "All198 actual selected contact points were visually rechecked with green source-pixel markers after correcting the Aria11 robe false positive. Source and cell hashes remain binding."
+  "reviewNote": "All198 actual selected contact points were visually rechecked with green source-pixel markers after correcting the Aria11 robe false positive. Source and cell hashes remain binding.",
+  "historicalEvidence": [
+    {
+      "evidenceFile": "art-source/anatomy2206-grounded-boots-review.png",
+      "evidenceSha256": "075b5306f7c50d459b99c94167e88249dfac832409cdd220d9ce43f4cb887332"
+    },
+    {
+      "evidenceFile": "art-source/anatomy2206-motion-support-review.png",
+      "evidenceSha256": "41c7e01b268dfedbbbafad187d91afecfa6d0991eba6f346a97d5a52a71d76cf"
+    },
+    {
+      "evidenceFile": "art-source/anatomy2206-motion-support-review-41c7e01b268dfedb.png",
+      "evidenceSha256": "41c7e01b268dfedbbbafad187d91afecfa6d0991eba6f346a97d5a52a71d76cf"
+    },
+    {
+      "evidenceFile": "art-source/anatomy2206-paid-sera-support-b5fb9c275d9a1378.png",
+      "evidenceSha256": "b5fb9c275d9a1378b3dea5d46ebcab5614aac9c36ced3c6fcf8cb40a0e0e2865"
+    }
+  ],
+  "correctionsEvidence": {
+    "file": "art-source/anatomy2206-motion-support-corrections-5ad85a5e4148d669.png",
+    "sha256": "5ad85a5e4148d669b7de5350eeba0f26b463d57526497a5a602bc02765121ce9"
+  },
+  "supersededUnarchivedEvidence": [
+    {
+      "evidenceFile": "art-source/anatomy2206-motion-support-review.png",
+      "evidenceSha256": "1e4197e723cb01c964cd2d0788e5074c75f3253252c5d4aca190f679dcd2ba9c",
+      "scope": "Prior private QA image overwritten before immutable archival; not usable as visual proof. Raw source and source-pixel contact records retained; active sources are re-reviewed in current evidence."
+    }
+  ]
 }

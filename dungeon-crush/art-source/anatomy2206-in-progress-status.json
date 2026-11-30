@@ -195,6 +195,15 @@
       "preferred": 140
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-aurora-reaction-v18-head.json",
+      "id": "bane-aurora-reaction",
+      "rawSha256": "7694df57ab79265857f3056dee1741cbb099d9d1ea0b288ea9f7f0f9e6464d56",
+      "rawBytes": 2326369,
+      "approved": false,
+      "rejected": false,
+      "preferred": 200
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/bane-aurora-reaction.json",
       "id": "bane-aurora-reaction",
       "rawSha256": "8f7390980bcb92741d96b6b031526b4ce039fe707d62b7bf46109cfcd0759c9c",
@@ -456,6 +465,15 @@
       "preferred": 250
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-movement-dash-v16-head.json",
+      "id": "elian-movement-dash",
+      "rawSha256": "035b0533e2c966d51f2dcf7d94a5bb2ced25e7d9942e1990f054bc453d130569",
+      "rawBytes": 2346252,
+      "approved": false,
+      "rejected": false,
+      "preferred": 260
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/elian-movement-jump-v15-natural.json",
       "id": "elian-movement-jump",
       "rawSha256": "37dd2e8ec9941845373e070502b5bf0ad940d44dfc4a5ddaf413d4341b310097",
@@ -463,6 +481,24 @@
       "approved": false,
       "rejected": false,
       "preferred": 250
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-movement-jump-v16-head.json",
+      "id": "elian-movement-jump",
+      "rawSha256": "4d582c3e210430f7cb117add113224d8dfc83434ff7d8542093e96d1bfc4a1e1",
+      "rawBytes": 1903662,
+      "approved": false,
+      "rejected": false,
+      "preferred": 260
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-movement-jump-v17-head.json",
+      "id": "elian-movement-jump",
+      "rawSha256": "69dfbdb420bf29ae084439c3f64770b6a43da132069ebe8ac226b96dc874d4aa",
+      "rawBytes": 1610160,
+      "approved": false,
+      "rejected": false,
+      "preferred": 270
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/elian-noel-reaction-v12.json",
@@ -636,6 +672,15 @@
       "preferred": 210
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-locomotion-walk-v16-head.json",
+      "id": "kael-locomotion-walk",
+      "rawSha256": "7ebf1ee210fe68be66027ee305ad79e3e4aab6a6f2c66e584427d83814f922d8",
+      "rawBytes": 1294669,
+      "approved": false,
+      "rejected": false,
+      "preferred": 220
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-lunar-reaction.json",
       "id": "kael-lunar-reaction",
       "rawSha256": "7cf0ed559d4d0fcfa042384393023dfedfb0d11e5c93dc1a7fe38dea68a764be",
@@ -688,6 +733,15 @@
       "approved": false,
       "rejected": false,
       "preferred": 130
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-aurora-reaction-v18-head.json",
+      "id": "rin-aurora-reaction",
+      "rawSha256": "370923264a182d3faf466be73018a62efbcd76c38ad0a79a1185dbaf07a71968",
+      "rawBytes": 2440328,
+      "approved": false,
+      "rejected": false,
+      "preferred": 200
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/rin-aurora-reaction.json",
@@ -780,6 +834,15 @@
       "preferred": 150
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-ember-reaction-v18-head.json",
+      "id": "rin-ember-reaction",
+      "rawSha256": "7fd56bf202c03da514f5082d2c4c7a0765bd0c7cc78aefd79aca02df1a5622b7",
+      "rawBytes": 2486089,
+      "approved": false,
+      "rejected": false,
+      "preferred": 200
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/rin-ember-reaction.json",
       "id": "rin-ember-reaction",
       "rawSha256": "198b5f301ee3cdae82963b3e1aa0c4c0a3876e5dbc066527100621dc68690c85",
@@ -841,6 +904,15 @@
       "approved": false,
       "rejected": false,
       "preferred": 250
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-movement-dash-v16-head.json",
+      "id": "rin-movement-dash",
+      "rawSha256": "527bb70ce3e6aee6f1a534075de547efd71c78b3ab5f78900cc9d042fa27cb8b",
+      "rawBytes": 2425686,
+      "approved": false,
+      "rejected": false,
+      "preferred": 260
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/rin-movement-jump-v15-natural.json",
@@ -1111,6 +1183,15 @@
       "approved": false,
       "rejected": false,
       "preferred": 250
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-movement-jump-v18-head.json",
+      "id": "sera-movement-jump",
+      "rawSha256": "e48c136db09883e044c89483d3c85c1e6599a1069b8923faa174b6c49b7d3d2e",
+      "rawBytes": 2547344,
+      "approved": false,
+      "rejected": false,
+      "preferred": 260
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/sera-noel-combat-action0-v12.json",
@@ -8463,7 +8544,7 @@
     "realHeadControls": 5,
     "realHeadControlsPassed": true,
     "currentRuntimeHeadGatePassed": false,
-    "currentRuntimeFailure": "kael/combo0/0: actual head scale1.125, confidence0.8503 at fixed physical body height",
+    "currentRuntimeFailure": "Actual F9 Kael combo0 guard skull1.125 remains; no approved new hero integration yet.",
     "actualHeelControls": 2,
     "actualRobeFalsePositiveControlPassed": true,
     "correctedWeaponSourcesAllEightPosesReviewed": 7,
@@ -8486,6 +8567,32 @@
       },
       "source": "Actual offscreen Bane alpha pixels and live NPC DOM boxes; before failed, after passed.",
       "changes": "Nameplate offset only; NPC/player artwork and touch rectangles unchanged."
+    },
+    "actualAnkleFalsePositiveControls": 2,
+    "actualArmorAsFaceFalsePositiveControls": 3,
+    "actualHairAsPelvisControlPassed": true,
+    "sourceDensityTests": 8,
+    "paidSeraNewCombat": {
+      "poses": 160,
+      "reactionPoses": 40,
+      "fullBodiesAndWeaponIdentityVisuallyReviewed": true,
+      "contactsReviewed": true,
+      "standingGuardsMeasured": 40,
+      "standingBodyWithinThreePercent": true,
+      "standingSkullWithinTenPercent": true,
+      "remainingLowConfidenceHeadPoses": 58,
+      "wholeArtworkApproved": false
+    },
+    "basicCloseHeadReview": {
+      "flaggedPosesInspected": 123,
+      "sheetsInspected": 7,
+      "additionalDefectsFound": [
+        "Kael down-state knee-as-face",
+        "Bane down-state shoulder-as-face",
+        "Elian down-state shoulder-as-face",
+        "Sera airborne head smaller than idle at fixed physical scale"
+      ],
+      "wholeArtworkApproved": false
     }
   },
   "pending": [
@@ -8493,20 +8600,15 @@
     "Remaining paid neutral/attack/jump/dash/gait corrections and actual game review",
     "Production integration only with atlas and pose/probe hash-bound source approvals",
     "Final exact-source74 checks including Android54-to55 upgrade",
-    "Signed APK, publish and complete anonymous public download verification"
+    "Signed APK, publish and complete anonymous public download verification",
+    "Latest localized head corrections must receive fresh source-bound guard/contact/root/head and continuous-render checks; old RAM candidate pass is not final validation."
   ],
   "runtimeCharacterArtUpdatedByThisCheckpoint": false,
-  "runtimeChangeScope": "NPC label clearance only; all new hero atlas candidates remain outside production runtime.",
-  "updatedAt": "2026-11-29T17:39:24.355853+00:00",
+  "runtimeChangeScope": "Production hero PNG/WebP/banks unchanged from F9. Source-pixel contact/root/head-region evidence and tooling improved; opt-in source-clip root registration exercised in a disposable candidate only.",
+  "updatedAt": "2026-11-30T06:09:18.097253+00:00",
   "latestSourceCandidates": {
-    "basicAttacks": 24,
-    "basicGaitBanks": 12,
-    "basicJumpDashBanks": 12,
-    "paidSeraAttackBanks": 20,
+    "newHeadCorrections": 9,
     "allApproved": false,
-    "jumpDashGeometrySourceCells": 108,
-    "jumpDashGeometryPassed": true,
-    "latestFullAnatomyAndMotionPassed": false,
-    "historicalDiagnosticsNote": "neutralCandidates/gaitPilots and correctedFirstActionChecks retain earlier candidates. Later substitutions require their own source-bound review; no approval inferred from older reports."
+    "scope": "Four v16 gait/dash/jump repairs, additional Elian jump correction, three paid neutral corrections, Sera jump correction. Latest source density/contact/root/head and continuous-playback review still in progress."
   }
 }

@@ -25,11 +25,35 @@ console.log('PASS: two actual forward-heel source controls and stale-source reje
 for(const spec of read('tests/fixtures/anatomy2206/contact-region-controls.json').cases){
  assert.equal(sha(spec.file),spec.sha256);const im=pixels(fs.readFileSync(spec.file));
  assert(im.data[(spec.previousPoseSole*im.width+spec.previousPoseX)*4+3]>200,'the old contact really lies on opaque cloth, so alpha alone cannot validate it');
- assert(!spec.review.bootRegions.some(([l,t,r,b])=>spec.previousPoseX>=l&&spec.previousPoseX<r&&spec.previousPoseSole>=t&&spec.previousPoseSole<b),'reviewed boot region excludes the robe label');
+ if(spec.excludePreviousPoint!==false)assert(!spec.review.bootRegions.some(([l,t,r,b])=>spec.previousPoseX>=l&&spec.previousPoseX<r&&spec.previousPoseSole>=t&&spec.previousPoseSole<b),'reviewed boot region excludes the robe label');
  const output=require('node:child_process').execFileSync('python3',['tools/anatomy_boot_pixels.py','--width',String(im.width),'--height',String(im.height),'--review',JSON.stringify(spec.review)],{input:Buffer.from(im.data)});
- assert.equal(JSON.parse(output).sole,spec.expectedSole);assert(spec.expectedSole-spec.previousPoseSole>70,'the actual robe false positive must not pull the body off the floor');
+ assert.equal(JSON.parse(output).sole,spec.expectedSole);assert(spec.expectedSole-spec.previousPoseSole>(spec.minimumCorrection??70),'real cloth/ankle labels must not pull the body above its actual toe');
 }
-console.log('PASS: real robe-as-boot false positive corrected using actual boot pixels.');
+console.log('PASS: actual robe-as-boot and two ankle-as-sole false positives corrected using native toe pixels.');
+// The secondary pose model placed this real opaque root on Rin's hair.
+// Opacity alone must never approve a pelvic root or shift the whole sprite.
+for(const spec of read('tests/fixtures/anatomy2206/root-region-controls.json').cases){
+ assert.equal(sha(spec.file),spec.sha256);const im=pixels(fs.readFileSync(spec.file));
+ const locate=review=>JSON.parse(require('node:child_process').execFileSync('python3',['tools/anatomy_root_pixels.py','--width',String(im.width),'--height',String(im.height),'--raw-sha',spec.review.rawSha256,'--raw-index',String(spec.review.rawIndex),'--review',JSON.stringify(review)],{input:Buffer.from(im.data),stdio:['pipe','pipe','pipe']}).toString());
+ const[x,y]=spec.rejectedHairRoot.map(Math.round);assert(im.data[(y*im.width+x)*4+3]>200,'the rejected model root really lies on opaque hair');
+ assert.deepEqual(locate(spec.review),spec.review.root);
+ assert.throws(()=>locate({...spec.review,root:spec.rejectedHairRoot}),/outside the reviewed pelvis region/);
+ assert.throws(()=>locate({...spec.review,sourceCellPixelSha256:'0'.repeat(64)}),/exact source pixels/);
+ assert.throws(()=>locate({...spec.review,rawIndex:spec.review.rawIndex+1}),/different source pose/);
+ assert.throws(()=>locate({...spec.review,reviewed:false}),/explicit semantic pelvis review/);
+}
+console.log('PASS: real opaque hair-as-pelvis false positive and stale/unreviewed source-root rejection.');
+// Real down-state eyes are hair-occluded. Armor and knees must not become faces.
+for(const spec of read('tests/fixtures/anatomy2206/head-region-controls.json').cases){
+ assert.equal(sha(spec.file),spec.sha256);const im=pixels(fs.readFileSync(spec.file));
+ const check=(review,face)=>JSON.parse(require('node:child_process').execFileSync('python3',['tools/anatomy_head_pixels.py','--width',String(im.width),'--height',String(im.height),'--review',JSON.stringify(review),'--face',JSON.stringify(face)],{input:Buffer.from(im.data),stdio:['pipe','pipe','pipe']}).toString());
+ const[x,y]=spec.falseFace.eye.map(Math.round);assert(im.data[(y*im.width+x)*4+3]>200,'the rejected face really lies on opaque armor/knee pixels');
+ assert.equal(check(spec.review,null),null);
+ assert.throws(()=>check(spec.review,spec.falseFace),/outside the actual reviewed head region/);
+ assert.throws(()=>check({...spec.review,sourceCellPixelSha256:'0'.repeat(64)},null),/exact source pixels/);
+ assert.throws(()=>check({...spec.review,rawIndex:0},null),/restricted to the reviewed down-state/);
+}
+console.log('PASS: three actual armor/knee-as-face false positives rejected; occluded down-state eyes stay unknown.');
 const coreData=read('art-source/anatomy2206-head-core-diagnostic.json'),core=new Map(coreData.records.map(q=>[q.id,q]));assert.equal(core.size,36);assert.equal(coreData.version,3);assert.equal(coreData.toolSha256,sha('tools/audit-head-core.py'),'main head measurements use this exact diagnostic algorithm');
 function validHead(q){return !!q&&!q.estimatedAnchor&&q.score>=.75&&q.anchorErrorWorld<=4&&q.scale>=.9&&q.scale<=1.1;}
 function validBody(ratio){return ratio>=.97&&ratio<=1.03;}

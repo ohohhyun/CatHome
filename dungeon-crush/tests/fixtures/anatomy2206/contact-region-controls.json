@@ -27,6 +27,62 @@
       "previousPoseX": 53,
       "expectedSole": 448,
       "reason": "Actual automatic pose label was on the cloak hem,74 native pixels above the boot. The complete native figure was visually checked before selecting its rear boot."
+    },
+    {
+      "id": "kael-run-ankle-not-sole",
+      "file": "tests/fixtures/anatomy2206/kael-run-ankle-not-sole.png",
+      "sha256": "2ec3868fb8cfad1bef9030bd093f8ccb45e53f24fd4dd6bc483ad6d34e041046",
+      "previousPoseSole": 331,
+      "previousPoseX": 96,
+      "expectedSole": 362,
+      "review": {
+        "reviewed": true,
+        "width": 293,
+        "height": 380,
+        "sourceCellPixelSha256": "ca9bac79121b5e9b4b3c19e76344b5755a3a5944b044cf785e04290c00de3e6f",
+        "bootRegions": [
+          [
+            65,
+            285,
+            145,
+            380
+          ]
+        ],
+        "rawIndex": 2,
+        "supportKind": "boot",
+        "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+        "sole": 362
+      },
+      "excludePreviousPoint": false,
+      "minimumCorrection": 30
+    },
+    {
+      "id": "kael-dash-ankle-not-sole",
+      "file": "tests/fixtures/anatomy2206/kael-dash-ankle-not-sole.png",
+      "sha256": "fa83a067608a79f1374d07164e3dcca96d89bdb2618e49f81b70d4504b2966a8",
+      "previousPoseSole": 286,
+      "previousPoseX": 69,
+      "expectedSole": 339,
+      "review": {
+        "reviewed": true,
+        "width": 340,
+        "height": 350,
+        "sourceCellPixelSha256": "0ec5b08b4469414a2ed5fa467f790544d2870e5b64de14a87bec7a1bf1a978b1",
+        "bootRegions": [
+          [
+            30,
+            250,
+            110,
+            350
+          ]
+        ],
+        "rawIndex": 2,
+        "supportKind": "boot",
+        "note": "Actual contact marked in full native source comparison and 2x correction sheet. Weapons/capes excluded for boot states. Contact-only review; source anatomy and continuous playback remain unapproved.",
+        "sole": 339
+      },
+      "excludePreviousPoint": false,
+      "minimumCorrection": 50
     }
   ]
 }

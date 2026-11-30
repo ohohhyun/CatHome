@@ -1,0 +1,238 @@
+{
+  "cases": [
+    {
+      "file": "tests/fixtures/anatomy2206/kael-down-armor-not-face.png",
+      "sha256": "e6f24c4271a5f09eed465c58382f9bdcd7dd688d56fe7d2500f8ebeb685b154c",
+      "review": {
+        "reviewed": true,
+        "id": "kael",
+        "bank": "reaction",
+        "rawSha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2",
+        "rawIndex": 7,
+        "width": 383,
+        "height": 313,
+        "sourceCellPixelSha256": "816c5a0f51943c9f791ebfd737f1cc2ce3fe864a815aa8635a564ed86c3425f3",
+        "headRegions": [
+          [
+            265,
+            20,
+            350,
+            100
+          ]
+        ],
+        "occludedEyes": true,
+        "face": null,
+        "note": "Bowed head and hair conceal the eye line. Native head/face area visually identified; old opaque armor/knee face lies outside it. No fabricated eye/mouth measurement."
+      },
+      "falseFace": {
+        "points": [
+          [
+            185.4622344970703,
+            242.62102508544922
+          ],
+          [
+            185.52174377441406,
+            230.87012481689453
+          ],
+          [
+            192.21116638183594,
+            238.52381896972656
+          ],
+          [
+            197.7280731201172,
+            240.92874908447266
+          ],
+          [
+            198.59451293945312,
+            231.64580535888672
+          ]
+        ],
+        "eye": [
+          185.4919891357422,
+          236.74557495117188
+        ],
+        "mouth": [
+          198.16129302978516,
+          236.2872772216797
+        ],
+        "unit": 12.677590384945793,
+        "confidence": 0.5715034008026123,
+        "rotation": 1,
+        "boxQuad": [
+          [
+            172.89772033691406,
+            248.01577377319336
+          ],
+          [
+            172.89772033691406,
+            219.94107055664062
+          ],
+          [
+            208.49057006835938,
+            219.94107055664062
+          ],
+          [
+            208.49057006835938,
+            248.01577377319336
+          ]
+        ]
+      }
+    },
+    {
+      "file": "tests/fixtures/anatomy2206/bane-down-armor-not-face.png",
+      "sha256": "c7c369a84d344f5d454979cf0271f7d1152c7440572dd25d15a761aec06f2ff3",
+      "review": {
+        "reviewed": true,
+        "id": "bane",
+        "bank": "reaction",
+        "rawSha256": "0b3f972fde39448165d9ccfc59a393984c79e5c8d097c801770827aed18fc7ca",
+        "rawIndex": 7,
+        "width": 376,
+        "height": 280,
+        "sourceCellPixelSha256": "0517eb4d94cc629889c7c7ab6e7fb657e09a69cbb5ba86b2a93cd469e59a81ec",
+        "headRegions": [
+          [
+            220,
+            20,
+            300,
+            105
+          ]
+        ],
+        "occludedEyes": true,
+        "face": null,
+        "note": "Bowed head and hair conceal the eye line. Native head/face area visually identified; old opaque armor/knee face lies outside it. No fabricated eye/mouth measurement."
+      },
+      "falseFace": {
+        "points": [
+          [
+            180.75697326660156,
+            46.10243606567383
+          ],
+          [
+            195.42214965820312,
+            45.7315673828125
+          ],
+          [
+            188.30850219726562,
+            52.17648696899414
+          ],
+          [
+            182.28843688964844,
+            59.91857147216797
+          ],
+          [
+            193.95172119140625,
+            59.277130126953125
+          ]
+        ],
+        "eye": [
+          188.08956146240234,
+          45.917001724243164
+        ],
+        "mouth": [
+          188.12007904052734,
+          59.59785079956055
+        ],
+        "unit": 13.680883112730227,
+        "confidence": 0.6232816576957703,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            169.83987426757812,
+            34.09300231933594
+          ],
+          [
+            206.4481964111328,
+            34.09300231933594
+          ],
+          [
+            206.4481964111328,
+            70.65657043457031
+          ],
+          [
+            169.83987426757812,
+            70.65657043457031
+          ]
+        ]
+      }
+    },
+    {
+      "file": "tests/fixtures/anatomy2206/elian-down-armor-not-face.png",
+      "sha256": "0e22598998843eb3b90c9513ecedefb73c3de5e0c8f471f9ba7eaf39efd9a793",
+      "review": {
+        "reviewed": true,
+        "id": "elian",
+        "bank": "reaction",
+        "rawSha256": "f63e4868f23d14bb9e522f708420acbb4f8de80bfe5630050e3272cde75544db",
+        "rawIndex": 7,
+        "width": 383,
+        "height": 301,
+        "sourceCellPixelSha256": "fc450b8cf77d61e9c37b662fc136bea2ef36677685ba26c55a5b8f12fabf8343",
+        "headRegions": [
+          [
+            265,
+            15,
+            345,
+            100
+          ]
+        ],
+        "occludedEyes": true,
+        "face": null,
+        "note": "Bowed head and hair conceal the eye line. Native head/face area visually identified; old opaque armor/knee face lies outside it. No fabricated eye/mouth measurement."
+      },
+      "falseFace": {
+        "points": [
+          [
+            174.5052490234375,
+            99.47733306884766
+          ],
+          [
+            183.17813110351562,
+            99.96936798095703
+          ],
+          [
+            175.67738342285156,
+            106.04434967041016
+          ],
+          [
+            175.74781799316406,
+            112.67950439453125
+          ],
+          [
+            181.8739471435547,
+            112.68062591552734
+          ]
+        ],
+        "eye": [
+          178.84169006347656,
+          99.72335052490234
+        ],
+        "mouth": [
+          178.81088256835938,
+          112.6800651550293
+        ],
+        "unit": 12.95675125593994,
+        "confidence": 0.46622899174690247,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            168.85975646972656,
+            87.4081802368164
+          ],
+          [
+            197.16815185546875,
+            87.4081802368164
+          ],
+          [
+            197.16815185546875,
+            122.3626708984375
+          ],
+          [
+            168.85975646972656,
+            122.3626708984375
+          ]
+        ]
+      }
+    }
+  ]
+}

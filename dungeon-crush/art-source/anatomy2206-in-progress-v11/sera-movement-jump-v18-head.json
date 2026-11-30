@@ -1,0 +1,38 @@
+{
+  "id": "sera-movement-jump",
+  "kind": "movement-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 260,
+  "targetAsset": "sera-movement",
+  "offset": 16,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/sera-neutral-reference-v11.png",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-b1a6d098-a996-4060-9cf3-d899e7c205e5.png",
+  "approved": false,
+  "role": "sera",
+  "bank": "jump",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-c0a5309a-f82c-48b4-88d6-465afd2d7ed6.png",
+  "repairReason": "Manual actual-pixel head grid confirmed smaller airborne skulls at fixed physical stature, despite low NCC confidence. Restore canonical adult head on first8, preserve upright guard; full native and motion re-review pending.",
+  "rawSha256": "e48c136db09883e044c89483d3c85c1e6599a1069b8923faa174b6c49b7d3d2e",
+  "rawBytes": 2547344,
+  "referenceSha256": "bbd5abb57f642f0716c5ed464ea364171ca6443f6849e7fef8aaff6c30bb65a7",
+  "guideSha256": "756d13753e60438fc11c01a8f782627f8d49f5dc30dd8a3d67b14a0f223a13ed",
+  "editedFromSha256": "756d13753e60438fc11c01a8f782627f8d49f5dc30dd8a3d67b14a0f223a13ed",
+  "generationInputs": "Existing source sheet as first input; exact canonical reference as second input."
+}

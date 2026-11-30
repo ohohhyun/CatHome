@@ -1,0 +1,40 @@
+{
+  "id": "elian-movement-dash",
+  "kind": "movement-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 260,
+  "targetAsset": "elian-movement",
+  "offset": 24,
+  "includeIndices": [
+    0,
+    2,
+    5,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/elian-neutral-reference-v11.png",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-c9b8bcd9-4278-4913-ae22-99260738aeb1.png",
+  "approved": false,
+  "role": "elian",
+  "bank": "dash",
+  "targetIndices": [
+    24,
+    26,
+    29,
+    31
+  ],
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-938867ad-4ff8-46cd-a2f1-8eade5dc0abf.png",
+  "repairReason": "Actual fixed-stature skull audit found oversized dash recovery head; head-only correction, all source/motion QA remains pending.",
+  "rawSha256": "035b0533e2c966d51f2dcf7d94a5bb2ced25e7d9942e1990f054bc453d130569",
+  "rawBytes": 2346252,
+  "referenceSha256": "9e58be2d35514d302829dd9c54229eeb97daa4246b6327fb332414c3e6da1161",
+  "guideSha256": "38255c42add3561a911ed139b2c9e08e74345e57dc26b5680a5b81d3af10441a",
+  "editedFromSha256": "38255c42add3561a911ed139b2c9e08e74345e57dc26b5680a5b81d3af10441a",
+  "generationInputs": "Existing sprite sheet edited with the exact canonical neutral as the second reference; older pose guides were not supplied to this edit."
+}

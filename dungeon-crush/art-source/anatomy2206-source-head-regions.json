@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "scope": "Actual head regions for three bowed down-state poses. Eyes are hair-occluded; false armor/knee detections rejected rather than inventing eye landmarks. This does not approve anatomy or animation.",
+  "sources": {
+    "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2": {
+      "id": "kael",
+      "frames": {
+        "7": {
+          "reviewed": true,
+          "id": "kael",
+          "bank": "reaction",
+          "rawSha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2",
+          "rawIndex": 7,
+          "width": 383,
+          "height": 313,
+          "sourceCellPixelSha256": "816c5a0f51943c9f791ebfd737f1cc2ce3fe864a815aa8635a564ed86c3425f3",
+          "headRegions": [
+            [
+              265,
+              20,
+              350,
+              100
+            ]
+          ],
+          "occludedEyes": true,
+          "face": null,
+          "note": "Bowed head and hair conceal the eye line. Native head/face area visually identified; old opaque armor/knee face lies outside it. No fabricated eye/mouth measurement."
+        }
+      }
+    },
+    "0b3f972fde39448165d9ccfc59a393984c79e5c8d097c801770827aed18fc7ca": {
+      "id": "bane",
+      "frames": {
+        "7": {
+          "reviewed": true,
+          "id": "bane",
+          "bank": "reaction",
+          "rawSha256": "0b3f972fde39448165d9ccfc59a393984c79e5c8d097c801770827aed18fc7ca",
+          "rawIndex": 7,
+          "width": 376,
+          "height": 280,
+          "sourceCellPixelSha256": "0517eb4d94cc629889c7c7ab6e7fb657e09a69cbb5ba86b2a93cd469e59a81ec",
+          "headRegions": [
+            [
+              220,
+              20,
+              300,
+              105
+            ]
+          ],
+          "occludedEyes": true,
+          "face": null,
+          "note": "Bowed head and hair conceal the eye line. Native head/face area visually identified; old opaque armor/knee face lies outside it. No fabricated eye/mouth measurement."
+        }
+      }
+    },
+    "f63e4868f23d14bb9e522f708420acbb4f8de80bfe5630050e3272cde75544db": {
+      "id": "elian",
+      "frames": {
+        "7": {
+          "reviewed": true,
+          "id": "elian",
+          "bank": "reaction",
+          "rawSha256": "f63e4868f23d14bb9e522f708420acbb4f8de80bfe5630050e3272cde75544db",
+          "rawIndex": 7,
+          "width": 383,
+          "height": 301,
+          "sourceCellPixelSha256": "fc450b8cf77d61e9c37b662fc136bea2ef36677685ba26c55a5b8f12fabf8343",
+          "headRegions": [
+            [
+              265,
+              15,
+              345,
+              100
+            ]
+          ],
+          "occludedEyes": true,
+          "face": null,
+          "note": "Bowed head and hair conceal the eye line. Native head/face area visually identified; old opaque armor/knee face lies outside it. No fabricated eye/mouth measurement."
+        }
+      }
+    }
+  },
+  "evidence": {
+    "file": "art-source/anatomy2206-real-head-region-review-06c72bd264e2a5d6.png",
+    "sha256": "06c72bd264e2a5d676ed80035a4f52dcde6a6582f0ea0e3db8c5658457085c2a"
+  }
+}

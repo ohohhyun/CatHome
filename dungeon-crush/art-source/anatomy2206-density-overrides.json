@@ -16,7 +16,7 @@
             39.486318588256836
           ]
         },
-        "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
       }
     },
     "walk": {
@@ -35,7 +35,45 @@
             37.68550682067871
           ]
         },
-        "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
+      }
+    },
+    "jump": {
+      "c30d6bebd3a3998a8c01f82ea4f1981401e571622e6146ef7cf6df784f3453d8": {
+        "reviewed": true,
+        "reference": 559.046776,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/c30d6bebd3a3998a8c01f82ea4f1981401e571622e6146ef7cf6df784f3453d8-standing8.png",
+          "sha256": "80f997f7ef0e87556d65eb5339229cfb06e4219d5b466d6ca3472fb9699fd407",
+          "rawSha256": "c30d6bebd3a3998a8c01f82ea4f1981401e571622e6146ef7cf6df784f3453d8",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "f99833971ce22dc7d6def7048112f41e05ab21a7fcd03a1bc1167794124bd340",
+          "sole": 505,
+          "eye": [
+            155.08831787109375,
+            38.99527359008789
+          ]
+        },
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
+      }
+    },
+    "dash": {
+      "d63c12f511a3cdefc700675fd29a68919c93136d313792f5b8a0fecda134c338": {
+        "reviewed": true,
+        "reference": 536.035872,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/d63c12f511a3cdefc700675fd29a68919c93136d313792f5b8a0fecda134c338-standing8.png",
+          "sha256": "a5b1edc5e9d551e6f8b9f2b5c849c78f1b6212c9f38fdd2faf89a27d201d0093",
+          "rawSha256": "d63c12f511a3cdefc700675fd29a68919c93136d313792f5b8a0fecda134c338",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "cfd529171a550fc3268c544f5ab1f5396fb8bc935f3eab16487fb2c9c14f7340",
+          "sole": 488,
+          "eye": [
+            157.93954467773438,
+            41.17647743225098
+          ]
+        },
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
       }
     }
   },
@@ -56,7 +94,7 @@
             67.7827377319336
           ]
         },
-        "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
       }
     },
     "walk": {
@@ -75,7 +113,45 @@
             62.948760986328125
           ]
         },
-        "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
+      }
+    },
+    "jump": {
+      "151c39944d52cb64fcbb056065fa9274fa64d94a132780be5c16ce4a1bf9d979": {
+        "reviewed": true,
+        "reference": 494.011316,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/151c39944d52cb64fcbb056065fa9274fa64d94a132780be5c16ce4a1bf9d979-standing8.png",
+          "sha256": "c26e6b4d6619ebf18ae66f13c3d94528537ef23df9a6b42c8c9cf27fcd9809bb",
+          "rawSha256": "151c39944d52cb64fcbb056065fa9274fa64d94a132780be5c16ce4a1bf9d979",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "ebbfeb6297efb611da5597705a8c38114c9d0f0cccb0b7082194e77adcb24208",
+          "sole": 476,
+          "eye": [
+            201.6586685180664,
+            64.20689392089844
+          ]
+        },
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
+      }
+    },
+    "dash": {
+      "bc2e36f947c905c2561c99b3194a53db412aed84ca3ab4c42df5bb4f33ae5338": {
+        "reviewed": true,
+        "reference": 506.85625,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/bc2e36f947c905c2561c99b3194a53db412aed84ca3ab4c42df5bb4f33ae5338-standing8.png",
+          "sha256": "84170658d1de957ceff875a7d75501212f2c80c578d54b7a70f7c105c2350741",
+          "rawSha256": "bc2e36f947c905c2561c99b3194a53db412aed84ca3ab4c42df5bb4f33ae5338",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "9a2ce82c36755dd8d36125cb662938916c86e45ae1dc0eaf84e4304005bdec5c",
+          "sole": 492,
+          "eye": [
+            186.46370697021484,
+            69.49974060058594
+          ]
+        },
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
       }
     }
   },
@@ -96,7 +172,7 @@
             39.11672592163086
           ]
         },
-        "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
       }
     },
     "run": {
@@ -116,6 +192,112 @@
           ]
         },
         "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+      },
+      "48e87c0d978f92d7f29c312f73d44fb047e243636f4b863b89223e05d7876d2e": {
+        "reviewed": true,
+        "reference": 487.302106,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/48e87c0d978f92d7f29c312f73d44fb047e243636f4b863b89223e05d7876d2e-standing8.png",
+          "sha256": "bb89c3ac3db4f5f87852b070409c6ed9aeb225e42e90efe1060b6d064732c4be",
+          "rawSha256": "48e87c0d978f92d7f29c312f73d44fb047e243636f4b863b89223e05d7876d2e",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "fdd8a1662dc9fbef5b534901faf9900241799ad175e7b0394bdf225e1834f756",
+          "sole": 444,
+          "eye": [
+            206.98287200927734,
+            37.79949188232422
+          ]
+        },
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
+      }
+    },
+    "jump": {
+      "37dd2e8ec9941845373e070502b5bf0ad940d44dfc4a5ddaf413d4341b310097": {
+        "reviewed": true,
+        "reference": 476.38446,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/37dd2e8ec9941845373e070502b5bf0ad940d44dfc4a5ddaf413d4341b310097-standing8.png",
+          "sha256": "705cf2143ceab81414ce064149c0a2abedc3734e8e4a25ae0905d0196758dc9e",
+          "rawSha256": "37dd2e8ec9941845373e070502b5bf0ad940d44dfc4a5ddaf413d4341b310097",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "e039dc3cd63ba836ad812688e68baf1bfcfd1028473db7f50c8553c94843f1a2",
+          "sole": 436,
+          "eye": [
+            196.65574645996094,
+            38.900115966796875
+          ]
+        },
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
+      },
+      "4d582c3e210430f7cb117add113224d8dfc83434ff7d8542093e96d1bfc4a1e1": {
+        "reviewed": true,
+        "reference": 474.010346,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/4d582c3e210430f7cb117add113224d8dfc83434ff7d8542093e96d1bfc4a1e1-standing8.png",
+          "sha256": "38742a0b1e31461e92cdf29009ffda60a9a6ae289953e4371bbe42b43d519d7d",
+          "rawSha256": "4d582c3e210430f7cb117add113224d8dfc83434ff7d8542093e96d1bfc4a1e1",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "300cf95ff739de60e4a318998ecb1a2d477cc943bbeb02d01657e6e543d9edd3",
+          "sole": 434,
+          "eye": [
+            200.65227508544922,
+            38.879106521606445
+          ]
+        },
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
+      },
+      "69dfbdb420bf29ae084439c3f64770b6a43da132069ebe8ac226b96dc874d4aa": {
+        "reviewed": true,
+        "reference": 477.798669,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/69dfbdb420bf29ae084439c3f64770b6a43da132069ebe8ac226b96dc874d4aa-standing8.png",
+          "sha256": "fb411b8c4f813a6dda0c29381c79b58beb8fc8038560075d58be5ea7be60ac76",
+          "rawSha256": "69dfbdb420bf29ae084439c3f64770b6a43da132069ebe8ac226b96dc874d4aa",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "c68a37dc0fafb36368f52238016d4329bc30703efc49cef126352364bb2d7351",
+          "sole": 436,
+          "eye": [
+            201.62863159179688,
+            37.72127342224121
+          ]
+        },
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
+      }
+    },
+    "dash": {
+      "38255c42add3561a911ed139b2c9e08e74345e57dc26b5680a5b81d3af10441a": {
+        "reviewed": true,
+        "reference": 454.587033,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/38255c42add3561a911ed139b2c9e08e74345e57dc26b5680a5b81d3af10441a-standing8.png",
+          "sha256": "2c6e7757c0047be38db09efb08a1ead698c505653be03823e98ae0e74cb2a49d",
+          "rawSha256": "38255c42add3561a911ed139b2c9e08e74345e57dc26b5680a5b81d3af10441a",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "71ef7276d9472e5a24a39b4487c89295b575a570d7b1273d4808b171649d1c97",
+          "sole": 417,
+          "eye": [
+            181.51815032958984,
+            38.069801330566406
+          ]
+        },
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
+      },
+      "035b0533e2c966d51f2dcf7d94a5bb2ced25e7d9942e1990f054bc453d130569": {
+        "reviewed": true,
+        "reference": 447.824856,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/035b0533e2c966d51f2dcf7d94a5bb2ced25e7d9942e1990f054bc453d130569-standing8.png",
+          "sha256": "7b819ff3aa3eae33a6a7af38b69e4d6cc2bcd7e0835b1607bc1d4ce152b664cb",
+          "rawSha256": "035b0533e2c966d51f2dcf7d94a5bb2ced25e7d9942e1990f054bc453d130569",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "00effdf9e50e2321ccf8398ddb982e14909da4a1af10f907683293eda32fc8c7",
+          "sole": 409,
+          "eye": [
+            183.237548828125,
+            35.70655059814453
+          ]
+        },
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
       }
     }
   },
@@ -137,6 +319,40 @@
           ]
         },
         "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+      },
+      "37b9294c2f31bfb002ea8c7c3cece7763ee3ee1c279060cf3f7257d7353f0afe": {
+        "reviewed": true,
+        "reference": 403.042638,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/37b9294c2f31bfb002ea8c7c3cece7763ee3ee1c279060cf3f7257d7353f0afe-standing8.png",
+          "sha256": "055cd7274a0069ff7bc04672ac5e2c2955f04ed7f4c28f7080ada45bf0f63436",
+          "rawSha256": "37b9294c2f31bfb002ea8c7c3cece7763ee3ee1c279060cf3f7257d7353f0afe",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "9a89fafaac7df05aa4af1ebdc4f1a324f7ecf0b43dd0074663b35ea8268e8952",
+          "sole": 367,
+          "eye": [
+            172.65921783447266,
+            31.035672187805176
+          ]
+        },
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
+      },
+      "7ebf1ee210fe68be66027ee305ad79e3e4aab6a6f2c66e584427d83814f922d8": {
+        "reviewed": true,
+        "reference": 397.56973,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/7ebf1ee210fe68be66027ee305ad79e3e4aab6a6f2c66e584427d83814f922d8-standing8.png",
+          "sha256": "281cb3b32f4b9c5b7ef55836276facfd7558c110a8a1033335e8e682004eac96",
+          "rawSha256": "7ebf1ee210fe68be66027ee305ad79e3e4aab6a6f2c66e584427d83814f922d8",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "61febbf178d1fc84c8670a844350417b0dc580c5830eb7080c2078e376f80810",
+          "sole": 361,
+          "eye": [
+            173.27957153320312,
+            29.59772491455078
+          ]
+        },
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
       }
     },
     "run": {
@@ -156,6 +372,61 @@
           ]
         },
         "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+      },
+      "83758aabc0a2ea6cd72f1bf087a6ec681709e8633915b469c71694e058a03a42": {
+        "reviewed": true,
+        "reference": 510.522016,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/83758aabc0a2ea6cd72f1bf087a6ec681709e8633915b469c71694e058a03a42-standing8.png",
+          "sha256": "dd0259033ca38f610e02bb0eea49c52e5fb83fbaf9313c1b668662006f737b45",
+          "rawSha256": "83758aabc0a2ea6cd72f1bf087a6ec681709e8633915b469c71694e058a03a42",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "d748187492643688d441028e3b6be027aeaee26995bda4ca0d525a4572d6ed0e",
+          "sole": 461,
+          "eye": [
+            200.2396011352539,
+            35.44406700134277
+          ]
+        },
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
+      }
+    },
+    "jump": {
+      "0548048207ec7c34c996927f15f21e236d36b625bc683c162e4b3256ba1624ef": {
+        "reviewed": true,
+        "reference": 517.126229,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/0548048207ec7c34c996927f15f21e236d36b625bc683c162e4b3256ba1624ef-standing8.png",
+          "sha256": "fa4a55027be949fb8b19f7e0886ec5ec617f57f7a00be87f0c1eac9c85d7598b",
+          "rawSha256": "0548048207ec7c34c996927f15f21e236d36b625bc683c162e4b3256ba1624ef",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "825bd734764959d4dd582083658f6b343953c31fc71dc05e8b91afa9339b65e0",
+          "sole": 466,
+          "eye": [
+            200.2063217163086,
+            34.93899154663086
+          ]
+        },
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
+      }
+    },
+    "dash": {
+      "8f1a94d3e9dab88dd1beb4ef689023569dcd141ca68d94629edcf27172374d0b": {
+        "reviewed": true,
+        "reference": 532.512853,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/8f1a94d3e9dab88dd1beb4ef689023569dcd141ca68d94629edcf27172374d0b-standing8.png",
+          "sha256": "841d2befa8f565880812907f88130f225f80a0a775dc34e6e0d7e3ad7482e798",
+          "rawSha256": "8f1a94d3e9dab88dd1beb4ef689023569dcd141ca68d94629edcf27172374d0b",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "e4e5582c9bd43df030d89ef5006c1059778cda2e86da067eed51a5dcee421d61",
+          "sole": 481,
+          "eye": [
+            197.51109313964844,
+            37.11316108703613
+          ]
+        },
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
       }
     }
   },
@@ -176,7 +447,7 @@
             67.5694694519043
           ]
         },
-        "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
       }
     },
     "run": {
@@ -195,7 +466,62 @@
             63.88801383972168
           ]
         },
-        "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
+      }
+    },
+    "jump": {
+      "9b8d776dea3af8e25694ded481299c6081e75c5b6a87f15d406139d35464f453": {
+        "reviewed": true,
+        "reference": 433.989677,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/9b8d776dea3af8e25694ded481299c6081e75c5b6a87f15d406139d35464f453-standing8.png",
+          "sha256": "29f3bdcca2a83909f3b7131afd7a00813762eb924641a13a17818679cdae7b62",
+          "rawSha256": "9b8d776dea3af8e25694ded481299c6081e75c5b6a87f15d406139d35464f453",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "e5f0b2554633fb3b15d96d3e8610983e5b1023e38f92c32ee776af65e9aca956",
+          "sole": 423,
+          "eye": [
+            183.86315155029297,
+            61.23914337158203
+          ]
+        },
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
+      }
+    },
+    "dash": {
+      "c3ed9ac751a567af0b1b3eca23cb5e1bffe9fc77396c9926e01681a22957d4ee": {
+        "reviewed": true,
+        "reference": 409.763826,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/c3ed9ac751a567af0b1b3eca23cb5e1bffe9fc77396c9926e01681a22957d4ee-standing8.png",
+          "sha256": "44cb5972901eec46f87fb86a5f1f7d84e8c90962a44a9881726ec3c1eee037a7",
+          "rawSha256": "c3ed9ac751a567af0b1b3eca23cb5e1bffe9fc77396c9926e01681a22957d4ee",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "4443df17167bdcf46dc58a3c48cd120d8e88a3b79694d60e87b423f1f5e2365f",
+          "sole": 401,
+          "eye": [
+            181.01547241210938,
+            59.43309020996094
+          ]
+        },
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
+      },
+      "527bb70ce3e6aee6f1a534075de547efd71c78b3ab5f78900cc9d042fa27cb8b": {
+        "reviewed": true,
+        "reference": 413.434858,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/527bb70ce3e6aee6f1a534075de547efd71c78b3ab5f78900cc9d042fa27cb8b-standing8.png",
+          "sha256": "43e9fef9d0cf9d5cd96d3721dc19b0e8393be15de83faf26a138d6abcc173e87",
+          "rawSha256": "527bb70ce3e6aee6f1a534075de547efd71c78b3ab5f78900cc9d042fa27cb8b",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "d7aaf9b51aeb22a6a5ecbff7e55658d043550dccc56d4460bdc0c03345cafae9",
+          "sole": 404,
+          "eye": [
+            180.8137664794922,
+            59.37302780151367
+          ]
+        },
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
       }
     }
   },
@@ -216,7 +542,7 @@
             41.78787612915039
           ]
         },
-        "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
       }
     },
     "run": {
@@ -235,7 +561,45 @@
             42.04469299316406
           ]
         },
-        "scope": "Native pixel-density calibration only; no head fitting, per-frame scaling or overall source approval."
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
+      }
+    },
+    "jump": {
+      "756d13753e60438fc11c01a8f782627f8d49f5dc30dd8a3d67b14a0f223a13ed": {
+        "reviewed": true,
+        "reference": 559.127228,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/756d13753e60438fc11c01a8f782627f8d49f5dc30dd8a3d67b14a0f223a13ed-standing8.png",
+          "sha256": "571f93f0281d0a2075d13ce9324290990621e46ebeb6b82f57cc7e476b38f979",
+          "rawSha256": "756d13753e60438fc11c01a8f782627f8d49f5dc30dd8a3d67b14a0f223a13ed",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "084f8033457dfb5d3a34e4859a2e822ca423c736776832b18357ef60a46f7103",
+          "sole": 509,
+          "eye": [
+            207.15162658691406,
+            42.9282112121582
+          ]
+        },
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
+      }
+    },
+    "dash": {
+      "99cb3a55097ddf436483f9797bed765a24553b366ee514c93925f39d8b35e330": {
+        "reviewed": true,
+        "reference": 497.394604,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/99cb3a55097ddf436483f9797bed765a24553b366ee514c93925f39d8b35e330-standing8.png",
+          "sha256": "e60f5dec6063157bd44cf19f066220fd03b33f715f0842a459d0d97e28ae5703",
+          "rawSha256": "99cb3a55097ddf436483f9797bed765a24553b366ee514c93925f39d8b35e330",
+          "rawIndex": 8,
+          "sourceCellPixelSha256": "8bdba62f7aa4f9ad6e9408cbdb6b995b3ce689bcd9ca1d998ca7a832e8a320b0",
+          "sole": 455,
+          "eye": [
+            183.92168426513672,
+            40.38668632507324
+          ]
+        },
+        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
       }
     }
   }
