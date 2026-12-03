@@ -32,6 +32,7 @@ for(const spec of controls.runningCycles){
   assert.equal(sha(e.file),e.sha256);assert.equal(e.rawSha256,q.rawSha256);
   assert.equal(Math.round((e.sole-e.eye[1])/(349/418.681)*1e6)/1e6,q.reference);
  }
+ if(!spec.expectedAccept){assert.throws(()=>check(spec.samples,'running-cycle'),new RegExp(spec.error));continue;}
  const result=check(spec.samples,'running-cycle');assert.equal(result.length,8);
  assert(result[0].leadWorld*result[4].leadWorld<0);
  // A real opposite-half airborne source assigned to the first-half slot
@@ -45,4 +46,4 @@ for(const spec of controls.runningCycles){
  assert.throws(()=>check(shuffled,'running-cycle'),/chronological order/);
 }
 console.log('PASS: actual walking/running repeated-leg failures and corrected opposite-leg contact controls, independent upright density, and stale/unreviewed/wrong-index/overlapping-limb rejection; leg identity only, no whole-gait or stride approval.');
-console.log('PASS: all8 native running limb identities and actual opposite-half swing misassignment, missing and reordered phase controls; no anatomy or whole-animation approval.');
+console.log('PASS: all8 native running limb identities, actual wrong loaded support legs, opposite-half swing misassignment, missing and reordered phase controls; no anatomy or whole-animation approval.');

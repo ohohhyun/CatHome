@@ -1,0 +1,40 @@
+{
+  "id": "bane-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 480,
+  "targetAsset": "bane-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "bane",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-b5a21aa8-3196-484a-b555-938de9521aeb.png",
+  "approved": false,
+  "rejected": true,
+  "rawSha256": "dc60843fa24ec52e972b50b045cff686d5683affefd569550493a71668f14edc",
+  "rawBytes": 2170061,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-0eb054e4-f135-42e1-a788-8e76a29f4eef.png",
+      "sha256": "898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98"
+    }
+  ],
+  "generationInputs": "Exactly V100firsthalf as soleactualinput; swapthighpocket/buckleidentitiesonly inrunning4, samegeometryandguardsrequested.",
+  "repairReason": "Oppositehalf costumeidentityswap only fromsamefirstgeometry. Nearcargo4/5back6/7front; newgoldtags appearlongerthanfirsthalf, freshnativemarkerconsistencyreviewpendingbeforepacking. Noanatomy/head/contact/continuous approval.",
+  "notPacked": false,
+  "packedButUnreviewed": true,
+  "rejectionReason": "Complete native boots/thigh tracing confirms wrong loaded support side: phase1near cargo leg folded up and farplain bootlowest; phase5reverse. ActualRGBA supportsole negative control retained. Whole motion rejected; scopedboot/density evidence remains valid."
+}

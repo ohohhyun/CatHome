@@ -20038,6 +20038,942 @@
           "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run6 actual rearboot394 excludes sword435. Contact semantics only; anatomy/head/style/full motion approval separate."
         }
       }
+    },
+    "898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98": {
+      "id": "bane",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 396,
+          "height": 485,
+          "sourceCellPixelSha256": "530066a55ed0d16a2e1149dd582fa45863f386e8f985105db1da7846825e820e",
+          "bootRegions": [
+            [
+              285,
+              390,
+              396,
+              480
+            ],
+            [
+              10,
+              355,
+              80,
+              440
+            ]
+          ],
+          "rawIndex": 0,
+          "sole": 473,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v101.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact regions only. Actual phase1/5 use wrong supported leg; full running cycle rejected. Anatomy/head/style approval separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 305,
+          "height": 479,
+          "sourceCellPixelSha256": "021e42804139f9ffead60781446c3468cf0830a202984cdd6538cee16d0a87d4",
+          "bootRegions": [
+            [
+              102,
+              330,
+              128,
+              385
+            ],
+            [
+              10,
+              400,
+              115,
+              477
+            ]
+          ],
+          "rawIndex": 1,
+          "sole": 468,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v101.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact regions only. Actual phase1/5 use wrong supported leg; full running cycle rejected. Anatomy/head/style approval separate."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 368,
+          "height": 459,
+          "sourceCellPixelSha256": "abeba5fec413cb9c89cb29814fec7666ba698958e5bd975775ab915fdacf798b",
+          "bootRegions": [
+            [
+              180,
+              300,
+              218,
+              360
+            ],
+            [
+              10,
+              375,
+              80,
+              455
+            ]
+          ],
+          "rawIndex": 2,
+          "sole": 447,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v101.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact regions only. Actual phase1/5 use wrong supported leg; full running cycle rejected. Anatomy/head/style approval separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 422,
+          "height": 487,
+          "sourceCellPixelSha256": "97e0d93cc7a357c022735c900f2971c18476268b5a934e82edc8a18dbc217a7c",
+          "bootRegions": [
+            [
+              315,
+              390,
+              422,
+              483
+            ],
+            [
+              5,
+              290,
+              85,
+              370
+            ]
+          ],
+          "rawIndex": 3,
+          "sole": 476,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v101.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact regions only. Actual phase1/5 use wrong supported leg; full running cycle rejected. Anatomy/head/style approval separate."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 294,
+          "height": 530,
+          "sourceCellPixelSha256": "ecd594e1e4710289b58b2cf1b082ac711965dd630e766d2bd6dbb769d62eeb47",
+          "bootRegions": [
+            [
+              40,
+              430,
+              110,
+              527
+            ],
+            [
+              165,
+              430,
+              285,
+              527
+            ]
+          ],
+          "rawIndex": 4,
+          "sole": 519,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v101.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact regions only. Actual phase1/5 use wrong supported leg; full running cycle rejected. Anatomy/head/style approval separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 285,
+          "height": 530,
+          "sourceCellPixelSha256": "e2dab45516c217ab39a5d9674c0471f9c485f63b4782f5552dd3798e17add69b",
+          "bootRegions": [
+            [
+              35,
+              430,
+              110,
+              527
+            ],
+            [
+              155,
+              430,
+              285,
+              527
+            ]
+          ],
+          "rawIndex": 5,
+          "sole": 519,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v101.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact regions only. Actual phase1/5 use wrong supported leg; full running cycle rejected. Anatomy/head/style approval separate."
+        }
+      }
+    },
+    "dc60843fa24ec52e972b50b045cff686d5683affefd569550493a71668f14edc": {
+      "id": "bane",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 399,
+          "height": 484,
+          "sourceCellPixelSha256": "b36d37b37dca64d36009964fae32a3481fa49fa7bf51b4ac4ef9c75b628f706e",
+          "bootRegions": [
+            [
+              285,
+              390,
+              399,
+              480
+            ],
+            [
+              10,
+              355,
+              80,
+              440
+            ]
+          ],
+          "rawIndex": 0,
+          "sole": 472,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v101.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact regions only. Actual phase1/5 use wrong supported leg; full running cycle rejected. Anatomy/head/style approval separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 307,
+          "height": 481,
+          "sourceCellPixelSha256": "d4899b78893d305ee599a9a74580689843a0686dbd177d907926acf1e727f7dc",
+          "bootRegions": [
+            [
+              103,
+              330,
+              129,
+              387
+            ],
+            [
+              10,
+              400,
+              115,
+              479
+            ]
+          ],
+          "rawIndex": 1,
+          "sole": 470,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v101.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact regions only. Actual phase1/5 use wrong supported leg; full running cycle rejected. Anatomy/head/style approval separate."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 370,
+          "height": 463,
+          "sourceCellPixelSha256": "2bc88a321ff7657f0f71321db03dffa1fa857606a56a0aa801fcaeb97c56623b",
+          "bootRegions": [
+            [
+              185,
+              300,
+              225,
+              365
+            ],
+            [
+              10,
+              375,
+              85,
+              461
+            ]
+          ],
+          "rawIndex": 2,
+          "sole": 452,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v101.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact regions only. Actual phase1/5 use wrong supported leg; full running cycle rejected. Anatomy/head/style approval separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 428,
+          "height": 490,
+          "sourceCellPixelSha256": "f4b55492697875ffd414e023831d140764c2920f289ef2dd23a795b21668f4e0",
+          "bootRegions": [
+            [
+              315,
+              390,
+              428,
+              488
+            ],
+            [
+              5,
+              290,
+              85,
+              374
+            ]
+          ],
+          "rawIndex": 3,
+          "sole": 478,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v101.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact regions only. Actual phase1/5 use wrong supported leg; full running cycle rejected. Anatomy/head/style approval separate."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 297,
+          "height": 533,
+          "sourceCellPixelSha256": "4690dd25196e1e282804fdc16976323bec875e1ea7e73674628b6c3cddc9807e",
+          "bootRegions": [
+            [
+              40,
+              430,
+              115,
+              530
+            ],
+            [
+              165,
+              430,
+              290,
+              530
+            ]
+          ],
+          "rawIndex": 4,
+          "sole": 521,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v101.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact regions only. Actual phase1/5 use wrong supported leg; full running cycle rejected. Anatomy/head/style approval separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 291,
+          "height": 532,
+          "sourceCellPixelSha256": "91273a78cffe2484cecd4d420dabb555aebb01e370952fa97c41579b2ee860e2",
+          "bootRegions": [
+            [
+              35,
+              430,
+              115,
+              530
+            ],
+            [
+              155,
+              430,
+              290,
+              530
+            ]
+          ],
+          "rawIndex": 5,
+          "sole": 521,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v101.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact regions only. Actual phase1/5 use wrong supported leg; full running cycle rejected. Anatomy/head/style approval separate."
+        }
+      }
+    },
+    "7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904": {
+      "id": "bane",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 398,
+          "height": 485,
+          "sourceCellPixelSha256": "5f9df1c2d620be55dcf333f392d290d7de65cdc1bf46b46efba21685a092b446",
+          "bootRegions": [
+            [
+              285,
+              390,
+              398,
+              482
+            ],
+            [
+              10,
+              355,
+              80,
+              440
+            ]
+          ],
+          "rawIndex": 0,
+          "sole": 474,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v103.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 346,
+          "height": 478,
+          "sourceCellPixelSha256": "ab2d27f60327c7718f9f2c60a6d2bab3cdd4b90c5dcf52fc9369b62fc8247434",
+          "bootRegions": [
+            [
+              225,
+              380,
+              346,
+              476
+            ],
+            [
+              10,
+              280,
+              85,
+              360
+            ]
+          ],
+          "rawIndex": 1,
+          "sole": 467,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v103.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 366,
+          "height": 460,
+          "sourceCellPixelSha256": "6528db8746ad86f39a9f51386a121a84ff1d7d387d46dfc3397eeee4e01ba02b",
+          "bootRegions": [
+            [
+              175,
+              290,
+              235,
+              370
+            ],
+            [
+              10,
+              375,
+              80,
+              455
+            ]
+          ],
+          "rawIndex": 2,
+          "sole": 449,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v103.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 425,
+          "height": 489,
+          "sourceCellPixelSha256": "012119cb9b1cc3352e0b66c69f7018945e567c17c132718e5ddc267aa98ae053",
+          "bootRegions": [
+            [
+              315,
+              390,
+              425,
+              486
+            ],
+            [
+              5,
+              290,
+              85,
+              375
+            ]
+          ],
+          "rawIndex": 3,
+          "sole": 478,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v103.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 297,
+          "height": 531,
+          "sourceCellPixelSha256": "54d5f94dd20bf8096e0fba77612f8fb7f3351eaf3c5d724af86b9c6d6955c8a2",
+          "bootRegions": [
+            [
+              40,
+              430,
+              110,
+              528
+            ],
+            [
+              165,
+              430,
+              290,
+              528
+            ]
+          ],
+          "rawIndex": 4,
+          "sole": 519,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v103.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 287,
+          "height": 531,
+          "sourceCellPixelSha256": "82d67311ce2b6b51da0a019b35fef30d699ffb51499e8b99a06ea3bf206fcff6",
+          "bootRegions": [
+            [
+              35,
+              430,
+              110,
+              528
+            ],
+            [
+              155,
+              430,
+              285,
+              528
+            ]
+          ],
+          "rawIndex": 5,
+          "sole": 519,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v103.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        }
+      }
+    },
+    "fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a": {
+      "id": "bane",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 400,
+          "height": 485,
+          "sourceCellPixelSha256": "86a8ecaeafbcf3f1d57eb296bc5c07a16a51bbf70ff2417e68f5fa54e9202bad",
+          "bootRegions": [
+            [
+              285,
+              390,
+              400,
+              482
+            ],
+            [
+              10,
+              355,
+              80,
+              440
+            ]
+          ],
+          "rawIndex": 0,
+          "sole": 474,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v103.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 350,
+          "height": 478,
+          "sourceCellPixelSha256": "8211dd3f3feba538a65d76a768befb42c5111f4a015688faf0bc636a631f85b7",
+          "bootRegions": [
+            [
+              225,
+              380,
+              350,
+              476
+            ],
+            [
+              10,
+              280,
+              85,
+              360
+            ]
+          ],
+          "rawIndex": 1,
+          "sole": 466,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v103.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 369,
+          "height": 462,
+          "sourceCellPixelSha256": "5d80cf909d4a77c354a662d3707703aac921e4257b18f5a5971c515e8a9d7122",
+          "bootRegions": [
+            [
+              175,
+              290,
+              235,
+              370
+            ],
+            [
+              10,
+              375,
+              85,
+              460
+            ]
+          ],
+          "rawIndex": 2,
+          "sole": 450,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v103.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 433,
+          "height": 490,
+          "sourceCellPixelSha256": "fcc25925711cda5c2a1124f576496f74ebefc32eb8f81c5337c0b7273195e0dd",
+          "bootRegions": [
+            [
+              320,
+              390,
+              433,
+              488
+            ],
+            [
+              5,
+              290,
+              85,
+              375
+            ]
+          ],
+          "rawIndex": 3,
+          "sole": 478,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v103.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 300,
+          "height": 532,
+          "sourceCellPixelSha256": "7956419a718b49384fcc69f321bf79a381e31c6b6fdc779b526892ce02fcb604",
+          "bootRegions": [
+            [
+              45,
+              430,
+              115,
+              530
+            ],
+            [
+              170,
+              430,
+              295,
+              530
+            ]
+          ],
+          "rawIndex": 4,
+          "sole": 521,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v103.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 292,
+          "height": 532,
+          "sourceCellPixelSha256": "8f1bc13acbfbb3fa8d3a96df63d726ba0d8e9f8b0324af66260ffa5efee13851",
+          "bootRegions": [
+            [
+              35,
+              430,
+              115,
+              530
+            ],
+            [
+              155,
+              430,
+              290,
+              530
+            ]
+          ],
+          "rawIndex": 5,
+          "sole": 521,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v103.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        }
+      }
+    },
+    "b4d2bac2c15076506a684a45c54a0ff477dae565370e871a48a626cb31c3c683": {
+      "id": "bane",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 402,
+          "height": 480,
+          "sourceCellPixelSha256": "c7668e4bbffea34234a9e9005d6c6575ce38d0660f8d01a27d684be20523c6cf",
+          "bootRegions": [
+            [
+              285,
+              390,
+              398,
+              480
+            ],
+            [
+              10,
+              355,
+              80,
+              440
+            ]
+          ],
+          "rawIndex": 0,
+          "sole": 468,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v106.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 348,
+          "height": 474,
+          "sourceCellPixelSha256": "3c926127f0734c95e26d7f7fc8afe8faa70b595e9c967bba8d051a4d33251261",
+          "bootRegions": [
+            [
+              225,
+              380,
+              346,
+              474
+            ],
+            [
+              10,
+              280,
+              85,
+              360
+            ]
+          ],
+          "rawIndex": 1,
+          "sole": 462,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v106.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 365,
+          "height": 457,
+          "sourceCellPixelSha256": "381c1dd60c77564cf9fdf3d1bc6b72daa041a12c34bd33f5cc17b0c09f43e947",
+          "bootRegions": [
+            [
+              175,
+              290,
+              235,
+              370
+            ],
+            [
+              10,
+              375,
+              80,
+              455
+            ]
+          ],
+          "rawIndex": 2,
+          "sole": 446,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v106.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 429,
+          "height": 484,
+          "sourceCellPixelSha256": "ba243728a52aa1a6729555ef0a52c368371e884f57ac8561c8da385aa52afa54",
+          "bootRegions": [
+            [
+              315,
+              390,
+              425,
+              484
+            ],
+            [
+              5,
+              290,
+              85,
+              375
+            ]
+          ],
+          "rawIndex": 3,
+          "sole": 472,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v106.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 296,
+          "height": 520,
+          "sourceCellPixelSha256": "5e132adf46f17d3b1e40f79675fa1189c2963ef3e3e60e08eabb146317caf9f1",
+          "bootRegions": [
+            [
+              40,
+              430,
+              110,
+              520
+            ],
+            [
+              165,
+              430,
+              290,
+              520
+            ]
+          ],
+          "rawIndex": 4,
+          "sole": 509,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v106.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 287,
+          "height": 520,
+          "sourceCellPixelSha256": "8bd7ab29f6db6ec4e62a6ddc27ad64d9442a849b23c53a729423730e867f7d3c",
+          "bootRegions": [
+            [
+              35,
+              430,
+              110,
+              520
+            ],
+            [
+              155,
+              430,
+              285,
+              520
+            ]
+          ],
+          "rawIndex": 5,
+          "sole": 509,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v106.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        }
+      }
+    },
+    "ae317eb0e869951deb188e6e5f2e4ee4dd7ee9e33366ecb20729f3ce71de8c5a": {
+      "id": "bane",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 401,
+          "height": 482,
+          "sourceCellPixelSha256": "c2ae34fc9fa1fbd408283accca7c24eb49d28c7b59118ed17dc284ef1db33934",
+          "bootRegions": [
+            [
+              285,
+              390,
+              400,
+              482
+            ],
+            [
+              10,
+              355,
+              80,
+              440
+            ]
+          ],
+          "rawIndex": 0,
+          "sole": 471,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v106.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 353,
+          "height": 475,
+          "sourceCellPixelSha256": "a70142f64dc215cac95e03a36adefc71365d4f5d855ecc45958799f78bbbbbd3",
+          "bootRegions": [
+            [
+              225,
+              380,
+              350,
+              475
+            ],
+            [
+              10,
+              280,
+              85,
+              360
+            ]
+          ],
+          "rawIndex": 1,
+          "sole": 464,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v106.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 373,
+          "height": 458,
+          "sourceCellPixelSha256": "a4856c582914fd7122d4520bbdc6b037dadd5fb03a72af196556550c34dfa05e",
+          "bootRegions": [
+            [
+              175,
+              290,
+              235,
+              370
+            ],
+            [
+              10,
+              375,
+              85,
+              458
+            ]
+          ],
+          "rawIndex": 2,
+          "sole": 446,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v106.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 435,
+          "height": 491,
+          "sourceCellPixelSha256": "5d528343d142270579b2b13076626cad5edb7e44b65771aa0ed5460290af3a45",
+          "bootRegions": [
+            [
+              320,
+              390,
+              433,
+              488
+            ],
+            [
+              5,
+              290,
+              85,
+              375
+            ]
+          ],
+          "rawIndex": 3,
+          "sole": 479,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v106.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 308,
+          "height": 522,
+          "sourceCellPixelSha256": "aa3a1a4faea9817464cf57fed594dd3e357ba1422ef7ac846877f6bc17519430",
+          "bootRegions": [
+            [
+              45,
+              430,
+              115,
+              522
+            ],
+            [
+              170,
+              430,
+              295,
+              522
+            ]
+          ],
+          "rawIndex": 4,
+          "sole": 511,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v106.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 306,
+          "height": 522,
+          "sourceCellPixelSha256": "e7a47d548a2b14539e1cc7cd9b7ab51159ca0bf36b66aeb765d9ca3a842727a5",
+          "bootRegions": [
+            [
+              35,
+              430,
+              115,
+              522
+            ],
+            [
+              155,
+              430,
+              290,
+              522
+            ]
+          ],
+          "rawIndex": 5,
+          "sole": 510,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-bane-running-contact-review-v106.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        }
+      }
     }
   },
   "reviewNote": "All108 marked contacts viewed,20 narrow toe/heel corrections additionally checked at2x. Both new Rin gait edge corrections were rechecked in complete18-pose and boot matrices.",
@@ -20217,6 +21153,54 @@
     {
       "file": "art-source/anatomy2206-v97-running-boot-proposals-0.png",
       "sha256": "c5549fb08772df058f2c745b0a24fb64d4f2e2aadf2fb1bca81db3d1b323f028"
+    },
+    {
+      "file": "art-source/anatomy2206-v101-bane-run-native-0.png",
+      "sha256": "00d46f11b8526f587270ba5e0fd28bd42d921266ccc9c9536b01a3b77507e39c"
+    },
+    {
+      "file": "art-source/anatomy2206-v101-bane-run-native-1.png",
+      "sha256": "7779d06697c9afa890e2092d338105aeb4b0380570530c5cfd6d02fa35c30170"
+    },
+    {
+      "file": "art-source/anatomy2206-v101-running-boot-proposals-0.png",
+      "sha256": "80bd43b5d0a515340cfdd0d96ee5275668fe4afe74f0f399e1179bb913b5f0d5"
+    },
+    {
+      "file": "art-source/anatomy2206-v101-running-boot-proposals-1.png",
+      "sha256": "f9eb63290b77b094c45d35dfd539261f034beba107ea04fa3996d81b28fe762c"
+    },
+    {
+      "file": "art-source/anatomy2206-v103-bane-run-native-0.png",
+      "sha256": "46168750a14e3040e04208b1ae6edcbe41e691ad7604e5719e61383a606142d6"
+    },
+    {
+      "file": "art-source/anatomy2206-v103-bane-run-native-1.png",
+      "sha256": "04c1693ee7c11188eafc32dbebbaebba90380df3e66d5c41a695b7b40f2d8260"
+    },
+    {
+      "file": "art-source/anatomy2206-v103-running-boot-proposals-0.png",
+      "sha256": "287e6bb993f551f6fcbdea7a206a3ad706ad8c2a0bae504733e9ef5ffc180c56"
+    },
+    {
+      "file": "art-source/anatomy2206-v103-running-boot-proposals-1.png",
+      "sha256": "01a90a14b35329361f8603d802713ee914b841f6d74de087a0831a44430b737d"
+    },
+    {
+      "file": "art-source/anatomy2206-v106-bane-run-native-0.png",
+      "sha256": "d273bd9cfa17745075dbf27779a9c489cb30e0897a4cde74aae0cef22314cc1c"
+    },
+    {
+      "file": "art-source/anatomy2206-v106-bane-run-native-1.png",
+      "sha256": "9ce68b9e10f2f2288ffc5d60c95606897862b1ee6e5faaf4bfffc07fd6708227"
+    },
+    {
+      "file": "art-source/anatomy2206-v106-running-boot-proposals-0.png",
+      "sha256": "dc80b2ade9054a47f18343bc83bc467932f49d3a12b6b646edd12463d5f27730"
+    },
+    {
+      "file": "art-source/anatomy2206-v106-running-boot-proposals-1.png",
+      "sha256": "099e11ec603c85df47ad0f0b24ded5fb053d53a4577780e8eacab86e94d2cf85"
     }
   ],
   "historicalEvidence": [

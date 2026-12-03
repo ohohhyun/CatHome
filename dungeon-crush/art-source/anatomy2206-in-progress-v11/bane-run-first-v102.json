@@ -1,0 +1,44 @@
+{
+  "id": "bane-locomotion-run-first",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 490,
+  "targetAsset": "bane-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "bane",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-f8a7a1a5-553f-425a-8d15-307c884e11e6.png",
+  "approved": false,
+  "rejected": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-0eb054e4-f135-42e1-a788-8e76a29f4eef.png",
+      "sha256": "898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-3e2ee998-e12f-4183-bded-ae0936da0dad.png",
+      "sha256": "ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476"
+    }
+  ],
+  "generationInputs": "Exactly V100Bane firsthalf then V88Kael firsthalf only as mechanical topmiddlelegpose guide, no appearance transfer.",
+  "repairReason": "Topmiddle phase1loaded support leg reconstruction requested. Nearcargo forwardbootdown/farplainrearbootraised. Sameother5/geometry/heads/guards requested. Freshallnativebody/head/boot/density/matte/fullcycle/actualbrowser QA pending.",
+  "notPacked": false,
+  "packedButUnreviewed": true,
+  "rawSha256": "7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904",
+  "rawBytes": 2242147,
+  "rejectionReason": "Independent actual fixed-physical headcore/nativepairs show unused upright guard skulls1.125..1.175 (NCC.7806..8139). Runtimeleg/order/height scopedproofs remain valid; whole-source anatomy rejected pendingheadrepair, not a claim allruntimeheads failed."
+}

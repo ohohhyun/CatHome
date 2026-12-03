@@ -1,0 +1,40 @@
+{
+  "id": "bane-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 500,
+  "targetAsset": "bane-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "bane",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-b0d3b919-10b7-484d-aee0-42b05527f9ce.png",
+  "approved": false,
+  "rejected": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-f8a7a1a5-553f-425a-8d15-307c884e11e6.png",
+      "sha256": "7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904"
+    }
+  ],
+  "generationInputs": "Exactly correctedV102firsthalf as soleactualinput. Costumeidentityswaponly, samegeometry/allguardsrequested.",
+  "repairReason": "Oppositehalf fromcorrectedloaded-support first102 geometry, cargo/plain thighidentityswap only requested. Sameforwardrightloadedbootdown atphase5, nearcargo rearbootraised. All12nativebody/boot/head/guard/density/matte/fullcycle/actualbrowser QA pending.",
+  "notPacked": false,
+  "packedButUnreviewed": true,
+  "rawSha256": "fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a",
+  "rawBytes": 2197160,
+  "rejectionReason": "Independent actual fixed-physical headcore/nativepairs show unused upright guard skulls1.125..1.175 (NCC.7806..8139). Runtimeleg/order/height scopedproofs remain valid; whole-source anatomy rejected pendingheadrepair, not a claim allruntimeheads failed."
+}

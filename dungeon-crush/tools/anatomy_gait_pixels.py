@@ -38,6 +38,7 @@ def contact(pixels, sample):
            for c, u, d, v in review['farBootRegions']):
         raise ValueError('Near/far boot regions must identify separate limbs')
     return dict(phase=sample['phase'], feet=feet,
+                soleDifferenceWorld=(feet['near']['sole'] - feet['far']['sole']) * 260 / reference,
                 leadWorld=(feet['near']['x'] - feet['far']['x']) * 260 / reference)
 
 
@@ -66,6 +67,12 @@ def running_cycle(samples):
         raise ValueError('Expected all eight running phases in chronological order')
     opposite_contacts([samples[0], samples[4]])
     sign = 1 if samples[0]['leadWorld'] > 0 else -1
+    # Leading boot order alone misses a tucked leading calf while the wrong
+    # leg bears weight. Check the actual two native soles in both load poses.
+    for phase, support_sign in [(1, sign), (5, -sign)]:
+        difference = samples[phase]['soleDifferenceWorld'] * support_sign
+        if not math.isfinite(difference) or difference < 6:
+            raise ValueError('Running support pose uses the recovering leg as ground support')
     expected = [sign, sign, -sign, -sign, -sign, -sign, sign, sign]
     for sample, direction in zip(samples, expected):
         lead = sample['leadWorld']

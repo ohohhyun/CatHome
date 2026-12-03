@@ -1701,6 +1701,1252 @@
           }
         }
       ]
+    },
+    {
+      "id": "bane-native-wrong-supported-leg-v101",
+      "expectedAccept": false,
+      "error": "recovering leg as ground support",
+      "scope": "Full8 reviewed native legs, contacts and swing order. Independent anatomy/head/continuous tests separate.",
+      "samples": [
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-running-wrong-support-0.png",
+          "sha256": "c87c4db2bb8642355bf12d59113e833651207c3dde6c474bde28b240b144ea1f",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-0eb054e4-f135-42e1-a788-8e76a29f4eef.png",
+          "rawSha256": "898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98",
+          "rawIndex": 0,
+          "phase": 0,
+          "width": 396,
+          "height": 485,
+          "reference": 570.308022,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98-standing4.png",
+            "sha256": "97a31ce2cf097ac46376294a4a66f150a441584f4472d10dbaea6289c268c79e",
+            "rawSha256": "898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "ecd594e1e4710289b58b2cf1b082ac711965dd630e766d2bd6dbb769d62eeb47",
+            "sole": 519,
+            "eye": [
+              177.28975677490234,
+              43.60823440551758
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 396,
+            "height": 485,
+            "sourceCellPixelSha256": "530066a55ed0d16a2e1149dd582fa45863f386e8f985105db1da7846825e820e",
+            "legIdentityReviewed": true,
+            "phase": 0,
+            "rawSha256": "898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98",
+            "rawIndex": 0,
+            "reference": 570.308022,
+            "nearBootRegions": [
+              [
+                285,
+                390,
+                396,
+                480
+              ]
+            ],
+            "farBootRegions": [
+              [
+                10,
+                355,
+                80,
+                440
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; phase1nearlegbootraised/farbootlowest andphase5farlegbootraised/nearbootlowest, incorrectloadedlegs. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-running-wrong-support-1.png",
+          "sha256": "3989bf9c63dba7a6afcac70d68e65a4a72cd2c0702eab1be1f96e3c92df8a0d0",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-0eb054e4-f135-42e1-a788-8e76a29f4eef.png",
+          "rawSha256": "898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98",
+          "rawIndex": 1,
+          "phase": 1,
+          "width": 305,
+          "height": 479,
+          "reference": 570.308022,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98-standing4.png",
+            "sha256": "97a31ce2cf097ac46376294a4a66f150a441584f4472d10dbaea6289c268c79e",
+            "rawSha256": "898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "ecd594e1e4710289b58b2cf1b082ac711965dd630e766d2bd6dbb769d62eeb47",
+            "sole": 519,
+            "eye": [
+              177.28975677490234,
+              43.60823440551758
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 305,
+            "height": 479,
+            "sourceCellPixelSha256": "021e42804139f9ffead60781446c3468cf0830a202984cdd6538cee16d0a87d4",
+            "legIdentityReviewed": true,
+            "phase": 1,
+            "rawSha256": "898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98",
+            "rawIndex": 1,
+            "reference": 570.308022,
+            "nearBootRegions": [
+              [
+                102,
+                330,
+                128,
+                385
+              ]
+            ],
+            "farBootRegions": [
+              [
+                10,
+                400,
+                115,
+                477
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; phase1nearlegbootraised/farbootlowest andphase5farlegbootraised/nearbootlowest, incorrectloadedlegs. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-running-wrong-support-2.png",
+          "sha256": "c4084b93d45b6a9fce6f694356fb5aa2d97ecfa11d332baea3b7c7854090fb38",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-0eb054e4-f135-42e1-a788-8e76a29f4eef.png",
+          "rawSha256": "898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98",
+          "rawIndex": 2,
+          "phase": 2,
+          "width": 368,
+          "height": 459,
+          "reference": 570.308022,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98-standing4.png",
+            "sha256": "97a31ce2cf097ac46376294a4a66f150a441584f4472d10dbaea6289c268c79e",
+            "rawSha256": "898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "ecd594e1e4710289b58b2cf1b082ac711965dd630e766d2bd6dbb769d62eeb47",
+            "sole": 519,
+            "eye": [
+              177.28975677490234,
+              43.60823440551758
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 368,
+            "height": 459,
+            "sourceCellPixelSha256": "abeba5fec413cb9c89cb29814fec7666ba698958e5bd975775ab915fdacf798b",
+            "legIdentityReviewed": true,
+            "phase": 2,
+            "rawSha256": "898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98",
+            "rawIndex": 2,
+            "reference": 570.308022,
+            "nearBootRegions": [
+              [
+                10,
+                375,
+                80,
+                455
+              ]
+            ],
+            "farBootRegions": [
+              [
+                180,
+                300,
+                218,
+                360
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; phase1nearlegbootraised/farbootlowest andphase5farlegbootraised/nearbootlowest, incorrectloadedlegs. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-running-wrong-support-3.png",
+          "sha256": "667c8d877f87c2d35b4e81e96073e8b7748551bf14dad83148f97993cf2bf5f3",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-0eb054e4-f135-42e1-a788-8e76a29f4eef.png",
+          "rawSha256": "898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98",
+          "rawIndex": 3,
+          "phase": 3,
+          "width": 422,
+          "height": 487,
+          "reference": 570.308022,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98-standing4.png",
+            "sha256": "97a31ce2cf097ac46376294a4a66f150a441584f4472d10dbaea6289c268c79e",
+            "rawSha256": "898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "ecd594e1e4710289b58b2cf1b082ac711965dd630e766d2bd6dbb769d62eeb47",
+            "sole": 519,
+            "eye": [
+              177.28975677490234,
+              43.60823440551758
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 422,
+            "height": 487,
+            "sourceCellPixelSha256": "97e0d93cc7a357c022735c900f2971c18476268b5a934e82edc8a18dbc217a7c",
+            "legIdentityReviewed": true,
+            "phase": 3,
+            "rawSha256": "898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98",
+            "rawIndex": 3,
+            "reference": 570.308022,
+            "nearBootRegions": [
+              [
+                5,
+                290,
+                85,
+                370
+              ]
+            ],
+            "farBootRegions": [
+              [
+                315,
+                390,
+                422,
+                483
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; phase1nearlegbootraised/farbootlowest andphase5farlegbootraised/nearbootlowest, incorrectloadedlegs. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-running-wrong-support-4.png",
+          "sha256": "111d17f6181055f3939dcdf2fdb07952432f51b868d0518f951dae666a07e43c",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-b5a21aa8-3196-484a-b555-938de9521aeb.png",
+          "rawSha256": "dc60843fa24ec52e972b50b045cff686d5683affefd569550493a71668f14edc",
+          "rawIndex": 0,
+          "phase": 4,
+          "width": 399,
+          "height": 484,
+          "reference": 571.094241,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/dc60843fa24ec52e972b50b045cff686d5683affefd569550493a71668f14edc-standing4.png",
+            "sha256": "4520f68dea46f7a8cd17d0a0f8d4ee107bbdd62404f2d27815ac9dfcf3cb6df3",
+            "rawSha256": "dc60843fa24ec52e972b50b045cff686d5683affefd569550493a71668f14edc",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "4690dd25196e1e282804fdc16976323bec875e1ea7e73674628b6c3cddc9807e",
+            "sole": 521,
+            "eye": [
+              178.51696014404297,
+              44.95286560058594
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 399,
+            "height": 484,
+            "sourceCellPixelSha256": "b36d37b37dca64d36009964fae32a3481fa49fa7bf51b4ac4ef9c75b628f706e",
+            "legIdentityReviewed": true,
+            "phase": 4,
+            "rawSha256": "dc60843fa24ec52e972b50b045cff686d5683affefd569550493a71668f14edc",
+            "rawIndex": 0,
+            "reference": 571.094241,
+            "nearBootRegions": [
+              [
+                10,
+                355,
+                80,
+                440
+              ]
+            ],
+            "farBootRegions": [
+              [
+                285,
+                390,
+                399,
+                480
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; phase1nearlegbootraised/farbootlowest andphase5farlegbootraised/nearbootlowest, incorrectloadedlegs. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-running-wrong-support-5.png",
+          "sha256": "2175aaa7e4b2b425e9ce2ca041952613bf32b970eee1da2db4abd503bbdbcdc1",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-b5a21aa8-3196-484a-b555-938de9521aeb.png",
+          "rawSha256": "dc60843fa24ec52e972b50b045cff686d5683affefd569550493a71668f14edc",
+          "rawIndex": 1,
+          "phase": 5,
+          "width": 307,
+          "height": 481,
+          "reference": 571.094241,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/dc60843fa24ec52e972b50b045cff686d5683affefd569550493a71668f14edc-standing4.png",
+            "sha256": "4520f68dea46f7a8cd17d0a0f8d4ee107bbdd62404f2d27815ac9dfcf3cb6df3",
+            "rawSha256": "dc60843fa24ec52e972b50b045cff686d5683affefd569550493a71668f14edc",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "4690dd25196e1e282804fdc16976323bec875e1ea7e73674628b6c3cddc9807e",
+            "sole": 521,
+            "eye": [
+              178.51696014404297,
+              44.95286560058594
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 307,
+            "height": 481,
+            "sourceCellPixelSha256": "d4899b78893d305ee599a9a74580689843a0686dbd177d907926acf1e727f7dc",
+            "legIdentityReviewed": true,
+            "phase": 5,
+            "rawSha256": "dc60843fa24ec52e972b50b045cff686d5683affefd569550493a71668f14edc",
+            "rawIndex": 1,
+            "reference": 571.094241,
+            "nearBootRegions": [
+              [
+                10,
+                400,
+                115,
+                479
+              ]
+            ],
+            "farBootRegions": [
+              [
+                103,
+                330,
+                129,
+                387
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; phase1nearlegbootraised/farbootlowest andphase5farlegbootraised/nearbootlowest, incorrectloadedlegs. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-running-wrong-support-6.png",
+          "sha256": "5b803dad101449fc24b59f4eb3e1950da25236af245804c50966e48af1b003eb",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-b5a21aa8-3196-484a-b555-938de9521aeb.png",
+          "rawSha256": "dc60843fa24ec52e972b50b045cff686d5683affefd569550493a71668f14edc",
+          "rawIndex": 2,
+          "phase": 6,
+          "width": 370,
+          "height": 463,
+          "reference": 571.094241,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/dc60843fa24ec52e972b50b045cff686d5683affefd569550493a71668f14edc-standing4.png",
+            "sha256": "4520f68dea46f7a8cd17d0a0f8d4ee107bbdd62404f2d27815ac9dfcf3cb6df3",
+            "rawSha256": "dc60843fa24ec52e972b50b045cff686d5683affefd569550493a71668f14edc",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "4690dd25196e1e282804fdc16976323bec875e1ea7e73674628b6c3cddc9807e",
+            "sole": 521,
+            "eye": [
+              178.51696014404297,
+              44.95286560058594
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 370,
+            "height": 463,
+            "sourceCellPixelSha256": "2bc88a321ff7657f0f71321db03dffa1fa857606a56a0aa801fcaeb97c56623b",
+            "legIdentityReviewed": true,
+            "phase": 6,
+            "rawSha256": "dc60843fa24ec52e972b50b045cff686d5683affefd569550493a71668f14edc",
+            "rawIndex": 2,
+            "reference": 571.094241,
+            "nearBootRegions": [
+              [
+                185,
+                300,
+                225,
+                365
+              ]
+            ],
+            "farBootRegions": [
+              [
+                10,
+                375,
+                85,
+                461
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; phase1nearlegbootraised/farbootlowest andphase5farlegbootraised/nearbootlowest, incorrectloadedlegs. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-running-wrong-support-7.png",
+          "sha256": "ebfc68c6d5563152496cf2bc1207dff95da8dba4d361a5092fdace48dc8e5b78",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-b5a21aa8-3196-484a-b555-938de9521aeb.png",
+          "rawSha256": "dc60843fa24ec52e972b50b045cff686d5683affefd569550493a71668f14edc",
+          "rawIndex": 3,
+          "phase": 7,
+          "width": 428,
+          "height": 490,
+          "reference": 571.094241,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/dc60843fa24ec52e972b50b045cff686d5683affefd569550493a71668f14edc-standing4.png",
+            "sha256": "4520f68dea46f7a8cd17d0a0f8d4ee107bbdd62404f2d27815ac9dfcf3cb6df3",
+            "rawSha256": "dc60843fa24ec52e972b50b045cff686d5683affefd569550493a71668f14edc",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "4690dd25196e1e282804fdc16976323bec875e1ea7e73674628b6c3cddc9807e",
+            "sole": 521,
+            "eye": [
+              178.51696014404297,
+              44.95286560058594
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 428,
+            "height": 490,
+            "sourceCellPixelSha256": "f4b55492697875ffd414e023831d140764c2920f289ef2dd23a795b21668f4e0",
+            "legIdentityReviewed": true,
+            "phase": 7,
+            "rawSha256": "dc60843fa24ec52e972b50b045cff686d5683affefd569550493a71668f14edc",
+            "rawIndex": 3,
+            "reference": 571.094241,
+            "nearBootRegions": [
+              [
+                315,
+                390,
+                428,
+                488
+              ]
+            ],
+            "farBootRegions": [
+              [
+                5,
+                290,
+                85,
+                374
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; phase1nearlegbootraised/farbootlowest andphase5farlegbootraised/nearbootlowest, incorrectloadedlegs. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        }
+      ]
+    },
+    {
+      "id": "bane-native-full-running-cycle-v103",
+      "expectedAccept": true,
+      "scope": "Full8 reviewed native legs, contacts and swing order. Independent anatomy/head/continuous tests separate.",
+      "samples": [
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-running-cycle-0.png",
+          "sha256": "308a74f754f5bbc4585b3f2b771dea4634de48efdc4d88eca57dc5124796c521",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-f8a7a1a5-553f-425a-8d15-307c884e11e6.png",
+          "rawSha256": "7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904",
+          "rawIndex": 0,
+          "phase": 0,
+          "width": 398,
+          "height": 485,
+          "reference": 570.165831,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904-standing4.png",
+            "sha256": "64f2545e1d056d13d258ca40a813cd3d9cbd93137c60a5fb51a3ce207d8cd915",
+            "rawSha256": "7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "54d5f94dd20bf8096e0fba77612f8fb7f3351eaf3c5d724af86b9c6d6955c8a2",
+            "sole": 519,
+            "eye": [
+              177.48623657226562,
+              43.72676086425781
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 398,
+            "height": 485,
+            "sourceCellPixelSha256": "5f9df1c2d620be55dcf333f392d290d7de65cdc1bf46b46efba21685a092b446",
+            "legIdentityReviewed": true,
+            "phase": 0,
+            "rawSha256": "7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904",
+            "rawIndex": 0,
+            "reference": 570.165831,
+            "nearBootRegions": [
+              [
+                285,
+                390,
+                398,
+                482
+              ]
+            ],
+            "farBootRegions": [
+              [
+                10,
+                355,
+                80,
+                440
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; loadednear1andloadedfar5feetlowerthantheirraisedrecoveringfeet. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-running-cycle-1.png",
+          "sha256": "02e4e62a4fd250dfd28c8b9148d1d516963885ae5044e2eeac75ccdb11427d14",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-f8a7a1a5-553f-425a-8d15-307c884e11e6.png",
+          "rawSha256": "7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904",
+          "rawIndex": 1,
+          "phase": 1,
+          "width": 346,
+          "height": 478,
+          "reference": 570.165831,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904-standing4.png",
+            "sha256": "64f2545e1d056d13d258ca40a813cd3d9cbd93137c60a5fb51a3ce207d8cd915",
+            "rawSha256": "7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "54d5f94dd20bf8096e0fba77612f8fb7f3351eaf3c5d724af86b9c6d6955c8a2",
+            "sole": 519,
+            "eye": [
+              177.48623657226562,
+              43.72676086425781
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 346,
+            "height": 478,
+            "sourceCellPixelSha256": "ab2d27f60327c7718f9f2c60a6d2bab3cdd4b90c5dcf52fc9369b62fc8247434",
+            "legIdentityReviewed": true,
+            "phase": 1,
+            "rawSha256": "7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904",
+            "rawIndex": 1,
+            "reference": 570.165831,
+            "nearBootRegions": [
+              [
+                225,
+                380,
+                346,
+                476
+              ]
+            ],
+            "farBootRegions": [
+              [
+                10,
+                280,
+                85,
+                360
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; loadednear1andloadedfar5feetlowerthantheirraisedrecoveringfeet. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-running-cycle-2.png",
+          "sha256": "b71fb3c7eca8022219891f211e662bb1ea8b80ac80838061046de4db3ef7fe33",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-f8a7a1a5-553f-425a-8d15-307c884e11e6.png",
+          "rawSha256": "7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904",
+          "rawIndex": 2,
+          "phase": 2,
+          "width": 366,
+          "height": 460,
+          "reference": 570.165831,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904-standing4.png",
+            "sha256": "64f2545e1d056d13d258ca40a813cd3d9cbd93137c60a5fb51a3ce207d8cd915",
+            "rawSha256": "7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "54d5f94dd20bf8096e0fba77612f8fb7f3351eaf3c5d724af86b9c6d6955c8a2",
+            "sole": 519,
+            "eye": [
+              177.48623657226562,
+              43.72676086425781
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 366,
+            "height": 460,
+            "sourceCellPixelSha256": "6528db8746ad86f39a9f51386a121a84ff1d7d387d46dfc3397eeee4e01ba02b",
+            "legIdentityReviewed": true,
+            "phase": 2,
+            "rawSha256": "7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904",
+            "rawIndex": 2,
+            "reference": 570.165831,
+            "nearBootRegions": [
+              [
+                10,
+                375,
+                80,
+                455
+              ]
+            ],
+            "farBootRegions": [
+              [
+                175,
+                290,
+                235,
+                370
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; loadednear1andloadedfar5feetlowerthantheirraisedrecoveringfeet. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-running-cycle-3.png",
+          "sha256": "9f8f9b88174eee2e2e184bd4bf460a1d5f86a81d6595e7beb1697b27b464ba45",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-f8a7a1a5-553f-425a-8d15-307c884e11e6.png",
+          "rawSha256": "7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904",
+          "rawIndex": 3,
+          "phase": 3,
+          "width": 425,
+          "height": 489,
+          "reference": 570.165831,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904-standing4.png",
+            "sha256": "64f2545e1d056d13d258ca40a813cd3d9cbd93137c60a5fb51a3ce207d8cd915",
+            "rawSha256": "7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "54d5f94dd20bf8096e0fba77612f8fb7f3351eaf3c5d724af86b9c6d6955c8a2",
+            "sole": 519,
+            "eye": [
+              177.48623657226562,
+              43.72676086425781
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 425,
+            "height": 489,
+            "sourceCellPixelSha256": "012119cb9b1cc3352e0b66c69f7018945e567c17c132718e5ddc267aa98ae053",
+            "legIdentityReviewed": true,
+            "phase": 3,
+            "rawSha256": "7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904",
+            "rawIndex": 3,
+            "reference": 570.165831,
+            "nearBootRegions": [
+              [
+                5,
+                290,
+                85,
+                375
+              ]
+            ],
+            "farBootRegions": [
+              [
+                315,
+                390,
+                425,
+                486
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; loadednear1andloadedfar5feetlowerthantheirraisedrecoveringfeet. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-running-cycle-4.png",
+          "sha256": "20658aff65c4e87ab5ec3a57763ef742879345aaf796500116cb64de615c12a5",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-b0d3b919-10b7-484d-aee0-42b05527f9ce.png",
+          "rawSha256": "fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a",
+          "rawIndex": 0,
+          "phase": 4,
+          "width": 400,
+          "height": 485,
+          "reference": 571.726911,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a-standing4.png",
+            "sha256": "f3655b57569b24d20210c12a5b74a0215d5e0d71b919a8038c35ea8b08891567",
+            "rawSha256": "fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "7956419a718b49384fcc69f321bf79a381e31c6b6fdc779b526892ce02fcb604",
+            "sole": 521,
+            "eye": [
+              175.23568725585938,
+              44.42549133300781
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 400,
+            "height": 485,
+            "sourceCellPixelSha256": "86a8ecaeafbcf3f1d57eb296bc5c07a16a51bbf70ff2417e68f5fa54e9202bad",
+            "legIdentityReviewed": true,
+            "phase": 4,
+            "rawSha256": "fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a",
+            "rawIndex": 0,
+            "reference": 571.726911,
+            "nearBootRegions": [
+              [
+                10,
+                355,
+                80,
+                440
+              ]
+            ],
+            "farBootRegions": [
+              [
+                285,
+                390,
+                400,
+                482
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; loadednear1andloadedfar5feetlowerthantheirraisedrecoveringfeet. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-running-cycle-5.png",
+          "sha256": "8efe0a3d73f0e3ea9f25d830722cf1ea1cb3329de994ae9a1656431e81ba94fc",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-b0d3b919-10b7-484d-aee0-42b05527f9ce.png",
+          "rawSha256": "fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a",
+          "rawIndex": 1,
+          "phase": 5,
+          "width": 350,
+          "height": 478,
+          "reference": 571.726911,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a-standing4.png",
+            "sha256": "f3655b57569b24d20210c12a5b74a0215d5e0d71b919a8038c35ea8b08891567",
+            "rawSha256": "fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "7956419a718b49384fcc69f321bf79a381e31c6b6fdc779b526892ce02fcb604",
+            "sole": 521,
+            "eye": [
+              175.23568725585938,
+              44.42549133300781
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 350,
+            "height": 478,
+            "sourceCellPixelSha256": "8211dd3f3feba538a65d76a768befb42c5111f4a015688faf0bc636a631f85b7",
+            "legIdentityReviewed": true,
+            "phase": 5,
+            "rawSha256": "fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a",
+            "rawIndex": 1,
+            "reference": 571.726911,
+            "nearBootRegions": [
+              [
+                10,
+                280,
+                85,
+                360
+              ]
+            ],
+            "farBootRegions": [
+              [
+                225,
+                380,
+                350,
+                476
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; loadednear1andloadedfar5feetlowerthantheirraisedrecoveringfeet. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-running-cycle-6.png",
+          "sha256": "dcf005e8ecc8b9482744c4425fbbc18c203ef7c59b3836dada81e546c5e19e2a",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-b0d3b919-10b7-484d-aee0-42b05527f9ce.png",
+          "rawSha256": "fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a",
+          "rawIndex": 2,
+          "phase": 6,
+          "width": 369,
+          "height": 462,
+          "reference": 571.726911,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a-standing4.png",
+            "sha256": "f3655b57569b24d20210c12a5b74a0215d5e0d71b919a8038c35ea8b08891567",
+            "rawSha256": "fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "7956419a718b49384fcc69f321bf79a381e31c6b6fdc779b526892ce02fcb604",
+            "sole": 521,
+            "eye": [
+              175.23568725585938,
+              44.42549133300781
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 369,
+            "height": 462,
+            "sourceCellPixelSha256": "5d80cf909d4a77c354a662d3707703aac921e4257b18f5a5971c515e8a9d7122",
+            "legIdentityReviewed": true,
+            "phase": 6,
+            "rawSha256": "fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a",
+            "rawIndex": 2,
+            "reference": 571.726911,
+            "nearBootRegions": [
+              [
+                175,
+                290,
+                235,
+                370
+              ]
+            ],
+            "farBootRegions": [
+              [
+                10,
+                375,
+                85,
+                460
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; loadednear1andloadedfar5feetlowerthantheirraisedrecoveringfeet. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-running-cycle-7.png",
+          "sha256": "22e5136c25957279a196d7a9e19e9d3ee34f604693bedd06dea754bb7373d109",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-b0d3b919-10b7-484d-aee0-42b05527f9ce.png",
+          "rawSha256": "fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a",
+          "rawIndex": 3,
+          "phase": 7,
+          "width": 433,
+          "height": 490,
+          "reference": 571.726911,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a-standing4.png",
+            "sha256": "f3655b57569b24d20210c12a5b74a0215d5e0d71b919a8038c35ea8b08891567",
+            "rawSha256": "fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "7956419a718b49384fcc69f321bf79a381e31c6b6fdc779b526892ce02fcb604",
+            "sole": 521,
+            "eye": [
+              175.23568725585938,
+              44.42549133300781
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 433,
+            "height": 490,
+            "sourceCellPixelSha256": "fcc25925711cda5c2a1124f576496f74ebefc32eb8f81c5337c0b7273195e0dd",
+            "legIdentityReviewed": true,
+            "phase": 7,
+            "rawSha256": "fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a",
+            "rawIndex": 3,
+            "reference": 571.726911,
+            "nearBootRegions": [
+              [
+                320,
+                390,
+                433,
+                488
+              ]
+            ],
+            "farBootRegions": [
+              [
+                5,
+                290,
+                85,
+                375
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; loadednear1andloadedfar5feetlowerthantheirraisedrecoveringfeet. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        }
+      ]
+    },
+    {
+      "id": "bane-native-full-running-cycle-v106",
+      "expectedAccept": true,
+      "scope": "Full8 reviewed native legs, contacts and swing order. Independent anatomy/head/continuous tests separate.",
+      "samples": [
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-head-repaired-running-cycle-0.png",
+          "sha256": "4a725db5a9657a3b5827bf5ce22ad9ae04b6ed6098d9ed4fabaf9daacd1738f3",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-74ab39e7-d4bf-4c61-ae06-163793c710f9.png",
+          "rawSha256": "b4d2bac2c15076506a684a45c54a0ff477dae565370e871a48a626cb31c3c683",
+          "rawIndex": 0,
+          "phase": 0,
+          "width": 402,
+          "height": 480,
+          "reference": 565.50149,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/b4d2bac2c15076506a684a45c54a0ff477dae565370e871a48a626cb31c3c683-standing4.png",
+            "sha256": "bd91f2e3b3c796c289520d1f0fa1583c87e70e63092bf8be1112f43601dd6d13",
+            "rawSha256": "b4d2bac2c15076506a684a45c54a0ff477dae565370e871a48a626cb31c3c683",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "5e132adf46f17d3b1e40f79675fa1189c2963ef3e3e60e08eabb146317caf9f1",
+            "sole": 509,
+            "eye": [
+              170.2143096923828,
+              37.614816665649414
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 402,
+            "height": 480,
+            "sourceCellPixelSha256": "c7668e4bbffea34234a9e9005d6c6575ce38d0660f8d01a27d684be20523c6cf",
+            "legIdentityReviewed": true,
+            "phase": 0,
+            "rawSha256": "b4d2bac2c15076506a684a45c54a0ff477dae565370e871a48a626cb31c3c683",
+            "rawIndex": 0,
+            "reference": 565.50149,
+            "nearBootRegions": [
+              [
+                285,
+                390,
+                398,
+                480
+              ]
+            ],
+            "farBootRegions": [
+              [
+                10,
+                355,
+                80,
+                440
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; loadednear1andloadedfar5feetlowerthantheirraisedrecoveringfeet. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-head-repaired-running-cycle-1.png",
+          "sha256": "67b16a99ef84e9ace6962fe4e8affb1199d3f2510b189a64cac704d42fc47d0c",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-74ab39e7-d4bf-4c61-ae06-163793c710f9.png",
+          "rawSha256": "b4d2bac2c15076506a684a45c54a0ff477dae565370e871a48a626cb31c3c683",
+          "rawIndex": 1,
+          "phase": 1,
+          "width": 348,
+          "height": 474,
+          "reference": 565.50149,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/b4d2bac2c15076506a684a45c54a0ff477dae565370e871a48a626cb31c3c683-standing4.png",
+            "sha256": "bd91f2e3b3c796c289520d1f0fa1583c87e70e63092bf8be1112f43601dd6d13",
+            "rawSha256": "b4d2bac2c15076506a684a45c54a0ff477dae565370e871a48a626cb31c3c683",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "5e132adf46f17d3b1e40f79675fa1189c2963ef3e3e60e08eabb146317caf9f1",
+            "sole": 509,
+            "eye": [
+              170.2143096923828,
+              37.614816665649414
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 348,
+            "height": 474,
+            "sourceCellPixelSha256": "3c926127f0734c95e26d7f7fc8afe8faa70b595e9c967bba8d051a4d33251261",
+            "legIdentityReviewed": true,
+            "phase": 1,
+            "rawSha256": "b4d2bac2c15076506a684a45c54a0ff477dae565370e871a48a626cb31c3c683",
+            "rawIndex": 1,
+            "reference": 565.50149,
+            "nearBootRegions": [
+              [
+                225,
+                380,
+                346,
+                474
+              ]
+            ],
+            "farBootRegions": [
+              [
+                10,
+                280,
+                85,
+                360
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; loadednear1andloadedfar5feetlowerthantheirraisedrecoveringfeet. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-head-repaired-running-cycle-2.png",
+          "sha256": "92d36674eebe0025e786135dbe929424c76e728ca4b5e5def7a71790e1d33939",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-74ab39e7-d4bf-4c61-ae06-163793c710f9.png",
+          "rawSha256": "b4d2bac2c15076506a684a45c54a0ff477dae565370e871a48a626cb31c3c683",
+          "rawIndex": 2,
+          "phase": 2,
+          "width": 365,
+          "height": 457,
+          "reference": 565.50149,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/b4d2bac2c15076506a684a45c54a0ff477dae565370e871a48a626cb31c3c683-standing4.png",
+            "sha256": "bd91f2e3b3c796c289520d1f0fa1583c87e70e63092bf8be1112f43601dd6d13",
+            "rawSha256": "b4d2bac2c15076506a684a45c54a0ff477dae565370e871a48a626cb31c3c683",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "5e132adf46f17d3b1e40f79675fa1189c2963ef3e3e60e08eabb146317caf9f1",
+            "sole": 509,
+            "eye": [
+              170.2143096923828,
+              37.614816665649414
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 365,
+            "height": 457,
+            "sourceCellPixelSha256": "381c1dd60c77564cf9fdf3d1bc6b72daa041a12c34bd33f5cc17b0c09f43e947",
+            "legIdentityReviewed": true,
+            "phase": 2,
+            "rawSha256": "b4d2bac2c15076506a684a45c54a0ff477dae565370e871a48a626cb31c3c683",
+            "rawIndex": 2,
+            "reference": 565.50149,
+            "nearBootRegions": [
+              [
+                10,
+                375,
+                80,
+                455
+              ]
+            ],
+            "farBootRegions": [
+              [
+                175,
+                290,
+                235,
+                370
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; loadednear1andloadedfar5feetlowerthantheirraisedrecoveringfeet. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-head-repaired-running-cycle-3.png",
+          "sha256": "dda9eaeddeed92c0cdb62628f8b982acd96ff190d8b88f741da3000b48110658",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-74ab39e7-d4bf-4c61-ae06-163793c710f9.png",
+          "rawSha256": "b4d2bac2c15076506a684a45c54a0ff477dae565370e871a48a626cb31c3c683",
+          "rawIndex": 3,
+          "phase": 3,
+          "width": 429,
+          "height": 484,
+          "reference": 565.50149,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/b4d2bac2c15076506a684a45c54a0ff477dae565370e871a48a626cb31c3c683-standing4.png",
+            "sha256": "bd91f2e3b3c796c289520d1f0fa1583c87e70e63092bf8be1112f43601dd6d13",
+            "rawSha256": "b4d2bac2c15076506a684a45c54a0ff477dae565370e871a48a626cb31c3c683",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "5e132adf46f17d3b1e40f79675fa1189c2963ef3e3e60e08eabb146317caf9f1",
+            "sole": 509,
+            "eye": [
+              170.2143096923828,
+              37.614816665649414
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 429,
+            "height": 484,
+            "sourceCellPixelSha256": "ba243728a52aa1a6729555ef0a52c368371e884f57ac8561c8da385aa52afa54",
+            "legIdentityReviewed": true,
+            "phase": 3,
+            "rawSha256": "b4d2bac2c15076506a684a45c54a0ff477dae565370e871a48a626cb31c3c683",
+            "rawIndex": 3,
+            "reference": 565.50149,
+            "nearBootRegions": [
+              [
+                5,
+                290,
+                85,
+                375
+              ]
+            ],
+            "farBootRegions": [
+              [
+                315,
+                390,
+                425,
+                484
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; loadednear1andloadedfar5feetlowerthantheirraisedrecoveringfeet. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-head-repaired-running-cycle-4.png",
+          "sha256": "297e7eb3f76a0e8d817a130ac094ec5d6079bb9b6ae0de33db75820dd47a6894",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-405c4a6f-626c-4036-a868-18a444e58389.png",
+          "rawSha256": "ae317eb0e869951deb188e6e5f2e4ee4dd7ee9e33366ecb20729f3ce71de8c5a",
+          "rawIndex": 0,
+          "phase": 4,
+          "width": 401,
+          "height": 482,
+          "reference": 567.392938,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/ae317eb0e869951deb188e6e5f2e4ee4dd7ee9e33366ecb20729f3ce71de8c5a-standing4.png",
+            "sha256": "084a03a673ef26645fb437c0075af9c679830d6e1f7e8ce25b2a74a08c55180b",
+            "rawSha256": "ae317eb0e869951deb188e6e5f2e4ee4dd7ee9e33366ecb20729f3ce71de8c5a",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "aa3a1a4faea9817464cf57fed594dd3e357ba1422ef7ac846877f6bc17519430",
+            "sole": 511,
+            "eye": [
+              169.81891632080078,
+              38.03816223144531
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 401,
+            "height": 482,
+            "sourceCellPixelSha256": "c2ae34fc9fa1fbd408283accca7c24eb49d28c7b59118ed17dc284ef1db33934",
+            "legIdentityReviewed": true,
+            "phase": 4,
+            "rawSha256": "ae317eb0e869951deb188e6e5f2e4ee4dd7ee9e33366ecb20729f3ce71de8c5a",
+            "rawIndex": 0,
+            "reference": 567.392938,
+            "nearBootRegions": [
+              [
+                10,
+                355,
+                80,
+                440
+              ]
+            ],
+            "farBootRegions": [
+              [
+                285,
+                390,
+                400,
+                482
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; loadednear1andloadedfar5feetlowerthantheirraisedrecoveringfeet. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-head-repaired-running-cycle-5.png",
+          "sha256": "d0d6c56e579474113077614f035c8039dcb34fe8e055a35c8c5aa74eb55796b0",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-405c4a6f-626c-4036-a868-18a444e58389.png",
+          "rawSha256": "ae317eb0e869951deb188e6e5f2e4ee4dd7ee9e33366ecb20729f3ce71de8c5a",
+          "rawIndex": 1,
+          "phase": 5,
+          "width": 353,
+          "height": 475,
+          "reference": 567.392938,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/ae317eb0e869951deb188e6e5f2e4ee4dd7ee9e33366ecb20729f3ce71de8c5a-standing4.png",
+            "sha256": "084a03a673ef26645fb437c0075af9c679830d6e1f7e8ce25b2a74a08c55180b",
+            "rawSha256": "ae317eb0e869951deb188e6e5f2e4ee4dd7ee9e33366ecb20729f3ce71de8c5a",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "aa3a1a4faea9817464cf57fed594dd3e357ba1422ef7ac846877f6bc17519430",
+            "sole": 511,
+            "eye": [
+              169.81891632080078,
+              38.03816223144531
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 353,
+            "height": 475,
+            "sourceCellPixelSha256": "a70142f64dc215cac95e03a36adefc71365d4f5d855ecc45958799f78bbbbbd3",
+            "legIdentityReviewed": true,
+            "phase": 5,
+            "rawSha256": "ae317eb0e869951deb188e6e5f2e4ee4dd7ee9e33366ecb20729f3ce71de8c5a",
+            "rawIndex": 1,
+            "reference": 567.392938,
+            "nearBootRegions": [
+              [
+                10,
+                280,
+                85,
+                360
+              ]
+            ],
+            "farBootRegions": [
+              [
+                225,
+                380,
+                350,
+                475
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; loadednear1andloadedfar5feetlowerthantheirraisedrecoveringfeet. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-head-repaired-running-cycle-6.png",
+          "sha256": "49b47389d4f4dd7a62d9c9cebc41b685c480da3789abd3d83b23891ab325e40b",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-405c4a6f-626c-4036-a868-18a444e58389.png",
+          "rawSha256": "ae317eb0e869951deb188e6e5f2e4ee4dd7ee9e33366ecb20729f3ce71de8c5a",
+          "rawIndex": 2,
+          "phase": 6,
+          "width": 373,
+          "height": 458,
+          "reference": 567.392938,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/ae317eb0e869951deb188e6e5f2e4ee4dd7ee9e33366ecb20729f3ce71de8c5a-standing4.png",
+            "sha256": "084a03a673ef26645fb437c0075af9c679830d6e1f7e8ce25b2a74a08c55180b",
+            "rawSha256": "ae317eb0e869951deb188e6e5f2e4ee4dd7ee9e33366ecb20729f3ce71de8c5a",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "aa3a1a4faea9817464cf57fed594dd3e357ba1422ef7ac846877f6bc17519430",
+            "sole": 511,
+            "eye": [
+              169.81891632080078,
+              38.03816223144531
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 373,
+            "height": 458,
+            "sourceCellPixelSha256": "a4856c582914fd7122d4520bbdc6b037dadd5fb03a72af196556550c34dfa05e",
+            "legIdentityReviewed": true,
+            "phase": 6,
+            "rawSha256": "ae317eb0e869951deb188e6e5f2e4ee4dd7ee9e33366ecb20729f3ce71de8c5a",
+            "rawIndex": 2,
+            "reference": 567.392938,
+            "nearBootRegions": [
+              [
+                175,
+                290,
+                235,
+                370
+              ]
+            ],
+            "farBootRegions": [
+              [
+                10,
+                375,
+                85,
+                458
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; loadednear1andloadedfar5feetlowerthantheirraisedrecoveringfeet. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-bane-head-repaired-running-cycle-7.png",
+          "sha256": "206d8597f1d8b09e532259f3a03c2c051716314c646368e99f615660d30f13a2",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-405c4a6f-626c-4036-a868-18a444e58389.png",
+          "rawSha256": "ae317eb0e869951deb188e6e5f2e4ee4dd7ee9e33366ecb20729f3ce71de8c5a",
+          "rawIndex": 3,
+          "phase": 7,
+          "width": 435,
+          "height": 491,
+          "reference": 567.392938,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/ae317eb0e869951deb188e6e5f2e4ee4dd7ee9e33366ecb20729f3ce71de8c5a-standing4.png",
+            "sha256": "084a03a673ef26645fb437c0075af9c679830d6e1f7e8ce25b2a74a08c55180b",
+            "rawSha256": "ae317eb0e869951deb188e6e5f2e4ee4dd7ee9e33366ecb20729f3ce71de8c5a",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "aa3a1a4faea9817464cf57fed594dd3e357ba1422ef7ac846877f6bc17519430",
+            "sole": 511,
+            "eye": [
+              169.81891632080078,
+              38.03816223144531
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 435,
+            "height": 491,
+            "sourceCellPixelSha256": "5d528343d142270579b2b13076626cad5edb7e44b65771aa0ed5460290af3a45",
+            "legIdentityReviewed": true,
+            "phase": 7,
+            "rawSha256": "ae317eb0e869951deb188e6e5f2e4ee4dd7ee9e33366ecb20729f3ce71de8c5a",
+            "rawIndex": 3,
+            "reference": 567.392938,
+            "nearBootRegions": [
+              [
+                320,
+                390,
+                433,
+                488
+              ]
+            ],
+            "farBootRegions": [
+              [
+                5,
+                290,
+                85,
+                375
+              ]
+            ],
+            "note": "All8native complete poses inspected. Near cargo-pocket thigh:0/1front,2/3/4/5back,6/7front; far plain dark pants opposite; loadednear1andloadedfar5feetlowerthantheirraisedrecoveringfeet. Source unit from independent unused upright guard. Limb-order proof only, no head/style/continuous/art approval."
+          }
+        }
+      ]
     }
   ]
 }

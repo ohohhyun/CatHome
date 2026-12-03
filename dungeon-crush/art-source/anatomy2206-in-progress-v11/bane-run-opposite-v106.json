@@ -1,0 +1,43 @@
+{
+  "id": "bane-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 520,
+  "targetAsset": "bane-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "bane",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-405c4a6f-626c-4036-a868-18a444e58389.png",
+  "approved": false,
+  "rejected": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-b0d3b919-10b7-484d-aee0-42b05527f9ce.png",
+      "sha256": "fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/bane-neutral-reference-v11.png",
+      "sha256": "8d02e2f369e8b8303e7d7d826ee40a88d70b900a105ad547377cc92a7eb4815c"
+    }
+  ],
+  "generationInputs": "Exactly previous Bane V103opposite sheet then actual canonical basic neutral, no otherimages.",
+  "repairReason": "Nativehead-only repair requested: first4runningheads minus5percent,2uprightguardheads minus12percent, preservebody/loadedleggeometry/outfit/density. Freshall12nativebody/boots/independentguardunits/head/matte/fullcycle/actualbrowser QA pending.",
+  "notPacked": false,
+  "packedButUnreviewed": true,
+  "rawSha256": "ae317eb0e869951deb188e6e5f2e4ee4dd7ee9e33366ecb20729f3ce71de8c5a",
+  "rawBytes": 2206764
+}

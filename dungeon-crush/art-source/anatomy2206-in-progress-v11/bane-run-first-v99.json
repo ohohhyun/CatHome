@@ -23,7 +23,7 @@
   "bank": "run",
   "path": "art-source/anatomy2206/incomplete-action-sources/exec-eb4d7eb8-1a62-451a-990c-2b2eb5ca76f1.png",
   "approved": false,
-  "rejected": false,
+  "rejected": true,
   "rawSha256": "860fa996c5e94ec2c3ab255fe5683e4c58ff269be49334251965510168799c69",
   "rawBytes": 2171963,
   "actualImageInputs": [
@@ -37,5 +37,6 @@
   "notPacked": true,
   "needsLegPhaseReview": [
     3
-  ]
+  ],
+  "rejectionReason": "Native2x thigh identity panel confirms raw3forward reaching thigh still has near cargo pocket instead of far plain leg. Firsthalf running identity incorrect; no private packing/production integration. Other anatomy/contact/head notapproved."
 }
