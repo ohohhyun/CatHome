@@ -24,4 +24,4 @@ for(const spec of controls.cases){
  const overlap=structuredClone(spec.samples);overlap[0].review.nearBootRegions=overlap[0].review.farBootRegions;assert.throws(()=>check(overlap),/separate limbs/);
  const repeated=structuredClone(spec.samples);[repeated[1].review.nearBootRegions,repeated[1].review.farBootRegions]=[repeated[1].review.farBootRegions,repeated[1].review.nearBootRegions];assert.throws(()=>check(repeated),/same leading leg repeats/);
 }
-console.log('PASS: actual walking/running repeated-leg failures and opposite walking contact control, independent upright density, and stale/unreviewed/wrong-index/overlapping-limb rejection; leg identity only, no whole-gait or stride approval.');
+console.log('PASS: actual walking/running repeated-leg failures and corrected opposite-leg contact controls, independent upright density, and stale/unreviewed/wrong-index/overlapping-limb rejection; leg identity only, no whole-gait or stride approval.');

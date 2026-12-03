@@ -18478,6 +18478,630 @@
           "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
         }
       }
+    },
+    "e18fa515908834974783e60a7ef89e99eeeb38150aac5727bd27011f1141314b": {
+      "id": "kael",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 434,
+          "height": 415,
+          "sourceCellPixelSha256": "147e57f12683ad1f7739c1efd8275d70955557e7d6d8cc1aeafe7a008d36c950",
+          "bootRegions": [
+            [
+              15,
+              245,
+              45,
+              345
+            ],
+            [
+              300,
+              330,
+              434,
+              415
+            ]
+          ],
+          "rawIndex": 0,
+          "sole": 392,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v82.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 380,
+          "height": 400,
+          "sourceCellPixelSha256": "b10d9ae47594061c661ee1c20b1c3349ed814887c9a74882f97e027493704ddf",
+          "bootRegions": [
+            [
+              100,
+              210,
+              155,
+              330
+            ],
+            [
+              240,
+              315,
+              380,
+              400
+            ]
+          ],
+          "rawIndex": 1,
+          "sole": 381,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v82.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 380,
+          "height": 433,
+          "sourceCellPixelSha256": "474b69a8ee8aee4607851243a2b4ac70e9aa4928985af2598ef10d6df0f7c6e6",
+          "bootRegions": [
+            [
+              210,
+              260,
+              290,
+              375
+            ],
+            [
+              15,
+              300,
+              38,
+              370
+            ]
+          ],
+          "rawIndex": 2,
+          "sole": 368,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v82.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 461,
+          "height": 425,
+          "sourceCellPixelSha256": "9e7277bc8cf360d725b1b90fa582727f466cb6d561fcb1492232b8e9081e8800",
+          "bootRegions": [
+            [
+              330,
+              330,
+              461,
+              425
+            ],
+            [
+              55,
+              220,
+              80,
+              310
+            ]
+          ],
+          "rawIndex": 3,
+          "sole": 411,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v82.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 353,
+          "height": 502,
+          "sourceCellPixelSha256": "d7c17aee8a33a674f5783ed123acf0b0457434042610a757ab593ce20b135ede",
+          "bootRegions": [
+            [
+              155,
+              425,
+              220,
+              502
+            ],
+            [
+              230,
+              420,
+              353,
+              502
+            ]
+          ],
+          "rawIndex": 4,
+          "sole": 491,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v82.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 349,
+          "height": 503,
+          "sourceCellPixelSha256": "feb4d89968603118d554598802d30c3d3b6c5f0801d14547f1ffb0605ab3ccae",
+          "bootRegions": [
+            [
+              155,
+              425,
+              220,
+              503
+            ],
+            [
+              230,
+              420,
+              349,
+              503
+            ]
+          ],
+          "rawIndex": 5,
+          "sole": 492,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v82.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        }
+      }
+    },
+    "bc4bb53238e34db4aee3b9744e434bbc70e54610046816680b7b355f1a14ede8": {
+      "id": "kael",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 440,
+          "height": 414,
+          "sourceCellPixelSha256": "3ea587c72f8e75e6f9a9d8e7d8bd01a4d705163797871970fd77e80e600b6330",
+          "bootRegions": [
+            [
+              15,
+              245,
+              45,
+              346
+            ],
+            [
+              300,
+              330,
+              434,
+              414
+            ]
+          ],
+          "rawIndex": 0,
+          "sole": 403,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v84.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 387,
+          "height": 402,
+          "sourceCellPixelSha256": "4aa5c8c49bd56d9467da0f2a18fe66b06e321b5e08ec6884a6bad5760da1ef9e",
+          "bootRegions": [
+            [
+              100,
+              210,
+              155,
+              330
+            ],
+            [
+              240,
+              315,
+              380,
+              400
+            ]
+          ],
+          "rawIndex": 1,
+          "sole": 385,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v84.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 397,
+          "height": 435,
+          "sourceCellPixelSha256": "c27435af8b9f804af6d740939b4a235f36773237315c6157c4c1533ddd158df0",
+          "bootRegions": [
+            [
+              210,
+              260,
+              290,
+              375
+            ],
+            [
+              30,
+              300,
+              54,
+              374
+            ]
+          ],
+          "rawIndex": 2,
+          "sole": 371,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v84.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 466,
+          "height": 420,
+          "sourceCellPixelSha256": "f9e156e75f89eb31b874fb6354b63a9b5ec63f57cba21e38429bac1128144494",
+          "bootRegions": [
+            [
+              330,
+              330,
+              461,
+              420
+            ],
+            [
+              55,
+              220,
+              80,
+              310
+            ]
+          ],
+          "rawIndex": 3,
+          "sole": 407,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v84.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 360,
+          "height": 505,
+          "sourceCellPixelSha256": "c9743b01c059b3d1bb19f2d41530be03a264e3f8942585b9f011b7079483c854",
+          "bootRegions": [
+            [
+              155,
+              425,
+              220,
+              505
+            ],
+            [
+              230,
+              420,
+              358,
+              505
+            ]
+          ],
+          "rawIndex": 4,
+          "sole": 493,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v84.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 362,
+          "height": 505,
+          "sourceCellPixelSha256": "d3e46b6f3e483f7ca99141751b72dd1d7fce771e98f1d19c9aa4fff526df2d7e",
+          "bootRegions": [
+            [
+              155,
+              425,
+              220,
+              505
+            ],
+            [
+              230,
+              420,
+              356,
+              505
+            ]
+          ],
+          "rawIndex": 5,
+          "sole": 494,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v84.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        }
+      }
+    },
+    "a6b8325cc22f92f1ac385d40427a2f4bd21378f8bd3349ba1384b6d23409f957": {
+      "id": "sera",
+      "bank": "walk",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 331,
+          "height": 461,
+          "sourceCellPixelSha256": "ce703e7a092c389a41c196878d11b8c5b3c8adf11e0d50d82a05d18586a4fbbd",
+          "bootRegions": [
+            [
+              70,
+              385,
+              130,
+              461
+            ],
+            [
+              245,
+              385,
+              331,
+              461
+            ]
+          ],
+          "rawIndex": 0,
+          "sole": 449,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-walk-contact-review-v86.json",
+          "note": "Both actual boots/heel/toe reviewed in full native bodies and enlarged source-bound foot ROIs. No pose/weapon fallback. Contact semantics only; head/style/continuous gait remain separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 288,
+          "height": 460,
+          "sourceCellPixelSha256": "790fbbe79354da2aeebffab9092b8a2a5a5008e29dde0434831923012bc9f2ab",
+          "bootRegions": [
+            [
+              65,
+              365,
+              125,
+              450
+            ],
+            [
+              185,
+              390,
+              288,
+              460
+            ]
+          ],
+          "rawIndex": 1,
+          "sole": 449,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-walk-contact-review-v86.json",
+          "note": "Both actual boots/heel/toe reviewed in full native bodies and enlarged source-bound foot ROIs. No pose/weapon fallback. Contact semantics only; head/style/continuous gait remain separate."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 299,
+          "height": 461,
+          "sourceCellPixelSha256": "9c49722cd0f31f50db66ac785e45f62ba47ed339e1249c1a9141ac293907de76",
+          "bootRegions": [
+            [
+              145,
+              380,
+              210,
+              461
+            ],
+            [
+              215,
+              360,
+              299,
+              450
+            ]
+          ],
+          "rawIndex": 2,
+          "sole": 449,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-walk-contact-review-v86.json",
+          "note": "Both actual boots/heel/toe reviewed in full native bodies and enlarged source-bound foot ROIs. No pose/weapon fallback. Contact semantics only; head/style/continuous gait remain separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 321,
+          "height": 466,
+          "sourceCellPixelSha256": "67c1db1cae2a5b6525f18f1298eaac17c191b279b27c0f0a92f653bcd7ffdf42",
+          "bootRegions": [
+            [
+              65,
+              385,
+              130,
+              466
+            ],
+            [
+              235,
+              380,
+              321,
+              466
+            ]
+          ],
+          "rawIndex": 3,
+          "sole": 455,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-walk-contact-review-v86.json",
+          "note": "Both actual boots/heel/toe reviewed in full native bodies and enlarged source-bound foot ROIs. No pose/weapon fallback. Contact semantics only; head/style/continuous gait remain separate."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 272,
+          "height": 467,
+          "sourceCellPixelSha256": "4dc6bc0b45f1dc110ea7e4805c8c5294593872861f5dfbfc1b7d8eb7beca7cf6",
+          "bootRegions": [
+            [
+              85,
+              390,
+              160,
+              467
+            ],
+            [
+              175,
+              390,
+              272,
+              467
+            ]
+          ],
+          "rawIndex": 4,
+          "sole": 456,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-walk-contact-review-v86.json",
+          "note": "Both actual boots/heel/toe reviewed in full native bodies and enlarged source-bound foot ROIs. No pose/weapon fallback. Contact semantics only; head/style/continuous gait remain separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 270,
+          "height": 468,
+          "sourceCellPixelSha256": "6dc062120e038a6b3a604241b6a0fd4392ddea4d4cf87ae8c3d6fb6fff3485ed",
+          "bootRegions": [
+            [
+              85,
+              390,
+              160,
+              468
+            ],
+            [
+              175,
+              390,
+              270,
+              468
+            ]
+          ],
+          "rawIndex": 5,
+          "sole": 457,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-walk-contact-review-v86.json",
+          "note": "Both actual boots/heel/toe reviewed in full native bodies and enlarged source-bound foot ROIs. No pose/weapon fallback. Contact semantics only; head/style/continuous gait remain separate."
+        }
+      }
+    },
+    "b02ec844fb3b89767ec4392630ded41a6a7b5104db8fd1924355b0152980e8d0": {
+      "id": "sera",
+      "bank": "walk",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 334,
+          "height": 458,
+          "sourceCellPixelSha256": "6b87f13fa8c62e4ec45de8e6a2c1c5bb3a6b43fde6af32f2eb1d80ba544cd487",
+          "bootRegions": [
+            [
+              65,
+              375,
+              140,
+              458
+            ],
+            [
+              245,
+              380,
+              334,
+              458
+            ]
+          ],
+          "rawIndex": 0,
+          "sole": 447,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-walk-contact-review-v86.json",
+          "note": "Both actual boots/heel/toe reviewed in full native bodies and enlarged source-bound foot ROIs. No pose/weapon fallback. Contact semantics only; head/style/continuous gait remain separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 306,
+          "height": 460,
+          "sourceCellPixelSha256": "70012fa334ce19d808c4bf2aa7b844344b1abb394bebe674c46bdf90e8af4002",
+          "bootRegions": [
+            [
+              70,
+              350,
+              135,
+              450
+            ],
+            [
+              200,
+              380,
+              306,
+              460
+            ]
+          ],
+          "rawIndex": 1,
+          "sole": 449,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-walk-contact-review-v86.json",
+          "note": "Both actual boots/heel/toe reviewed in full native bodies and enlarged source-bound foot ROIs. No pose/weapon fallback. Contact semantics only; head/style/continuous gait remain separate."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 307,
+          "height": 460,
+          "sourceCellPixelSha256": "ea3bc0ad02d0d358d36a1b8606a318b456a50167ccb72495edb6750fb6bb2580",
+          "bootRegions": [
+            [
+              160,
+              385,
+              230,
+              460
+            ],
+            [
+              225,
+              355,
+              307,
+              450
+            ]
+          ],
+          "rawIndex": 2,
+          "sole": 449,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-walk-contact-review-v86.json",
+          "note": "Both actual boots/heel/toe reviewed in full native bodies and enlarged source-bound foot ROIs. No pose/weapon fallback. Contact semantics only; head/style/continuous gait remain separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 332,
+          "height": 457,
+          "sourceCellPixelSha256": "05776d788550f6b93b931231cec76d9c2db5f2146651d5db7c7ecf4ced2460e9",
+          "bootRegions": [
+            [
+              70,
+              375,
+              135,
+              457
+            ],
+            [
+              240,
+              365,
+              332,
+              457
+            ]
+          ],
+          "rawIndex": 3,
+          "sole": 445,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-walk-contact-review-v86.json",
+          "note": "Both actual boots/heel/toe reviewed in full native bodies and enlarged source-bound foot ROIs. No pose/weapon fallback. Contact semantics only; head/style/continuous gait remain separate."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 284,
+          "height": 463,
+          "sourceCellPixelSha256": "35e2ee2e9db74d8f64023be48b28702dc606f1d983678c316d655f80691e43dd",
+          "bootRegions": [
+            [
+              85,
+              390,
+              160,
+              463
+            ],
+            [
+              175,
+              390,
+              284,
+              463
+            ]
+          ],
+          "rawIndex": 4,
+          "sole": 452,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-walk-contact-review-v86.json",
+          "note": "Both actual boots/heel/toe reviewed in full native bodies and enlarged source-bound foot ROIs. No pose/weapon fallback. Contact semantics only; head/style/continuous gait remain separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 279,
+          "height": 463,
+          "sourceCellPixelSha256": "b520ced8e1a91130d95d7a6354f6e96f4b78e6b9f670467fe19c0c22a0bbd10b",
+          "bootRegions": [
+            [
+              85,
+              390,
+              160,
+              463
+            ],
+            [
+              175,
+              390,
+              279,
+              463
+            ]
+          ],
+          "rawIndex": 5,
+          "sole": 452,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-walk-contact-review-v86.json",
+          "note": "Both actual boots/heel/toe reviewed in full native bodies and enlarged source-bound foot ROIs. No pose/weapon fallback. Contact semantics only; head/style/continuous gait remain separate."
+        }
+      }
     }
   },
   "reviewNote": "All108 marked contacts viewed,20 narrow toe/heel corrections additionally checked at2x. Both new Rin gait edge corrections were rechecked in complete18-pose and boot matrices.",
@@ -18577,6 +19201,34 @@
     {
       "file": "art-source/anatomy2206-v80-run-native-review.png",
       "sha256": "d69f36ac5dbc10239ab783dbda0a04c0e08ab2a4d8c5949e75ef8d7e34e1ffa0"
+    },
+    {
+      "file": "art-source/anatomy2206-v82-run-boot-proposals.png",
+      "sha256": "fee12002a1c89ab69e7e50a7be6e1f80b4fc3369592bbdec087c408b62f8cd18"
+    },
+    {
+      "file": "art-source/anatomy2206-v82-run-native-review.png",
+      "sha256": "ec8a6183319d7f3dd3904ce81fd312ac4650a2971f309f8e18bbb1b912ae8ea8"
+    },
+    {
+      "file": "art-source/anatomy2206-v84-run-boot-proposals.png",
+      "sha256": "79d36c7cc498ae13c5bb78313b40b3fcf377b4d5e30b2a130efc6865a6610157"
+    },
+    {
+      "file": "art-source/anatomy2206-v84-run-native-review.png",
+      "sha256": "ccbc076d0ecb5a8eb9c922454fb9092d38402458e6ee5f2bbcca3aecc4897513"
+    },
+    {
+      "file": "art-source/anatomy2206-v86-sera-walk-native-0.png",
+      "sha256": "34b3eda3a325f5227b3cf3704990cc1c0390c97ad3fc2139095959b53fcceace"
+    },
+    {
+      "file": "art-source/anatomy2206-v86-sera-walk-native-1.png",
+      "sha256": "de94e3c07658dcd9f343cbdc435635f2e2de8f1f05d3d8ad6b7821c7e82f3949"
+    },
+    {
+      "file": "art-source/anatomy2206-v86-sera-boot-proposals.png",
+      "sha256": "799e76d275a49480e3052779e95edc487a4a149ce643898300a880a016579fc0"
     }
   ],
   "historicalEvidence": [

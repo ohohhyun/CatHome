@@ -1,0 +1,45 @@
+{
+  "id": "kael-locomotion-run-first",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 410,
+  "targetAsset": "kael-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    1,
+    2,
+    3
+  ],
+  "targetIndices": [
+    9,
+    10,
+    11
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "kael",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-3e2ee998-e12f-4183-bded-ae0936da0dad.png",
+  "approved": false,
+  "rejected": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-1e39c584-d11f-4f47-84d4-c171c0c2324c.png",
+      "sha256": "bc4bb53238e34db4aee3b9744e434bbc70e54610046816680b7b355f1a14ede8"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+      "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
+    }
+  ],
+  "repairReason": "Further first-half running source candidate with explicit near-support1/far-knee-forward2/far-reach3. Earlier middle-frame thigh decorations/occlusion require further native tracing; this is not an independently confirmed old midflight defect. Preserve existing run0; raw0unused. Native source anatomy, body/head/boots/guard/whole-cycle and continuous QA pending.",
+  "generationInputs": "Exactly V84opposite-half source then canonical original neutral reference. No old incorrect eightpose run source used.",
+  "rawSha256": "ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476",
+  "rawBytes": 2380422
+}

@@ -1,0 +1,37 @@
+{
+  "id": "kael-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 390,
+  "targetAsset": "kael-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "kael",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-1e39c584-d11f-4f47-84d4-c171c0c2324c.png",
+  "approved": false,
+  "rejected": false,
+  "repairReason": "Small native contact4 knee-extension/posture adjustment, source skull0/3minus7percent and coat matte cleanup after actualV83oppositeheight8.389failure. Exact source-only edit; no runtime scaling or root adjustment. All actual new cells/guards/head/contact/matte/continuous review pending.",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-7b9df423-1bcf-46c1-afab-a6715c8d825a.png",
+      "sha256": "e18fa515908834974783e60a7ef89e99eeeb38150aac5727bd27011f1141314b"
+    }
+  ],
+  "generationInputs": "Actual input paths/hashes recorded in order; no hidden canonical or guide input.",
+  "rawSha256": "bc4bb53238e34db4aee3b9744e434bbc70e54610046816680b7b355f1a14ede8",
+  "rawBytes": 2222545
+}

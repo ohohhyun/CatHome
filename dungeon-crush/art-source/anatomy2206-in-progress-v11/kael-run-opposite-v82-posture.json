@@ -23,7 +23,7 @@
   "bank": "run",
   "path": "art-source/anatomy2206/incomplete-action-sources/exec-7b9df423-1bcf-46c1-afab-a6715c8d825a.png",
   "approved": false,
-  "rejected": false,
+  "rejected": true,
   "repairReason": "Source-only support-knee/pelvis posture correction after actual V81 render showed25.430world adjacent head jump and18.85oppositecontactdifference. Requests source-only knee flexion, no runtime scale/root cheat. Full new source/contact/head/continuous review pending.",
   "actualImageInputs": [
     {
@@ -33,5 +33,6 @@
   ],
   "generationInputs": "Actual input paths/hashes recorded in order; no hidden canonical or guide input.",
   "rawSha256": "e18fa515908834974783e60a7ef89e99eeeb38150aac5727bd27011f1141314b",
-  "rawBytes": 2183836
+  "rawBytes": 2183836,
+  "rejectionReason": "Actual V83run0/4heightdifference8.389world in both directions exceeds gate. Lowconfidence skull0/3estimates1.125 and visible coat-alpha discontinuities also require source correction; no full motion approval."
 }

@@ -1,0 +1,41 @@
+{
+  "id": "sera-locomotion-walk-opposite",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 400,
+  "targetAsset": "sera-locomotion",
+  "offset": 4,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "sera",
+  "bank": "walk",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-4e37e853-feac-4e9d-9f8e-10a8ea242af1.png",
+  "approved": false,
+  "rejected": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-9b742320-7831-4df8-b854-09a090de4048.png",
+      "sha256": "4dee6fdf5bbb34b8c576cfd4f51549a69dadceaa29795bfeef42e23ad2cc8f2d"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/sera-neutral-reference-v11.png",
+      "sha256": "bbd5abb57f642f0716c5ed464ea364171ca6443f6849e7fef8aaff6c30bb65a7"
+    }
+  ],
+  "repairReason": "Native fourphase walking halfcycle with persistent near bare double-garter thigh/far plain stocking leg after actual repeated-leg source regression. Source geometry, anatomy/head/matte/contact/root and continuous-motion QA required; generation does not approve.",
+  "generationInputs": "Exactly existing adult walking source then original canonical neutral reference; no skeleton guide or hidden source supplied.",
+  "rawSha256": "b02ec844fb3b89767ec4392630ded41a6a7b5104db8fd1924355b0152980e8d0",
+  "rawBytes": 1945881
+}

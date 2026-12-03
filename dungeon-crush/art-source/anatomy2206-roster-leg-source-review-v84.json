@@ -1,0 +1,21 @@
+{
+  "approved": false,
+  "scope": "Complete native source/boot ROI views confirmed repeated near leading limb at opposite contacts: Sera walk/run (bare double-garter near thigh), Bane run (outer cargo-pocket thigh). Other clips are not automatically failures: Bane walk visibly alternates outer thigh pocket0left/4right; Rin/Aria/Elian leg identities require further source review rather than inferring from similar silhouettes.",
+  "evidence": [
+    {
+      "file": "art-source/anatomy2206-v84-sera-walk-limb-controls.png",
+      "sha256": "850920ee8587cbeaf1e5119e5befbba0c90db79babe5c576b408ec08e9ed31bd"
+    },
+    {
+      "file": "art-source/anatomy2206-v84-sera-run-limb-controls.png",
+      "sha256": "5260bfe3dce500731c66ed8a3e3d54b668c356e6e58fdbd570a0a8ee4852f21a"
+    },
+    {
+      "file": "art-source/anatomy2206-v84-bane-run-limb-controls.png",
+      "sha256": "592fcc65f0a739c284f3ac88ddf92a01304cfa47f1d1b4f9fd331edc7942a01f"
+    }
+  ],
+  "controlsFile": "tests/fixtures/anatomy2206/gait-leg-contact-controls.json",
+  "additionalNegativeCases": 3,
+  "otherBasicClipsApproved": false
+}

@@ -712,6 +712,40 @@
           ]
         },
         "scope": "Independent unused upright4 native eye-to-boot density; upright5 within1percent. No head-fitting/per-frame scaling. Full anatomy/gait approval separate."
+      },
+      "e18fa515908834974783e60a7ef89e99eeeb38150aac5727bd27011f1141314b": {
+        "reviewed": true,
+        "reference": 537.773152,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/e18fa515908834974783e60a7ef89e99eeeb38150aac5727bd27011f1141314b-standing4.png",
+          "sha256": "b7a0dd19034c4c696873ecb671f67618a48cfc018a0939f7bc0751625c892dae",
+          "rawSha256": "e18fa515908834974783e60a7ef89e99eeeb38150aac5727bd27011f1141314b",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "d7c17aee8a33a674f5783ed123acf0b0457434042610a757ab593ce20b135ede",
+          "sole": 491,
+          "eye": [
+            268.9190368652344,
+            42.72833251953125
+          ]
+        },
+        "scope": "Independent unused upright4 native eye-to-boot density; upright5 within1percent. No head-fitting/per-frame scaling. Full anatomy/gait approval separate."
+      },
+      "bc4bb53238e34db4aee3b9744e434bbc70e54610046816680b7b355f1a14ede8": {
+        "reviewed": true,
+        "reference": 540.423338,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/bc4bb53238e34db4aee3b9744e434bbc70e54610046816680b7b355f1a14ede8-standing4.png",
+          "sha256": "5b43995b33326091a89c17067b4bff828c5641da49152303e25c514d8ee1673f",
+          "rawSha256": "bc4bb53238e34db4aee3b9744e434bbc70e54610046816680b7b355f1a14ede8",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "c9743b01c059b3d1bb19f2d41530be03a264e3f8942585b9f011b7079483c854",
+          "sole": 493,
+          "eye": [
+            273.7275085449219,
+            42.519216537475586
+          ]
+        },
+        "scope": "Independent unused upright4 native eye-to-boot density; upright5 within1percent. No head-fitting/per-frame scaling. Full anatomy/gait approval separate."
       }
     },
     "jump": {
@@ -866,6 +900,40 @@
           ]
         },
         "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
+      },
+      "a6b8325cc22f92f1ac385d40427a2f4bd21378f8bd3349ba1384b6d23409f957": {
+        "reviewed": true,
+        "reference": 498.208183,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/a6b8325cc22f92f1ac385d40427a2f4bd21378f8bd3349ba1384b6d23409f957-standing4.png",
+          "sha256": "d1d2e56a28cf2aa91cbf0ca18ab455c9630f99e397160274bb2cbd083bdd8384",
+          "rawSha256": "a6b8325cc22f92f1ac385d40427a2f4bd21378f8bd3349ba1384b6d23409f957",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "4dc6bc0b45f1dc110ea7e4805c8c5294593872861f5dfbfc1b7d8eb7beca7cf6",
+          "sole": 456,
+          "eye": [
+            165.1121597290039,
+            40.70851135253906
+          ]
+        },
+        "scope": "Unused source upright4 fixes physical eye-to-boot density. Independent upright5 within1percent; no head fitting or per-pose body scaling. Full motion/anatomy approval separate."
+      },
+      "b02ec844fb3b89767ec4392630ded41a6a7b5104db8fd1924355b0152980e8d0": {
+        "reviewed": true,
+        "reference": 494.706503,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/b02ec844fb3b89767ec4392630ded41a6a7b5104db8fd1924355b0152980e8d0-standing4.png",
+          "sha256": "8f9312e2c26824e44d257c3dd2caf5fa4bcfd75452ca2270874e3d78c33ed3a2",
+          "rawSha256": "b02ec844fb3b89767ec4392630ded41a6a7b5104db8fd1924355b0152980e8d0",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "35e2ee2e9db74d8f64023be48b28702dc606f1d983678c316d655f80691e43dd",
+          "sole": 452,
+          "eye": [
+            174.19720458984375,
+            39.62740707397461
+          ]
+        },
+        "scope": "Unused source upright4 fixes physical eye-to-boot density. Independent upright5 within1percent; no head fitting or per-pose body scaling. Full motion/anatomy approval separate."
       }
     },
     "run": {

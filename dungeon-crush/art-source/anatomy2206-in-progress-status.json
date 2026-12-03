@@ -1276,6 +1276,16 @@
       "preferred": 130
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-first-v88.json",
+      "id": "kael-locomotion-run-first",
+      "kind": "locomotion-part",
+      "rawSha256": "ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476",
+      "rawBytes": 2380422,
+      "approved": false,
+      "rejected": false,
+      "preferred": 410
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-opposite-v77.json",
       "id": "kael-run-opposite-reference-v77",
       "kind": "reference-only",
@@ -1322,8 +1332,18 @@
       "rawSha256": "e18fa515908834974783e60a7ef89e99eeeb38150aac5727bd27011f1141314b",
       "rawBytes": 2183836,
       "approved": false,
-      "rejected": false,
+      "rejected": true,
       "preferred": 380
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-opposite-v84-matte-head-posture.json",
+      "id": "kael-locomotion-run-opposite",
+      "kind": "locomotion-part",
+      "rawSha256": "bc4bb53238e34db4aee3b9744e434bbc70e54610046816680b7b355f1a14ede8",
+      "rawBytes": 2222545,
+      "approved": false,
+      "rejected": false,
+      "preferred": 390
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-opposite-v70-head.json",
@@ -2164,6 +2184,26 @@
       "approved": false,
       "rejected": false,
       "preferred": 130
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-walk-first-v86.json",
+      "id": "sera-locomotion-walk-first",
+      "kind": "locomotion-part",
+      "rawSha256": "a6b8325cc22f92f1ac385d40427a2f4bd21378f8bd3349ba1384b6d23409f957",
+      "rawBytes": 1958011,
+      "approved": false,
+      "rejected": false,
+      "preferred": 400
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-walk-opposite-v86.json",
+      "id": "sera-locomotion-walk-opposite",
+      "kind": "locomotion-part",
+      "rawSha256": "b02ec844fb3b89767ec4392630ded41a6a7b5104db8fd1924355b0152980e8d0",
+      "rawBytes": 1945881,
+      "approved": false,
+      "rejected": false,
+      "preferred": 400
     }
   ],
   "neutralCandidates": [
@@ -9467,7 +9507,7 @@
     "actualRobeFalsePositiveControlPassed": true,
     "correctedWeaponSourcesAllEightPosesReviewed": 7,
     "candidateBrowser": {
-      "id": "base6-v76",
+      "id": "base6-v87",
       "approved": false,
       "actualFootworkRenders": 1152,
       "actualFootworkLooks": 36,
@@ -9516,8 +9556,8 @@
           "message": "elian-aurora/3 actual composed gait head jumps between gait cels: 8.283 physical world pixels"
         }
       ],
-      "reportFile": "art-source/anatomy2206-candidate-gait-verification-v76.json",
-      "scope": "Head continuity only. Same-leading-leg source defects separately block gait approval; final source differs from laterV80candidate."
+      "reportFile": "art-source/anatomy2206-candidate-gait-verification-v87.json",
+      "scope": "Actual36look1152Canvas renders and real held joystick tests only. All24basic head-continuity rows pass; fourpaid running loops fail8rows. Source contact controls and head-height checks cannot approve all intermediate motion/anatomy/style/otherstates or hardware."
     },
     "npcLabelClearance": {
       "passed": true,
@@ -9665,22 +9705,58 @@
       "scope": "Whole source edge/body/boot/head grids viewed. Back-facing eyes remain unknown; roots/manual head dispositions/continuous game motion and remaining gait/jump/dash sources not approved."
     },
     "actualLegIdentityControls": {
+      "actualCases": 8,
       "passed": true,
-      "actualCases": 3,
-      "scope": "Actual repeated near-leg failure in walk0/4 and run0/4; opposite walking positive case. Changing pixels/symmetric speed are insufficient. No whole-gait or stride approval."
+      "scope": "Actual repeated cases and exact corrected opposite contacts. Does not establish full swing trajectory; no ambiguous middle-frame limb defect is asserted."
     },
     "kaelRunPosturePending": {
-      "candidate": "V82",
+      "candidate": "V84inV87",
       "approved": false,
-      "previousActualCandidate": "base6-v81",
-      "previousActualFailures": 10,
-      "previousKaelAdjacentWorld": 25.43,
-      "previousKaelOppositeWorld": 18.85,
-      "scope": "V81actualcycle+failurelog retained; full RAM audit lost on environment reset. V80head/contact evidence is scoped and cannot approve failed whole motion."
+      "actualAdjacentWorld": 2.926616732194816,
+      "actualOppositeWorld": 1.659161638124715,
+      "scope": "Heightgatepasses; middleframe/style/allsource approval separate. NewV88firsthalf unreviewed."
+    },
+    "realHeldStick": {
+      "kaelRun": {
+        "passed": true,
+        "samples": 348,
+        "means": [
+          417.2579499350388,
+          418.0229678220069
+        ],
+        "singleOpaqueBody": true,
+        "eightPosesBothDirections": true,
+        "continuousTurn": true,
+        "frameOverviewViewed": true
+      },
+      "seraWalk": {
+        "passed": true,
+        "samples": 220,
+        "means": [
+          154.9522615932298,
+          154.9582385401714
+        ],
+        "singleOpaqueBody": true,
+        "eightPosesBothDirections": true,
+        "continuousTurn": true,
+        "actualEightPoseGridViewed": true,
+        "manualContinuousVideoReviewPending": true
+      }
+    },
+    "newSeraWalking": {
+      "poses": 8,
+      "unusedUprightGuards": 4,
+      "actualNativeBodiesBootsAndHeadPairsViewed": true,
+      "headScales": [
+        0.95,
+        0.975
+      ],
+      "remainingLowNccSizeFlags": 6,
+      "manualDisposition": "Native fixed-body head pairs show matching adult skull sizes; lowNCC scores/needsReview retained unchanged. No whole-motion or other-state approval."
     }
   },
   "pending": [
-    "All6basic and30paid walk/run semantic near/far limb tracing and continuous review. Kael V80combined run failed25.430world adjacent height in V81 and is rejected; V82source-only knee/pelvis posture correction awaiting fresh native/actual-loop review. Elianrun4 source style mismatch remains.",
+    "All6basic/30paid full-cycle semantic review. Sera newwalk8source andKposture correction pass candidate height/realstick gates; source contact controls are partial evidence. Sera/Bane running repeats still need source edits; Kfirst-halfV88unreviewed, otherclass middleframes ambiguous and must not be labelled failures from similar silhouettes alone.",
     "Remaining26paid HD selection cutouts; two Kael candidates require native edge/head/boot/alpha/browser review.",
     "Paid sources: read-only1920pose baseline exposed actual oversized heads in old attacks despite correct body units; remaining costume sources and all gait/jump/dash transitions need repair. New ElianAbyss32 source poses are still unapproved pending semantic roots/manual head dispositions/continuous motion.",
     "Four paid running loops still fail actual composed head continuity: KaelAurora/RinLunar/ElianLunar/ElianAurora.",
@@ -9691,14 +9767,14 @@
   ],
   "runtimeCharacterArtUpdatedByThisCheckpoint": true,
   "runtimeChangeScope": "Only four source/pixel/browser-reviewed HD selection cutouts added (RinNoel/RinLunar/SeraAurora/ElianLunar), with exact native lossless RGBA and actual eye/boot markers. Gameplay hero PNG/WebP/banks remain F9; no new APK/tag/release.",
-  "updatedAt": "2026-12-03T06:50:33.212458+00:00",
+  "updatedAt": "2026-12-03T07:39:43.027892+00:00",
   "latestSourceCandidates": {
-    "records": 216,
-    "uniqueOriginals": 213,
-    "rejectedRecords": 28,
+    "records": 220,
+    "uniqueOriginals": 217,
+    "rejectedRecords": 29,
     "allApproved": false,
     "originalsAndActualInputsRehashed": true,
-    "scope": "All retained motion candidates including rejected trials/aliases; counts are not approved animation assets. Four previously reviewed selection-only sources remain the only hero artwork promoted."
+    "scope": "Retained unapproved motion originals include rejected trials and aliases; not a count of ready game assets."
   },
   "knownRejectedPackingSources": [
     {
