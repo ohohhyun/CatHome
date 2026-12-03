@@ -1,0 +1,38 @@
+{
+  "id": "kael-run-opposite-reference-v77",
+  "kind": "reference-only",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 360,
+  "targetAsset": "kael-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "kael",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-2b365762-bc3e-4aa7-9969-1b6895980031.png",
+  "approved": false,
+  "rejected": true,
+  "repairReason": "Near buckled thigh still leads in contact4 and support5; rejected leg identity, not packed.",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-70fd3944-778e-41a5-bf2f-ac9370a86bc3.png",
+      "sha256": "a823dedcd1e080dac639fcb6bc2bfcc21470d99c4bd0fb646a3743f361c7c951"
+    }
+  ],
+  "generationInputs": "Actual input paths/hashes recorded in order; no hidden canonical or guide input.",
+  "rejectionReason": "Near buckled thigh still leads in contact4 and support5; rejected leg identity, not packed.",
+  "rawSha256": "ee5190cee278ba2b5789ea3a3776e9f7559871dddfe0bad8e7a664eedc7254a7",
+  "rawBytes": 2230229
+}

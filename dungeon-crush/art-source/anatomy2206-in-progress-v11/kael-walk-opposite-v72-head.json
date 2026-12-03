@@ -1,0 +1,50 @@
+{
+  "id": "kael-locomotion-walk-opposite",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 320,
+  "targetAsset": "kael-locomotion",
+  "offset": 4,
+  "includeIndices": [
+    0,
+    1,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "kael",
+  "bank": "walk",
+  "repairReason": "Shrink actual head-core6% while retaining original near/far leg poses and stride. No body/foot rescaling. Full source/ground/head/loop checks pending.",
+  "approved": false,
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-0aa1478d-4ff1-48af-b8d1-b661cf925920.png",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-312c8460-abf4-47a3-80e6-b9a43b0592fa.png",
+      "sha256": "f24b4e13b24f4fe139fd5010c7d4025570620a4037dc812782819e921cfd3944"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+      "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
+    }
+  ],
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-312c8460-abf4-47a3-80e6-b9a43b0592fa.png",
+  "guide": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+  "targetIndices": [
+    4,
+    5,
+    7
+  ],
+  "excludedRawIndices": [
+    2
+  ],
+  "partialSourceScope": "Use only native contact4/back-toeoff5/reach7. Raw2 has forward kick instead of low pass and is excluded. Upright4/5 calibration only.",
+  "generationInputs": "Actual two inputs only: prior6posecandidate, canonicalneutral. Head-only correction; original foot positions retained.",
+  "rawSha256": "421279c545e13650b9e6d4ca896d171ee7658959d8c34ff5b512fa4a908898a0",
+  "rawBytes": 2322435
+}

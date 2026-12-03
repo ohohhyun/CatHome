@@ -1,0 +1,37 @@
+{
+  "id": "kael-locomotion-walk-phase6",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 2,
+  "rows": 1,
+  "preferred": 280,
+  "targetAsset": "kael-locomotion",
+  "offset": 6,
+  "includeIndices": [
+    0
+  ],
+  "standingProbeIndices": [
+    1
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "rejected": false,
+  "role": "kael",
+  "bank": "walk",
+  "repairReason": "Retain low near-boot-passing pose; repair missing far calf/boot in upright calibration. Both actual inputs retained. Whole source/pixel/motion QA still pending.",
+  "rejectionReason": null,
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-5eb1896f-ada5-4c0a-a4f4-ed27a4bb8b56.png",
+  "approved": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-438d4b4a-5aef-4baf-8eea-ba3c4d59f5e5.png",
+      "sha256": "5282ffdf06bccc3e1093537499af4a274f449e320a8341d021909d09d79bfc07"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-8fc69ad2-38ed-4070-b0ee-c922fd0f5974.png",
+      "sha256": "417f15666bf26fb1ed5c5aafd18b66099ed5cd9ba5737339e77ffe79ff0c72ca"
+    }
+  ],
+  "rawSha256": "aff31437b0ad661df8959a142031c4d83e93f2d22053a5c7b5ca6fb3b0c4c29f",
+  "rawBytes": 2239833
+}

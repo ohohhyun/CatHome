@@ -1,0 +1,36 @@
+{
+  "id": "kael-locomotion-walk-phase3",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 2,
+  "rows": 1,
+  "preferred": 340,
+  "targetAsset": "kael-locomotion",
+  "offset": 3,
+  "includeIndices": [
+    0
+  ],
+  "standingProbeIndices": [
+    1
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "rejected": true,
+  "role": "kael",
+  "bank": "walk",
+  "repairReason": "Actual1152candidate rendered head jump8.199world atwalk2\u21923, bothdirections. Left pelvis/upperbody raised10sourcepixels by slight natural kneeextension; bootpositions, skullsize and rightuprightguard requestedunchanged. Native posture/contact/head/matte/loopQA remains required.",
+  "rejectionReason": "Actual packed source boundary25.2%whitepixels vs6%neighbors, visiblewhitefringe on shoulders/costume. Postureonly notmatteapproved.",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-779cb2d9-d95f-4be3-8829-7641403d1eb4.png",
+  "approved": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-4959fbc1-96ac-4350-9e14-12be6a68155f.png",
+      "sha256": "e42355f160436686f706a86dc14c6a4767760edd5181662a28d334a5c7c98a4d"
+    }
+  ],
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-4959fbc1-96ac-4350-9e14-12be6a68155f.png",
+  "guide": null,
+  "generationInputs": "Exactly one input: prior native pose+upright pair. No canonical/guide supplied to this posture-only edit.",
+  "rawSha256": "b7c1f71a15acac34697a60b4b1875734c7868f630ce0bbff4e34b08adf9b8d9d",
+  "rawBytes": 2607141
+}

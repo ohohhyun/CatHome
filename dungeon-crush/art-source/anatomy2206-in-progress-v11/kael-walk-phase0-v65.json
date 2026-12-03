@@ -1,0 +1,39 @@
+{
+  "id": "kael-locomotion-walk-phase0",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 2,
+  "rows": 1,
+  "preferred": 260,
+  "targetAsset": "kael-locomotion",
+  "offset": 0,
+  "includeIndices": [
+    0
+  ],
+  "standingProbeIndices": [
+    1
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "rejected": true,
+  "role": "kael",
+  "bank": "walk",
+  "rejectionReason": "Independent anchored head-core comparison at reviewed upright body density: native walking skull1.125, source0upright1.15. Not approved/packaged.",
+  "repairReason": "One native walking pose with separate upright calibration. Actual source anatomy/contact/root/head/edge and continuous loop review pending.",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-bda5a749-3f9d-47e5-9f8d-41986aec36b4.png",
+  "approved": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-312c8460-abf4-47a3-80e6-b9a43b0592fa.png",
+      "sha256": "f24b4e13b24f4fe139fd5010c7d4025570620a4037dc812782819e921cfd3944"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-walk-phase0-guide-v65.png",
+      "sha256": "fd5b154d63454088c70e18eab9d831fb899d53b82202072f067152ef4acdb9bf"
+    }
+  ],
+  "rawSha256": "77d4fecf92ccf3759b6314c1e1df0d8b49307563ba8c25f1396c922a163f23b4",
+  "rawBytes": 2210220,
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-312c8460-abf4-47a3-80e6-b9a43b0592fa.png",
+  "guide": "art-source/anatomy2206-in-progress-v11/guides/kael-walk-phase0-guide-v65.png"
+}

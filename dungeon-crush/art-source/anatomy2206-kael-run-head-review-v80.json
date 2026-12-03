@@ -1,0 +1,24 @@
+{
+  "approved": false,
+  "evidence": [
+    {
+      "file": "art-source/anatomy2206-v79-kael-run-head-before.png",
+      "sha256": "7cb1442dc874786ab2fe40c5bb168716746eab315bae471c4fd4878b80077334"
+    },
+    {
+      "file": "art-source/anatomy2206-v80-kael-run-head-after.png",
+      "sha256": "35ca301a0b4a76ac97f92b6840ebef0446113c88a3219275669c27bb49f03027"
+    },
+    {
+      "file": "art-source/anatomy2206-v79-kael-run-head-diagnostic.json",
+      "sha256": "8748709cede4e5a167d28910b8041dfffe340b892c1f6860ac9851f86dbef90d"
+    },
+    {
+      "file": "art-source/anatomy2206-v80-kael-run-head-diagnostic.json",
+      "sha256": "671ed07b6340ff28d3f4449530985cefe7649d5a8deddd07f9759b9703adf3fd"
+    }
+  ],
+  "scope": "New four opposite-half running poses plus two native upright guards. Actual fixed-body head pairs before/after viewed. V79 rejected oversized skulls, V80scales1.025..1.05but lowNCC requires scoped visual disposition. No source/body fitted to a facial template. Head size correction alone does not approve source motion; root/continuous/head-height checks still required.",
+  "contactReview": "art-source/anatomy2206-kael-run-contact-review-v80.json",
+  "manualSizeDisposition": "Source skull sizes appear consistent at fixed physical units; other art/style/posture and animation remain unapproved."
+}

@@ -1,0 +1,42 @@
+{
+  "id": "kael-run-opposite-reference-v78",
+  "kind": "reference-only",
+  "basic": true,
+  "columns": 2,
+  "rows": 1,
+  "preferred": 360,
+  "targetAsset": "kael-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "kael",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-e4f598c5-5cbb-4727-9837-bc9fc1c84af7.png",
+  "approved": false,
+  "rejected": true,
+  "repairReason": "Requested opposite contact still has buckled near thigh leading; rejected, not packed.",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-bddc8b7b-2db5-4f10-a952-ba2f4859cc20.png",
+      "sha256": "fe010164e49560e2696d3c0eeaca3e7b9ed6ac292cc055f01449f46bd22ae539"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-70fd3944-778e-41a5-bf2f-ac9370a86bc3.png",
+      "sha256": "a823dedcd1e080dac639fcb6bc2bfcc21470d99c4bd0fb646a3743f361c7c951"
+    }
+  ],
+  "generationInputs": "Actual input paths/hashes recorded in order; no hidden canonical or guide input.",
+  "rejectionReason": "Requested opposite contact still has buckled near thigh leading; rejected, not packed.",
+  "rawSha256": "e09e4ce6406cce53b20ee9d196cb8850566aead0dc7524776d54bfd27fad58ee",
+  "rawBytes": 2327675
+}

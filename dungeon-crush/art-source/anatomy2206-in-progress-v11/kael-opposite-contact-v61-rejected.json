@@ -1,0 +1,22 @@
+{
+  "id": "kael-opposite-contact-v61",
+  "kind": "reference-only",
+  "rejected": true,
+  "approved": false,
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-e3d831f1-4a63-4e70-9ce5-8de4e4d2aefe.png",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+      "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-opposite-contact-guide-v61.png",
+      "sha256": "9647bb14c5c3d968b26f51b5e13ae491eaa5bc25cd183cb2930ac3f5a7a84a98"
+    }
+  ],
+  "rawSha256": "a5da2e34b05dee89399199ec2c6ae60eb6dbd7fc2f76495ff4415b2c2e0e0ff9",
+  "rawBytes": 2283268,
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+  "guide": "art-source/anatomy2206-in-progress-v11/guides/kael-opposite-contact-guide-v61.png",
+  "rejectionReason": "Actual buckled near thigh still leads on screen right, repeats original lead leg; not suitable opposite contact."
+}

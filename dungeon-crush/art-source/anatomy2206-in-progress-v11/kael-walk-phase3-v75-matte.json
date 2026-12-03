@@ -1,0 +1,36 @@
+{
+  "id": "kael-locomotion-walk-phase3",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 2,
+  "rows": 1,
+  "preferred": 350,
+  "targetAsset": "kael-locomotion",
+  "offset": 3,
+  "includeIndices": [
+    0
+  ],
+  "standingProbeIndices": [
+    1
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "rejected": false,
+  "role": "kael",
+  "bank": "walk",
+  "repairReason": "Clean white/gray matte contamination afterpostureedit: prior packed white boundary25.2% vsneighbor6%. All actualsource/foot/guard/skin/skull/posture/continuousgait rechecks stillrequired.",
+  "rejectionReason": null,
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-a0482c36-1e31-4ed7-8a55-7f869956e2da.png",
+  "approved": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-779cb2d9-d95f-4be3-8829-7641403d1eb4.png",
+      "sha256": "b7c1f71a15acac34697a60b4b1875734c7868f630ce0bbff4e34b08adf9b8d9d"
+    }
+  ],
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-779cb2d9-d95f-4be3-8829-7641403d1eb4.png",
+  "guide": null,
+  "generationInputs": "Exactly one input, previous posture-corrected2pose source. Matte-only cleanup; no pose guide/canonical supplied.",
+  "rawSha256": "d54faa2db4ecb0611cb0c049abd7ddccd9708281ea56ee5b88e20973bdba4dfa",
+  "rawBytes": 2334626
+}

@@ -1,0 +1,23 @@
+{
+  "id": "kael-opposite-contact-v62",
+  "kind": "reference-only",
+  "rejected": false,
+  "reviewedLegIdentityOnly": true,
+  "scope": "Actual large buckled near thigh trails screen left in left panel; second panel upright. Head/body/alpha/ground/motion not approved.",
+  "approved": false,
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-bddc8b7b-2db5-4f10-a952-ba2f4859cc20.png",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-e3d831f1-4a63-4e70-9ce5-8de4e4d2aefe.png",
+      "sha256": "a5da2e34b05dee89399199ec2c6ae60eb6dbd7fc2f76495ff4415b2c2e0e0ff9"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-opposite-contact-guide-v61.png",
+      "sha256": "9647bb14c5c3d968b26f51b5e13ae491eaa5bc25cd183cb2930ac3f5a7a84a98"
+    }
+  ],
+  "rawSha256": "fe010164e49560e2696d3c0eeaca3e7b9ed6ac292cc055f01449f46bd22ae539",
+  "rawBytes": 2321995,
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-e3d831f1-4a63-4e70-9ce5-8de4e4d2aefe.png",
+  "guide": "art-source/anatomy2206-in-progress-v11/guides/kael-opposite-contact-guide-v61.png"
+}

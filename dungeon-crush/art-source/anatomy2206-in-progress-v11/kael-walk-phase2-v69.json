@@ -1,0 +1,33 @@
+{
+  "id": "kael-locomotion-walk-phase2",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 2,
+  "rows": 1,
+  "preferred": 290,
+  "targetAsset": "kael-locomotion",
+  "offset": 2,
+  "includeIndices": [
+    0
+  ],
+  "standingProbeIndices": [
+    1
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "rejected": true,
+  "role": "kael",
+  "bank": "walk",
+  "rejectionReason": "Independent anchored head-core comparison at reviewed upright body density: native walking skull1.125, source0upright1.15. Not approved/packaged.",
+  "repairReason": "Raise only far low passing boot to match opposite near passing clearance; retain planted near buckled leg. Actual native one-input edit, upright guard in same source. Full source/foot/head/loop review pending.",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-cabc5897-66aa-4c73-b880-029bdd1d533f.png",
+  "approved": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-8fc69ad2-38ed-4070-b0ee-c922fd0f5974.png",
+      "sha256": "417f15666bf26fb1ed5c5aafd18b66099ed5cd9ba5737339e77ffe79ff0c72ca"
+    }
+  ],
+  "rawSha256": "21f32314cbccc48fb0e64902f8e93e6afe9fb0ee0a6c4689a0400c33d11c6e9d",
+  "rawBytes": 2183136
+}

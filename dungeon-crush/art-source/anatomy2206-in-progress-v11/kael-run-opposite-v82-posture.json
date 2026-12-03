@@ -1,0 +1,37 @@
+{
+  "id": "kael-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 380,
+  "targetAsset": "kael-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "kael",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-7b9df423-1bcf-46c1-afab-a6715c8d825a.png",
+  "approved": false,
+  "rejected": false,
+  "repairReason": "Source-only support-knee/pelvis posture correction after actual V81 render showed25.430world adjacent head jump and18.85oppositecontactdifference. Requests source-only knee flexion, no runtime scale/root cheat. Full new source/contact/head/continuous review pending.",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-cb6f18d2-e37a-4995-8b9b-6a040d88a54e.png",
+      "sha256": "e44fc7f3b79c824ed9e29fe3a1f8ef7dc2de4e1b0aa121021e5f609b5fb9635c"
+    }
+  ],
+  "generationInputs": "Actual input paths/hashes recorded in order; no hidden canonical or guide input.",
+  "rawSha256": "e18fa515908834974783e60a7ef89e99eeeb38150aac5727bd27011f1141314b",
+  "rawBytes": 2183836
+}

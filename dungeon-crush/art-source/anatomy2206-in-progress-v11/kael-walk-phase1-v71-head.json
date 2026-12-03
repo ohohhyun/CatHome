@@ -1,0 +1,39 @@
+{
+  "id": "kael-locomotion-walk-phase1",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 2,
+  "rows": 1,
+  "preferred": 310,
+  "targetAsset": "kael-locomotion",
+  "offset": 1,
+  "includeIndices": [
+    0
+  ],
+  "standingProbeIndices": [
+    1
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "rejected": false,
+  "role": "kael",
+  "bank": "walk",
+  "repairReason": "Source-only head-size correction after independent fixed-body head-core audit. All actual source pixels/boots/guards/roots/head/anatomy/continuity require fresh review; no approval.",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-fb5b604f-0ae2-4cb8-bda5-9c21405dead3.png",
+  "approved": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-3750537f-27cd-432f-bde9-a8febd6d7e8d.png",
+      "sha256": "806fc7957451afc98d25fbd6391f4844b5511cfb0473d1b07b6e48eab4e63734"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+      "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
+    }
+  ],
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-3750537f-27cd-432f-bde9-a8febd6d7e8d.png",
+  "guide": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+  "generationInputs": "Actual two inputs in order: prior candidate sprite; canonical small-head neutral. No skeleton guide supplied in this edit.",
+  "rawSha256": "a0cabf23817b8f3c547ac36b681a079cddb38d5c546aee2af96bc70abc602166",
+  "rawBytes": 2223288
+}

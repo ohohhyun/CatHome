@@ -1,0 +1,78 @@
+{
+  "approved": false,
+  "scope": "Three low-confidence head-size dispositions only. Exact fixed-body native comparison panels viewed; skull sizes acceptable, face pitch/light/hair differ. NCC scores/needsReview remain unchanged. Does not approve the whole anatomy, costume, style, gait or other motions.",
+  "evidence": [
+    {
+      "file": "art-source/anatomy2206-v72-kael-head-pairs-0.png",
+      "sha256": "77f020596c5c8e2dfe5b5634a47dde9b5ab40560245f2109157ebe2e4dd22bc3"
+    },
+    {
+      "file": "art-source/anatomy2206-v72-kael-head-pairs-1.png",
+      "sha256": "a39347301836b8cfe13ca0e0aa054ee8ecc129154cec37c7b0d53e8a4200009f"
+    },
+    {
+      "file": "art-source/anatomy2206-v75-kael-head-diagnostic.json",
+      "sha256": "96eacb0d2ba3e30ad441dc11b8e53b560d9cc60f82ed7247da0b34cebb5cc605"
+    }
+  ],
+  "flags": [
+    {
+      "id": "kael-walk-v75",
+      "bank": "walk",
+      "frame": 2,
+      "score": 0.7416,
+      "scale": 1.025,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 1045.322323,
+      "match": [
+        147,
+        54,
+        44,
+        47
+      ],
+      "anchorErrorWorld": 0.9085,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "id": "kael-guard-v75-26480cd7-1",
+      "bank": "combo0",
+      "frame": 0,
+      "score": 0.7409,
+      "scale": 1.025,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 1045.322323,
+      "match": [
+        145,
+        53,
+        44,
+        47
+      ],
+      "anchorErrorWorld": 0.6434,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "id": "kael-guard-v75-5a9d37dd-1",
+      "bank": "combo0",
+      "frame": 0,
+      "score": 0.6748,
+      "scale": 1.025,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 1049.044669,
+      "match": [
+        153,
+        55,
+        44,
+        47
+      ],
+      "anchorErrorWorld": 1.5978,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    }
+  ],
+  "disposition": "No oversized skull found in these three exact source comparisons; continuous style review remains pending."
+}

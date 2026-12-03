@@ -1,0 +1,809 @@
+{
+  "approved": false,
+  "scope": "Source contact/leg-identity evidence only. Eight walk poses and seven unused upright guards; actual blade/body pixels distinguished. Body/face/matte/root/continuous rendered loop still require independent checks.",
+  "packedSha256": "eed43cbaf97bc54ec7088f218af1506a987c67afa3c9131fa80fc383ee2b8f8d",
+  "evidence": [
+    {
+      "file": "art-source/anatomy2206-v72-kael-walk-native-review-0.png",
+      "sha256": "d43f183ab9a268ac785ccc5e2898104a602e3b87d0025d802b32993599b6502a"
+    },
+    {
+      "file": "art-source/anatomy2206-v72-kael-walk-native-review-1.png",
+      "sha256": "41f28d5b17216f5ee556c4be911e3de082b91c41b6410d79d93cff50351ac60a"
+    },
+    {
+      "file": "art-source/anatomy2206-v72-kael-contact-proposals-0.png",
+      "sha256": "b7c54bb53d0ff7906a3cd86fd04a8901dc87b216689d0cee0682a9288019fbdc"
+    },
+    {
+      "file": "art-source/anatomy2206-v72-kael-contact-proposals-1.png",
+      "sha256": "71eb8ede56886f604db484e5feedaeb6ca76ca903c50c122bab091b0995da0ec"
+    },
+    {
+      "file": "art-source/anatomy2206-v72-kael-contact-proposals-2.png",
+      "sha256": "2e5778946b40acc1fa554c29322f79b24f1cc8dfc1d16c63ce91b6078b903ba0"
+    }
+  ],
+  "records": [
+    {
+      "kind": "walk",
+      "frame": 0,
+      "rawSha256": "b51feed962dd4ff10e875c673799b795017a464122d83f81c161fa0f3b78c157",
+      "rawIndex": 0,
+      "width": 694,
+      "height": 930,
+      "sourceCellPixelSha256": "3df83cd0745dec5a0908ca7cacb3c97b47cc949ddce51202c477ae9f367df472",
+      "eye": [
+        408.7558898925781,
+        61.124895095825195
+      ],
+      "sole": 913,
+      "oldProposedSole": 918,
+      "feet": [
+        {
+          "sole": 913,
+          "x": 548.0,
+          "region": [
+            457,
+            789,
+            683,
+            929
+          ]
+        },
+        {
+          "sole": 903,
+          "x": 227.5,
+          "region": [
+            182,
+            789,
+            351,
+            929
+          ]
+        }
+      ],
+      "bootRegions": [
+        [
+          457,
+          789,
+          683,
+          929
+        ],
+        [
+          182,
+          789,
+          351,
+          929
+        ]
+      ],
+      "sourcePath": "/workspace/work/polish2206/v72-kael-walk-native/walk-0.png"
+    },
+    {
+      "kind": "walk",
+      "frame": 1,
+      "rawSha256": "a0cabf23817b8f3c547ac36b681a079cddb38d5c546aee2af96bc70abc602166",
+      "rawIndex": 0,
+      "width": 591,
+      "height": 944,
+      "sourceCellPixelSha256": "177d4dcae4f2e3325293ddc498f13aa91c4eb20be98f9953ae007199a7c89427",
+      "eye": [
+        358.7317657470703,
+        62.459014892578125
+      ],
+      "sole": 927,
+      "oldProposedSole": 929,
+      "feet": [
+        {
+          "sole": 927,
+          "x": 521.5,
+          "region": [
+            386,
+            814,
+            578,
+            942
+          ]
+        },
+        {
+          "sole": 923,
+          "x": 212.0,
+          "region": [
+            162,
+            794,
+            275,
+            942
+          ]
+        }
+      ],
+      "bootRegions": [
+        [
+          386,
+          814,
+          578,
+          942
+        ],
+        [
+          162,
+          794,
+          275,
+          942
+        ]
+      ],
+      "sourcePath": "/workspace/work/polish2206/v72-kael-walk-native/walk-1.png"
+    },
+    {
+      "kind": "walk",
+      "frame": 2,
+      "rawSha256": "26480cd711e4bf072b356a5f3e0eba6e526072bbc1b06a5385022cf666bd0101",
+      "rawIndex": 0,
+      "width": 639,
+      "height": 954,
+      "sourceCellPixelSha256": "ce52ac527830805b8b6ae86a0b75cb47bf7168fa943cd7cbd461f4600c35e9c8",
+      "eye": [
+        346.9809112548828,
+        64.08787536621094
+      ],
+      "sole": 933,
+      "oldProposedSole": 933,
+      "feet": [
+        {
+          "sole": 933,
+          "x": 316.0,
+          "region": [
+            255,
+            814,
+            357,
+            954
+          ]
+        },
+        {
+          "sole": 844,
+          "x": 400.0,
+          "region": [
+            382,
+            784,
+            503,
+            954
+          ]
+        }
+      ],
+      "bootRegions": [
+        [
+          255,
+          814,
+          357,
+          954
+        ],
+        [
+          382,
+          784,
+          503,
+          954
+        ]
+      ],
+      "sourcePath": "/workspace/work/polish2206/v72-kael-walk-native/walk-2.png"
+    },
+    {
+      "kind": "walk",
+      "frame": 3,
+      "rawSha256": "e42355f160436686f706a86dc14c6a4767760edd5181662a28d334a5c7c98a4d",
+      "rawIndex": 0,
+      "width": 681,
+      "height": 1010,
+      "sourceCellPixelSha256": "499641b1b9a0c24cf3581527fb0a0b1ecf41ae85703d4cbc2c94babd7d52ca2d",
+      "eye": [
+        355.4272155761719,
+        64.6716537475586
+      ],
+      "sole": 961,
+      "oldProposedSole": 963,
+      "feet": [
+        {
+          "sole": 957,
+          "x": 219.5,
+          "region": [
+            145,
+            850,
+            246,
+            1010
+          ]
+        },
+        {
+          "sole": 961,
+          "x": 408.5,
+          "region": [
+            382,
+            850,
+            528,
+            1010
+          ]
+        }
+      ],
+      "bootRegions": [
+        [
+          145,
+          850,
+          246,
+          1010
+        ],
+        [
+          382,
+          850,
+          528,
+          1010
+        ]
+      ],
+      "sourcePath": "/workspace/work/polish2206/v72-kael-walk-native/walk-3.png"
+    },
+    {
+      "kind": "walk",
+      "frame": 4,
+      "rawSha256": "421279c545e13650b9e6d4ca896d171ee7658959d8c34ff5b512fa4a908898a0",
+      "rawIndex": 0,
+      "width": 366,
+      "height": 504,
+      "sourceCellPixelSha256": "7d5b566d575abfd542e73d4caecc8e44ce7d1026cad809eb4d430f08161cda80",
+      "eye": [
+        204.51004791259766,
+        38.486812591552734
+      ],
+      "sole": 493,
+      "oldProposedSole": 493,
+      "feet": [
+        {
+          "sole": 493,
+          "x": 112.0,
+          "region": [
+            75,
+            441,
+            127,
+            504
+          ]
+        },
+        {
+          "sole": 492,
+          "x": 325.0,
+          "region": [
+            243,
+            431,
+            357,
+            504
+          ]
+        }
+      ],
+      "bootRegions": [
+        [
+          75,
+          441,
+          127,
+          504
+        ],
+        [
+          243,
+          431,
+          357,
+          504
+        ]
+      ],
+      "sourcePath": "/workspace/work/polish2206/v72-kael-walk-native/walk-4.png"
+    },
+    {
+      "kind": "walk",
+      "frame": 5,
+      "rawSha256": "421279c545e13650b9e6d4ca896d171ee7658959d8c34ff5b512fa4a908898a0",
+      "rawIndex": 1,
+      "width": 342,
+      "height": 504,
+      "sourceCellPixelSha256": "d24a796f05df8d3c4aeaee8ea4ab00342ad688ac250bf6c01ce5485206f75001",
+      "eye": [
+        201.01973724365234,
+        37.581708908081055
+      ],
+      "sole": 492,
+      "oldProposedSole": 492,
+      "feet": [
+        {
+          "sole": 481,
+          "x": 128.0,
+          "region": [
+            99,
+            422,
+            153,
+            504
+          ]
+        },
+        {
+          "sole": 492,
+          "x": 243.5,
+          "region": [
+            193,
+            422,
+            261,
+            504
+          ]
+        }
+      ],
+      "bootRegions": [
+        [
+          99,
+          422,
+          153,
+          504
+        ],
+        [
+          193,
+          422,
+          261,
+          504
+        ]
+      ],
+      "sourcePath": "/workspace/work/polish2206/v72-kael-walk-native/walk-5.png"
+    },
+    {
+      "kind": "walk",
+      "frame": 6,
+      "rawSha256": "5a9d37ddc47bf5510a66ceb5af8dc5d184c2739e65d0d78cc4b32206e47f2e71",
+      "rawIndex": 0,
+      "width": 643,
+      "height": 958,
+      "sourceCellPixelSha256": "8924e7615080faff48f918ca39453cfb533e6dc35a6098b8c4fd667d556a6054",
+      "eye": [
+        368.7193603515625,
+        66.0433578491211
+      ],
+      "sole": 941,
+      "oldProposedSole": 941,
+      "feet": [
+        {
+          "sole": 864,
+          "x": 278.0,
+          "region": [
+            219,
+            788,
+            310,
+            958
+          ]
+        },
+        {
+          "sole": 941,
+          "x": 399.0,
+          "region": [
+            345,
+            848,
+            440,
+            958
+          ]
+        }
+      ],
+      "bootRegions": [
+        [
+          219,
+          788,
+          310,
+          958
+        ],
+        [
+          345,
+          848,
+          440,
+          958
+        ]
+      ],
+      "sourcePath": "/workspace/work/polish2206/v72-kael-walk-native/walk-6.png"
+    },
+    {
+      "kind": "walk",
+      "frame": 7,
+      "rawSha256": "421279c545e13650b9e6d4ca896d171ee7658959d8c34ff5b512fa4a908898a0",
+      "rawIndex": 3,
+      "width": 388,
+      "height": 504,
+      "sourceCellPixelSha256": "ebab311e0919ab6292e0fd06497ddefb6f5a89c579476b6ffcf1fa6cdefccd64",
+      "eye": [
+        219.72953033447266,
+        38.35164260864258
+      ],
+      "sole": 489,
+      "oldProposedSole": 490,
+      "feet": [
+        {
+          "sole": 489,
+          "x": 311.0,
+          "region": [
+            199,
+            423,
+            378,
+            504
+          ]
+        },
+        {
+          "sole": 485,
+          "x": 125.5,
+          "region": [
+            94,
+            423,
+            151,
+            504
+          ]
+        }
+      ],
+      "bootRegions": [
+        [
+          199,
+          423,
+          378,
+          504
+        ],
+        [
+          94,
+          423,
+          151,
+          504
+        ]
+      ],
+      "sourcePath": "/workspace/work/polish2206/v72-kael-walk-native/walk-7.png"
+    },
+    {
+      "kind": "guard",
+      "frame": null,
+      "rawSha256": "b51feed962dd4ff10e875c673799b795017a464122d83f81c161fa0f3b78c157",
+      "rawIndex": 1,
+      "width": 630,
+      "height": 934,
+      "sourceCellPixelSha256": "2b6fb7cc51696617f6e751a7356b6ed06ca2894e38fd76d83f36190aec18d6cd",
+      "eye": [
+        366.7510223388672,
+        58.039419174194336
+      ],
+      "sole": 917,
+      "oldProposedSole": 917,
+      "feet": [
+        {
+          "sole": 917,
+          "x": 240.5,
+          "region": [
+            201,
+            803,
+            339,
+            934
+          ]
+        },
+        {
+          "sole": 911,
+          "x": 478.0,
+          "region": [
+            366,
+            803,
+            614,
+            934
+          ]
+        }
+      ],
+      "bootRegions": [
+        [
+          201,
+          803,
+          339,
+          934
+        ],
+        [
+          366,
+          803,
+          614,
+          934
+        ]
+      ],
+      "sourcePath": "/workspace/work/polish2206/packed-v4/probes/b51feed962dd-1-matte-v2.png"
+    },
+    {
+      "kind": "guard",
+      "frame": null,
+      "rawSha256": "a0cabf23817b8f3c547ac36b681a079cddb38d5c546aee2af96bc70abc602166",
+      "rawIndex": 1,
+      "width": 562,
+      "height": 942,
+      "sourceCellPixelSha256": "e3a35fdbdb4246f5dec5aadc2721627178b902e4023530fe9aff95d4c6a88a09",
+      "eye": [
+        332.60487365722656,
+        60.237213134765625
+      ],
+      "sole": 926,
+      "oldProposedSole": 926,
+      "feet": [
+        {
+          "sole": 926,
+          "x": 271.0,
+          "region": [
+            204,
+            812,
+            334,
+            939
+          ]
+        },
+        {
+          "sole": 923,
+          "x": 412.5,
+          "region": [
+            334,
+            812,
+            452,
+            939
+          ]
+        }
+      ],
+      "bootRegions": [
+        [
+          204,
+          812,
+          334,
+          939
+        ],
+        [
+          334,
+          812,
+          452,
+          939
+        ]
+      ],
+      "sourcePath": "/workspace/work/polish2206/packed-v4/probes/a0cabf23817b-1-matte-v2.png"
+    },
+    {
+      "kind": "guard",
+      "frame": null,
+      "rawSha256": "26480cd711e4bf072b356a5f3e0eba6e526072bbc1b06a5385022cf666bd0101",
+      "rawIndex": 1,
+      "width": 638,
+      "height": 952,
+      "sourceCellPixelSha256": "e854f36ef1c3010b3e3c9298f1c564e9957a65121f3b0c68c61cbb64dfa978cf",
+      "eye": [
+        343.0355529785156,
+        61.650474548339844
+      ],
+      "sole": 933,
+      "oldProposedSole": 933,
+      "feet": [
+        {
+          "sole": 933,
+          "x": 302.0,
+          "region": [
+            275,
+            832,
+            356,
+            952
+          ]
+        },
+        {
+          "sole": 929,
+          "x": 480.5,
+          "region": [
+            380,
+            832,
+            525,
+            952
+          ]
+        }
+      ],
+      "bootRegions": [
+        [
+          275,
+          832,
+          356,
+          952
+        ],
+        [
+          380,
+          832,
+          525,
+          952
+        ]
+      ],
+      "sourcePath": "/workspace/work/polish2206/packed-v4/probes/26480cd711e4-1-matte-v2.png"
+    },
+    {
+      "kind": "guard",
+      "frame": null,
+      "rawSha256": "e42355f160436686f706a86dc14c6a4767760edd5181662a28d334a5c7c98a4d",
+      "rawIndex": 1,
+      "width": 681,
+      "height": 1009,
+      "sourceCellPixelSha256": "a12dcfc2a9b9de50b5f89c5e1463088c807a58bfb85b5fe6e09d0c6e4b8bc0a8",
+      "eye": [
+        354.9163055419922,
+        63.71273231506348
+      ],
+      "sole": 998,
+      "oldProposedSole": 998,
+      "feet": [
+        {
+          "sole": 998,
+          "x": 263.5,
+          "region": [
+            228,
+            880,
+            308,
+            1009
+          ]
+        },
+        {
+          "sole": 983,
+          "x": 508.0,
+          "region": [
+            395,
+            880,
+            550,
+            1009
+          ]
+        }
+      ],
+      "bootRegions": [
+        [
+          228,
+          880,
+          308,
+          1009
+        ],
+        [
+          395,
+          880,
+          550,
+          1009
+        ]
+      ],
+      "sourcePath": "/workspace/work/polish2206/packed-v4/probes/e42355f16043-1-matte-v2.png"
+    },
+    {
+      "kind": "guard",
+      "frame": null,
+      "rawSha256": "421279c545e13650b9e6d4ca896d171ee7658959d8c34ff5b512fa4a908898a0",
+      "rawIndex": 4,
+      "width": 337,
+      "height": 505,
+      "sourceCellPixelSha256": "068971a87836649be029a7f78152d9a1f3147ebf18f0433b501351dec2a39959",
+      "eye": [
+        200.8134536743164,
+        37.562255859375
+      ],
+      "sole": 494,
+      "oldProposedSole": 494,
+      "feet": [
+        {
+          "sole": 494,
+          "x": 137.0,
+          "region": [
+            107,
+            433,
+            182,
+            505
+          ]
+        },
+        {
+          "sole": 493,
+          "x": 254.0,
+          "region": [
+            197,
+            433,
+            323,
+            505
+          ]
+        }
+      ],
+      "bootRegions": [
+        [
+          107,
+          433,
+          182,
+          505
+        ],
+        [
+          197,
+          433,
+          323,
+          505
+        ]
+      ],
+      "sourcePath": "/workspace/work/polish2206/packed-v4/probes/421279c545e1-4-matte-v2.png"
+    },
+    {
+      "kind": "guard",
+      "frame": null,
+      "rawSha256": "421279c545e13650b9e6d4ca896d171ee7658959d8c34ff5b512fa4a908898a0",
+      "rawIndex": 5,
+      "width": 336,
+      "height": 505,
+      "sourceCellPixelSha256": "384daaeb24da868a8f412a6c318868226bd6cd2953705d9b65fc4e30d3ea7757",
+      "eye": [
+        200.94398498535156,
+        37.56295585632324
+      ],
+      "sole": 494,
+      "oldProposedSole": 494,
+      "feet": [
+        {
+          "sole": 494,
+          "x": 135.5,
+          "region": [
+            106,
+            434,
+            181,
+            505
+          ]
+        },
+        {
+          "sole": 493,
+          "x": 253.5,
+          "region": [
+            195,
+            434,
+            322,
+            505
+          ]
+        }
+      ],
+      "bootRegions": [
+        [
+          106,
+          434,
+          181,
+          505
+        ],
+        [
+          195,
+          434,
+          322,
+          505
+        ]
+      ],
+      "sourcePath": "/workspace/work/polish2206/packed-v4/probes/421279c545e1-5-matte-v2.png"
+    },
+    {
+      "kind": "guard",
+      "frame": null,
+      "rawSha256": "5a9d37ddc47bf5510a66ceb5af8dc5d184c2739e65d0d78cc4b32206e47f2e71",
+      "rawIndex": 1,
+      "width": 643,
+      "height": 954,
+      "sourceCellPixelSha256": "611363357b41481bb47fe99a79b0e22b608ef2eb181c0f577a5f309394356b36",
+      "eye": [
+        361.0364227294922,
+        64.54763793945312
+      ],
+      "sole": 939,
+      "oldProposedSole": 939,
+      "feet": [
+        {
+          "sole": 939,
+          "x": 310.0,
+          "region": [
+            232,
+            845,
+            348,
+            954
+          ]
+        },
+        {
+          "sole": 934,
+          "x": 475.5,
+          "region": [
+            380,
+            845,
+            517,
+            954
+          ]
+        }
+      ],
+      "bootRegions": [
+        [
+          232,
+          845,
+          348,
+          954
+        ],
+        [
+          380,
+          845,
+          517,
+          954
+        ]
+      ],
+      "sourcePath": "/workspace/work/polish2206/packed-v4/probes/5a9d37ddc47b-1-matte-v2.png"
+    }
+  ]
+}

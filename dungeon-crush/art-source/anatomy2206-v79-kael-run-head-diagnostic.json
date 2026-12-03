@@ -1,0 +1,504 @@
+{
+  "approved": false,
+  "scope": "Actual8run+3unusedsourceguards at separately measured upright physical density, compared with actual basic neutral. No head/body resizing. Independent source head diagnostic only; continuous loop/stride/step review remains.",
+  "records": [
+    {
+      "id": "kael-walk-v79-run",
+      "version": 3,
+      "mode": "all",
+      "normalizedPaddingWorld": 32,
+      "fingerprint": "467a847d2df0229f4b5f052e7c4c3e11af463ffcfc87e4fdd79925f2e23c3ca6",
+      "sourceSha256": {
+        "movement": "e81b56b669f0b4d57e13b0fdb321ae7afa0a8b79ca695f67c0f9afcd9008dedb",
+        "locomotion": "6c22341013be90480ae18984006ee69c514e315539862c638d8eb696ea3c049c",
+        "combat": "6c22341013be90480ae18984006ee69c514e315539862c638d8eb696ea3c049c"
+      },
+      "headCorePolygonWorld": [
+        [
+          -18,
+          -18
+        ],
+        [
+          -4,
+          -18
+        ],
+        [
+          8,
+          -12
+        ],
+        [
+          12,
+          -2
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          -9,
+          18
+        ],
+        [
+          -20,
+          11
+        ],
+        [
+          -25,
+          0
+        ],
+        [
+          -24,
+          -10
+        ]
+      ],
+      "method": "Physical body stature held fixed; masked opaque head-core pixel comparison including close hair/helmet and face, excluding floating ornaments, 24 available rotations and 29 sizes; matching eye anchors must agree within four physical world pixels; estimated anchors require manual review. Eye-to-mouth distance is not a skull-size metric.",
+      "rows": [
+        {
+          "bank": "reaction",
+          "frame": 0,
+          "score": 1.0,
+          "scale": 1.0,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 532.1354949279282,
+          "match": [
+            169,
+            57,
+            43,
+            46
+          ],
+          "anchorErrorWorld": 0.0,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": false
+        },
+        {
+          "bank": "run",
+          "frame": 0,
+          "score": 0.6806,
+          "scale": 1.025,
+          "angle": -15,
+          "estimatedAnchor": false,
+          "reference": 510.967662,
+          "match": [
+            201,
+            58,
+            43,
+            50
+          ],
+          "anchorErrorWorld": 1.1659,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "run",
+          "frame": 1,
+          "score": 0.6905,
+          "scale": 1.025,
+          "angle": -15,
+          "estimatedAnchor": false,
+          "reference": 510.967662,
+          "match": [
+            207,
+            57,
+            43,
+            50
+          ],
+          "anchorErrorWorld": 1.6113,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "run",
+          "frame": 2,
+          "score": 0.6926,
+          "scale": 1.025,
+          "angle": -15,
+          "estimatedAnchor": false,
+          "reference": 510.967662,
+          "match": [
+            208,
+            57,
+            43,
+            50
+          ],
+          "anchorErrorWorld": 1.868,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "run",
+          "frame": 3,
+          "score": 0.7109,
+          "scale": 1.025,
+          "angle": -15,
+          "estimatedAnchor": false,
+          "reference": 510.967662,
+          "match": [
+            206,
+            58,
+            43,
+            50
+          ],
+          "anchorErrorWorld": 1.6473,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "run",
+          "frame": 4,
+          "score": 0.6529,
+          "scale": 1.25,
+          "angle": -15,
+          "estimatedAnchor": false,
+          "reference": 540.765259,
+          "match": [
+            254,
+            59,
+            53,
+            61
+          ],
+          "anchorErrorWorld": 0.924,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "run",
+          "frame": 5,
+          "score": 0.661,
+          "scale": 1.275,
+          "angle": -15,
+          "estimatedAnchor": false,
+          "reference": 540.765259,
+          "match": [
+            247,
+            58,
+            54,
+            62
+          ],
+          "anchorErrorWorld": 2.2569,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "run",
+          "frame": 6,
+          "score": 0.6516,
+          "scale": 1.15,
+          "angle": -15,
+          "estimatedAnchor": false,
+          "reference": 540.765259,
+          "match": [
+            253,
+            60,
+            48,
+            56
+          ],
+          "anchorErrorWorld": 0.6258,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        },
+        {
+          "bank": "run",
+          "frame": 7,
+          "score": 0.6666,
+          "scale": 1.25,
+          "angle": -15,
+          "estimatedAnchor": false,
+          "reference": 540.765259,
+          "match": [
+            270,
+            59,
+            53,
+            61
+          ],
+          "anchorErrorWorld": 1.4987,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "id": "kael-guard-v79-run-a823dedc-8",
+      "version": 3,
+      "mode": "all",
+      "normalizedPaddingWorld": 32,
+      "fingerprint": "3d452f279fb5d0f8ee533215e53375030c8fc1ffbb6255402c638ea10eff6b30",
+      "sourceSha256": {
+        "movement": "e81b56b669f0b4d57e13b0fdb321ae7afa0a8b79ca695f67c0f9afcd9008dedb",
+        "locomotion": "6c22341013be90480ae18984006ee69c514e315539862c638d8eb696ea3c049c",
+        "combat": "35bd4ab76e63e170a07a75d983cf56d7769fcb9e807ec8f9900f0a24cb158672"
+      },
+      "headCorePolygonWorld": [
+        [
+          -18,
+          -18
+        ],
+        [
+          -4,
+          -18
+        ],
+        [
+          8,
+          -12
+        ],
+        [
+          12,
+          -2
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          -9,
+          18
+        ],
+        [
+          -20,
+          11
+        ],
+        [
+          -25,
+          0
+        ],
+        [
+          -24,
+          -10
+        ]
+      ],
+      "method": "Physical body stature held fixed; masked opaque head-core pixel comparison including close hair/helmet and face, excluding floating ornaments, 24 available rotations and 29 sizes; matching eye anchors must agree within four physical world pixels; estimated anchors require manual review. Eye-to-mouth distance is not a skull-size metric.",
+      "rows": [
+        {
+          "bank": "reaction",
+          "frame": 0,
+          "score": 1.0,
+          "scale": 1.0,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 532.1354949279282,
+          "match": [
+            169,
+            57,
+            43,
+            46
+          ],
+          "anchorErrorWorld": 0.0,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": false
+        },
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.7486,
+          "scale": 1.025,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 510.967662,
+          "match": [
+            168,
+            57,
+            44,
+            47
+          ],
+          "anchorErrorWorld": 0.8334,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "id": "kael-guard-v79-run-8edb21f6-4",
+      "version": 3,
+      "mode": "all",
+      "normalizedPaddingWorld": 32,
+      "fingerprint": "48b0e0191770ff3ff0bb0188253b3e67c69cb7e93f36c4085f90d26f9187b14f",
+      "sourceSha256": {
+        "movement": "e81b56b669f0b4d57e13b0fdb321ae7afa0a8b79ca695f67c0f9afcd9008dedb",
+        "locomotion": "6c22341013be90480ae18984006ee69c514e315539862c638d8eb696ea3c049c",
+        "combat": "91c2f37d3465e63fe6c5e10f8b6ef4ca4212761a6774a4c232a5b96153048d81"
+      },
+      "headCorePolygonWorld": [
+        [
+          -18,
+          -18
+        ],
+        [
+          -4,
+          -18
+        ],
+        [
+          8,
+          -12
+        ],
+        [
+          12,
+          -2
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          -9,
+          18
+        ],
+        [
+          -20,
+          11
+        ],
+        [
+          -25,
+          0
+        ],
+        [
+          -24,
+          -10
+        ]
+      ],
+      "method": "Physical body stature held fixed; masked opaque head-core pixel comparison including close hair/helmet and face, excluding floating ornaments, 24 available rotations and 29 sizes; matching eye anchors must agree within four physical world pixels; estimated anchors require manual review. Eye-to-mouth distance is not a skull-size metric.",
+      "rows": [
+        {
+          "bank": "reaction",
+          "frame": 0,
+          "score": 1.0,
+          "scale": 1.0,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 532.1354949279282,
+          "match": [
+            169,
+            57,
+            43,
+            46
+          ],
+          "anchorErrorWorld": 0.0,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": false
+        },
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.6258,
+          "scale": 1.225,
+          "angle": -15,
+          "estimatedAnchor": false,
+          "reference": 540.765259,
+          "match": [
+            225,
+            59,
+            51,
+            60
+          ],
+          "anchorErrorWorld": 1.6266,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    },
+    {
+      "id": "kael-guard-v79-run-8edb21f6-5",
+      "version": 3,
+      "mode": "all",
+      "normalizedPaddingWorld": 32,
+      "fingerprint": "82175371cd9ca56c0acdda7106b6bc7cce0ffcede794f0ee5d1fbf897d72f171",
+      "sourceSha256": {
+        "movement": "e81b56b669f0b4d57e13b0fdb321ae7afa0a8b79ca695f67c0f9afcd9008dedb",
+        "locomotion": "6c22341013be90480ae18984006ee69c514e315539862c638d8eb696ea3c049c",
+        "combat": "688dcbe6260aabb567b7c28d23cf30bffb9d904f44a97cb1aacfdb76be16517e"
+      },
+      "headCorePolygonWorld": [
+        [
+          -18,
+          -18
+        ],
+        [
+          -4,
+          -18
+        ],
+        [
+          8,
+          -12
+        ],
+        [
+          12,
+          -2
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          -9,
+          18
+        ],
+        [
+          -20,
+          11
+        ],
+        [
+          -25,
+          0
+        ],
+        [
+          -24,
+          -10
+        ]
+      ],
+      "method": "Physical body stature held fixed; masked opaque head-core pixel comparison including close hair/helmet and face, excluding floating ornaments, 24 available rotations and 29 sizes; matching eye anchors must agree within four physical world pixels; estimated anchors require manual review. Eye-to-mouth distance is not a skull-size metric.",
+      "rows": [
+        {
+          "bank": "reaction",
+          "frame": 0,
+          "score": 1.0,
+          "scale": 1.0,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 532.1354949279282,
+          "match": [
+            169,
+            57,
+            43,
+            46
+          ],
+          "anchorErrorWorld": 0.0,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": false
+        },
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "score": 0.599,
+          "scale": 1.125,
+          "angle": -15,
+          "estimatedAnchor": false,
+          "reference": 540.765259,
+          "match": [
+            230,
+            62,
+            47,
+            55
+          ],
+          "anchorErrorWorld": 2.0806,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": true
+        }
+      ]
+    }
+  ]
+}

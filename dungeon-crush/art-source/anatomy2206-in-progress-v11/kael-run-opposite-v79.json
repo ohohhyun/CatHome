@@ -1,0 +1,38 @@
+{
+  "id": "kael-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 360,
+  "targetAsset": "kael-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "kael",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-73b3ec9e-b60e-45e8-947b-bd9ac4ac6f35.png",
+  "approved": false,
+  "rejected": true,
+  "repairReason": "Source-only near/far thigh clothing and overlap repair in contact4/support5. New four running poses plus two independent upright guards require native foot/head/body/matte/root and full continuous-motion review; no approval.",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-2b365762-bc3e-4aa7-9969-1b6895980031.png",
+      "sha256": "ee5190cee278ba2b5789ea3a3776e9f7559871dddfe0bad8e7a664eedc7254a7"
+    }
+  ],
+  "generationInputs": "Actual input paths/hashes recorded in order; no hidden canonical or guide input.",
+  "rawSha256": "8edb21f609c00e106559244606b077d31ac71ffcb3f77fd1d6ae28d9e9a3abec",
+  "rawBytes": 2532857,
+  "rejectionReason": "Fixed physical body-unit head pairs visually confirm oversized skulls. Source head-core run4/5/7 estimates1.25/1.275/1.25 are low confidence, not automatic proof; direct native comparison is decisive. Contact semantics remain independently recorded, not whole-art approval."
+}

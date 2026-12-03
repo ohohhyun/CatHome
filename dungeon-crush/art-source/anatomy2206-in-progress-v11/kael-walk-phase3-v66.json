@@ -1,0 +1,35 @@
+{
+  "id": "kael-locomotion-walk-phase3",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 2,
+  "rows": 1,
+  "preferred": 270,
+  "targetAsset": "kael-locomotion",
+  "offset": 3,
+  "includeIndices": [
+    0
+  ],
+  "standingProbeIndices": [
+    1
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "rejected": false,
+  "role": "kael",
+  "bank": "walk",
+  "repairReason": "Leg-only native pose edit; actual single source input retained. Near buckled limb identity and support change require source/loop review.",
+  "rejectionReason": null,
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-4959fbc1-96ac-4350-9e14-12be6a68155f.png",
+  "approved": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-bddc8b7b-2db5-4f10-a952-ba2f4859cc20.png",
+      "sha256": "fe010164e49560e2696d3c0eeaca3e7b9ed6ac292cc055f01449f46bd22ae539"
+    }
+  ],
+  "rawSha256": "e42355f160436686f706a86dc14c6a4767760edd5181662a28d334a5c7c98a4d",
+  "rawBytes": 2287382,
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-bddc8b7b-2db5-4f10-a952-ba2f4859cc20.png",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-bddc8b7b-2db5-4f10-a952-ba2f4859cc20.png"
+}

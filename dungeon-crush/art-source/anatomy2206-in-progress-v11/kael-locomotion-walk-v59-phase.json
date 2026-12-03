@@ -1,0 +1,51 @@
+{
+  "id": "kael-locomotion-walk",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 230,
+  "targetAsset": "kael-locomotion",
+  "offset": 0,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-aa7e5721-29bc-471a-9a86-53063f0f755a.png",
+  "guide": "art-source/anatomy2206-in-progress-v11/guides/locomotion-guide9-walk-v11.png",
+  "approved": false,
+  "role": "kael",
+  "bank": "walk",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-2a0ae04b-75c5-40a9-93ac-0778e1569ec0.png",
+  "repairReason": "Chronological lower-body walk phase correction candidate: low passing foot and persistent near/far leg identity. Exact native boot/face/body/alpha/root/continuous step review required before approval.",
+  "generationInputs": "Actual image inputs recorded in order. NewV60 uses only adult neutral figure and persistent near/far leg guide, no broken previous gait source.",
+  "rejected": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-aa7e5721-29bc-471a-9a86-53063f0f755a.png",
+      "sha256": "7ebf1ee210fe68be66027ee305ad79e3e4aab6a6f2c66e584427d83814f922d8"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+      "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/locomotion-guide9-walk-v11.png",
+      "sha256": "7d59663ce7de25585dfa90d83f27ae919bf8f3c9bc65d2b8366d0df16ef12697"
+    }
+  ],
+  "rejectionReason": "Editing the old source retains excessive high-knee motion and does not establish a continuous alternating-foot phase. Not selected for packing.",
+  "rawSha256": "43846a67365c90299222bd2e5f138ef17ca72c7e509b42e658cc6248d0eb4b93",
+  "rawBytes": 1724561
+}

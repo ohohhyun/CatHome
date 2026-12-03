@@ -1,0 +1,331 @@
+{
+  "scope": "Actual native same-leading-leg failure and opposite-leg correction control. Positive case validates leg identity only; its separate head-size audit failed and no whole source or animation is approved. Deepest toe/heel x is never a stride-length measurement.",
+  "cases": [
+    {
+      "id": "repeated-near-leg",
+      "expectedAccept": false,
+      "error": "same leading leg repeats",
+      "samples": [
+        {
+          "file": "tests/fixtures/anatomy2206/gait-leg-repeated-0.png",
+          "sha256": "ff328bfd6e0b9f898ff2c3560313ab53a88f3bfc0624429f5970fe3190a6234f",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-aa7e5721-29bc-471a-9a86-53063f0f755a.png",
+          "rawSha256": "7ebf1ee210fe68be66027ee305ad79e3e4aab6a6f2c66e584427d83814f922d8",
+          "rawIndex": 0,
+          "phase": 0,
+          "width": 259,
+          "height": 365,
+          "reference": 397.56973,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/7ebf1ee210fe68be66027ee305ad79e3e4aab6a6f2c66e584427d83814f922d8-standing8.png",
+            "sha256": "281cb3b32f4b9c5b7ef55836276facfd7558c110a8a1033335e8e682004eac96",
+            "rawSha256": "7ebf1ee210fe68be66027ee305ad79e3e4aab6a6f2c66e584427d83814f922d8",
+            "rawIndex": 8,
+            "sourceCellPixelSha256": "61febbf178d1fc84c8670a844350417b0dc580c5830eb7080c2078e376f80810",
+            "sole": 361,
+            "eye": [
+              173.27957153320312,
+              29.59772491455078
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "legIdentityReviewed": true,
+            "phase": 0,
+            "rawSha256": "7ebf1ee210fe68be66027ee305ad79e3e4aab6a6f2c66e584427d83814f922d8",
+            "rawIndex": 0,
+            "width": 259,
+            "height": 365,
+            "reference": 397.56973,
+            "sourceCellPixelSha256": "fe8d06316d86f49f4c033e9d4d618968ef82b9037fa88dbad8108b97c1fcf66e",
+            "nearBootRegions": [
+              [
+                184,
+                290,
+                259,
+                365
+              ]
+            ],
+            "farBootRegions": [
+              [
+                100,
+                290,
+                155,
+                365
+              ]
+            ],
+            "note": "Actual foreground buckled thigh traced to near boot; other leg traced to far boot. Complete native RGBA source viewed. Opposite lead semantics only, not full gait/head/body/stride/motion approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-leg-repeated-4.png",
+          "sha256": "355f3585dcd376e0a56aab8ac3d472134b575c75e4e28cef983c592dd61260f6",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-aa7e5721-29bc-471a-9a86-53063f0f755a.png",
+          "rawSha256": "7ebf1ee210fe68be66027ee305ad79e3e4aab6a6f2c66e584427d83814f922d8",
+          "rawIndex": 4,
+          "phase": 4,
+          "width": 291,
+          "height": 358,
+          "reference": 397.56973,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/7ebf1ee210fe68be66027ee305ad79e3e4aab6a6f2c66e584427d83814f922d8-standing8.png",
+            "sha256": "281cb3b32f4b9c5b7ef55836276facfd7558c110a8a1033335e8e682004eac96",
+            "rawSha256": "7ebf1ee210fe68be66027ee305ad79e3e4aab6a6f2c66e584427d83814f922d8",
+            "rawIndex": 8,
+            "sourceCellPixelSha256": "61febbf178d1fc84c8670a844350417b0dc580c5830eb7080c2078e376f80810",
+            "sole": 361,
+            "eye": [
+              173.27957153320312,
+              29.59772491455078
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "legIdentityReviewed": true,
+            "phase": 4,
+            "rawSha256": "7ebf1ee210fe68be66027ee305ad79e3e4aab6a6f2c66e584427d83814f922d8",
+            "rawIndex": 4,
+            "width": 291,
+            "height": 358,
+            "reference": 397.56973,
+            "sourceCellPixelSha256": "91aceef9aac8bc2644309724b199ad27b4c7c0723df63d8fc714e2f12296c8a9",
+            "nearBootRegions": [
+              [
+                205,
+                285,
+                291,
+                358
+              ]
+            ],
+            "farBootRegions": [
+              [
+                74,
+                285,
+                155,
+                358
+              ]
+            ],
+            "note": "Actual foreground buckled thigh traced to near boot; other leg traced to far boot. Complete native RGBA source viewed. Opposite lead semantics only, not full gait/head/body/stride/motion approval."
+          }
+        }
+      ]
+    },
+    {
+      "id": "opposite-near-far-contacts",
+      "expectedAccept": true,
+      "samples": [
+        {
+          "file": "tests/fixtures/anatomy2206/gait-leg-opposite-0.png",
+          "sha256": "e098e033a270555da004297eeea36739f207cf99fac5e6c0706d5326394ff610",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-bda5a749-3f9d-47e5-9f8d-41986aec36b4.png",
+          "rawSha256": "77d4fecf92ccf3759b6314c1e1df0d8b49307563ba8c25f1396c922a163f23b4",
+          "rawIndex": 0,
+          "phase": 0,
+          "width": 691,
+          "height": 940,
+          "reference": 1038.814663,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/77d4fecf92ccf3759b6314c1e1df0d8b49307563ba8c25f1396c922a163f23b4-standing1.png",
+            "sha256": "f0c8ea24af4f7f668f061e86b41dc5305e45ca41910cc8c31cf66497c26fd72f",
+            "rawSha256": "77d4fecf92ccf3759b6314c1e1df0d8b49307563ba8c25f1396c922a163f23b4",
+            "rawIndex": 1,
+            "sourceCellPixelSha256": "1609c2722b5c96c344ed1fc85d510b1cf3db6e8b957bd99779f06e99a6a065f9",
+            "sole": 931,
+            "eye": [
+              366.6697235107422,
+              65.07506561279297
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "legIdentityReviewed": true,
+            "phase": 0,
+            "rawSha256": "77d4fecf92ccf3759b6314c1e1df0d8b49307563ba8c25f1396c922a163f23b4",
+            "rawIndex": 0,
+            "width": 691,
+            "height": 940,
+            "reference": 1038.814663,
+            "sourceCellPixelSha256": "b5f8c2f88300115afef440f7ae2eb503f40c3bd5a188b37a09b9c058aa91a09f",
+            "nearBootRegions": [
+              [
+                455,
+                800,
+                681,
+                940
+              ]
+            ],
+            "farBootRegions": [
+              [
+                180,
+                800,
+                349,
+                940
+              ]
+            ],
+            "note": "Actual foreground buckled thigh traced to near boot; other leg traced to far boot. Complete native RGBA source viewed. Opposite lead semantics only, not full gait/head/body/stride/motion approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-leg-opposite-4.png",
+          "sha256": "e0dc6eb5a0e29d3c142bf7025d05ce2a8d7e64e0213d16c54696921b2c856aa7",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-312c8460-abf4-47a3-80e6-b9a43b0592fa.png",
+          "rawSha256": "f24b4e13b24f4fe139fd5010c7d4025570620a4037dc812782819e921cfd3944",
+          "rawIndex": 0,
+          "phase": 4,
+          "width": 372,
+          "height": 513,
+          "reference": 552.640185,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/f24b4e13b24f4fe139fd5010c7d4025570620a4037dc812782819e921cfd3944-standing4.png",
+            "sha256": "c44de45d7f6bfa50dfde067cb0908101a3a22c5d46e12f37dff86543791aa26f",
+            "rawSha256": "f24b4e13b24f4fe139fd5010c7d4025570620a4037dc812782819e921cfd3944",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "474802703f1110fd1abc09f5b71b2bcbfd6522ad03b395bc24d9353ee3511bc5",
+            "sole": 500,
+            "eye": [
+              205.50411987304688,
+              39.33561706542969
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "legIdentityReviewed": true,
+            "phase": 4,
+            "rawSha256": "f24b4e13b24f4fe139fd5010c7d4025570620a4037dc812782819e921cfd3944",
+            "rawIndex": 0,
+            "width": 372,
+            "height": 513,
+            "reference": 552.640185,
+            "sourceCellPixelSha256": "0df271e6378eb754685dc21226bc121cc9fb4e4dc3ec790f05108ab342acc5c2",
+            "nearBootRegions": [
+              [
+                80,
+                450,
+                132,
+                513
+              ]
+            ],
+            "farBootRegions": [
+              [
+                248,
+                440,
+                362,
+                513
+              ]
+            ],
+            "note": "Actual foreground buckled thigh traced to near boot; other leg traced to far boot. Complete native RGBA source viewed. Opposite lead semantics only, not full gait/head/body/stride/motion approval."
+          }
+        }
+      ]
+    },
+    {
+      "id": "running-repeated-near-leg",
+      "expectedAccept": false,
+      "error": "same leading leg repeats",
+      "samples": [
+        {
+          "file": "tests/fixtures/anatomy2206/gait-leg-run-repeated-0.png",
+          "sha256": "7463471ea4236d1bf819f2ac307d6d0d9cd7b0710e5a923b504a133b8aa319ea",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-70fd3944-778e-41a5-bf2f-ac9370a86bc3.png",
+          "rawSha256": "a823dedcd1e080dac639fcb6bc2bfcc21470d99c4bd0fb646a3743f361c7c951",
+          "rawIndex": 0,
+          "phase": 0,
+          "width": 319,
+          "height": 397,
+          "reference": 510.967662,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/a823dedcd1e080dac639fcb6bc2bfcc21470d99c4bd0fb646a3743f361c7c951-standing8.png",
+            "sha256": "35bd4ab76e63e170a07a75d983cf56d7769fcb9e807ec8f9900f0a24cb158672",
+            "rawSha256": "a823dedcd1e080dac639fcb6bc2bfcc21470d99c4bd0fb646a3743f361c7c951",
+            "rawIndex": 8,
+            "sourceCellPixelSha256": "cfd252b2dadacf44fad8d81698d3e716f6f00871888552649ae6ca0394ac753b",
+            "sole": 462,
+            "eye": [
+              197.5415496826172,
+              36.07258987426758
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "legIdentityReviewed": true,
+            "phase": 0,
+            "rawSha256": "a823dedcd1e080dac639fcb6bc2bfcc21470d99c4bd0fb646a3743f361c7c951",
+            "rawIndex": 0,
+            "width": 319,
+            "height": 397,
+            "reference": 510.967662,
+            "sourceCellPixelSha256": "4eccbddf59e6ec401b3a3473f3f7cc4a25e880962aecd6a9545208dbbf71ed21",
+            "nearBootRegions": [
+              [
+                220,
+                310,
+                319,
+                397
+              ]
+            ],
+            "farBootRegions": [
+              [
+                40,
+                320,
+                100,
+                397
+              ]
+            ],
+            "note": "Complete native3x zoom viewed. Foreground thigh with two diagonal straps leads right in BOTH actual run0 and run4; trace thigh/knee/shin to front boot. Separate rear plain thigh leads to left boot. Sword tip excluded from boot region. Negative regression only; no source approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-leg-run-repeated-4.png",
+          "sha256": "109a5470c6a9afa463e5217f1469af9336e95587ef5db1da01a73a0c4bbf320d",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-70fd3944-778e-41a5-bf2f-ac9370a86bc3.png",
+          "rawSha256": "a823dedcd1e080dac639fcb6bc2bfcc21470d99c4bd0fb646a3743f361c7c951",
+          "rawIndex": 4,
+          "phase": 4,
+          "width": 312,
+          "height": 393,
+          "reference": 510.967662,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/a823dedcd1e080dac639fcb6bc2bfcc21470d99c4bd0fb646a3743f361c7c951-standing8.png",
+            "sha256": "35bd4ab76e63e170a07a75d983cf56d7769fcb9e807ec8f9900f0a24cb158672",
+            "rawSha256": "a823dedcd1e080dac639fcb6bc2bfcc21470d99c4bd0fb646a3743f361c7c951",
+            "rawIndex": 8,
+            "sourceCellPixelSha256": "cfd252b2dadacf44fad8d81698d3e716f6f00871888552649ae6ca0394ac753b",
+            "sole": 462,
+            "eye": [
+              197.5415496826172,
+              36.07258987426758
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "legIdentityReviewed": true,
+            "phase": 4,
+            "rawSha256": "a823dedcd1e080dac639fcb6bc2bfcc21470d99c4bd0fb646a3743f361c7c951",
+            "rawIndex": 4,
+            "width": 312,
+            "height": 393,
+            "reference": 510.967662,
+            "sourceCellPixelSha256": "b136e9dcdb720bb2495b29169e11799d884d16af5060c0d286274011e76ce5dd",
+            "nearBootRegions": [
+              [
+                215,
+                320,
+                312,
+                393
+              ]
+            ],
+            "farBootRegions": [
+              [
+                30,
+                240,
+                95,
+                315
+              ]
+            ],
+            "note": "Complete native3x zoom viewed. Foreground thigh with two diagonal straps leads right in BOTH actual run0 and run4; trace thigh/knee/shin to front boot. Separate rear plain thigh leads to left boot. Sword tip excluded from boot region. Negative regression only; no source approval."
+          }
+        }
+      ]
+    }
+  ]
+}

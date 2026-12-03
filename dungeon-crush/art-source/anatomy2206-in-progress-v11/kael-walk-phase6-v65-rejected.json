@@ -1,0 +1,39 @@
+{
+  "id": "kael-locomotion-walk-phase6",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 2,
+  "rows": 1,
+  "preferred": 260,
+  "targetAsset": "kael-locomotion",
+  "offset": 6,
+  "includeIndices": [
+    0
+  ],
+  "standingProbeIndices": [
+    1
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "rejected": true,
+  "role": "kael",
+  "bank": "walk",
+  "rejectionReason": "Near buckled thigh remains forward instead of requested trailing/support swap.",
+  "repairReason": "One native walking pose with separate upright calibration. Actual source anatomy/contact/root/head/edge and continuous loop review pending.",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-13b80811-f1c8-4fb7-8eab-2ff948f33d45.png",
+  "approved": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-312c8460-abf4-47a3-80e6-b9a43b0592fa.png",
+      "sha256": "f24b4e13b24f4fe139fd5010c7d4025570620a4037dc812782819e921cfd3944"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-walk-phase6-guide-v65.png",
+      "sha256": "c7d21b67700b85d8252ebf52fb4f5aee17b5b544b89ba8042f607114b00d5c9a"
+    }
+  ],
+  "rawSha256": "3151c1a7ec9c8f0779f6982c3f18b357fd0b6070f33acf05db7bfd66e65c7613",
+  "rawBytes": 2147146,
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-312c8460-abf4-47a3-80e6-b9a43b0592fa.png",
+  "guide": "art-source/anatomy2206-in-progress-v11/guides/kael-walk-phase6-guide-v65.png"
+}

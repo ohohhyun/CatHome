@@ -1,0 +1,42 @@
+{
+  "id": "kael-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 370,
+  "targetAsset": "kael-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "kael",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-cb6f18d2-e37a-4995-8b9b-6a040d88a54e.png",
+  "approved": false,
+  "rejected": true,
+  "repairReason": "Source head/skull-only correction after actual fixed-body native head pairs showed oversized skulls. Actual input sheet and canonical body reference hashes retained. New anatomy/contact/root/matte/loop review required; no approval.",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-73b3ec9e-b60e-45e8-947b-bd9ac4ac6f35.png",
+      "sha256": "8edb21f609c00e106559244606b077d31ac71ffcb3f77fd1d6ae28d9e9a3abec"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+      "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
+    }
+  ],
+  "generationInputs": "Actual input paths/hashes recorded in order; no hidden canonical or guide input.",
+  "rawSha256": "e44fc7f3b79c824ed9e29fe3a1f8ef7dc2de4e1b0aa121021e5f609b5fb9635c",
+  "rawBytes": 2238446,
+  "rejectionReason": "Head-size source repair alone valid but actual combined V81runningloop failed25.430world adjacent and18.85oppositecontact height. Source posture must be repaired before whole motion approval."
+}

@@ -1,0 +1,49 @@
+{
+  "id": "kael-locomotion-walk",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 3,
+  "preferred": 230,
+  "targetAsset": "kael-locomotion",
+  "offset": 0,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    8
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+  "guide": "art-source/anatomy2206-in-progress-v11/guides/walk-leg-identity-guide-v60.png",
+  "approved": false,
+  "role": "kael",
+  "bank": "walk",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-792e31ad-9cc4-47d4-982f-33bc9cea1fbc.png",
+  "repairReason": "Chronological lower-body walk phase correction candidate: low passing foot and persistent near/far leg identity. Exact native boot/face/body/alpha/root/continuous step review required before approval.",
+  "generationInputs": "Actual image inputs recorded in order. NewV60 uses only adult neutral figure and persistent near/far leg guide, no broken previous gait source.",
+  "rejected": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+      "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/walk-leg-identity-guide-v60.png",
+      "sha256": "ba0eb27a5b826aa7ff8fc1e2dc52d53bd14a657fb7a7a130209e61815748324f"
+    }
+  ],
+  "rawSha256": "c0894dd1c3b42253a050d1e6c4869a0814361bcfe7b63d231849191431c876ad",
+  "rawBytes": 1726894,
+  "excludedRawIndices": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "partialSourceScope": "First half-cycle0..3 only; repeated near-leg-forward second half4..7 excluded. Upright8 used only as calibration. Source anatomy/continuous motion remains unapproved."
+}

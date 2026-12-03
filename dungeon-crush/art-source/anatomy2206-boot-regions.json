@@ -17344,6 +17344,1140 @@
           "note": "Actual native contact/unused upright guard viewed with original same-class run/neutral at fixed physical units. Contact-only review; anatomy and continuous gait approval remain separate."
         }
       }
+    },
+    "77d4fecf92ccf3759b6314c1e1df0d8b49307563ba8c25f1396c922a163f23b4": {
+      "id": "kael",
+      "bank": "walk",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 691,
+          "height": 940,
+          "rawIndex": 0,
+          "sourceCellPixelSha256": "b5f8c2f88300115afef440f7ae2eb503f40c3bd5a188b37a09b9c058aa91a09f",
+          "bootRegions": [
+            [
+              455,
+              800,
+              681,
+              940
+            ],
+            [
+              180,
+              800,
+              349,
+              940
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 924,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v69.json"
+        },
+        "1": {
+          "reviewed": true,
+          "width": 625,
+          "height": 951,
+          "rawIndex": 1,
+          "sourceCellPixelSha256": "1609c2722b5c96c344ed1fc85d510b1cf3db6e8b957bd99779f06e99a6a065f9",
+          "bootRegions": [
+            [
+              200,
+              820,
+              338,
+              951
+            ],
+            [
+              365,
+              820,
+              613,
+              951
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 931,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v69.json"
+        }
+      }
+    },
+    "806fc7957451afc98d25fbd6391f4844b5511cfb0473d1b07b6e48eab4e63734": {
+      "id": "kael",
+      "bank": "walk",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 586,
+          "height": 948,
+          "rawIndex": 0,
+          "sourceCellPixelSha256": "24d9c16f3d922bbdab55fa43681a6a26255818bfef06b94961d063ddd9711937",
+          "bootRegions": [
+            [
+              384,
+              820,
+              576,
+              948
+            ],
+            [
+              160,
+              800,
+              273,
+              948
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 932,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v69.json"
+        },
+        "1": {
+          "reviewed": true,
+          "width": 556,
+          "height": 947,
+          "rawIndex": 1,
+          "sourceCellPixelSha256": "04a8e1581e29006125c714754bdf3c8e88dda76c4ed7250d7e552ca32071209b",
+          "bootRegions": [
+            [
+              200,
+              820,
+              330,
+              947
+            ],
+            [
+              330,
+              820,
+              448,
+              947
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 932,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v69.json"
+        }
+      }
+    },
+    "21f32314cbccc48fb0e64902f8e93e6afe9fb0ee0a6c4689a0400c33d11c6e9d": {
+      "id": "kael",
+      "bank": "walk",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 638,
+          "height": 960,
+          "rawIndex": 0,
+          "sourceCellPixelSha256": "eb536809565b27c4e661564b974aaf2764487da2518e870b7a57b79eb476fa32",
+          "bootRegions": [
+            [
+              256,
+              820,
+              358,
+              960
+            ],
+            [
+              383,
+              790,
+              504,
+              960
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 938,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v69.json"
+        },
+        "1": {
+          "reviewed": true,
+          "width": 610,
+          "height": 960,
+          "rawIndex": 1,
+          "sourceCellPixelSha256": "0f1ceb2cd9bbc89cfe0c8f6d1c80ac79783431c3bb19c1d5ebe64961c8be93e1",
+          "bootRegions": [
+            [
+              256,
+              840,
+              337,
+              960
+            ],
+            [
+              361,
+              840,
+              506,
+              960
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 939,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v69.json"
+        }
+      }
+    },
+    "e42355f160436686f706a86dc14c6a4767760edd5181662a28d334a5c7c98a4d": {
+      "id": "kael",
+      "bank": "walk",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 681,
+          "height": 1010,
+          "rawIndex": 0,
+          "sourceCellPixelSha256": "499641b1b9a0c24cf3581527fb0a0b1ecf41ae85703d4cbc2c94babd7d52ca2d",
+          "bootRegions": [
+            [
+              145,
+              850,
+              246,
+              1010
+            ],
+            [
+              382,
+              850,
+              528,
+              1010
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 961,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v72.json"
+        },
+        "1": {
+          "reviewed": true,
+          "width": 681,
+          "height": 1009,
+          "rawIndex": 1,
+          "sourceCellPixelSha256": "a12dcfc2a9b9de50b5f89c5e1463088c807a58bfb85b5fe6e09d0c6e4b8bc0a8",
+          "bootRegions": [
+            [
+              228,
+              880,
+              308,
+              1009
+            ],
+            [
+              395,
+              880,
+              550,
+              1009
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 998,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v72.json"
+        }
+      }
+    },
+    "f24b4e13b24f4fe139fd5010c7d4025570620a4037dc812782819e921cfd3944": {
+      "id": "kael",
+      "bank": "walk",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 372,
+          "height": 513,
+          "rawIndex": 0,
+          "sourceCellPixelSha256": "0df271e6378eb754685dc21226bc121cc9fb4e4dc3ec790f05108ab342acc5c2",
+          "bootRegions": [
+            [
+              80,
+              450,
+              132,
+              513
+            ],
+            [
+              248,
+              440,
+              362,
+              513
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 500,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v69.json"
+        },
+        "1": {
+          "reviewed": true,
+          "width": 347,
+          "height": 512,
+          "rawIndex": 1,
+          "sourceCellPixelSha256": "3f216aea378e44f758dbf44d7e4a01586a1d6c70dc790a2afb1d1bf4c71e8a04",
+          "bootRegions": [
+            [
+              100,
+              430,
+              154,
+              512
+            ],
+            [
+              194,
+              430,
+              262,
+              512
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 499,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v69.json"
+        },
+        "3": {
+          "reviewed": true,
+          "width": 394,
+          "height": 511,
+          "rawIndex": 3,
+          "sourceCellPixelSha256": "e7e6ba123df482100c243a677c1f268f4916d3ac96dcc9c5cfabae741bd6de03",
+          "bootRegions": [
+            [
+              205,
+              430,
+              384,
+              511
+            ],
+            [
+              100,
+              430,
+              157,
+              511
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 495,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v69.json"
+        },
+        "4": {
+          "reviewed": true,
+          "width": 339,
+          "height": 512,
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "474802703f1110fd1abc09f5b71b2bcbfd6522ad03b395bc24d9353ee3511bc5",
+          "bootRegions": [
+            [
+              110,
+              440,
+              185,
+              512
+            ],
+            [
+              200,
+              440,
+              326,
+              512
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 500,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v69.json"
+        },
+        "5": {
+          "reviewed": true,
+          "width": 339,
+          "height": 511,
+          "rawIndex": 5,
+          "sourceCellPixelSha256": "293c47d8b364dd360a3bf25c33d4fc70e7d064ff05f69ef0d4cc06a339f83285",
+          "bootRegions": [
+            [
+              110,
+              440,
+              185,
+              511
+            ],
+            [
+              199,
+              440,
+              326,
+              511
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 500,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v69.json"
+        }
+      }
+    },
+    "aff31437b0ad661df8959a142031c4d83e93f2d22053a5c7b5ca6fb3b0c4c29f": {
+      "id": "kael",
+      "bank": "walk",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 647,
+          "height": 960,
+          "rawIndex": 0,
+          "sourceCellPixelSha256": "9cfc4416e6dc67954c1af0793b58136c2132998c02b6435ad99cbdacdb1beb68",
+          "bootRegions": [
+            [
+              221,
+              790,
+              312,
+              960
+            ],
+            [
+              347,
+              850,
+              442,
+              960
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 941,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v69.json"
+        },
+        "1": {
+          "reviewed": true,
+          "width": 646,
+          "height": 959,
+          "rawIndex": 1,
+          "sourceCellPixelSha256": "b75f9c3c50bb630f967846771da3d103646cee71c319c05e31744882e6cc32cc",
+          "bootRegions": [
+            [
+              233,
+              850,
+              349,
+              959
+            ],
+            [
+              381,
+              850,
+              518,
+              959
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 943,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v69.json"
+        }
+      }
+    },
+    "b51feed962dd4ff10e875c673799b795017a464122d83f81c161fa0f3b78c157": {
+      "id": "kael",
+      "bank": "walk",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 694,
+          "height": 930,
+          "rawIndex": 0,
+          "sourceCellPixelSha256": "3df83cd0745dec5a0908ca7cacb3c97b47cc949ddce51202c477ae9f367df472",
+          "bootRegions": [
+            [
+              457,
+              789,
+              683,
+              929
+            ],
+            [
+              182,
+              789,
+              351,
+              929
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 913,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v72.json"
+        },
+        "1": {
+          "reviewed": true,
+          "width": 630,
+          "height": 934,
+          "rawIndex": 1,
+          "sourceCellPixelSha256": "2b6fb7cc51696617f6e751a7356b6ed06ca2894e38fd76d83f36190aec18d6cd",
+          "bootRegions": [
+            [
+              201,
+              803,
+              339,
+              934
+            ],
+            [
+              366,
+              803,
+              614,
+              934
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 917,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v72.json"
+        }
+      }
+    },
+    "a0cabf23817b8f3c547ac36b681a079cddb38d5c546aee2af96bc70abc602166": {
+      "id": "kael",
+      "bank": "walk",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 591,
+          "height": 944,
+          "rawIndex": 0,
+          "sourceCellPixelSha256": "177d4dcae4f2e3325293ddc498f13aa91c4eb20be98f9953ae007199a7c89427",
+          "bootRegions": [
+            [
+              386,
+              814,
+              578,
+              942
+            ],
+            [
+              162,
+              794,
+              275,
+              942
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 927,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v72.json"
+        },
+        "1": {
+          "reviewed": true,
+          "width": 562,
+          "height": 942,
+          "rawIndex": 1,
+          "sourceCellPixelSha256": "e3a35fdbdb4246f5dec5aadc2721627178b902e4023530fe9aff95d4c6a88a09",
+          "bootRegions": [
+            [
+              204,
+              812,
+              334,
+              939
+            ],
+            [
+              334,
+              812,
+              452,
+              939
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 926,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v72.json"
+        }
+      }
+    },
+    "26480cd711e4bf072b356a5f3e0eba6e526072bbc1b06a5385022cf666bd0101": {
+      "id": "kael",
+      "bank": "walk",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 639,
+          "height": 954,
+          "rawIndex": 0,
+          "sourceCellPixelSha256": "ce52ac527830805b8b6ae86a0b75cb47bf7168fa943cd7cbd461f4600c35e9c8",
+          "bootRegions": [
+            [
+              255,
+              814,
+              357,
+              954
+            ],
+            [
+              382,
+              784,
+              503,
+              954
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 933,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v72.json"
+        },
+        "1": {
+          "reviewed": true,
+          "width": 638,
+          "height": 952,
+          "rawIndex": 1,
+          "sourceCellPixelSha256": "e854f36ef1c3010b3e3c9298f1c564e9957a65121f3b0c68c61cbb64dfa978cf",
+          "bootRegions": [
+            [
+              275,
+              832,
+              356,
+              952
+            ],
+            [
+              380,
+              832,
+              525,
+              952
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 933,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v72.json"
+        }
+      }
+    },
+    "421279c545e13650b9e6d4ca896d171ee7658959d8c34ff5b512fa4a908898a0": {
+      "id": "kael",
+      "bank": "walk",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 366,
+          "height": 504,
+          "rawIndex": 0,
+          "sourceCellPixelSha256": "7d5b566d575abfd542e73d4caecc8e44ce7d1026cad809eb4d430f08161cda80",
+          "bootRegions": [
+            [
+              75,
+              441,
+              127,
+              504
+            ],
+            [
+              243,
+              431,
+              357,
+              504
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 493,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v72.json"
+        },
+        "1": {
+          "reviewed": true,
+          "width": 342,
+          "height": 504,
+          "rawIndex": 1,
+          "sourceCellPixelSha256": "d24a796f05df8d3c4aeaee8ea4ab00342ad688ac250bf6c01ce5485206f75001",
+          "bootRegions": [
+            [
+              99,
+              422,
+              153,
+              504
+            ],
+            [
+              193,
+              422,
+              261,
+              504
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 492,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v72.json"
+        },
+        "3": {
+          "reviewed": true,
+          "width": 388,
+          "height": 504,
+          "rawIndex": 3,
+          "sourceCellPixelSha256": "ebab311e0919ab6292e0fd06497ddefb6f5a89c579476b6ffcf1fa6cdefccd64",
+          "bootRegions": [
+            [
+              199,
+              423,
+              378,
+              504
+            ],
+            [
+              94,
+              423,
+              151,
+              504
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 489,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v72.json"
+        },
+        "4": {
+          "reviewed": true,
+          "width": 337,
+          "height": 505,
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "068971a87836649be029a7f78152d9a1f3147ebf18f0433b501351dec2a39959",
+          "bootRegions": [
+            [
+              107,
+              433,
+              182,
+              505
+            ],
+            [
+              197,
+              433,
+              323,
+              505
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 494,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v72.json"
+        },
+        "5": {
+          "reviewed": true,
+          "width": 336,
+          "height": 505,
+          "rawIndex": 5,
+          "sourceCellPixelSha256": "384daaeb24da868a8f412a6c318868226bd6cd2953705d9b65fc4e30d3ea7757",
+          "bootRegions": [
+            [
+              106,
+              434,
+              181,
+              505
+            ],
+            [
+              195,
+              434,
+              322,
+              505
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 494,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v72.json"
+        }
+      }
+    },
+    "5a9d37ddc47bf5510a66ceb5af8dc5d184c2739e65d0d78cc4b32206e47f2e71": {
+      "id": "kael",
+      "bank": "walk",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 643,
+          "height": 958,
+          "rawIndex": 0,
+          "sourceCellPixelSha256": "8924e7615080faff48f918ca39453cfb533e6dc35a6098b8c4fd667d556a6054",
+          "bootRegions": [
+            [
+              219,
+              788,
+              310,
+              958
+            ],
+            [
+              345,
+              848,
+              440,
+              958
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 941,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v72.json"
+        },
+        "1": {
+          "reviewed": true,
+          "width": 643,
+          "height": 954,
+          "rawIndex": 1,
+          "sourceCellPixelSha256": "611363357b41481bb47fe99a79b0e22b608ef2eb181c0f577a5f309394356b36",
+          "bootRegions": [
+            [
+              232,
+              845,
+              348,
+              954
+            ],
+            [
+              380,
+              845,
+              517,
+              954
+            ]
+          ],
+          "supportKind": "boot",
+          "note": "Native full figures, magnified boot components and exact opaque toe/heel pixels reviewed. Sword and coat excluded. Contact semantics only; anatomy/style/continuous playback are separate.",
+          "sole": 939,
+          "contactReview": "art-source/anatomy2206-kael-walk-contact-review-v72.json"
+        }
+      }
+    },
+    "d54faa2db4ecb0611cb0c049abd7ddccd9708281ea56ee5b88e20973bdba4dfa": {
+      "id": "kael",
+      "bank": "walk",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 679,
+          "height": 1018,
+          "sourceCellPixelSha256": "4c830313b089601c2aab1cdd37614bb5ea15903d25fbe9e10496c99aa1dc1eff",
+          "bootRegions": [
+            [
+              140,
+              850,
+              265,
+              1018
+            ],
+            [
+              370,
+              850,
+              545,
+              1018
+            ]
+          ],
+          "rawIndex": 0,
+          "sole": 973,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-posture-review-v75.json",
+          "note": "Actual complete native boots/toes/heel reviewed; sword excluded. Contact semantics only, no automatic source or gait approval."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 680,
+          "height": 1022,
+          "sourceCellPixelSha256": "74a25a42cc9da8e0dd58df364b274fdcc44799711a714ba6580c7796ed4fb902",
+          "bootRegions": [
+            [
+              225,
+              880,
+              335,
+              1022
+            ],
+            [
+              395,
+              880,
+              565,
+              1022
+            ]
+          ],
+          "rawIndex": 1,
+          "sole": 1009,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-posture-review-v75.json",
+          "note": "Actual complete native boots/toes/heel reviewed; sword excluded. Contact semantics only, no automatic source or gait approval."
+        }
+      }
+    },
+    "8edb21f609c00e106559244606b077d31ac71ffcb3f77fd1d6ae28d9e9a3abec": {
+      "id": "kael",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 430,
+          "height": 465,
+          "sourceCellPixelSha256": "870c44fc28680af1d79fccac561205315c02111b636bb3802ce1b333a1eb89d3",
+          "bootRegions": [
+            [
+              15,
+              295,
+              42,
+              375
+            ],
+            [
+              315,
+              380,
+              430,
+              465
+            ]
+          ],
+          "rawIndex": 0,
+          "sole": 454,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v79.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 374,
+          "height": 466,
+          "sourceCellPixelSha256": "4674db8c9b60fe166e822f3a78bec5d25125cdb29b8b5f3e4fd80995473de8f7",
+          "bootRegions": [
+            [
+              100,
+              280,
+              155,
+              370
+            ],
+            [
+              250,
+              380,
+              374,
+              466
+            ]
+          ],
+          "rawIndex": 1,
+          "sole": 454,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v79.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 386,
+          "height": 439,
+          "sourceCellPixelSha256": "755decc26f6adf84c171fbdeb64928b114009fe550362ec51451c52564919123",
+          "bootRegions": [
+            [
+              220,
+              270,
+              295,
+              375
+            ],
+            [
+              15,
+              310,
+              45,
+              380
+            ]
+          ],
+          "rawIndex": 2,
+          "sole": 377,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v79.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 462,
+          "height": 476,
+          "sourceCellPixelSha256": "f0b14de38327f395458024a791a4d43263f23df986abeb6af9244e44d4fd410c",
+          "bootRegions": [
+            [
+              350,
+              380,
+              462,
+              476
+            ],
+            [
+              55,
+              285,
+              80,
+              355
+            ]
+          ],
+          "rawIndex": 3,
+          "sole": 465,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v79.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 358,
+          "height": 511,
+          "sourceCellPixelSha256": "d1b5a0c9438f963b4475a65f07a2d7ddf62e08f5becd82e1082c804eb188a210",
+          "bootRegions": [
+            [
+              155,
+              425,
+              220,
+              511
+            ],
+            [
+              245,
+              425,
+              358,
+              511
+            ]
+          ],
+          "rawIndex": 4,
+          "sole": 499,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v79.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 356,
+          "height": 511,
+          "sourceCellPixelSha256": "b0205b8957d4ef7d12c1a7b2a07f6e96f34e8bb6f5f78070a78f36d4d4c10209",
+          "bootRegions": [
+            [
+              155,
+              425,
+              220,
+              511
+            ],
+            [
+              245,
+              425,
+              356,
+              511
+            ]
+          ],
+          "rawIndex": 5,
+          "sole": 499,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v79.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        }
+      }
+    },
+    "e44fc7f3b79c824ed9e29fe3a1f8ef7dc2de4e1b0aa121021e5f609b5fb9635c": {
+      "id": "kael",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 434,
+          "height": 463,
+          "sourceCellPixelSha256": "ab4bab02c9fd3935959531389103fd6cc07681bc4b037e2b73924317a113b851",
+          "bootRegions": [
+            [
+              15,
+              295,
+              42,
+              375
+            ],
+            [
+              300,
+              380,
+              420,
+              463
+            ]
+          ],
+          "rawIndex": 0,
+          "sole": 451,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v80.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 373,
+          "height": 459,
+          "sourceCellPixelSha256": "af9d4668eb0e5e84c26e72cfbd9e9fdcc956af00cf9639fc49be5972489b12b9",
+          "bootRegions": [
+            [
+              100,
+              280,
+              155,
+              370
+            ],
+            [
+              240,
+              375,
+              370,
+              459
+            ]
+          ],
+          "rawIndex": 1,
+          "sole": 448,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v80.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 387,
+          "height": 433,
+          "sourceCellPixelSha256": "8857eb830b0aa2c21078f1582b7046c0039dcd88ec5b05c8fe3b3eaca42b47ca",
+          "bootRegions": [
+            [
+              210,
+              260,
+              290,
+              375
+            ],
+            [
+              15,
+              310,
+              45,
+              380
+            ]
+          ],
+          "rawIndex": 2,
+          "sole": 369,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v80.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 462,
+          "height": 472,
+          "sourceCellPixelSha256": "2421b9421f4b56510f4ecdf0555861e1552eb4f21e97f18c0722df54e39d575e",
+          "bootRegions": [
+            [
+              330,
+              375,
+              460,
+              472
+            ],
+            [
+              55,
+              285,
+              80,
+              355
+            ]
+          ],
+          "rawIndex": 3,
+          "sole": 461,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v80.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 359,
+          "height": 502,
+          "sourceCellPixelSha256": "477d970e7245bc40efb6795c4ce0c374522e2b4ea5ddc88a319916789b46b059",
+          "bootRegions": [
+            [
+              155,
+              425,
+              220,
+              502
+            ],
+            [
+              230,
+              420,
+              358,
+              502
+            ]
+          ],
+          "rawIndex": 4,
+          "sole": 491,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v80.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 358,
+          "height": 504,
+          "sourceCellPixelSha256": "39fe5feefb79c983ad43735bed2e223978907846cf551949b82dfd53ad574d68",
+          "bootRegions": [
+            [
+              155,
+              425,
+              220,
+              504
+            ],
+            [
+              230,
+              420,
+              356,
+              504
+            ]
+          ],
+          "rawIndex": 5,
+          "sole": 493,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-run-contact-review-v80.json",
+          "note": "Complete native body and separate toe/heel reviewed. Narrow source-bound boot ROI excludes sword. Contact semantics only, no full art/animation approval."
+        }
+      }
     }
   },
   "reviewNote": "All108 marked contacts viewed,20 narrow toe/heel corrections additionally checked at2x. Both new Rin gait edge corrections were rechecked in complete18-pose and boot matrices.",
@@ -17379,6 +18513,70 @@
     {
       "file": "art-source/anatomy2206-contact-pair-review-adbadf51bf52b6b9.png",
       "sha256": "adbadf51bf52b6b90ba395566d911485adc4aa5129e766ae20828614bdc39799"
+    },
+    {
+      "file": "art-source/anatomy2206-v69-kael-walk-native-review-0.png",
+      "sha256": "52f1a0104eee7600568ed0dc699da663ce7976741e0b81f9e3c6022dbbfd14cf"
+    },
+    {
+      "file": "art-source/anatomy2206-v69-kael-walk-native-review-1.png",
+      "sha256": "306dac40fd35def5c28e01cb2dce7dc11266821d63385cfdbf1692acebe3b1c5"
+    },
+    {
+      "file": "art-source/anatomy2206-v69-kael-native-foot-components-0.png",
+      "sha256": "01ae128f86fd9a69ba0fb499b54ec7f8904be1cee2b36fef16ec3c271438d142"
+    },
+    {
+      "file": "art-source/anatomy2206-v69-kael-native-foot-components-1.png",
+      "sha256": "7d06c1222ca714b55440cefe46b7b8184cdc678b054aacec7e3ad2fb84339f44"
+    },
+    {
+      "file": "art-source/anatomy2206-v69-kael-native-foot-components-2.png",
+      "sha256": "b7d54c8e6f51fe491204d20eb81bfb7af82fa80f32f98253225f4c76e36a3cde"
+    },
+    {
+      "file": "art-source/anatomy2206-v72-kael-walk-native-review-0.png",
+      "sha256": "d43f183ab9a268ac785ccc5e2898104a602e3b87d0025d802b32993599b6502a"
+    },
+    {
+      "file": "art-source/anatomy2206-v72-kael-walk-native-review-1.png",
+      "sha256": "41f28d5b17216f5ee556c4be911e3de082b91c41b6410d79d93cff50351ac60a"
+    },
+    {
+      "file": "art-source/anatomy2206-v72-kael-contact-proposals-0.png",
+      "sha256": "b7c54bb53d0ff7906a3cd86fd04a8901dc87b216689d0cee0682a9288019fbdc"
+    },
+    {
+      "file": "art-source/anatomy2206-v72-kael-contact-proposals-1.png",
+      "sha256": "71eb8ede56886f604db484e5feedaeb6ca76ca903c50c122bab091b0995da0ec"
+    },
+    {
+      "file": "art-source/anatomy2206-v72-kael-contact-proposals-2.png",
+      "sha256": "2e5778946b40acc1fa554c29322f79b24f1cc8dfc1d16c63ce91b6078b903ba0"
+    },
+    {
+      "file": "art-source/anatomy2206-v75-posture-foot-proposal.png",
+      "sha256": "9ebbbec712a275780f2ac8bfe86f32db96ed37a564c60f67a8a126f0a5241340"
+    },
+    {
+      "file": "art-source/anatomy2206-v75-kael-walk3-guard-native.png",
+      "sha256": "fadb25597921880f41d461d574d958fecd45e5db54e423a2575c565614eb0f78"
+    },
+    {
+      "file": "art-source/anatomy2206-v79-run-boot-proposals.png",
+      "sha256": "c6c2fd2386d29589b0a72cb4a54ebaa06ee6bbffd3459702a3a9e37a0cad722e"
+    },
+    {
+      "file": "art-source/anatomy2206-v79-run-native-review.png",
+      "sha256": "c46ac927ad49f15aef966cf0e622adb9e632557e378bbcbe4b396e7989c796fb"
+    },
+    {
+      "file": "art-source/anatomy2206-v80-run-boot-proposals.png",
+      "sha256": "7ec5bd22c13bdffb7de5c3e1056df2f5c2eeea46a947771cf5ee279a35b31699"
+    },
+    {
+      "file": "art-source/anatomy2206-v80-run-native-review.png",
+      "sha256": "d69f36ac5dbc10239ab783dbda0a04c0e08ab2a4d8c5949e75ef8d7e34e1ffa0"
     }
   ],
   "historicalEvidence": [

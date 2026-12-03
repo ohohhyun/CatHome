@@ -1,0 +1,32 @@
+{
+  "id": "elian-noel-combat-action0",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 200,
+  "targetAsset": "elian-noel-combat",
+  "offset": 0,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-5e5d40c7-cfb4-47a4-af27-89304e6e4b5d.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/elian-noel.png",
+  "guide": "art-source/anatomy2206-in-progress-v11/guides/elian-combat-guide8-0-v11.png",
+  "approved": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/elian-noel.png",
+      "sha256": "40c152b46c41e9e5e0b588bbc1e31a21a73f2e2021bf8307cde547a0e7bbcda4"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/elian-combat-guide8-0-v11.png",
+      "sha256": "9f5a03823cc367f64a6011b47706e0a0340d9f9e6c0fc6f6cf5a101cb6d0a21d"
+    }
+  ],
+  "generationInputs": "Actual two inputs in order: canonical adult costume painting; existing eight-pose skeleton guide. Old chibi source not used.",
+  "repairReason": "Native adult source replacement after source-bound full-motion/head audit. Every new pose/identity/anatomy/matte/contact/root/transition requires review.",
+  "rawSha256": "5dd9e56b0d717e3937787e8ba4a193fac68ca880e47adfe041fc77ac33f5a007",
+  "rawBytes": 2309449,
+  "referenceSha256": "40c152b46c41e9e5e0b588bbc1e31a21a73f2e2021bf8307cde547a0e7bbcda4",
+  "guideSha256": "9f5a03823cc367f64a6011b47706e0a0340d9f9e6c0fc6f6cf5a101cb6d0a21d"
+}

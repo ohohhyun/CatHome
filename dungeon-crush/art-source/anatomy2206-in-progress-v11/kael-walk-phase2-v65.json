@@ -1,0 +1,39 @@
+{
+  "id": "kael-locomotion-walk-phase2",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 2,
+  "rows": 1,
+  "preferred": 260,
+  "targetAsset": "kael-locomotion",
+  "offset": 2,
+  "includeIndices": [
+    0
+  ],
+  "standingProbeIndices": [
+    1
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "rejected": false,
+  "role": "kael",
+  "bank": "walk",
+  "rejectionReason": null,
+  "repairReason": "One native walking pose with separate upright calibration. Actual source anatomy/contact/root/head/edge and continuous loop review pending.",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-8fc69ad2-38ed-4070-b0ee-c922fd0f5974.png",
+  "approved": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-312c8460-abf4-47a3-80e6-b9a43b0592fa.png",
+      "sha256": "f24b4e13b24f4fe139fd5010c7d4025570620a4037dc812782819e921cfd3944"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-walk-phase2-guide-v65.png",
+      "sha256": "9b5f2f3e130e9a2190c9c53a6fa84c9c5f7c9e303c4c3c63bb4c846a9a426def"
+    }
+  ],
+  "rawSha256": "417f15666bf26fb1ed5c5aafd18b66099ed5cd9ba5737339e77ffe79ff0c72ca",
+  "rawBytes": 2203291,
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-312c8460-abf4-47a3-80e6-b9a43b0592fa.png",
+  "guide": "art-source/anatomy2206-in-progress-v11/guides/kael-walk-phase2-guide-v65.png"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "elian-noel-combat-action1-half1",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 2,
+  "rows": 2,
+  "preferred": 220,
+  "targetAsset": "elian-noel-combat",
+  "offset": 12,
+  "standingProbeIndices": [
+    3
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-bad68832-737e-4e08-9ade-0215da0bdb4f.png",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-5e5d40c7-cfb4-47a4-af27-89304e6e4b5d.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/elian-noel.png",
+  "approved": false,
+  "generationInputs": "Single actual input: preceding retained eight-pose V54 source sheet. Existing four selected poses re-rendered into2x2HDcells; canonical painting is metadata only.",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-5e5d40c7-cfb4-47a4-af27-89304e6e4b5d.png",
+      "sha256": "5dd9e56b0d717e3937787e8ba4a193fac68ca880e47adfe041fc77ac33f5a007"
+    }
+  ],
+  "repairReason": "Unapproved engineering candidate reuses existing native staff cycle for second basic cycle; evaluate natural composed combo before any source/gameplay approval. No new image generation, pose alteration, timing/hit/FX changes.",
+  "rawSha256": "22fecb91b7c7f7b9cc350c48ef30d4a572e411a96a5ae7902371bea2f6ed38ca",
+  "rawBytes": 2393316,
+  "referenceSha256": "40c152b46c41e9e5e0b588bbc1e31a21a73f2e2021bf8307cde547a0e7bbcda4",
+  "guideSha256": "5dd9e56b0d717e3937787e8ba4a193fac68ca880e47adfe041fc77ac33f5a007",
+  "authoringOperation": "reference-existing-native-clip",
+  "sourcePartAliasOf": "art-source/anatomy2206-in-progress-v11/elian-noel-combat-action0-half1-v55.json"
+}

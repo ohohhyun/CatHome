@@ -1,0 +1,31 @@
+{
+  "id": "elian-noel-combat-action2-half1",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 2,
+  "rows": 2,
+  "preferred": 220,
+  "targetAsset": "elian-noel-combat",
+  "offset": 20,
+  "standingProbeIndices": [
+    3
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-8784f645-ef38-42ae-8d4c-876cbe4e8b71.png",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-4ade77b2-45e9-4618-858b-12a1a6c82f53.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/elian-noel.png",
+  "approved": false,
+  "generationInputs": "Single actual input: preceding retained eight-pose V54 source sheet. Existing four selected poses re-rendered into2x2HDcells; canonical painting is metadata only.",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-4ade77b2-45e9-4618-858b-12a1a6c82f53.png",
+      "sha256": "413850975cad69ae117e357ea674fc49a2ea306e5884c9723d0b00f5a40f63df"
+    }
+  ],
+  "repairReason": "Native source body detail was only~330pixels in eightwidecells; fourposeHDsource avoids uneven desktop detail. No anatomical approval or sourceupscaling claim without native pixel checks.",
+  "rawSha256": "0cda8e684065c057869e7a751135e3da66e0670f11a69381f917b92ba3309c4c",
+  "rawBytes": 2429659,
+  "referenceSha256": "40c152b46c41e9e5e0b588bbc1e31a21a73f2e2021bf8307cde547a0e7bbcda4",
+  "guideSha256": "413850975cad69ae117e357ea674fc49a2ea306e5884c9723d0b00f5a40f63df"
+}

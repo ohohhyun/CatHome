@@ -1,0 +1,53 @@
+{
+  "id": "kael-locomotion-walk-opposite",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 240,
+  "targetAsset": "kael-locomotion",
+  "offset": 4,
+  "includeIndices": [
+    0,
+    1,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "kael",
+  "bank": "walk",
+  "repairReason": "Native opposite half-cycle repair with persistent buckled near thigh. Actual 4poses+2upright guards require fresh anatomy/contact/root/head/style/continuous review; not approved.",
+  "approved": false,
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-312c8460-abf4-47a3-80e6-b9a43b0592fa.png",
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-bddc8b7b-2db5-4f10-a952-ba2f4859cc20.png",
+      "sha256": "fe010164e49560e2696d3c0eeaca3e7b9ed6ac292cc055f01449f46bd22ae539"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+      "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-walk-opposite-half-guide-v63.png",
+      "sha256": "5b9f8bfcfc104fbbba9c94075bca8cb3d113486147bac1dd0d0007a88ab18ba0"
+    }
+  ],
+  "rawSha256": "f24b4e13b24f4fe139fd5010c7d4025570620a4037dc812782819e921cfd3944",
+  "rawBytes": 2316735,
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-bddc8b7b-2db5-4f10-a952-ba2f4859cc20.png",
+  "guide": "art-source/anatomy2206-in-progress-v11/guides/kael-walk-opposite-half-guide-v63.png",
+  "targetIndices": [
+    4,
+    5,
+    7
+  ],
+  "excludedRawIndices": [
+    2
+  ],
+  "partialSourceScope": "Use only native contact4/back-toeoff5/reach7. Raw2 has forward kick instead of low pass and is excluded. Upright4/5 calibration only."
+}

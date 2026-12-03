@@ -1,0 +1,192 @@
+{
+  "approved": false,
+  "scope": "Contact and matte review only. Actual previous8.199world head jump reproduced in1152Canvas samples; native kneeextension and matte cleanup candidate need fresh full source-head/render/transition checks.",
+  "evidence": [
+    {
+      "file": "art-source/anatomy2206-v75-posture-foot-proposal.png",
+      "sha256": "9ebbbec712a275780f2ac8bfe86f32db96ed37a564c60f67a8a126f0a5241340"
+    },
+    {
+      "file": "art-source/anatomy2206-v75-kael-walk3-guard-native.png",
+      "sha256": "fadb25597921880f41d461d574d958fecd45e5db54e423a2575c565614eb0f78"
+    }
+  ],
+  "whiteBoundaryBefore": 0.2521625163826999,
+  "whiteBoundaryAfter": 0.06508734146925102,
+  "records": [
+    {
+      "kind": "walk",
+      "rawSha256": "d54faa2db4ecb0611cb0c049abd7ddccd9708281ea56ee5b88e20973bdba4dfa",
+      "rawIndex": 0,
+      "path": "/workspace/work/polish2206/v75-posture-native/walk3.png",
+      "sourceCellPngSha256": "05ce39c2686a8b22c30038551334a14d2da229d90a7a731f517e16ba7b257b93",
+      "proof": {
+        "reviewed": true,
+        "width": 679,
+        "height": 1018,
+        "sourceCellPixelSha256": "4c830313b089601c2aab1cdd37614bb5ea15903d25fbe9e10496c99aa1dc1eff",
+        "bootRegions": [
+          [
+            140,
+            850,
+            265,
+            1018
+          ],
+          [
+            370,
+            850,
+            545,
+            1018
+          ]
+        ]
+      },
+      "sole": 973,
+      "x": 415.0,
+      "eye": [
+        359.7338409423828,
+        70.99483108520508
+      ],
+      "face": {
+        "points": [
+          [
+            353.0247802734375,
+            71.47344207763672
+          ],
+          [
+            366.4429016113281,
+            70.51622009277344
+          ],
+          [
+            367.646484375,
+            86.08747863769531
+          ],
+          [
+            352.6115417480469,
+            100.71006774902344
+          ],
+          [
+            362.9636535644531,
+            100.29412841796875
+          ]
+        ],
+        "eye": [
+          359.7338409423828,
+          70.99483108520508
+        ],
+        "mouth": [
+          357.78759765625,
+          100.5020980834961
+        ],
+        "unit": 29.57138259597023,
+        "confidence": 0.9272508025169373,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            321.19140625,
+            39.96776580810547
+          ],
+          [
+            374.3504943847656,
+            39.96776580810547
+          ],
+          [
+            374.3504943847656,
+            119.68225860595703
+          ],
+          [
+            321.19140625,
+            119.68225860595703
+          ]
+        ]
+      },
+      "reviewed": false
+    },
+    {
+      "kind": "guard",
+      "rawSha256": "d54faa2db4ecb0611cb0c049abd7ddccd9708281ea56ee5b88e20973bdba4dfa",
+      "rawIndex": 1,
+      "path": "/workspace/work/polish2206/packed-v4/probes/d54faa2db4ec-1-matte-v2.png",
+      "sourceCellPngSha256": "d5cb8aac8bb3dd6396f5600e94c16c8d3a7a5f89b43f7c05dae7e1f90ccc81eb",
+      "proof": {
+        "reviewed": true,
+        "width": 680,
+        "height": 1022,
+        "sourceCellPixelSha256": "74a25a42cc9da8e0dd58df364b274fdcc44799711a714ba6580c7796ed4fb902",
+        "bootRegions": [
+          [
+            225,
+            880,
+            335,
+            1022
+          ],
+          [
+            395,
+            880,
+            565,
+            1022
+          ]
+        ]
+      },
+      "sole": 1009,
+      "x": 264.5,
+      "eye": [
+        358.4583435058594,
+        77.49296188354492
+      ],
+      "face": {
+        "points": [
+          [
+            352.8541564941406,
+            77.4704818725586
+          ],
+          [
+            364.0625305175781,
+            77.51544189453125
+          ],
+          [
+            365.4151306152344,
+            90.76387023925781
+          ],
+          [
+            350.62603759765625,
+            103.89614868164062
+          ],
+          [
+            359.5684509277344,
+            104.77359008789062
+          ]
+        ],
+        "eye": [
+          358.4583435058594,
+          77.49296188354492
+        ],
+        "mouth": [
+          355.0972442626953,
+          104.33486938476562
+        ],
+        "unit": 27.051524659924183,
+        "confidence": 0.9034976959228516,
+        "rotation": 0,
+        "boxQuad": [
+          [
+            321.07867431640625,
+            50.804691314697266
+          ],
+          [
+            372.75469970703125,
+            50.804691314697266
+          ],
+          [
+            372.75469970703125,
+            122.8076171875
+          ],
+          [
+            321.07867431640625,
+            122.8076171875
+          ]
+        ]
+      },
+      "reviewed": false
+    }
+  ]
+}

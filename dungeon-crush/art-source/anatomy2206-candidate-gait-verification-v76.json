@@ -1,0 +1,123 @@
+{
+  "approved": false,
+  "candidate": "base6-v76",
+  "scope": "Isolated candidate actual1152Canvas renders. Head continuity only; the separate same-leg running regression remains a genuine source defect and is not waived by head/velocity tests.",
+  "evidence": [
+    {
+      "file": "art-source/anatomy2206-candidate-gait-v73-raw.json",
+      "sha256": "75d63ad54562aabb913883342bb2d51b3f2b5e98dfa2244800b8702ffae17520"
+    },
+    {
+      "file": "art-source/anatomy2206-candidate-gait-v76-raw.json",
+      "sha256": "ebe1d4efa9ef2ff07b64f275a390df9b5ec226ac4983fabac8b01d971479f6a8"
+    },
+    {
+      "file": "art-source/anatomy2206-v76-kael-actual-walk.png",
+      "sha256": "18dae923610576d35d1f358b893376b572eccf2ff1eb283f81790ba12a41248b"
+    },
+    {
+      "file": "art-source/anatomy2206-v76-real-joystick-walk.json",
+      "sha256": "c82316e1351913698da4e34eea9176b1d7203cf6015650bd512586c824f30b3e"
+    },
+    {
+      "file": "art-source/anatomy2206-v76-real-joystick-walk.webm",
+      "sha256": "2a10ec1c655c4b579d420f409d97684414cc300e98742741613dad3ff7f9e253"
+    }
+  ],
+  "looks": 36,
+  "renders": 1152,
+  "passed": false,
+  "failures": [
+    {
+      "id": "kael-aurora",
+      "row": 2,
+      "message": "kael-aurora/2 actual composed gait opposite-foot head heights differ: 6.215 physical world pixels"
+    },
+    {
+      "id": "kael-aurora",
+      "row": 3,
+      "message": "kael-aurora/3 actual composed gait opposite-foot head heights differ: 6.215 physical world pixels"
+    },
+    {
+      "id": "rin-lunar",
+      "row": 2,
+      "message": "rin-lunar/2 actual composed gait opposite-foot head heights differ: 7.116 physical world pixels"
+    },
+    {
+      "id": "rin-lunar",
+      "row": 3,
+      "message": "rin-lunar/3 actual composed gait opposite-foot head heights differ: 7.116 physical world pixels"
+    },
+    {
+      "id": "elian-lunar",
+      "row": 2,
+      "message": "elian-lunar/2 actual composed gait opposite-foot head heights differ: 6.474 physical world pixels"
+    },
+    {
+      "id": "elian-lunar",
+      "row": 3,
+      "message": "elian-lunar/3 actual composed gait opposite-foot head heights differ: 6.474 physical world pixels"
+    },
+    {
+      "id": "elian-aurora",
+      "row": 2,
+      "message": "elian-aurora/2 actual composed gait head jumps between gait cels: 8.283 physical world pixels"
+    },
+    {
+      "id": "elian-aurora",
+      "row": 3,
+      "message": "elian-aurora/3 actual composed gait head jumps between gait cels: 8.283 physical world pixels"
+    }
+  ],
+  "basicHeadRowsPassed": 24,
+  "kaelHeadContinuity": [
+    {
+      "row": 0,
+      "maximumAdjacent": 6.257778247728936,
+      "maximumOpposite": 4.115078064571918,
+      "passed": true
+    },
+    {
+      "row": 1,
+      "maximumAdjacent": 6.257778247728879,
+      "maximumOpposite": 4.11507806457189,
+      "passed": true
+    },
+    {
+      "row": 2,
+      "maximumAdjacent": 3.050032622986464,
+      "maximumOpposite": 1.5690712926982542,
+      "passed": true
+    },
+    {
+      "row": 3,
+      "maximumAdjacent": 3.050032622986464,
+      "maximumOpposite": 1.5690712926982542,
+      "passed": true
+    }
+  ],
+  "beforeFailures": 10,
+  "afterFailures": 8,
+  "liveHeldJoystick": {
+    "samples": 163,
+    "means": [
+      145.5840916535565,
+      144.98531592562446
+    ],
+    "bothDirectionsEightPoses": true,
+    "singleOpaqueBody": true,
+    "continuousTurn": true,
+    "manualContactOverviewViewed": true,
+    "scope": "Walking only; source anatomy/all motions/physical hardware not approved."
+  },
+  "coldOtherMotion": {
+    "passed": true,
+    "scope": "All6bothdirections/town/battle moving jump/dash and4classcache pressure; separate source/gait failures remain."
+  },
+  "hotfix": {
+    "passed": true,
+    "wholeBodyPoses": 408,
+    "attackTimelines": 18,
+    "scope": "Source whole-cell pixels and single body, all6coldcombo/touch/skill, enemy directions; does not establish leg identity/anatomy."
+  }
+}

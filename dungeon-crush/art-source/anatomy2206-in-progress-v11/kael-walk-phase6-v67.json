@@ -1,0 +1,35 @@
+{
+  "id": "kael-locomotion-walk-phase6",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 2,
+  "rows": 1,
+  "preferred": 270,
+  "targetAsset": "kael-locomotion",
+  "offset": 6,
+  "includeIndices": [
+    0
+  ],
+  "standingProbeIndices": [
+    1
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "rejected": true,
+  "role": "kael",
+  "bank": "walk",
+  "repairReason": "Leg-only native pose edit; actual single source input retained. Near buckled limb identity and support change require source/loop review.",
+  "rejectionReason": "Native upright calibration image is missing far calf/boot; cannot approve physical density from anatomically incomplete guard. Left passing pose alone was not runtime approval.",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-438d4b4a-5aef-4baf-8eea-ba3c4d59f5e5.png",
+  "approved": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-a11ca089-df8b-45a3-a492-990efd7504f4.png",
+      "sha256": "4ecaa09945b3ff01957c076d01328291f69778d40ae0ede8bf12534014fbcbd9"
+    }
+  ],
+  "rawSha256": "5282ffdf06bccc3e1093537499af4a274f449e320a8341d021909d09d79bfc07",
+  "rawBytes": 2165746,
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-a11ca089-df8b-45a3-a492-990efd7504f4.png",
+  "guide": "art-source/anatomy2206/incomplete-action-sources/exec-a11ca089-df8b-45a3-a492-990efd7504f4.png"
+}
