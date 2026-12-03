@@ -8,11 +8,13 @@
   "targetAsset": "kael-locomotion",
   "offset": 8,
   "includeIndices": [
+    0,
     1,
     2,
     3
   ],
   "targetIndices": [
+    8,
     9,
     10,
     11
@@ -38,7 +40,7 @@
       "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
     }
   ],
-  "repairReason": "Further first-half running source candidate with explicit near-support1/far-knee-forward2/far-reach3. Earlier middle-frame thigh decorations/occlusion require further native tracing; this is not an independently confirmed old midflight defect. Preserve existing run0; raw0unused. Native source anatomy, body/head/boots/guard/whole-cycle and continuous QA pending.",
+  "repairReason": "Wholefirst-half HD running candidate with explicit near-contact0/support1/far-knee-forward2/far-reach3 after actual6nativebodies viewed. Raw0nowenabled as candidate for uniformdetail; allnew foot/density/head/wholecycle/continuous QA pending. Earlier middle-frame decorations remain a tracingquestion, not a confirmed old defect.",
   "generationInputs": "Exactly V84opposite-half source then canonical original neutral reference. No old incorrect eightpose run source used.",
   "rawSha256": "ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476",
   "rawBytes": 2380422

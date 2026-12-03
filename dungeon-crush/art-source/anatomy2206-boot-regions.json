@@ -19102,6 +19102,942 @@
           "note": "Both actual boots/heel/toe reviewed in full native bodies and enlarged source-bound foot ROIs. No pose/weapon fallback. Contact semantics only; head/style/continuous gait remain separate."
         }
       }
+    },
+    "ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476": {
+      "id": "kael",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 473,
+          "height": 445,
+          "sourceCellPixelSha256": "3a0309b9f147994aafc59fcb335cf976ecbddcfe7490c1bd9afa5545fdc5e450",
+          "bootRegions": [
+            [
+              345,
+              350,
+              470,
+              440
+            ],
+            [
+              20,
+              325,
+              70,
+              407
+            ]
+          ],
+          "rawIndex": 0,
+          "sole": 433,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-running-contact-review-v93.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run2 boot394 excludes sword436; Sera narrow heels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 401,
+          "height": 433,
+          "sourceCellPixelSha256": "2fdd9db4d351f7c4c8d8eabcb1929518d03cf6ee80bfe41b8e02039f46624225",
+          "bootRegions": [
+            [
+              235,
+              340,
+              345,
+              428
+            ],
+            [
+              145,
+              275,
+              190,
+              345
+            ]
+          ],
+          "rawIndex": 1,
+          "sole": 421,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-running-contact-review-v93.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run2 boot394 excludes sword436; Sera narrow heels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 420,
+          "height": 449,
+          "sourceCellPixelSha256": "00267aeaa518d26a2a4d5eb03d42465bdffa5ff798814d889283e9f290d2c266",
+          "bootRegions": [
+            [
+              260,
+              295,
+              350,
+              370
+            ],
+            [
+              30,
+              330,
+              75,
+              400
+            ]
+          ],
+          "rawIndex": 2,
+          "sole": 394,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-running-contact-review-v93.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run2 boot394 excludes sword436; Sera narrow heels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 477,
+          "height": 455,
+          "sourceCellPixelSha256": "8e98583a7f20ddf6c2240695a86c96c56046e630f61917487a2759fa8ecbe3c2",
+          "bootRegions": [
+            [
+              350,
+              350,
+              475,
+              450
+            ],
+            [
+              40,
+              260,
+              80,
+              335
+            ]
+          ],
+          "rawIndex": 3,
+          "sole": 443,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-running-contact-review-v93.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run2 boot394 excludes sword436; Sera narrow heels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 363,
+          "height": 528,
+          "sourceCellPixelSha256": "bb2454f97dc96e8ab66d2e9aa7b8ec0e447a795ba07fc13cbe5a9836a75a5320",
+          "bootRegions": [
+            [
+              175,
+              430,
+              240,
+              525
+            ],
+            [
+              255,
+              430,
+              360,
+              525
+            ]
+          ],
+          "rawIndex": 4,
+          "sole": 517,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-running-contact-review-v93.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run2 boot394 excludes sword436; Sera narrow heels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 382,
+          "height": 531,
+          "sourceCellPixelSha256": "7cb94f32d78d8c113f3365b689fb59ea9e19e04ec05d4d2d95eb9de5faec53de",
+          "bootRegions": [
+            [
+              180,
+              430,
+              265,
+              525
+            ],
+            [
+              270,
+              430,
+              375,
+              525
+            ]
+          ],
+          "rawIndex": 5,
+          "sole": 519,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-running-contact-review-v93.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run2 boot394 excludes sword436; Sera narrow heels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        }
+      }
+    },
+    "fb19c81c79d0405323e22be43206f968a985b824e150da9de2fe10d5ed7648de": {
+      "id": "sera",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 438,
+          "height": 481,
+          "sourceCellPixelSha256": "d1c8da07d229e3679d498b3212cf1712f926c055aed5d04e205d7903431442dd",
+          "bootRegions": [
+            [
+              325,
+              380,
+              438,
+              478
+            ],
+            [
+              25,
+              380,
+              120,
+              455
+            ]
+          ],
+          "rawIndex": 0,
+          "sole": 469,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-running-contact-review-v93.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run2 boot394 excludes sword436; Sera narrow heels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 370,
+          "height": 478,
+          "sourceCellPixelSha256": "93f6c39184ef4ec5058290276ed26ee955856a133a3eeb72e51794d65ff27b4c",
+          "bootRegions": [
+            [
+              265,
+              380,
+              335,
+              475
+            ],
+            [
+              125,
+              320,
+              190,
+              390
+            ]
+          ],
+          "rawIndex": 1,
+          "sole": 467,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-running-contact-review-v93.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run2 boot394 excludes sword436; Sera narrow heels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 378,
+          "height": 457,
+          "sourceCellPixelSha256": "88600c011ee3a212f8f121a084b717e1cf20b06f2ae79acb1ab85db76dad0856",
+          "bootRegions": [
+            [
+              210,
+              300,
+              290,
+              370
+            ],
+            [
+              20,
+              365,
+              130,
+              455
+            ]
+          ],
+          "rawIndex": 2,
+          "sole": 446,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-running-contact-review-v93.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run2 boot394 excludes sword436; Sera narrow heels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 441,
+          "height": 479,
+          "sourceCellPixelSha256": "07f3a6e2d4c65372e21a4fb96709c028b4b21edbb2c9137d26b7e4d278d0b002",
+          "bootRegions": [
+            [
+              335,
+              380,
+              440,
+              475
+            ],
+            [
+              20,
+              335,
+              100,
+              420
+            ]
+          ],
+          "rawIndex": 3,
+          "sole": 465,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-running-contact-review-v93.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run2 boot394 excludes sword436; Sera narrow heels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 329,
+          "height": 530,
+          "sourceCellPixelSha256": "56ddf9a05b54db295643efdff050ee6e4a7e430d84d2b0152c8baf284bf8f602",
+          "bootRegions": [
+            [
+              130,
+              440,
+              195,
+              528
+            ],
+            [
+              235,
+              440,
+              325,
+              528
+            ]
+          ],
+          "rawIndex": 4,
+          "sole": 519,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-running-contact-review-v93.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run2 boot394 excludes sword436; Sera narrow heels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 328,
+          "height": 526,
+          "sourceCellPixelSha256": "5f934799fa3f9750a08adc63924d399656bc184331e5f011dee7bc4dbe45e550",
+          "bootRegions": [
+            [
+              130,
+              440,
+              195,
+              523
+            ],
+            [
+              235,
+              440,
+              325,
+              523
+            ]
+          ],
+          "rawIndex": 5,
+          "sole": 514,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-running-contact-review-v93.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run2 boot394 excludes sword436; Sera narrow heels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        }
+      }
+    },
+    "12f8e67e50f94368f6732283807516e1dcc56d56e5aa75e3b3213273cb391e33": {
+      "id": "sera",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 430,
+          "height": 466,
+          "sourceCellPixelSha256": "ea13cb12d73e6293a8d04187424e473e407b199770948e5ed1ddba0a9960f726",
+          "bootRegions": [
+            [
+              335,
+              380,
+              430,
+              465
+            ],
+            [
+              15,
+              340,
+              100,
+              418
+            ]
+          ],
+          "rawIndex": 0,
+          "sole": 454,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-running-contact-review-v93.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run2 boot394 excludes sword436; Sera narrow heels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 385,
+          "height": 461,
+          "sourceCellPixelSha256": "1bbe2189ea6b77d403236be2126bff209bf2bd4ac533009b47273fe9e15c7a7d",
+          "bootRegions": [
+            [
+              255,
+              370,
+              335,
+              460
+            ],
+            [
+              105,
+              295,
+              175,
+              365
+            ]
+          ],
+          "rawIndex": 1,
+          "sole": 450,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-running-contact-review-v93.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run2 boot394 excludes sword436; Sera narrow heels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 399,
+          "height": 429,
+          "sourceCellPixelSha256": "5a45bb96c188644ff405a6fde667c5c01409d8154aca22caad50ec84c6a2d6a3",
+          "bootRegions": [
+            [
+              240,
+              275,
+              330,
+              345
+            ],
+            [
+              45,
+              335,
+              135,
+              428
+            ]
+          ],
+          "rawIndex": 2,
+          "sole": 418,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-running-contact-review-v93.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run2 boot394 excludes sword436; Sera narrow heels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 449,
+          "height": 465,
+          "sourceCellPixelSha256": "d72813efc28438a2843408cc2c0d6ba38934fa82ab84639f40c8294120ffc6a4",
+          "bootRegions": [
+            [
+              345,
+              360,
+              449,
+              460
+            ],
+            [
+              50,
+              310,
+              140,
+              415
+            ]
+          ],
+          "rawIndex": 3,
+          "sole": 452,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-running-contact-review-v93.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run2 boot394 excludes sword436; Sera narrow heels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 361,
+          "height": 534,
+          "sourceCellPixelSha256": "36f3a88ab6e5adfa96b4bc3217f0f806d75e66ce13b2e3d4ddea2a967e792c40",
+          "bootRegions": [
+            [
+              140,
+              440,
+              215,
+              532
+            ],
+            [
+              260,
+              440,
+              355,
+              532
+            ]
+          ],
+          "rawIndex": 4,
+          "sole": 523,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-running-contact-review-v93.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run2 boot394 excludes sword436; Sera narrow heels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 336,
+          "height": 538,
+          "sourceCellPixelSha256": "2634897f78ec1b40ca901e2aa4be99da0ff001e360d25b9b7b70b63093c07923",
+          "bootRegions": [
+            [
+              130,
+              440,
+              210,
+              536
+            ],
+            [
+              235,
+              440,
+              333,
+              536
+            ]
+          ],
+          "rawIndex": 5,
+          "sole": 526,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-running-contact-review-v93.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run2 boot394 excludes sword436; Sera narrow heels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        }
+      }
+    },
+    "3c958e7ace1d5d1356c19fdda5e40f8c5c3f973b35137750a4f00251ad1d45c7": {
+      "id": "sera",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 437,
+          "height": 470,
+          "sourceCellPixelSha256": "076085a7dadd78d62bfededfff5b3547bd67535cab95504be3c2334f2038d9f5",
+          "bootRegions": [
+            [
+              330,
+              380,
+              437,
+              466
+            ],
+            [
+              20,
+              340,
+              105,
+              430
+            ]
+          ],
+          "rawIndex": 0,
+          "sole": 458,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-running-contact-review-v95.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 388,
+          "height": 468,
+          "sourceCellPixelSha256": "365f59ece2b02e66b68cfb0b04015021ff0f417a6161174519290f5c553c689a",
+          "bootRegions": [
+            [
+              260,
+              375,
+              335,
+              465
+            ],
+            [
+              105,
+              300,
+              180,
+              385
+            ]
+          ],
+          "rawIndex": 1,
+          "sole": 457,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-running-contact-review-v95.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 398,
+          "height": 430,
+          "sourceCellPixelSha256": "e2eda600f961839abaee6e43b46799109d92ea8016c1422c0415d0b237cfb03a",
+          "bootRegions": [
+            [
+              240,
+              275,
+              335,
+              345
+            ],
+            [
+              45,
+              335,
+              140,
+              425
+            ]
+          ],
+          "rawIndex": 2,
+          "sole": 419,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-running-contact-review-v95.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 458,
+          "height": 481,
+          "sourceCellPixelSha256": "7361c93123f6f46b8408d4115224bde26a0c5092113bf9880a87e810bc28973c",
+          "bootRegions": [
+            [
+              345,
+              380,
+              458,
+              478
+            ],
+            [
+              50,
+              330,
+              145,
+              430
+            ]
+          ],
+          "rawIndex": 3,
+          "sole": 469,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-running-contact-review-v95.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 359,
+          "height": 539,
+          "sourceCellPixelSha256": "1ea22f2c3a7ff65af4685ea4170b77be5e7bc1554513b13c2a927d280d00c2ee",
+          "bootRegions": [
+            [
+              140,
+              440,
+              220,
+              537
+            ],
+            [
+              255,
+              440,
+              359,
+              537
+            ]
+          ],
+          "rawIndex": 4,
+          "sole": 528,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-running-contact-review-v95.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 343,
+          "height": 540,
+          "sourceCellPixelSha256": "68067b708fe6fdd2bfdf69f3b642a20a8319a2f58bd28bd7fcdbbef782b617e2",
+          "bootRegions": [
+            [
+              130,
+              440,
+              215,
+              538
+            ],
+            [
+              235,
+              440,
+              340,
+              538
+            ]
+          ],
+          "rawIndex": 5,
+          "sole": 529,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-running-contact-review-v95.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        }
+      }
+    },
+    "9e913b0f4a56c6a3e535d6637ca9389a2ecde849c20c1a920f26cdc67e5f8173": {
+      "id": "sera",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 435,
+          "height": 469,
+          "sourceCellPixelSha256": "b519b43228193ecc144bb3e98b04b0c445dbd8c63220a7d4ffa20c058d54ded9",
+          "bootRegions": [
+            [
+              330,
+              380,
+              435,
+              466
+            ],
+            [
+              15,
+              340,
+              105,
+              430
+            ]
+          ],
+          "rawIndex": 0,
+          "sole": 458,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-running-contact-review-v95.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 387,
+          "height": 468,
+          "sourceCellPixelSha256": "825c1782eedb2c4405af56451be5bbd92e202d3fa78e1dd68459106035901b05",
+          "bootRegions": [
+            [
+              260,
+              375,
+              335,
+              465
+            ],
+            [
+              105,
+              300,
+              180,
+              385
+            ]
+          ],
+          "rawIndex": 1,
+          "sole": 457,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-running-contact-review-v95.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 398,
+          "height": 430,
+          "sourceCellPixelSha256": "5fd62292cd383f93f6d69ee387d0b1ff387a7e857342639827e8827dd198ee33",
+          "bootRegions": [
+            [
+              240,
+              275,
+              335,
+              345
+            ],
+            [
+              45,
+              335,
+              140,
+              425
+            ]
+          ],
+          "rawIndex": 2,
+          "sole": 419,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-running-contact-review-v95.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 457,
+          "height": 480,
+          "sourceCellPixelSha256": "199c72ffdac2c453cdc6db42daa4cde1744ab69981344014eca8dc2473e8d664",
+          "bootRegions": [
+            [
+              345,
+              380,
+              457,
+              478
+            ],
+            [
+              50,
+              330,
+              145,
+              430
+            ]
+          ],
+          "rawIndex": 3,
+          "sole": 466,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-running-contact-review-v95.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 359,
+          "height": 538,
+          "sourceCellPixelSha256": "06a126fe337e6318aa4f94dcfc7d108158199965891afa749671945db0975ac3",
+          "bootRegions": [
+            [
+              140,
+              440,
+              220,
+              536
+            ],
+            [
+              255,
+              440,
+              359,
+              536
+            ]
+          ],
+          "rawIndex": 4,
+          "sole": 527,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-running-contact-review-v95.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 343,
+          "height": 540,
+          "sourceCellPixelSha256": "0ef98a390138985abb5d1614205e2e78614f3c54e1a45d2c2ae419546586e097",
+          "bootRegions": [
+            [
+              130,
+              440,
+              215,
+              538
+            ],
+            [
+              235,
+              440,
+              340,
+              538
+            ]
+          ],
+          "rawIndex": 5,
+          "sole": 529,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-sera-running-contact-review-v95.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Both actual boot soles/toes and narrow heel pixels retained. Contact semantics only; anatomy/head/style/full motion approval separate."
+        }
+      }
+    },
+    "d1f69abf19b7a8c21800336f73f6e6d39146d27a13e27ec5da90d36442b2b3da": {
+      "id": "kael",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 473,
+          "height": 445,
+          "sourceCellPixelSha256": "0a6dec8451944e27c232b676170ce4c5fbc59670a2eb8a43d2fec8d49b4ba371",
+          "bootRegions": [
+            [
+              345,
+              350,
+              470,
+              440
+            ],
+            [
+              20,
+              325,
+              70,
+              407
+            ]
+          ],
+          "rawIndex": 0,
+          "sole": 433,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-running-contact-review-v97.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run6 actual rearboot394 excludes sword435. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 402,
+          "height": 434,
+          "sourceCellPixelSha256": "b7e608ef57a53e1dc355601622d59fd492bc5cf53d3c4ad463542c7e50cfdb40",
+          "bootRegions": [
+            [
+              235,
+              340,
+              345,
+              430
+            ],
+            [
+              145,
+              275,
+              190,
+              345
+            ]
+          ],
+          "rawIndex": 1,
+          "sole": 422,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-running-contact-review-v97.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run6 actual rearboot394 excludes sword435. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 420,
+          "height": 451,
+          "sourceCellPixelSha256": "879d31e442a4385f46d49e78f8fbc9b856133fee45bfda475ecd3670915915a0",
+          "bootRegions": [
+            [
+              260,
+              295,
+              350,
+              375
+            ],
+            [
+              30,
+              330,
+              75,
+              403
+            ]
+          ],
+          "rawIndex": 2,
+          "sole": 394,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-running-contact-review-v97.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run6 actual rearboot394 excludes sword435. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 477,
+          "height": 456,
+          "sourceCellPixelSha256": "b3817f046e5a73d53e5e3503516741535854013d10952fd6e5e55811a10689bc",
+          "bootRegions": [
+            [
+              350,
+              350,
+              475,
+              453
+            ],
+            [
+              40,
+              260,
+              80,
+              340
+            ]
+          ],
+          "rawIndex": 3,
+          "sole": 445,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-running-contact-review-v97.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run6 actual rearboot394 excludes sword435. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 365,
+          "height": 530,
+          "sourceCellPixelSha256": "5d300da24c0e780ea5d69a24e198956ce2bf5ea5fee17586d520cc3407059234",
+          "bootRegions": [
+            [
+              175,
+              430,
+              245,
+              528
+            ],
+            [
+              255,
+              430,
+              363,
+              528
+            ]
+          ],
+          "rawIndex": 4,
+          "sole": 518,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-running-contact-review-v97.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run6 actual rearboot394 excludes sword435. Contact semantics only; anatomy/head/style/full motion approval separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 383,
+          "height": 532,
+          "sourceCellPixelSha256": "2458fbc1c44cccac2e222608eee1cfbcec6e084ec633fddae5ef5926547e8913",
+          "bootRegions": [
+            [
+              180,
+              430,
+              267,
+              530
+            ],
+            [
+              270,
+              430,
+              380,
+              530
+            ]
+          ],
+          "rawIndex": 5,
+          "sole": 520,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-kael-running-contact-review-v97.json",
+          "note": "Complete native body, separate toe/heel and both boot regions inspected. Kael run6 actual rearboot394 excludes sword435. Contact semantics only; anatomy/head/style/full motion approval separate."
+        }
+      }
     }
   },
   "reviewNote": "All108 marked contacts viewed,20 narrow toe/heel corrections additionally checked at2x. Both new Rin gait edge corrections were rechecked in complete18-pose and boot matrices.",
@@ -19229,6 +20165,58 @@
     {
       "file": "art-source/anatomy2206-v86-sera-boot-proposals.png",
       "sha256": "799e76d275a49480e3052779e95edc487a4a149ce643898300a880a016579fc0"
+    },
+    {
+      "file": "art-source/anatomy2206-v92-kael-run-native-0.png",
+      "sha256": "36a8911aa8f9c421b0e326fbf9d4e25d19f700cf3c5c7bc6c23ef8ef69f2fced"
+    },
+    {
+      "file": "art-source/anatomy2206-v92-sera-run-native-0.png",
+      "sha256": "4afb662c67fb573f3f2f4e39ddaad50cb85cd8a010eed346a4b6963873aa4e18"
+    },
+    {
+      "file": "art-source/anatomy2206-v92-sera-run-native-1.png",
+      "sha256": "1af3d18d3e091d6ec51aa4b5624827a15f936066e1bbde4d48b1740cd5fcd389"
+    },
+    {
+      "file": "art-source/anatomy2206-v93-kael-run2-boot-grid.png",
+      "sha256": "17bcc4de818519ab9c39f3197ce82bc3cc047426a9ccecadf40065f4384b8840"
+    },
+    {
+      "file": "art-source/anatomy2206-v93-running-boot-proposals-0.png",
+      "sha256": "f8637eaf26fbb28566a3f53395416b0ad81f3990ca234afd946d74241bec5133"
+    },
+    {
+      "file": "art-source/anatomy2206-v93-running-boot-proposals-1.png",
+      "sha256": "015dcd4c81e3705eef997fbeb5a073dd43747c58a5c7233f2ffa621266e775c2"
+    },
+    {
+      "file": "art-source/anatomy2206-v93-running-boot-proposals-2.png",
+      "sha256": "7260af1d217e94495bde1764232584faa85c6782207ba80f61429cac8f27bd6c"
+    },
+    {
+      "file": "art-source/anatomy2206-v95-sera-run-native-0.png",
+      "sha256": "1f54bfec1f95760cb7413f5b10ec1e56d0785961eb012356e9248de0f85b0fdf"
+    },
+    {
+      "file": "art-source/anatomy2206-v95-sera-run-native-1.png",
+      "sha256": "5b8b0a0942cdac2feb16fb1919a17c4ebac38f84a031f4ddaec9eb64cf35dfcc"
+    },
+    {
+      "file": "art-source/anatomy2206-v95-running-boot-proposals-0.png",
+      "sha256": "b722aa1d4996270f53ad75414d7d8bfab15a12d1725e0abd847d9a119e31b7ab"
+    },
+    {
+      "file": "art-source/anatomy2206-v95-running-boot-proposals-1.png",
+      "sha256": "f429f507cf0e20989606c5f5d737f9227df40bff39b383104d0177cb41e138ad"
+    },
+    {
+      "file": "art-source/anatomy2206-v97-kael-run-native-0.png",
+      "sha256": "cbd335529e068f76f8470500e5c3825d5087f0d267ccd3110da553dd337a9c21"
+    },
+    {
+      "file": "art-source/anatomy2206-v97-running-boot-proposals-0.png",
+      "sha256": "c5549fb08772df058f2c745b0a24fb64d4f2e2aadf2fb1bca81db3d1b323f028"
     }
   ],
   "historicalEvidence": [

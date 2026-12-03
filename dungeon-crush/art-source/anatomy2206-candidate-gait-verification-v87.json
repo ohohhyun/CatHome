@@ -4430,29 +4430,30 @@
     "sera": [
       {
         "row": 0,
-        "maximumAdjacent": 2.3100071680312055,
-        "maximumOpposite": 2.5399425928638095,
+        "maximumAdjacent": 3.7804064952276235,
+        "maximumOpposite": 3.155742544076304,
         "passed": true
       },
       {
         "row": 1,
-        "maximumAdjacent": 2.310007168031234,
-        "maximumOpposite": 2.539942592863781,
+        "maximumAdjacent": 3.7804064952277088,
+        "maximumOpposite": 3.155742544076361,
         "passed": true
       },
       {
         "row": 2,
-        "maximumAdjacent": 3.9808868508955584,
-        "maximumOpposite": 4.641034829410501,
+        "maximumAdjacent": 3.788492028157094,
+        "maximumOpposite": 4.096879433563686,
         "passed": true
       },
       {
         "row": 3,
-        "maximumAdjacent": 3.9808868508955584,
-        "maximumOpposite": 4.641034829410501,
+        "maximumAdjacent": 3.788492028157094,
+        "maximumOpposite": 4.096879433563686,
         "passed": true
       }
-    ]
+    ],
+    "seraEvidenceId": "base-3"
   },
   "realStick": {
     "kaelRun": {
@@ -4502,5 +4503,37 @@
     "Kael first-half V88candidate is unreviewed; older middle-frame identities remain a tracing question, not a confirmed new defect.",
     "Fourpaid running height failures, remainingpaid anatomy/actions/jump/dash and26HDselectioncutouts.",
     "Full74exact-source/native54to55/signing/publiccomplete-download and physicaldevice checks."
+  ],
+  "evidenceCorrections": [
+    {
+      "field": "headGate.sera",
+      "reason": "Summary previously used numeric index3 (KaelLunar), actual full36 raw audit is class-with-fivecostumes order. Resolve Sera by actual id base-3. Original raw audit preserved; Sera rows still pass.",
+      "previous": [
+        {
+          "row": 0,
+          "maximumAdjacent": 2.3100071680312055,
+          "maximumOpposite": 2.5399425928638095,
+          "passed": true
+        },
+        {
+          "row": 1,
+          "maximumAdjacent": 2.310007168031234,
+          "maximumOpposite": 2.539942592863781,
+          "passed": true
+        },
+        {
+          "row": 2,
+          "maximumAdjacent": 3.9808868508955584,
+          "maximumOpposite": 4.641034829410501,
+          "passed": true
+        },
+        {
+          "row": 3,
+          "maximumAdjacent": 3.9808868508955584,
+          "maximumOpposite": 4.641034829410501,
+          "passed": true
+        }
+      ]
+    }
   ]
 }

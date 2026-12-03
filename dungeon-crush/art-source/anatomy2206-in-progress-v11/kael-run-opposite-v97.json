@@ -1,0 +1,43 @@
+{
+  "id": "kael-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 450,
+  "targetAsset": "kael-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "targetIndices": [
+    12,
+    13,
+    14,
+    15
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "kael",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-93953c30-c581-465c-b8c0-e6cc1fdb81fa.png",
+  "approved": false,
+  "rejected": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-3e2ee998-e12f-4183-bded-ae0936da0dad.png",
+      "sha256": "ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476"
+    }
+  ],
+  "repairReason": "Candidate consistent painted body/head geometry for second run half; swap rectangular thigh buckle/strap identities only. Nearbuckled4/5trailing6/7forward, farplainopposite. Allnativeanatomy/foot/head/matte/fullcycle/continuousQA pending.",
+  "generationInputs": "Exactly V88firsthalf as sole actual input. Costume limbidentity swap only, same geometry/body/head requested.",
+  "rawSha256": "d1f69abf19b7a8c21800336f73f6e6d39146d27a13e27ec5da90d36442b2b3da",
+  "rawBytes": 2316324
+}

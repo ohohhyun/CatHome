@@ -1,0 +1,37 @@
+{
+  "id": "sera-locomotion-run-first",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 440,
+  "targetAsset": "sera-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "sera",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-d4da19dd-b2f3-4ea2-808a-06ecc6b1011e.png",
+  "approved": false,
+  "rejected": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-3370eb49-9285-41c4-820b-dd37de4bacd1.png",
+      "sha256": "9e913b0f4a56c6a3e535d6637ca9389a2ecde849c20c1a920f26cdc67e5f8173"
+    }
+  ],
+  "generationInputs": "Exactly V94opposite half as single actual input, thigh costume identities swapped in running4 only; guards unchanged requested.",
+  "repairReason": "Author opposite leg clothing identities on matching body/pose geometry to eliminate cross-half anatomy/posture mismatch. Nearbaregarter0/1front2/3back, farplainopposite. Allnativeleg/body/head/contact/matte/fullcycleQA pending.",
+  "rawSha256": "3c958e7ace1d5d1356c19fdda5e40f8c5c3f973b35137750a4f00251ad1d45c7",
+  "rawBytes": 2195263
+}

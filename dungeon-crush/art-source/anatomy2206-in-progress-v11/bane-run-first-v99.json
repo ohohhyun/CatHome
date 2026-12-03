@@ -1,0 +1,41 @@
+{
+  "id": "bane-locomotion-run-first",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 460,
+  "targetAsset": "bane-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "bane",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-eb4d7eb8-1a62-451a-990c-2b2eb5ca76f1.png",
+  "approved": false,
+  "rejected": false,
+  "rawSha256": "860fa996c5e94ec2c3ab255fe5683e4c58ff269be49334251965510168799c69",
+  "rawBytes": 2171963,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-d44f4004-1913-451f-ab4f-4744775ce531.png",
+      "sha256": "40b14dd7d525e3670dd5ad50fb7f1a05f5a0f8c6b653b6f53d7be0e97817b7f0"
+    }
+  ],
+  "generationInputs": "Exactly original adult running3x3 source as only actual input. First4poses plus2unuseduprightguards requested.",
+  "repairReason": "Candidate firsthalf; near thigh cargo pocket/gold buckle marks permanent leg identity. Raw3legidentity requires fresh native review/correction before packing. No private active metadata and no anatomy/head/contact/continuous approval.",
+  "notPacked": true,
+  "needsLegPhaseReview": [
+    3
+  ]
+}

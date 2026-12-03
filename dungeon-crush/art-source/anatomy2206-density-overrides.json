@@ -746,6 +746,40 @@
           ]
         },
         "scope": "Independent unused upright4 native eye-to-boot density; upright5 within1percent. No head-fitting/per-frame scaling. Full anatomy/gait approval separate."
+      },
+      "ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476": {
+        "reviewed": true,
+        "reference": 569.096682,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476-standing4.png",
+          "sha256": "c0337fa4b844ebe3321af181851b421b60243d75030049748d66c3eb9d527c86",
+          "rawSha256": "ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "bb2454f97dc96e8ab66d2e9aa7b8ec0e447a795ba07fc13cbe5a9836a75a5320",
+          "sole": 517,
+          "eye": [
+            287.21717834472656,
+            42.617971420288086
+          ]
+        },
+        "scope": "Independent unused upright4 eye-to-actual-boot density; upright5 within1percent. No head fitting or per-frame body rescaling. Full motion approval separate."
+      },
+      "d1f69abf19b7a8c21800336f73f6e6d39146d27a13e27ec5da90d36442b2b3da": {
+        "reviewed": true,
+        "reference": 567.935382,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/d1f69abf19b7a8c21800336f73f6e6d39146d27a13e27ec5da90d36442b2b3da-standing4.png",
+          "sha256": "f4a76e867ff87e748563c7781d56a4b36d58340404df53792aed75d88b8dc3ed",
+          "rawSha256": "d1f69abf19b7a8c21800336f73f6e6d39146d27a13e27ec5da90d36442b2b3da",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "5d300da24c0e780ea5d69a24e198956ce2bf5ea5fee17586d520cc3407059234",
+          "sole": 518,
+          "eye": [
+            288.46961975097656,
+            44.58599662780762
+          ]
+        },
+        "scope": "Independent unused upright4 eye-to-actual-boot density; upright5 within1percent. No head fitting or per-frame body rescaling. Full motion approval separate."
       }
     },
     "jump": {
@@ -953,6 +987,74 @@
           ]
         },
         "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
+      },
+      "fb19c81c79d0405323e22be43206f968a985b824e150da9de2fe10d5ed7648de": {
+        "reviewed": true,
+        "reference": 568.489089,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/fb19c81c79d0405323e22be43206f968a985b824e150da9de2fe10d5ed7648de-standing4.png",
+          "sha256": "d0cf7ca4f647cc24efe2a0bfc7047ee326f25a86e73db6fc9a57295fcb8df3b4",
+          "rawSha256": "fb19c81c79d0405323e22be43206f968a985b824e150da9de2fe10d5ed7648de",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "56ddf9a05b54db295643efdff050ee6e4a7e430d84d2b0152c8baf284bf8f602",
+          "sole": 519,
+          "eye": [
+            228.8002471923828,
+            45.12444305419922
+          ]
+        },
+        "scope": "Independent unused upright4 eye-to-actual-boot density; upright5 within1percent. No head fitting or per-frame body rescaling. Full motion approval separate."
+      },
+      "12f8e67e50f94368f6732283807516e1dcc56d56e5aa75e3b3213273cb391e33": {
+        "reviewed": true,
+        "reference": 573.288734,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/12f8e67e50f94368f6732283807516e1dcc56d56e5aa75e3b3213273cb391e33-standing4.png",
+          "sha256": "845b93ac59d9d9406e86df4cb8a959638494dc16cfcd20699026477b73c44991",
+          "rawSha256": "12f8e67e50f94368f6732283807516e1dcc56d56e5aa75e3b3213273cb391e33",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "36f3a88ab6e5adfa96b4bc3217f0f806d75e66ce13b2e3d4ddea2a967e792c40",
+          "sole": 523,
+          "eye": [
+            253.03709411621094,
+            45.12360191345215
+          ]
+        },
+        "scope": "Independent unused upright4 eye-to-actual-boot density; upright5 within1percent. No head fitting or per-frame body rescaling. Full motion approval separate."
+      },
+      "3c958e7ace1d5d1356c19fdda5e40f8c5c3f973b35137750a4f00251ad1d45c7": {
+        "reviewed": true,
+        "reference": 576.748298,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/3c958e7ace1d5d1356c19fdda5e40f8c5c3f973b35137750a4f00251ad1d45c7-standing4.png",
+          "sha256": "df0966bddbf60620b75e4d58f2a52dc9ce6e95cbe15a79d9a1e39c4c47a02380",
+          "rawSha256": "3c958e7ace1d5d1356c19fdda5e40f8c5c3f973b35137750a4f00251ad1d45c7",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "1ea22f2c3a7ff65af4685ea4170b77be5e7bc1554513b13c2a927d280d00c2ee",
+          "sole": 528,
+          "eye": [
+            254.62824249267578,
+            47.23981285095215
+          ]
+        },
+        "scope": "Independent unused upright4 eye-to-actual-boot density; upright5 within1percent. No head fitting or per-frame body rescaling. Full motion approval separate."
+      },
+      "9e913b0f4a56c6a3e535d6637ca9389a2ecde849c20c1a920f26cdc67e5f8173": {
+        "reviewed": true,
+        "reference": 576.401846,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/9e913b0f4a56c6a3e535d6637ca9389a2ecde849c20c1a920f26cdc67e5f8173-standing4.png",
+          "sha256": "1b75dac53056f966ce811483e3a8293b6b1a980cd74b34f637fdd381998e074a",
+          "rawSha256": "9e913b0f4a56c6a3e535d6637ca9389a2ecde849c20c1a920f26cdc67e5f8173",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "06a126fe337e6318aa4f94dcfc7d108158199965891afa749671945db0975ac3",
+          "sole": 527,
+          "eye": [
+            254.72406768798828,
+            46.52860450744629
+          ]
+        },
+        "scope": "Independent unused upright4 eye-to-actual-boot density; upright5 within1percent. No head fitting or per-frame body rescaling. Full motion approval separate."
       }
     },
     "jump": {

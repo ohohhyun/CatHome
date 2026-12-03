@@ -149,6 +149,39 @@
         "sole": 481
       },
       "scope": "Actual narrow staff tip at483 is below the broad left boot481; exact native source and explicit boot region, contact-only review."
+    },
+    {
+      "id": "kael-native-running-sword-is-not-boot",
+      "file": "tests/fixtures/anatomy2206/kael-running-sword-not-boot.png",
+      "sha256": "bcd20b681adc1ce5f8a9f48e573afe7e385dbccd314c5ca0610fbddde03f56cf",
+      "rawSha256": "ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476",
+      "rawIndex": 2,
+      "review": {
+        "reviewed": true,
+        "width": 420,
+        "height": 449,
+        "sourceCellPixelSha256": "00267aeaa518d26a2a4d5eb03d42465bdffa5ff798814d889283e9f290d2c266",
+        "bootRegions": [
+          [
+            260,
+            295,
+            350,
+            370
+          ],
+          [
+            30,
+            330,
+            75,
+            400
+          ]
+        ]
+      },
+      "previousPoseSole": 436,
+      "previousPoseX": 70,
+      "expectedSole": 394,
+      "correctionDirection": "upward",
+      "minimumCorrection": 40,
+      "reason": "Actual native rear boot ends at394; swordtip at436 is42px lower. Complete body and separate native 4xfootgrid inspected, ROI excludes sword. Contact only, not wholeartapproval."
     }
   ]
 }

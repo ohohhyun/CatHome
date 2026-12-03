@@ -1,0 +1,41 @@
+{
+  "id": "sera-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 440,
+  "targetAsset": "sera-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "sera",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-3370eb49-9285-41c4-820b-dd37de4bacd1.png",
+  "approved": false,
+  "rejected": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-e8927e11-762b-410c-8800-630a838ef343.png",
+      "sha256": "12f8e67e50f94368f6732283807516e1dcc56d56e5aa75e3b3213273cb391e33"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-45e4b54b-f6d4-4037-8ec7-c27d6e792815.png",
+      "sha256": "fb19c81c79d0405323e22be43206f968a985b824e150da9de2fe10d5ed7648de"
+    }
+  ],
+  "generationInputs": "Exactly V92opposite source then V90firsthalf source. Posture correction requested, permanentnearbaregarter/farplain identity preserved.",
+  "repairReason": "V93actual36look rendering found oppositecontact headheight8.844worldpx mismatch despiteindependentupright physical density. Candidate knee/posture extension of contacts4/support5/reach7 about20nativepixels, no wholebody/head scaling; fresh native fullQA pending.",
+  "rawSha256": "9e913b0f4a56c6a3e535d6637ca9389a2ecde849c20c1a920f26cdc67e5f8173",
+  "rawBytes": 2155186
+}

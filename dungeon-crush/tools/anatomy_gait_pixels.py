@@ -1,4 +1,4 @@
-"""Check opposite-foot contacts using reviewed native limb identities.
+"""Check contact and running swing phases using reviewed native limb identities.
 
 Changing leg pixels and stable heads do not establish alternating steps. These
 checks require explicit near/far boot labels bound to complete source RGBA.
@@ -55,18 +55,41 @@ def opposite_contacts(samples):
     return samples
 
 
+def running_cycle(samples):
+    """Require both leg exchanges, including the two airborne swing poses.
+
+    The reviewed first contact defines the near leg's leading side. The near
+    leg supports that contact, trails while the far leg swings and supports,
+    then recovers forward. This checks limb order, never stride or anatomy.
+    """
+    if len(samples) != 8 or [s['phase'] for s in samples] != list(range(8)):
+        raise ValueError('Expected all eight running phases in chronological order')
+    opposite_contacts([samples[0], samples[4]])
+    sign = 1 if samples[0]['leadWorld'] > 0 else -1
+    expected = [sign, sign, -sign, -sign, -sign, -sign, sign, sign]
+    for sample, direction in zip(samples, expected):
+        lead = sample['leadWorld']
+        if not math.isfinite(lead) or abs(lead) < 20:
+            raise ValueError('Running limb separation is ambiguous at fixed body stature')
+        if lead * direction <= 0:
+            raise ValueError('Running support/swing leg identity is out of phase')
+    return samples
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--samples', required=True)
+    parser.add_argument('--mode', choices=['contacts', 'running-cycle'], default='contacts')
     args = parser.parse_args()
     data = sys.stdin.buffer.read()
     records = json.loads(args.samples)
     expected = sum(q['width'] * q['height'] * 4 for q in records)
     if len(data) != expected:
-        raise ValueError('Expected complete native RGBA bytes for both contacts')
+        raise ValueError('Expected complete native RGBA bytes for every reviewed phase')
     points, offset = [], 0
     for sample in records:
         size = sample['width'] * sample['height'] * 4
         points.append(contact(data[offset:offset + size], sample))
         offset += size
-    print(json.dumps(opposite_contacts(points)))
+    print(json.dumps(running_cycle(points) if args.mode == 'running-cycle'
+                     else opposite_contacts(points)))

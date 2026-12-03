@@ -1,0 +1,37 @@
+{
+  "id": "sera-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 440,
+  "targetAsset": "sera-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "sera",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-e8927e11-762b-410c-8800-630a838ef343.png",
+  "approved": false,
+  "rejected": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-53af54b7-576a-41f7-9f99-0c285766c083.png",
+      "sha256": "8528d79b4d56d3eb65a26e2b264d6716cd0386e6bf794cb40826c32917e43fae"
+    }
+  ],
+  "generationInputs": "Exactly prior V91sprite sheet as single actual input. Background-only removal requested, poses/sizes preserved.",
+  "repairReason": "Remove opaque purple haze: previous source merged uppermiddle pose and lowerguard intoonecomponent/maincount5. Newnativegeometry6figures/noedge contacts passes; actual anatomy/head/boots/guards/fullcycle/continuous QA pending.",
+  "rawSha256": "12f8e67e50f94368f6732283807516e1dcc56d56e5aa75e3b3213273cb391e33",
+  "rawBytes": 2051518
+}

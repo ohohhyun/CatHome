@@ -1,0 +1,38 @@
+{
+  "id": "sera-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 430,
+  "targetAsset": "sera-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "sera",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-53af54b7-576a-41f7-9f99-0c285766c083.png",
+  "approved": false,
+  "rejected": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-d370089c-9d4e-4629-8877-fd7b88dbbed0.png",
+      "sha256": "a1f7de9e373fad3872e54cf4fc001b8c66c632d98c3b6d0705961029fb7d0ae5"
+    }
+  ],
+  "generationInputs": "Exactly one previous opposite-half source; topmiddle thigh clothing/overlap correction only requested.",
+  "repairReason": "Four native running phases plus two independent upright calibrations. Near bare double-garter thigh and far plain stocking identities require full source/body/head/contact/matte/continuous review. No approval.",
+  "rawSha256": "8528d79b4d56d3eb65a26e2b264d6716cd0386e6bf794cb40826c32917e43fae",
+  "rawBytes": 2318176,
+  "rejectionReason": "Opaque colored background haze touchesouteredges and connects raw1toindependentguard4: five mainfigures, missing4/suspicious1 and invalid runtime12/13/14. Actual compositedRGBA inspected; this does not establish clipped hair. Excluded before integration."
+}

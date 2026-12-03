@@ -526,6 +526,16 @@
       "preferred": 130
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-run-first-v99.json",
+      "id": "bane-locomotion-run-first",
+      "kind": "locomotion-part",
+      "rawSha256": "860fa996c5e94ec2c3ab255fe5683e4c58ff269be49334251965510168799c69",
+      "rawBytes": 2171963,
+      "approved": false,
+      "rejected": false,
+      "preferred": 460
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/elian-abyss-combat-action0-v49.json",
       "id": "elian-abyss-combat-action0",
       "kind": "combat-part",
@@ -1344,6 +1354,16 @@
       "approved": false,
       "rejected": false,
       "preferred": 390
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-opposite-v97.json",
+      "id": "kael-locomotion-run-opposite",
+      "kind": "locomotion-part",
+      "rawSha256": "d1f69abf19b7a8c21800336f73f6e6d39146d27a13e27ec5da90d36442b2b3da",
+      "rawBytes": 2316324,
+      "approved": false,
+      "rejected": false,
+      "preferred": 450
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-opposite-v70-head.json",
@@ -2184,6 +2204,66 @@
       "approved": false,
       "rejected": false,
       "preferred": 130
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-run-first-v90.json",
+      "id": "sera-locomotion-run-first",
+      "kind": "locomotion-part",
+      "rawSha256": "fb19c81c79d0405323e22be43206f968a985b824e150da9de2fe10d5ed7648de",
+      "rawBytes": 2144015,
+      "approved": false,
+      "rejected": false,
+      "preferred": 420
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-run-first-v95.json",
+      "id": "sera-locomotion-run-first",
+      "kind": "locomotion-part",
+      "rawSha256": "3c958e7ace1d5d1356c19fdda5e40f8c5c3f973b35137750a4f00251ad1d45c7",
+      "rawBytes": 2195263,
+      "approved": false,
+      "rejected": false,
+      "preferred": 440
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-run-opposite-v90.json",
+      "id": "sera-locomotion-run-opposite",
+      "kind": "locomotion-part",
+      "rawSha256": "a1f7de9e373fad3872e54cf4fc001b8c66c632d98c3b6d0705961029fb7d0ae5",
+      "rawBytes": 2078787,
+      "approved": false,
+      "rejected": true,
+      "preferred": 420
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-run-opposite-v91.json",
+      "id": "sera-locomotion-run-opposite",
+      "kind": "locomotion-part",
+      "rawSha256": "8528d79b4d56d3eb65a26e2b264d6716cd0386e6bf794cb40826c32917e43fae",
+      "rawBytes": 2318176,
+      "approved": false,
+      "rejected": true,
+      "preferred": 430
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-run-opposite-v92-alpha.json",
+      "id": "sera-locomotion-run-opposite",
+      "kind": "locomotion-part",
+      "rawSha256": "12f8e67e50f94368f6732283807516e1dcc56d56e5aa75e3b3213273cb391e33",
+      "rawBytes": 2051518,
+      "approved": false,
+      "rejected": false,
+      "preferred": 440
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-run-opposite-v94.json",
+      "id": "sera-locomotion-run-opposite",
+      "kind": "locomotion-part",
+      "rawSha256": "9e913b0f4a56c6a3e535d6637ca9389a2ecde849c20c1a920f26cdc67e5f8173",
+      "rawBytes": 2155186,
+      "approved": false,
+      "rejected": false,
+      "preferred": 440
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/sera-walk-first-v86.json",
@@ -9507,7 +9587,7 @@
     "actualRobeFalsePositiveControlPassed": true,
     "correctedWeaponSourcesAllEightPosesReviewed": 7,
     "candidateBrowser": {
-      "id": "base6-v87",
+      "id": "base6-v98",
       "approved": false,
       "actualFootworkRenders": 1152,
       "actualFootworkLooks": 36,
@@ -9556,8 +9636,8 @@
           "message": "elian-aurora/3 actual composed gait head jumps between gait cels: 8.283 physical world pixels"
         }
       ],
-      "reportFile": "art-source/anatomy2206-candidate-gait-verification-v87.json",
-      "scope": "Actual36look1152Canvas renders and real held joystick tests only. All24basic head-continuity rows pass; fourpaid running loops fail8rows. Source contact controls and head-height checks cannot approve all intermediate motion/anatomy/style/otherstates or hardware."
+      "reportFile": "art-source/anatomy2206-candidate-gait-verification-v98.json",
+      "scope": "Actual36looks1152composedCanvas renders, two realheldstick running clips and exactnative8phase legidentity controls. Basic24headrows pass, fourpaidrunningloops fail8rows. Neither these gates nor manualnative views approve full anatomy/style/allstates/allroster/hardware."
     },
     "npcLabelClearance": {
       "passed": true,
@@ -9705,42 +9785,48 @@
       "scope": "Whole source edge/body/boot/head grids viewed. Back-facing eyes remain unknown; roots/manual head dispositions/continuous game motion and remaining gait/jump/dash sources not approved."
     },
     "actualLegIdentityControls": {
-      "actualCases": 8,
+      "oppositeContactCases": 8,
+      "fullRunningCycleCases": 2,
+      "fullCycleLooks": [
+        "kael",
+        "sera"
+      ],
       "passed": true,
-      "scope": "Actual repeated cases and exact corrected opposite contacts. Does not establish full swing trajectory; no ambiguous middle-frame limb defect is asserted."
+      "actualWrongOppositeHalfAirborneMappingRejected": true,
+      "missingOrReorderedPhasesRejected": true,
+      "scope": "All8 actual native limb identities for two basic runs only. Foot-segment x defines near/far order, never stride or body rescaling. No claimed ambiguous old-middle-frame defect."
     },
     "kaelRunPosturePending": {
-      "candidate": "V84inV87",
+      "candidate": "V88/V97inV98",
       "approved": false,
-      "actualAdjacentWorld": 2.926616732194816,
-      "actualOppositeWorld": 1.659161638124715,
-      "scope": "Heightgatepasses; middleframe/style/allsource approval separate. NewV88firsthalf unreviewed."
+      "actualAdjacentWorld": 5.155695205357915,
+      "actualOppositeWorld": 0.635530901883385,
+      "scope": "Sourcefoot/fullcyclelimborder+candidateheight/realstick scopedpasses; allsourceanatomy/style/otherstates notapproved."
     },
     "realHeldStick": {
-      "kaelRun": {
+      "kael": {
         "passed": true,
-        "samples": 348,
+        "samples": 187,
         "means": [
-          417.2579499350388,
-          418.0229678220069
+          415.6565694845874,
+          416.51267398984805
         ],
-        "singleOpaqueBody": true,
         "eightPosesBothDirections": true,
         "continuousTurn": true,
-        "frameOverviewViewed": true
+        "singleOpaqueBody": true,
+        "manualNativeVideoSequenceViewed": true
       },
-      "seraWalk": {
+      "sera": {
         "passed": true,
-        "samples": 220,
+        "samples": 285,
         "means": [
-          154.9522615932298,
-          154.9582385401714
+          443.1134100584069,
+          441.4158808822722
         ],
-        "singleOpaqueBody": true,
         "eightPosesBothDirections": true,
         "continuousTurn": true,
-        "actualEightPoseGridViewed": true,
-        "manualContinuousVideoReviewPending": true
+        "singleOpaqueBody": true,
+        "manualNativeVideoSequenceViewed": true
       }
     },
     "newSeraWalking": {
@@ -9753,10 +9839,24 @@
       ],
       "remainingLowNccSizeFlags": 6,
       "manualDisposition": "Native fixed-body head pairs show matching adult skull sizes; lowNCC scores/needsReview retained unchanged. No whole-motion or other-state approval."
+    },
+    "newRunningSourceReview": {
+      "nativeNewCellAndBootViews": true,
+      "independentUnusedUprightSourceUnits": true,
+      "fixedPhysicalHeadPairsViewed": true,
+      "automaticLowNccFlagsRetained": 24,
+      "highConfidenceHeadSizeFailures": 0,
+      "wholeArtApproved": false,
+      "scope": "NewK12andS12runtime/guardheads remain lowNCC/manual; original scores and needsReview retained. No per-frame head/body fitting and no full anatomy/style approval."
+    },
+    "anatomyPixelsCurrentProduction": {
+      "passed": false,
+      "log": "MainNodesourcepixelregressions allscopedcontrols passed includingnew42pxswordfloor and2fullruncontrols, thenexpectedunchangedF9Kaelcombo0skull1.125/confidence.8503failure. No overallsuitepass."
     }
   },
   "pending": [
-    "All6basic/30paid full-cycle semantic review. Sera newwalk8source andKposture correction pass candidate height/realstick gates; source contact controls are partial evidence. Sera/Bane running repeats still need source edits; Kfirst-halfV88unreviewed, otherclass middleframes ambiguous and must not be labelled failures from similar silhouettes alone.",
+    "Fullroster sourceanatomy/style/allstates stillunapproved. KaelV88/V97andSeraV95/V94 basicrunning pass native8phaselegorder plusactualcandidateheight/realstick only. Bane running repeatedleg defect remains, V99firsthalf notpacked; otherclass intermediatephases requiresemanticreview.",
+    "Fullroster sourceanatomy/style/allstates stillunapproved. KaelV88/V97andSeraV95/V94 basicrunning pass native8phaselegorder plusactualcandidateheight/realstick only. Bane running repeatedleg defect remains, V99firsthalf notpacked; otherclass intermediatephases requiresemanticreview.",
     "Remaining26paid HD selection cutouts; two Kael candidates require native edge/head/boot/alpha/browser review.",
     "Paid sources: read-only1920pose baseline exposed actual oversized heads in old attacks despite correct body units; remaining costume sources and all gait/jump/dash transitions need repair. New ElianAbyss32 source poses are still unapproved pending semantic roots/manual head dispositions/continuous motion.",
     "Four paid running loops still fail actual composed head continuity: KaelAurora/RinLunar/ElianLunar/ElianAurora.",
@@ -9767,14 +9867,14 @@
   ],
   "runtimeCharacterArtUpdatedByThisCheckpoint": true,
   "runtimeChangeScope": "Only four source/pixel/browser-reviewed HD selection cutouts added (RinNoel/RinLunar/SeraAurora/ElianLunar), with exact native lossless RGBA and actual eye/boot markers. Gameplay hero PNG/WebP/banks remain F9; no new APK/tag/release.",
-  "updatedAt": "2026-12-03T07:39:43.027892+00:00",
+  "updatedAt": "2026-12-03T08:35:34.580035+00:00",
   "latestSourceCandidates": {
-    "records": 220,
-    "uniqueOriginals": 217,
-    "rejectedRecords": 29,
+    "records": 228,
+    "uniqueOriginals": 225,
+    "rejectedRecords": 31,
     "allApproved": false,
     "originalsAndActualInputsRehashed": true,
-    "scope": "Retained unapproved motion originals include rejected trials and aliases; not a count of ready game assets."
+    "scope": "Retained originals include rejectedtrials/aliases; not readyassetcount."
   },
   "knownRejectedPackingSources": [
     {

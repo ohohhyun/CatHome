@@ -1,0 +1,41 @@
+{
+  "id": "sera-locomotion-run-first",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 420,
+  "targetAsset": "sera-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "sera",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-45e4b54b-f6d4-4037-8ec7-c27d6e792815.png",
+  "approved": false,
+  "rejected": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-c3aec0b3-debc-4dcc-b645-19e553662e4e.png",
+      "sha256": "f1ac6847cc5acc7b9a3097ce23bf2b82a2d78c92f0322b20c58105bd9372515d"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/sera-neutral-reference-v11.png",
+      "sha256": "bbd5abb57f642f0716c5ed464ea364171ca6443f6849e7fef8aaff6c30bb65a7"
+    }
+  ],
+  "generationInputs": "Exactly original adult running source then original canonical neutral.",
+  "repairReason": "Four native running phases plus two independent upright calibrations. Near bare double-garter thigh and far plain stocking identities require full source/body/head/contact/matte/continuous review. No approval.",
+  "rawSha256": "fb19c81c79d0405323e22be43206f968a985b824e150da9de2fe10d5ed7648de",
+  "rawBytes": 2144015
+}
