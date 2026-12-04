@@ -1,0 +1,39 @@
+{
+  "id": "elian-aurora-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 680,
+  "targetAsset": "elian-aurora-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "elian",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-b563444b-d4aa-4e13-84ae-18354603d247.png",
+  "approved": false,
+  "rejected": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-885103c7-a880-46b5-9af7-fc19a5d095d9.png",
+      "sha256": "3a5ee7e29ab60dd7fc8a57f16e7ac7c1588ed26b63416374adf572653df57366"
+    }
+  ],
+  "generationInputs": "Exactly single actual source sheet; first requested physical knee/ankle pose repair cell3 only, opposite requested source-identical geometry with near/far boot identity swapped.",
+  "repairReason": "ActualV115 full1152 retained EAadjacent8.408/8.393 worldpx at3\u21924/7\u21920. Reauthor reaching front knee/ankle to lift overextendedboot about18nativepx while same head/torso/limb lengths; body-scale changes forbidden. All fresh source boots/head/guards/body/fullcycle/actualQA pending.",
+  "notPacked": true,
+  "packedButUnreviewed": false,
+  "rawSha256": "22a9f9b7291eb652e82a127c9755273e125c9d147d85a948e47a7301d782c1dd",
+  "rawBytes": 2604895
+}

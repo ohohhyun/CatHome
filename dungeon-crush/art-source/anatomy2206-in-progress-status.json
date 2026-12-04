@@ -686,6 +686,46 @@
       "preferred": 130
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-aurora-run-first-v111.json",
+      "id": "elian-aurora-locomotion-run-first",
+      "kind": "locomotion-part",
+      "rawSha256": "3a6da2e1ba9fdff7eca1eee0eaa7537f32f36c5fc431c760ee4cbb9bbb58c080",
+      "rawBytes": 2457638,
+      "approved": false,
+      "rejected": true,
+      "preferred": 570
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-aurora-run-first-v118.json",
+      "id": "elian-aurora-locomotion-run-first",
+      "kind": "locomotion-part",
+      "rawSha256": "3a5ee7e29ab60dd7fc8a57f16e7ac7c1588ed26b63416374adf572653df57366",
+      "rawBytes": 2712375,
+      "approved": false,
+      "rejected": false,
+      "preferred": 670
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-aurora-run-opposite-v112.json",
+      "id": "elian-aurora-locomotion-run-opposite",
+      "kind": "locomotion-part",
+      "rawSha256": "046b6ab6bca1769919e6f36f71de77680b2af37f3cd40f8d49daa5e545bae4ef",
+      "rawBytes": 2498982,
+      "approved": false,
+      "rejected": true,
+      "preferred": 580
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-aurora-run-opposite-v119.json",
+      "id": "elian-aurora-locomotion-run-opposite",
+      "kind": "locomotion-part",
+      "rawSha256": "22a9f9b7291eb652e82a127c9755273e125c9d147d85a948e47a7301d782c1dd",
+      "rawBytes": 2604895,
+      "approved": false,
+      "rejected": false,
+      "preferred": 680
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/elian-combat-action0.json",
       "id": "elian-combat-action0",
       "kind": "combat-part",
@@ -864,6 +904,26 @@
       "approved": false,
       "rejected": false,
       "preferred": 130
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-lunar-run-first-v111.json",
+      "id": "elian-lunar-locomotion-run-first",
+      "kind": "locomotion-part",
+      "rawSha256": "a22f227eb2440858cd45a4fa5ea42957c49e614917f6f50ea231ae88a106bbe3",
+      "rawBytes": 2371237,
+      "approved": false,
+      "rejected": false,
+      "preferred": 570
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-lunar-run-opposite-v112.json",
+      "id": "elian-lunar-locomotion-run-opposite",
+      "kind": "locomotion-part",
+      "rawSha256": "fdde6f5c9e4ac9143664dec548196c67f20a4f6f2b48e302b5baf9f6a3acbcab",
+      "rawBytes": 2501305,
+      "approved": false,
+      "rejected": false,
+      "preferred": 580
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/elian-movement-dash-v15-natural.json",
@@ -1074,6 +1134,66 @@
       "approved": false,
       "rejected": false,
       "preferred": 130
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-first-v109.json",
+      "id": "kael-aurora-locomotion-run-first",
+      "kind": "locomotion-part",
+      "rawSha256": "7dc97c238754fb6e4369af32884194f2f0f8a16da15f5744a0f4cdd27744899d",
+      "rawBytes": 2537852,
+      "approved": false,
+      "rejected": true,
+      "preferred": 550
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-first-v113.json",
+      "id": "kael-aurora-locomotion-run-first",
+      "kind": "locomotion-part",
+      "rawSha256": "d022df49800c4770c67d0ed841ad95159b1cfe9b414f8558e494f6464b9e8f88",
+      "rawBytes": 2447507,
+      "approved": false,
+      "rejected": true,
+      "preferred": 590
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-first-v116.json",
+      "id": "kael-aurora-locomotion-run-first",
+      "kind": "locomotion-part",
+      "rawSha256": "69008758daeb1da3980ba423a699381445070df203ac7b3893aba95273a430ec",
+      "rawBytes": 2545877,
+      "approved": false,
+      "rejected": false,
+      "preferred": 650
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-v110.json",
+      "id": "kael-aurora-locomotion-run-opposite",
+      "kind": "locomotion-part",
+      "rawSha256": "1eedcd71c9df06d774935fb80d7d5cdc4c01bb37f9d240a7940f96b043421991",
+      "rawBytes": 2422454,
+      "approved": false,
+      "rejected": true,
+      "preferred": 560
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-v111.json",
+      "id": "kael-aurora-locomotion-run-opposite",
+      "kind": "locomotion-part",
+      "rawSha256": "12510a19dc44c36061deb5023ecd6047a9b97192a61d1f173d65f075a42ad071",
+      "rawBytes": 2449658,
+      "approved": false,
+      "rejected": true,
+      "preferred": 580
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-v117.json",
+      "id": "kael-aurora-locomotion-run-opposite",
+      "kind": "locomotion-part",
+      "rawSha256": "e71f5c803d87be7693083d9cb7cc0b7dfc83eac0e21c5979a3a5dfa7dc65a7ae",
+      "rawBytes": 2405474,
+      "approved": false,
+      "rejected": false,
+      "preferred": 660
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-combat-action0.json",
@@ -1854,6 +1974,66 @@
       "approved": false,
       "rejected": false,
       "preferred": 130
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-run-first-v109.json",
+      "id": "rin-lunar-locomotion-run-first",
+      "kind": "locomotion-part",
+      "rawSha256": "81aa832c5b032c84fbda6f009b4f833c8bdadf717b26dafdfba7cf9e4dc1566e",
+      "rawBytes": 2631508,
+      "approved": false,
+      "rejected": true,
+      "preferred": 550
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-run-first-v113.json",
+      "id": "rin-lunar-locomotion-run-first",
+      "kind": "locomotion-part",
+      "rawSha256": "e8770e25e7b371c18a3ae38e8f5bbd8711975fb961eda1a11feb422da989e739",
+      "rawBytes": 2431160,
+      "approved": false,
+      "rejected": true,
+      "preferred": 590
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-run-first-v114.json",
+      "id": "rin-lunar-locomotion-run-first",
+      "kind": "locomotion-part",
+      "rawSha256": "fcffa1ae8ce6443cc9d9286d29dbf9914d258feb06a491ac175ab5c4b4e79844",
+      "rawBytes": 2407237,
+      "approved": false,
+      "rejected": true,
+      "preferred": 610
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-run-first-v116.json",
+      "id": "rin-lunar-locomotion-run-first",
+      "kind": "locomotion-part",
+      "rawSha256": "4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a",
+      "rawBytes": 2525952,
+      "approved": false,
+      "rejected": false,
+      "preferred": 650
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-run-opposite-v110.json",
+      "id": "rin-lunar-locomotion-run-opposite",
+      "kind": "locomotion-part",
+      "rawSha256": "152fa0473e384d70efbe36875f8639156f2fcdaf83d550ccd910da7713a50c83",
+      "rawBytes": 2578651,
+      "approved": false,
+      "rejected": true,
+      "preferred": 560
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-run-opposite-v117.json",
+      "id": "rin-lunar-locomotion-run-opposite",
+      "kind": "locomotion-part",
+      "rawSha256": "48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281",
+      "rawBytes": 2529825,
+      "approved": false,
+      "rejected": false,
+      "preferred": 660
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/rin-movement-dash-v15-natural.json",
@@ -9647,57 +9827,16 @@
     "actualRobeFalsePositiveControlPassed": true,
     "correctedWeaponSourcesAllEightPosesReviewed": 7,
     "candidateBrowser": {
-      "id": "base6-v107",
+      "id": "paid4-v119",
       "approved": false,
       "actualFootworkRenders": 1152,
       "actualFootworkLooks": 36,
-      "footworkPassed": false,
+      "footworkPassed": true,
       "basicGaitHeadRowsPassed": 24,
-      "remainingPaidHeadRows": 8,
-      "failures": [
-        {
-          "id": "kael-aurora",
-          "row": 2,
-          "message": "kael-aurora/2 actual composed gait opposite-foot head heights differ: 6.215 physical world pixels"
-        },
-        {
-          "id": "kael-aurora",
-          "row": 3,
-          "message": "kael-aurora/3 actual composed gait opposite-foot head heights differ: 6.215 physical world pixels"
-        },
-        {
-          "id": "rin-lunar",
-          "row": 2,
-          "message": "rin-lunar/2 actual composed gait opposite-foot head heights differ: 7.116 physical world pixels"
-        },
-        {
-          "id": "rin-lunar",
-          "row": 3,
-          "message": "rin-lunar/3 actual composed gait opposite-foot head heights differ: 7.116 physical world pixels"
-        },
-        {
-          "id": "elian-lunar",
-          "row": 2,
-          "message": "elian-lunar/2 actual composed gait opposite-foot head heights differ: 6.474 physical world pixels"
-        },
-        {
-          "id": "elian-lunar",
-          "row": 3,
-          "message": "elian-lunar/3 actual composed gait opposite-foot head heights differ: 6.474 physical world pixels"
-        },
-        {
-          "id": "elian-aurora",
-          "row": 2,
-          "message": "elian-aurora/2 actual composed gait head jumps between gait cels: 8.283 physical world pixels"
-        },
-        {
-          "id": "elian-aurora",
-          "row": 3,
-          "message": "elian-aurora/3 actual composed gait head jumps between gait cels: 8.283 physical world pixels"
-        }
-      ],
-      "reportFile": "art-source/anatomy2206-candidate-gait-verification-v107.json",
-      "scope": "Actual36look1152Canvas renders and Bane native body/head/foot plus realheldstick review. Basic24head-height rows pass; fourpaid running looks fail8rows. No fullroster/sourceanatomy/allstates/style/hardware approval."
+      "remainingPaidHeadRows": 0,
+      "failures": [],
+      "reportFile": "art-source/anatomy2206-candidate-gait-verification-v120.json",
+      "scope": "Candidate source-bound36look1152walk/run renders pass; four live-equipped paid run cases pass. Not full anatomy/style/allstates/selection/native/hardware approval; no production hero promotion or APK."
     },
     "npcLabelClearance": {
       "passed": true,
@@ -9845,25 +9984,22 @@
       "scope": "Whole source edge/body/boot/head grids viewed. Back-facing eyes remain unknown; roots/manual head dispositions/continuous game motion and remaining gait/jump/dash sources not approved."
     },
     "actualLegIdentityControls": {
-      "oppositeContactCases": 8,
+      "passed": true,
+      "contactCases": 10,
+      "runningCycles": 6,
       "fullRunningPositiveCases": [
         "sera-native-full-running-cycle-v95",
         "kael-native-full-running-cycle-v97",
         "bane-native-full-running-cycle-v103",
-        "bane-native-full-running-cycle-v106"
+        "bane-native-full-running-cycle-v106",
+        "rin-lunar-native-full-running-cycle-v117"
       ],
       "fullRunningNegativeCases": [
         "bane-native-wrong-supported-leg-v101"
       ],
-      "distinctBasicLooks": [
-        "kael",
-        "sera",
-        "bane"
-      ],
-      "actualWrongLoadedSupportRejected": true,
-      "actualWrongAirborneMappingRejected": true,
-      "passed": true,
-      "scope": "Reviewed source-specific support/swing phase layout only, not a universal gait template. OldB103 source is positive for legs only, rejected for its guardheads. Symmetric R/A/E limb identities remain unresolved."
+      "newPaidLook": "rin-lunar",
+      "actualPriorRepeatedCrescentThighRejected": true,
+      "scope": "Source-specific reviewed contact/loading/swing layouts, not universal gait form. NewRin sourcehead/manual flags separate. Other symmetric limb identities remain unapproved."
     },
     "kaelRunPosturePending": {
       "candidate": "V88/V97inV98",
@@ -9920,7 +10056,9 @@
     },
     "anatomyPixelsCurrentProduction": {
       "passed": false,
-      "log": "Allscoped sourcepixelcontrols passed including36rejectedPNGexclusions and actualwrongloadregression, thenexpectedunchangedF9Kaelcombo0skull1.125/confidence.8503failure. No fullsuitepass."
+      "unchangedF9Failure": "kael/combo0/0 head1.125/confidence0.8503",
+      "sourceControlSubsetPassed": true,
+      "rejectedPngExclusions": 46
     },
     "newBaneRunning": {
       "runtimePoses": 8,
@@ -9961,9 +10099,90 @@
       "sera165BesideBolt195Viewed": true,
       "commonFloor": true,
       "scope": "Actual screenshots and recorded class calibration, not physical-world centimetre measurement."
+    },
+    "newPaidRunning": {
+      "looks": [
+        "kael-aurora",
+        "rin-lunar",
+        "elian-lunar",
+        "elian-aurora"
+      ],
+      "runtimePoses": 32,
+      "unusedUprightGuards": 16,
+      "independentNativeDensitySources": 8,
+      "all48BodyAndBootCellsViewed": true,
+      "all8PhysicalHeadPairPagesViewed": true,
+      "diagnosticRows": 48,
+      "automaticHeadRowsPassed": 6,
+      "manualHeadRowsRemaining": 42,
+      "confidenceRange": [
+        0.4853,
+        0.8221
+      ],
+      "scope": "LowNCC and pose differences retained. Kguard1.2/Rrun2 1.15/ELrun4 1.125 lowNCC diagnostics need actual skull/face-angle review; do not claim every estimate is confirmed defect or lower thresholds. Source anatomy/style/whole-state approval pending."
+    },
+    "latestPaidRealHeldStick": {
+      "passed": true,
+      "actualStoreEquipFlow": true,
+      "looks": [
+        {
+          "id": "kael-aurora",
+          "cls": 0,
+          "samples": 326,
+          "means": [
+            417.76027066552496,
+            417.37163368856227
+          ],
+          "passed": true
+        },
+        {
+          "id": "rin-lunar",
+          "cls": 1,
+          "samples": 311,
+          "means": [
+            496.9146096323088,
+            496.55850542674386
+          ],
+          "passed": true
+        },
+        {
+          "id": "elian-lunar",
+          "cls": 5,
+          "samples": 339,
+          "means": [
+            402.9277543869326,
+            403.81847872326887
+          ],
+          "passed": true
+        },
+        {
+          "id": "elian-aurora",
+          "cls": 5,
+          "samples": 339,
+          "means": [
+            402.25362231088786,
+            401.6524027312677
+          ],
+          "passed": true
+        }
+      ],
+      "allEightPhasesBothDirections": true,
+      "continuousTurn": true,
+      "singleOpaqueBody": true,
+      "uniformSourceBodyScale": true,
+      "wholeLeftScreenshotsViewed": true,
+      "last7SecondsNative10fpsThreePagesEachViewed": true,
+      "scope": "Only scoped normal running; no fullstate/art approval."
+    },
+    "preservedPublishedWalking": {
+      "passed": true,
+      "unchangedCells": 32,
+      "byteExactRGBA": true,
+      "scope": "Unchanged published8walk cells for each4look copied intact after source/index/hash matching; EAlegacyreextract337alpha differences removed by retaining originalcells. No anatomy/alpha warp."
     }
   },
   "pending": [
+    "V119candidate1152gaitheightPASS and4livepaidrunsPASS only;48headrows still42manual flags and allsource/style/otherstates remainunapproved. No productionheroart update, no newAPK.",
     "Fullroster anatomy/style/allstates remainunapproved. Kael/Sera/Bane correctedbasic run leglayouts, Bane12headchecks, candidateheadheight andrealstick pass only scopedgates. R/A/E symmetriclimbidentities mustnot be declaredfailed fromraisedfrontknee/rearboot silhouette alone; source-specific tracing remains.",
     "Remaining26paid HD selection cutouts; two Kael candidates require native edge/head/boot/alpha/browser review.",
     "Paid sources: read-only1920pose baseline exposed actual oversized heads in old attacks despite correct body units; remaining costume sources and all gait/jump/dash transitions need repair. New ElianAbyss32 source poses are still unapproved pending semantic roots/manual head dispositions/continuous motion.",
@@ -9975,14 +10194,14 @@
   ],
   "runtimeCharacterArtUpdatedByThisCheckpoint": true,
   "runtimeChangeScope": "Only four source/pixel/browser-reviewed HD selection cutouts added (RinNoel/RinLunar/SeraAurora/ElianLunar), with exact native lossless RGBA and actual eye/boot markers. Gameplay hero PNG/WebP/banks remain F9; no new APK/tag/release.",
-  "updatedAt": "2026-12-03T09:24:45.973137+00:00",
+  "updatedAt": "2026-12-04T02:29:40.791568+00:00",
   "latestSourceCandidates": {
-    "records": 234,
-    "uniqueOriginals": 231,
-    "rejectedRecords": 36,
+    "records": 252,
+    "uniqueOriginals": 249,
+    "rejectedRecords": 46,
     "allApproved": false,
     "originalsAndActualInputsRehashed": true,
-    "scope": "Originals include rejected trials and aliases; not readyassetcount."
+    "scope": "Includes rejected trials/aliases; not readyassetcount."
   },
   "knownRejectedPackingSources": [
     {

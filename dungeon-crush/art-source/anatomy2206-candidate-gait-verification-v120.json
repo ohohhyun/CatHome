@@ -1,0 +1,4818 @@
+{
+  "approved": false,
+  "candidate": "paid4-v119",
+  "updatedAt": "2026-12-04T02:29:40.787143+00:00",
+  "scope": "Candidate source-bound36look1152walk/run renders pass; four live-equipped paid run cases pass. Not full anatomy/style/allstates/selection/native/hardware approval; no production hero promotion or APK.",
+  "evidence": [
+    {
+      "file": "art-source/anatomy2206-candidate-gait-v115-raw.json",
+      "sha256": "4d82e93956c455f076f59fe4f9d7594e1d189e86c5943f9b0a000580cfae5f8a"
+    },
+    {
+      "file": "art-source/anatomy2206-candidate-gait-v115-all-coordinates.json",
+      "sha256": "aef2844637eea1098a1a94506fe0aad47e04e46e9ca1bafd626d373d71c10059"
+    },
+    {
+      "file": "art-source/anatomy2206-v115-paid-running-head-diagnostic.json",
+      "sha256": "33280b360521680b652e6c170cc3cfec4c52f070c9292b32842a58e29ef38cfa"
+    },
+    {
+      "file": "art-source/anatomy2206-candidate-gait-v119-raw.json",
+      "sha256": "271cac21333fbc06caf49035016f96af8cc1841a32f857f0959152da0cb15b31"
+    },
+    {
+      "file": "art-source/anatomy2206-candidate-gait-v119-all-coordinates.json",
+      "sha256": "4cb678916d8883de8d3ca2fb5c4039b4a1116273de9e8906120fbed54f3fdfd9"
+    },
+    {
+      "file": "art-source/anatomy2206-v119-paid-running-head-diagnostic.json",
+      "sha256": "08ac4143b802a5dd38e16d00b5ddba7646bf36f89f44f35d66052d8f0f094b65"
+    },
+    {
+      "file": "art-source/anatomy2206-v119-kael-aurora-run-head-pairs-0.png",
+      "sha256": "be0ec641a12c10293d1191d2826a7a3a93f2792d7576ba0b7fa6da33726cc826"
+    },
+    {
+      "file": "art-source/anatomy2206-v119-kael-aurora-run-head-pairs-1.png",
+      "sha256": "aabae8f3d1016ceada3c23d944f5864bb788d87dddf49beaea7f0544f66ef89b"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-kael-aurora-audit.json",
+      "sha256": "eaf8593d102228e0edb0e450c82e60949e255717694ba6ed3e63303e1d05304c"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-kael-aurora-live-run.webm",
+      "sha256": "4b752b5da004771138a19636790eb1ebac283542c313df17bc900b904aaa7838"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-kael-aurora-running-left.png",
+      "sha256": "d0afc469e15cfddcdd3ac1703acd8a31785a16037c5b1b924c96b2fb1d6f2210"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-kael-aurora-running-right.png",
+      "sha256": "5f3155e9c41198b4e4daf7139fcf35b2215205049fec9e5a788db029fcb7274e"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-kael-aurora-native-sequence-01.jpg",
+      "sha256": "21439e05ce2a442a13244ada5a5f1ff8e25cc51ca26b58662341bcd1b94b0624"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-kael-aurora-native-sequence-02.jpg",
+      "sha256": "be848db51a4b51ef753ffd916577fd8277998a0cbfc15d799f7e7ece857ccdb1"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-kael-aurora-native-sequence-03.jpg",
+      "sha256": "c35b29335a7a7a4c6ab7c032bae5d5af20638a362b13ffeecd8df84e4b1ba6a3"
+    },
+    {
+      "file": "art-source/anatomy2206-v115-kael-aurora-actual-colour-gait.png",
+      "sha256": "0ba2e9c6614b08173e80d12b327eb03ecd661ec9205943e2c989808cf9dcdf90"
+    },
+    {
+      "file": "art-source/anatomy2206-v119-kael-aurora-actual-colour-gait.png",
+      "sha256": "2ee747c1e8ff7145e8d03a6271547069b28e5668c8624cb31ff2f6d1ae786a36"
+    },
+    {
+      "file": "art-source/anatomy2206-v119-rin-lunar-run-head-pairs-0.png",
+      "sha256": "3f18af623f81eea80bd518f2e7013bec0e91a458824da9983b8a8194cd5ab294"
+    },
+    {
+      "file": "art-source/anatomy2206-v119-rin-lunar-run-head-pairs-1.png",
+      "sha256": "f46c4963d393e5030bbe82f4d2d31ddaf709d83f501f30bd103e0b6a7b263d17"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-rin-lunar-audit.json",
+      "sha256": "15500349d082b20082935dbc4ff4ab35c729e8f73172c82da424e32f4df7ef47"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-rin-lunar-live-run.webm",
+      "sha256": "3f4e1434ad0000b1fae6be18e711c86b7a9c84391f3dc956b6c74ec23ccbecd9"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-rin-lunar-running-left.png",
+      "sha256": "906d091ffb83cdb9301ee36bfb329cf10ef4cd5f29f1846f300ea4160aef613a"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-rin-lunar-running-right.png",
+      "sha256": "303e9e5b5f5299a45da5b8dd585696d9f15629f377f50f87a901ebec4289d352"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-rin-lunar-native-sequence-01.jpg",
+      "sha256": "37f43e31251a7509c6acb8b9961c242cd0170f501ebfd2d0e3b42a0211791938"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-rin-lunar-native-sequence-02.jpg",
+      "sha256": "1df742346c8be5d344cbcd2ea8000d182521d9cc4c092a3337db42ad8aef36ce"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-rin-lunar-native-sequence-03.jpg",
+      "sha256": "700253eac6b3e962897238fbc186ca6a9da4c113dd4885bd2004ffc05b20f684"
+    },
+    {
+      "file": "art-source/anatomy2206-v115-rin-lunar-actual-colour-gait.png",
+      "sha256": "9631058e74d769a2d49982656aba8d31f093fa0f37a95b177b00273a0ba5a6f7"
+    },
+    {
+      "file": "art-source/anatomy2206-v119-rin-lunar-actual-colour-gait.png",
+      "sha256": "16908da1066aa08e37641985171b65c49c38c9b7a6271330e36760710db01d9e"
+    },
+    {
+      "file": "art-source/anatomy2206-v119-elian-lunar-run-head-pairs-0.png",
+      "sha256": "9e2a0f1ec61a44b4a1fe97f08fa0823210db57e5f5fb4bc7f2e4e161bf24a6ec"
+    },
+    {
+      "file": "art-source/anatomy2206-v119-elian-lunar-run-head-pairs-1.png",
+      "sha256": "dd90354037cdfc6bd9a2ce88251bc38c02916ca94af3a306a9daf00063cf0099"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-elian-lunar-audit.json",
+      "sha256": "2784f1a6698f9c292b77b3c0738680a080f6a3a5c25ccab8151b743e96dbbd6b"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-elian-lunar-live-run.webm",
+      "sha256": "38e40b41d54667685af03e4ee8100f90fabe4ac7e1b419742297b1d2894610b8"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-elian-lunar-running-left.png",
+      "sha256": "35611ba7c5894fdba3642b451b412022a1eb6519764d8888d96244b09f2f1d7f"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-elian-lunar-running-right.png",
+      "sha256": "5bf713e8d6894ddf0ace764bd5ba38e8fe8702adf372c4158432ba9195e77b39"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-elian-lunar-native-sequence-01.jpg",
+      "sha256": "87626364c88951044501cbb0241018e6d0210f0e1eb8ed986eac906ddedc2bc4"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-elian-lunar-native-sequence-02.jpg",
+      "sha256": "0a68b5062cb8e41c03b86b97020fed47869aa54a67cf0bf73350bba22818201d"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-elian-lunar-native-sequence-03.jpg",
+      "sha256": "cbf8996dce51b9636bd726752871e37bf9b3d3443ae22650682fbfeb3a6e77e5"
+    },
+    {
+      "file": "art-source/anatomy2206-v115-elian-lunar-actual-colour-gait.png",
+      "sha256": "5b9f541e0252ea92c382d4906871cee728040f574b7dfec4ef71a0cbdd433534"
+    },
+    {
+      "file": "art-source/anatomy2206-v119-elian-lunar-actual-colour-gait.png",
+      "sha256": "5b9f541e0252ea92c382d4906871cee728040f574b7dfec4ef71a0cbdd433534"
+    },
+    {
+      "file": "art-source/anatomy2206-v119-elian-aurora-run-head-pairs-0.png",
+      "sha256": "9af1e122a9bc0ed2ce686d64de2bd16043ee15378a358513c7195e87e873be98"
+    },
+    {
+      "file": "art-source/anatomy2206-v119-elian-aurora-run-head-pairs-1.png",
+      "sha256": "82aeee86e768564b1d131bd6d97f962ac039b5f2a84de8b1995f702085aa3c38"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-elian-aurora-audit.json",
+      "sha256": "999ede06e5794efad6f1b49eaa23c006e289a73721426c08051fca239a612850"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-elian-aurora-live-run.webm",
+      "sha256": "e2175c7628ad595f6c583d4b0dfe7c1ef25715406e01fb824ce4423d9f258ab6"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-elian-aurora-running-left.png",
+      "sha256": "7fda3a76393e72cbdc703ce691e34dc86e4102d751a156d29b069f1df3f70658"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-elian-aurora-running-right.png",
+      "sha256": "21dc7ce252ca875f700ee1bad065d9692455314eeb25c6cbece00fce5093d47d"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-elian-aurora-native-sequence-01.jpg",
+      "sha256": "a1237810d22d96eaaccad877648a7704e4ca76b443ddc8d0a1b5f8dbaa39ba51"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-elian-aurora-native-sequence-02.jpg",
+      "sha256": "b6027f8c82492089951b5410c664b9cf76b672c856cc4f5c9c7f04702def3e81"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-elian-aurora-native-sequence-03.jpg",
+      "sha256": "d560a20da1a74d0bf9ffb1d0e8c5c8981bad8d7071c632b7afe5e2d5fc0c7a0c"
+    },
+    {
+      "file": "art-source/anatomy2206-v115-elian-aurora-actual-colour-gait.png",
+      "sha256": "4efac36013144f1335732d5d13f5b7108e4cc2187b3c6e8e82370471e98f1894"
+    },
+    {
+      "file": "art-source/anatomy2206-v119-elian-aurora-actual-colour-gait.png",
+      "sha256": "87741fc93c3765c2a4677d199ab3c0b129b72ba338f3215b4df3fdfd2821adb3"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-preserved-walk-review.json",
+      "sha256": "b2aa549016fedffc29ceb914489f40c03496265275046b016184e4849133f4df"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-native-video-review.json",
+      "sha256": "7c125b4ce616a0b1885b9ac0b4d1ed9fa0301ac13f484915ae6f89089cce87b0"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-leg-controls.log",
+      "sha256": "ebf7010824cf25c3da03449a26afc3559b5271e1362c9d8c12a9b14596f7d396"
+    },
+    {
+      "file": "art-source/anatomy2206-v120-anatomy-pixels.log",
+      "sha256": "b0891939cba01e0a9593f943c878e25c10a759ac20c6d1c1e73d8e8e39616497"
+    }
+  ],
+  "runtimeLocomotionSources": [
+    {
+      "id": "kael-locomotion",
+      "file": "art/locomotion2203/kael.webp",
+      "sha256": "ca9b323b37760cca2f467b1f761c249af6f39cf7e22e49be388bb30f4edd1da9",
+      "originalFile": "art-source/anatomy2206/kael-locomotion.png",
+      "originalSha256": "fb11d8aad7c7d989f983d26d26268de0449a0980bbcdd7f696898d532f4a86f3",
+      "cells": [
+        [
+          0,
+          0,
+          694,
+          930
+        ],
+        [
+          694,
+          0,
+          591,
+          944
+        ],
+        [
+          1388,
+          0,
+          639,
+          954
+        ],
+        [
+          2082,
+          0,
+          679,
+          1018
+        ],
+        [
+          0,
+          1018,
+          366,
+          504
+        ],
+        [
+          694,
+          1018,
+          342,
+          504
+        ],
+        [
+          1388,
+          1018,
+          643,
+          958
+        ],
+        [
+          2082,
+          1018,
+          388,
+          504
+        ],
+        [
+          0,
+          2036,
+          473,
+          445
+        ],
+        [
+          694,
+          2036,
+          401,
+          433
+        ],
+        [
+          1388,
+          2036,
+          420,
+          449
+        ],
+        [
+          2082,
+          2036,
+          477,
+          455
+        ],
+        [
+          0,
+          3054,
+          473,
+          445
+        ],
+        [
+          694,
+          3054,
+          402,
+          434
+        ],
+        [
+          1388,
+          3054,
+          420,
+          451
+        ],
+        [
+          2082,
+          3054,
+          477,
+          456
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-0a52d08a-f101-45ad-b128-ab1689105b0e.png",
+          "sha256": "b51feed962dd4ff10e875c673799b795017a464122d83f81c161fa0f3b78c157",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-fb5b604f-0ae2-4cb8-bda5-9c21405dead3.png",
+          "sha256": "a0cabf23817b8f3c547ac36b681a079cddb38d5c546aee2af96bc70abc602166",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-79f24106-c4da-4ed3-bef2-d7e3cb9d6781.png",
+          "sha256": "26480cd711e4bf072b356a5f3e0eba6e526072bbc1b06a5385022cf666bd0101",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-a0482c36-1e31-4ed7-8a55-7f869956e2da.png",
+          "sha256": "d54faa2db4ecb0611cb0c049abd7ddccd9708281ea56ee5b88e20973bdba4dfa",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-0aa1478d-4ff1-48af-b8d1-b661cf925920.png",
+          "sha256": "421279c545e13650b9e6d4ca896d171ee7658959d8c34ff5b512fa4a908898a0",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-364c0d87-8860-449d-9224-fe933fbf18a8.png",
+          "sha256": "5a9d37ddc47bf5510a66ceb5af8dc5d184c2739e65d0d78cc4b32206e47f2e71",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-3e2ee998-e12f-4183-bded-ae0936da0dad.png",
+          "sha256": "ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-93953c30-c581-465c-b8c0-e6cc1fdb81fa.png",
+          "sha256": "d1f69abf19b7a8c21800336f73f6e6d39146d27a13e27ec5da90d36442b2b3da",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      ]
+    },
+    {
+      "id": "rin-locomotion",
+      "file": "art/locomotion2203/rin.webp",
+      "sha256": "30156701b5fffcf6f074342067ac8cf492d8d9457c8303bbc4f4202eccdc5b13",
+      "originalFile": "art-source/anatomy2206/rin-locomotion.png",
+      "originalSha256": "eabb3aaecab589c310da6fdd2df008c7259c29ba42510e64ea157c2693ff7355",
+      "cells": [
+        [
+          0,
+          0,
+          293,
+          466
+        ],
+        [
+          353,
+          0,
+          300,
+          464
+        ],
+        [
+          706,
+          0,
+          311,
+          463
+        ],
+        [
+          1059,
+          0,
+          308,
+          463
+        ],
+        [
+          0,
+          466,
+          313,
+          462
+        ],
+        [
+          353,
+          466,
+          304,
+          463
+        ],
+        [
+          706,
+          466,
+          300,
+          464
+        ],
+        [
+          1059,
+          466,
+          301,
+          463
+        ],
+        [
+          0,
+          932,
+          322,
+          373
+        ],
+        [
+          353,
+          932,
+          318,
+          373
+        ],
+        [
+          706,
+          932,
+          331,
+          374
+        ],
+        [
+          1059,
+          932,
+          353,
+          337
+        ],
+        [
+          0,
+          1398,
+          328,
+          371
+        ],
+        [
+          353,
+          1398,
+          333,
+          369
+        ],
+        [
+          706,
+          1398,
+          328,
+          382
+        ],
+        [
+          1059,
+          1398,
+          334,
+          374
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-c01468d5-a765-447f-8558-fd2b1c8c0ca5.png",
+          "sha256": "ab4b697c66a67718d2ebca6afe8ab7bcc401409a591c1a1b9cb519f8436af8e2",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-0169fc04-36f3-41e4-87d0-53bfdfc3e739.png",
+          "sha256": "f8e664e6345ba74900aad096a870366ec6af7fc93ba2b4cd338b087d0867ec6f",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      ]
+    },
+    {
+      "id": "bane-locomotion",
+      "file": "art/locomotion2203/bane.webp",
+      "sha256": "651304cca12ce0bae617e4726184e21a0a7bd70ec845ba1510dc6d64a74ee131",
+      "originalFile": "art-source/anatomy2206/bane-locomotion.png",
+      "originalSha256": "270b40e6418cb4a47eda5fccee7d411f02a02026eeaecc6f2b39f11e6daaca36",
+      "cells": [
+        [
+          0,
+          0,
+          320,
+          475
+        ],
+        [
+          435,
+          0,
+          247,
+          473
+        ],
+        [
+          870,
+          0,
+          210,
+          473
+        ],
+        [
+          1305,
+          0,
+          216,
+          474
+        ],
+        [
+          0,
+          491,
+          321,
+          468
+        ],
+        [
+          435,
+          491,
+          217,
+          474
+        ],
+        [
+          870,
+          491,
+          212,
+          471
+        ],
+        [
+          1305,
+          491,
+          301,
+          476
+        ],
+        [
+          0,
+          982,
+          402,
+          480
+        ],
+        [
+          435,
+          982,
+          348,
+          474
+        ],
+        [
+          870,
+          982,
+          365,
+          457
+        ],
+        [
+          1305,
+          982,
+          429,
+          484
+        ],
+        [
+          0,
+          1473,
+          401,
+          482
+        ],
+        [
+          435,
+          1473,
+          353,
+          475
+        ],
+        [
+          870,
+          1473,
+          373,
+          458
+        ],
+        [
+          1305,
+          1473,
+          435,
+          491
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-709b07a5-d65c-4999-aa8f-f1d858484a64.png",
+          "sha256": "5f647412d2617855428952cbc228675d741c6d0fda7af154d9a60fa0f2ef6e02",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-74ab39e7-d4bf-4c61-ae06-163793c710f9.png",
+          "sha256": "b4d2bac2c15076506a684a45c54a0ff477dae565370e871a48a626cb31c3c683",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-405c4a6f-626c-4036-a868-18a444e58389.png",
+          "sha256": "ae317eb0e869951deb188e6e5f2e4ee4dd7ee9e33366ecb20729f3ce71de8c5a",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      ]
+    },
+    {
+      "id": "sera-locomotion",
+      "file": "art/locomotion2203/sera.webp",
+      "sha256": "c86862f12f0f4aead745941786a4d63e4cfee6b8c670a8de4c0788fb0450ed0c",
+      "originalFile": "art-source/anatomy2206/sera-locomotion.png",
+      "originalSha256": "ea3b3da31cf0b980a0edd51e3e97ed5eb491a82eb88d00fb74e7901cecf74c60",
+      "cells": [
+        [
+          0,
+          0,
+          331,
+          461
+        ],
+        [
+          458,
+          0,
+          288,
+          460
+        ],
+        [
+          916,
+          0,
+          299,
+          461
+        ],
+        [
+          1374,
+          0,
+          321,
+          466
+        ],
+        [
+          0,
+          481,
+          334,
+          458
+        ],
+        [
+          458,
+          481,
+          306,
+          460
+        ],
+        [
+          916,
+          481,
+          307,
+          460
+        ],
+        [
+          1374,
+          481,
+          332,
+          457
+        ],
+        [
+          0,
+          962,
+          437,
+          470
+        ],
+        [
+          458,
+          962,
+          388,
+          468
+        ],
+        [
+          916,
+          962,
+          398,
+          430
+        ],
+        [
+          1374,
+          962,
+          458,
+          481
+        ],
+        [
+          0,
+          1443,
+          435,
+          469
+        ],
+        [
+          458,
+          1443,
+          387,
+          468
+        ],
+        [
+          916,
+          1443,
+          398,
+          430
+        ],
+        [
+          1374,
+          1443,
+          457,
+          480
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-62cbde8c-c70d-4e5c-9eea-0c7de5581ecf.png",
+          "sha256": "a6b8325cc22f92f1ac385d40427a2f4bd21378f8bd3349ba1384b6d23409f957",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-4e37e853-feac-4e9d-9f8e-10a8ea242af1.png",
+          "sha256": "b02ec844fb3b89767ec4392630ded41a6a7b5104db8fd1924355b0152980e8d0",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-d4da19dd-b2f3-4ea2-808a-06ecc6b1011e.png",
+          "sha256": "3c958e7ace1d5d1356c19fdda5e40f8c5c3f973b35137750a4f00251ad1d45c7",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-3370eb49-9285-41c4-820b-dd37de4bacd1.png",
+          "sha256": "9e913b0f4a56c6a3e535d6637ca9389a2ecde849c20c1a920f26cdc67e5f8173",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      ]
+    },
+    {
+      "id": "aria-locomotion",
+      "file": "art/locomotion2203/aria.webp",
+      "sha256": "348fe6f1d5ee960909e8faf98b1d715bcd0807e123f96d2517fd39091a37eaef",
+      "originalFile": "art-source/anatomy2206/aria-locomotion.png",
+      "originalSha256": "52334cc442f5730f7059370f73159573dbafd697b05c405809fe458f48608fd2",
+      "cells": [
+        [
+          0,
+          0,
+          290,
+          473
+        ],
+        [
+          759,
+          0,
+          271,
+          470
+        ],
+        [
+          1518,
+          0,
+          272,
+          470
+        ],
+        [
+          2277,
+          0,
+          273,
+          468
+        ],
+        [
+          0,
+          785,
+          308,
+          467
+        ],
+        [
+          759,
+          785,
+          293,
+          468
+        ],
+        [
+          1518,
+          785,
+          272,
+          469
+        ],
+        [
+          2277,
+          785,
+          266,
+          469
+        ],
+        [
+          0,
+          1570,
+          332,
+          462
+        ],
+        [
+          759,
+          1570,
+          287,
+          459
+        ],
+        [
+          1518,
+          1570,
+          300,
+          407
+        ],
+        [
+          2277,
+          1570,
+          295,
+          416
+        ],
+        [
+          0,
+          2355,
+          759,
+          785
+        ],
+        [
+          759,
+          2355,
+          303,
+          445
+        ],
+        [
+          1518,
+          2355,
+          300,
+          438
+        ],
+        [
+          2277,
+          2355,
+          309,
+          467
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-cd482a55-9722-40bb-8e57-23920545c10f.png",
+          "sha256": "40fde4fc3e2aefdf14def839d45536109a0916de67fe6ca2d0262c206e61e899",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-6a7ab272-02e6-4a86-a2a3-3fef44a79e6b.png",
+          "sha256": "b0d8f0fd72bc1b31118b00910c0ed58d713a3b46ab29649a6e4984e65a94d2ce",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-1bb8f643-1e86-41e9-8650-99956d023e22.png",
+          "sha256": "89feb40424a130d6497daa5b9717cea48a790b5dce16e3cff3c73897c6ae796e",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      ]
+    },
+    {
+      "id": "elian-locomotion",
+      "file": "art/locomotion2203/elian.webp",
+      "sha256": "a19f4f35aa212dfa82a66a697f05786fc087fa57347abba5e00f5ed6a7bd9f76",
+      "originalFile": "art-source/anatomy2206/elian-locomotion.png",
+      "originalSha256": "bcf2f59359fc30e324044504605151d3763ac05c37cf8bd1ff73b65ace273045",
+      "cells": [
+        [
+          0,
+          0,
+          300,
+          435
+        ],
+        [
+          775,
+          0,
+          245,
+          434
+        ],
+        [
+          1550,
+          0,
+          243,
+          435
+        ],
+        [
+          2325,
+          0,
+          240,
+          434
+        ],
+        [
+          0,
+          763,
+          241,
+          439
+        ],
+        [
+          775,
+          763,
+          253,
+          437
+        ],
+        [
+          1550,
+          763,
+          247,
+          437
+        ],
+        [
+          2325,
+          763,
+          266,
+          437
+        ],
+        [
+          0,
+          1526,
+          342,
+          408
+        ],
+        [
+          775,
+          1526,
+          294,
+          405
+        ],
+        [
+          1550,
+          1526,
+          285,
+          369
+        ],
+        [
+          2325,
+          1526,
+          324,
+          377
+        ],
+        [
+          0,
+          2289,
+          775,
+          763
+        ],
+        [
+          775,
+          2289,
+          271,
+          398
+        ],
+        [
+          1550,
+          2289,
+          274,
+          405
+        ],
+        [
+          2325,
+          2289,
+          336,
+          393
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-fb41ba14-ce37-401e-b8b7-d0981cf48650.png",
+          "sha256": "118fb1b50e8c2a7ae5b6187324ff852897c46f021dcbcf4a5946a1f180565059",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-c12c43d9-3454-4c66-afe8-7e54e4f149d9.png",
+          "sha256": "5f1f8c866aee7e5aff70c0276f569d7a31e3f146c3578284a4196d5f2c2035e2",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-156a9692-4d09-4e34-859e-89250032db2e.png",
+          "sha256": "c8e955e36858dac23d1b71a2cca36d6283c8775ba7f9563d371792a38bf344fb",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      ]
+    },
+    {
+      "id": "kael-noel-locomotion",
+      "file": "art/locomotion2203/kael-noel.webp",
+      "sha256": "1a8f1dd069a4d8c8b96d0d6061305f797040d81b4227ce381416051b0f0974b5",
+      "originalFile": "art-source/anatomy2206/kael-noel-locomotion.png",
+      "originalSha256": "92fa70ce97025dbd28a9508f77c63ccbb5b74a2e8bbbaab5107d9ecd30470ffe",
+      "cells": [
+        [
+          0,
+          0,
+          336,
+          410
+        ],
+        [
+          336,
+          0,
+          321,
+          410
+        ],
+        [
+          672,
+          0,
+          301,
+          410
+        ],
+        [
+          1008,
+          0,
+          292,
+          407
+        ],
+        [
+          0,
+          411,
+          308,
+          410
+        ],
+        [
+          336,
+          411,
+          303,
+          410
+        ],
+        [
+          672,
+          411,
+          299,
+          411
+        ],
+        [
+          1008,
+          411,
+          316,
+          407
+        ],
+        [
+          0,
+          822,
+          265,
+          356
+        ],
+        [
+          336,
+          822,
+          273,
+          356
+        ],
+        [
+          672,
+          822,
+          270,
+          330
+        ],
+        [
+          1008,
+          822,
+          275,
+          345
+        ],
+        [
+          0,
+          1233,
+          263,
+          360
+        ],
+        [
+          336,
+          1233,
+          267,
+          358
+        ],
+        [
+          672,
+          1233,
+          276,
+          338
+        ],
+        [
+          1008,
+          1233,
+          278,
+          354
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-d7b69777-5d89-4d4a-8873-2a6a403ddcf3.png",
+          "sha256": "39e8f26d17730b5a3b87b81b71f112e706702eb1477e637df1e021aa7a91315e",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-77707843-64e4-4145-8dc0-c241705517b2.png",
+          "sha256": "9b4593f2cf193f9088649014c21cdde5dc983ac72156dae1bf6eadf801e71461",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "kael-ember-locomotion",
+      "file": "art/locomotion2203/kael-ember.webp",
+      "sha256": "66681cfd0604713af846f9b016f1138171e35a22e19fdd7fe7b20a6cb440b494",
+      "originalFile": "art-source/anatomy2206/kael-ember-locomotion.png",
+      "originalSha256": "5794d252fe892cc79bb59d9bef99dadad4c48323b19ef6e9c75a0e456a0392a4",
+      "cells": [
+        [
+          0,
+          0,
+          285,
+          402
+        ],
+        [
+          288,
+          0,
+          272,
+          403
+        ],
+        [
+          576,
+          0,
+          265,
+          403
+        ],
+        [
+          864,
+          0,
+          247,
+          402
+        ],
+        [
+          0,
+          403,
+          288,
+          399
+        ],
+        [
+          288,
+          403,
+          273,
+          400
+        ],
+        [
+          576,
+          403,
+          267,
+          399
+        ],
+        [
+          864,
+          403,
+          260,
+          399
+        ],
+        [
+          0,
+          806,
+          263,
+          349
+        ],
+        [
+          288,
+          806,
+          240,
+          349
+        ],
+        [
+          576,
+          806,
+          242,
+          320
+        ],
+        [
+          864,
+          806,
+          275,
+          341
+        ],
+        [
+          0,
+          1209,
+          254,
+          358
+        ],
+        [
+          288,
+          1209,
+          232,
+          356
+        ],
+        [
+          576,
+          1209,
+          244,
+          332
+        ],
+        [
+          864,
+          1209,
+          274,
+          348
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-d8568e15-fd42-4661-9eb4-960ef047c0c6.png",
+          "sha256": "ac3bd9e4e98806681164b99d05ec44a437e3593860528ecd404378a36bb6a1c3",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-2b5b982d-1de5-4954-bfaf-23ec5f5569e1.png",
+          "sha256": "8fce3dee32a6ce32ab3fbb5e17c43201cd156d9d8b130a2d84164c0255b76803",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "kael-lunar-locomotion",
+      "file": "art/locomotion2203/kael-lunar.webp",
+      "sha256": "c6491fdcb112bcfa95c2b322fb664d6d841fe38e7037cddb159b49653ab59aa2",
+      "originalFile": "art-source/anatomy2206/kael-lunar-locomotion.png",
+      "originalSha256": "36f423b12217599f0e2ae847fc949db6d131787cacd3941d5a213bb5a34fbe8d",
+      "cells": [
+        [
+          0,
+          0,
+          238,
+          361
+        ],
+        [
+          267,
+          0,
+          232,
+          360
+        ],
+        [
+          534,
+          0,
+          236,
+          360
+        ],
+        [
+          801,
+          0,
+          242,
+          356
+        ],
+        [
+          0,
+          361,
+          240,
+          358
+        ],
+        [
+          267,
+          361,
+          240,
+          358
+        ],
+        [
+          534,
+          361,
+          237,
+          358
+        ],
+        [
+          801,
+          361,
+          234,
+          359
+        ],
+        [
+          0,
+          722,
+          260,
+          349
+        ],
+        [
+          267,
+          722,
+          248,
+          347
+        ],
+        [
+          534,
+          722,
+          246,
+          307
+        ],
+        [
+          801,
+          722,
+          254,
+          344
+        ],
+        [
+          0,
+          1083,
+          246,
+          356
+        ],
+        [
+          267,
+          1083,
+          259,
+          349
+        ],
+        [
+          534,
+          1083,
+          254,
+          302
+        ],
+        [
+          801,
+          1083,
+          267,
+          350
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-14357aa0-46db-4832-8a85-c490aad9fdb6.png",
+          "sha256": "d4cb50d4e4be645d88c141bf7d2d5e20b2f451ab84a1c1fe21afb45cd62b50ad",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "kael-aurora-locomotion",
+      "file": "art/locomotion2203/kael-aurora.webp",
+      "sha256": "0d02b84198d2ef132670ad2b733969d6266f693ac6cf4c7e12cb81bb18e87735",
+      "originalFile": "art-source/anatomy2206/kael-aurora-locomotion.png",
+      "originalSha256": "65ef0d67e086e2a1115a65372f583aa6a694eefb2b16735e1be4ca20739839f7",
+      "cells": [
+        [
+          0,
+          0,
+          290,
+          411
+        ],
+        [
+          451,
+          0,
+          287,
+          410
+        ],
+        [
+          902,
+          0,
+          286,
+          411
+        ],
+        [
+          1353,
+          0,
+          283,
+          411
+        ],
+        [
+          0,
+          480,
+          286,
+          411
+        ],
+        [
+          451,
+          480,
+          285,
+          412
+        ],
+        [
+          902,
+          480,
+          285,
+          411
+        ],
+        [
+          1353,
+          480,
+          283,
+          412
+        ],
+        [
+          0,
+          960,
+          451,
+          458
+        ],
+        [
+          451,
+          960,
+          384,
+          461
+        ],
+        [
+          902,
+          960,
+          396,
+          453
+        ],
+        [
+          1353,
+          960,
+          447,
+          480
+        ],
+        [
+          0,
+          1440,
+          442,
+          444
+        ],
+        [
+          451,
+          1440,
+          381,
+          445
+        ],
+        [
+          902,
+          1440,
+          386,
+          436
+        ],
+        [
+          1353,
+          1440,
+          445,
+          471
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-0aa3cfa3-ccdb-45a9-831e-3f0633859b37.png",
+          "sha256": "ccc36e1f9278cd006be76639d221be3b6968ba6e8eeba2afe2c4c9268f5d6c81",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "legacy-alpha-85-230"
+        },
+        {
+          "file": "exec-37e04dd4-f36e-43a8-b881-6357cdf94c8d.png",
+          "sha256": "69008758daeb1da3980ba423a699381445070df203ac7b3893aba95273a430ec",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-821eab9e-dc52-41a8-b93b-a9b46ba07376.png",
+          "sha256": "e71f5c803d87be7693083d9cb7cc0b7dfc83eac0e21c5979a3a5dfa7dc65a7ae",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      ]
+    },
+    {
+      "id": "kael-abyss-locomotion",
+      "file": "art/locomotion2203/kael-abyss.webp",
+      "sha256": "baf7f4f83f4cffeeaf47b6f56c5a85b9f6e848238ff3245a28fd8e2bf03a2301",
+      "originalFile": "art-source/anatomy2206/kael-abyss-locomotion.png",
+      "originalSha256": "b606ee6566304c4f70c08d327370f3a33192f879c019791f5057b133e2e172b5",
+      "cells": [
+        [
+          0,
+          0,
+          319,
+          420
+        ],
+        [
+          319,
+          0,
+          299,
+          420
+        ],
+        [
+          638,
+          0,
+          291,
+          420
+        ],
+        [
+          957,
+          0,
+          286,
+          419
+        ],
+        [
+          0,
+          421,
+          290,
+          420
+        ],
+        [
+          319,
+          421,
+          290,
+          421
+        ],
+        [
+          638,
+          421,
+          281,
+          421
+        ],
+        [
+          957,
+          421,
+          296,
+          419
+        ],
+        [
+          0,
+          842,
+          266,
+          359
+        ],
+        [
+          319,
+          842,
+          263,
+          362
+        ],
+        [
+          638,
+          842,
+          271,
+          336
+        ],
+        [
+          957,
+          842,
+          270,
+          357
+        ],
+        [
+          0,
+          1263,
+          268,
+          362
+        ],
+        [
+          319,
+          1263,
+          276,
+          359
+        ],
+        [
+          638,
+          1263,
+          269,
+          337
+        ],
+        [
+          957,
+          1263,
+          274,
+          339
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-cbf0cb11-cf60-4618-a222-4ceb4aaf4476.png",
+          "sha256": "a1099935b5cc13c921ad83eb2470727f392aa8e9132e9c59481da90096248e34",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-8abf9429-b9a8-4c5a-b2fd-779e6952de83.png",
+          "sha256": "d6abb3477c267765070aff4de099ea25a2162a0f8fc8515518973e7b6b9aaada",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "rin-noel-locomotion",
+      "file": "art/locomotion2203/rin-noel.webp",
+      "sha256": "8aa710878b293dede57bb357f406d6d95e061cd8aeedfc1ddfe28e968bbfbe47",
+      "originalFile": "art-source/anatomy2206/rin-noel-locomotion.png",
+      "originalSha256": "eb62d24f8fb7b306aa40789209746b617fe0961e1c8e920c4cc5b60993b973b4",
+      "cells": [
+        [
+          0,
+          0,
+          317,
+          361
+        ],
+        [
+          353,
+          0,
+          303,
+          401
+        ],
+        [
+          706,
+          0,
+          293,
+          361
+        ],
+        [
+          1059,
+          0,
+          290,
+          360
+        ],
+        [
+          0,
+          401,
+          316,
+          360
+        ],
+        [
+          353,
+          401,
+          302,
+          361
+        ],
+        [
+          706,
+          401,
+          295,
+          362
+        ],
+        [
+          1059,
+          401,
+          292,
+          360
+        ],
+        [
+          0,
+          802,
+          325,
+          354
+        ],
+        [
+          353,
+          802,
+          335,
+          353
+        ],
+        [
+          706,
+          802,
+          348,
+          327
+        ],
+        [
+          1059,
+          802,
+          352,
+          344
+        ],
+        [
+          0,
+          1203,
+          326,
+          353
+        ],
+        [
+          353,
+          1203,
+          336,
+          352
+        ],
+        [
+          706,
+          1203,
+          350,
+          330
+        ],
+        [
+          1059,
+          1203,
+          353,
+          347
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-35469727-0b9c-4e0b-ae60-66c1c05bb33d.png",
+          "sha256": "6c09b5742d0f4f0e2745d5b78384d40ca9923328f66f82ac66448373212dc14b",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-c7492e74-9d46-412a-87d4-04bd298a27dd.png",
+          "sha256": "8bf826831f1e3e3a5f53bb0cd6019eaf14ad48cbd9b479e242af7c6fb37ea6eb",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-5341bae8-69d7-4137-9199-f4da4126ba0d.png",
+          "sha256": "3f48086262f46176fd1c97da94c8258b46afee954f3f455d80a1a053f0efb8e6",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "rin-ember-locomotion",
+      "file": "art/locomotion2203/rin-ember.webp",
+      "sha256": "0eb973538de060607b762f34a2af1af13c7432312e0fa381d6ad06f419565c65",
+      "originalFile": "art-source/anatomy2206/rin-ember-locomotion.png",
+      "originalSha256": "f0ccb61d57750603dd1247939815d575ac10a66963d7acd4bfd2d83cbb195ae7",
+      "cells": [
+        [
+          0,
+          0,
+          339,
+          417
+        ],
+        [
+          339,
+          0,
+          318,
+          417
+        ],
+        [
+          678,
+          0,
+          311,
+          415
+        ],
+        [
+          1017,
+          0,
+          312,
+          416
+        ],
+        [
+          0,
+          418,
+          333,
+          418
+        ],
+        [
+          339,
+          418,
+          314,
+          416
+        ],
+        [
+          678,
+          418,
+          312,
+          415
+        ],
+        [
+          1017,
+          418,
+          313,
+          415
+        ],
+        [
+          0,
+          836,
+          257,
+          347
+        ],
+        [
+          339,
+          836,
+          251,
+          346
+        ],
+        [
+          678,
+          836,
+          254,
+          313
+        ],
+        [
+          1017,
+          836,
+          288,
+          332
+        ],
+        [
+          0,
+          1254,
+          261,
+          352
+        ],
+        [
+          339,
+          1254,
+          260,
+          351
+        ],
+        [
+          678,
+          1254,
+          270,
+          306
+        ],
+        [
+          1017,
+          1254,
+          282,
+          323
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-005ba2aa-b167-40a7-9cf6-d7448706eb67.png",
+          "sha256": "0beb6b0b37ca60e83d49449a246818302c46536c81394f14d28063b6d7470c18",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-226eb55d-9872-44c9-9009-c3aeb819571b.png",
+          "sha256": "54263c37c053d635442e97e3ebc1c14a3d9d4fb6eea34b1f2d76dd58a962f7a2",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "rin-lunar-locomotion",
+      "file": "art/locomotion2203/rin-lunar.webp",
+      "sha256": "b7c079f525dd0effcc5dceff577886430620c4c2abe415dd7d7d0a7123f2ac69",
+      "originalFile": "art-source/anatomy2206/rin-lunar-locomotion.png",
+      "originalSha256": "03c13b447fe940efff22e7a1796982aaa549eb8225d9fe42bd5c17288f31ae94",
+      "cells": [
+        [
+          0,
+          0,
+          314,
+          415
+        ],
+        [
+          484,
+          0,
+          306,
+          410
+        ],
+        [
+          968,
+          0,
+          293,
+          413
+        ],
+        [
+          1452,
+          0,
+          292,
+          410
+        ],
+        [
+          0,
+          492,
+          294,
+          407
+        ],
+        [
+          484,
+          492,
+          296,
+          407
+        ],
+        [
+          968,
+          492,
+          295,
+          409
+        ],
+        [
+          1452,
+          492,
+          301,
+          406
+        ],
+        [
+          0,
+          984,
+          484,
+          473
+        ],
+        [
+          484,
+          984,
+          449,
+          473
+        ],
+        [
+          968,
+          984,
+          442,
+          484
+        ],
+        [
+          1452,
+          984,
+          467,
+          475
+        ],
+        [
+          0,
+          1476,
+          481,
+          482
+        ],
+        [
+          484,
+          1476,
+          448,
+          478
+        ],
+        [
+          968,
+          1476,
+          441,
+          492
+        ],
+        [
+          1452,
+          1476,
+          457,
+          474
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-97478de2-3903-423a-a2e5-3f4ca1b7dca4.png",
+          "sha256": "850b985f188c6f042a739e495e814002dfdd8f8dfa285e191abf00f3f38e65ae",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "legacy-alpha-85-230"
+        },
+        {
+          "file": "exec-2061f3a7-4722-4b06-895d-93d01e88b25d.png",
+          "sha256": "4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-23e333c3-a6c6-4ba3-9169-6c9b6e707d92.png",
+          "sha256": "48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      ]
+    },
+    {
+      "id": "rin-aurora-locomotion",
+      "file": "art/locomotion2203/rin-aurora.webp",
+      "sha256": "d3d941b80c1947acbf4808d805f87266b479c8d2004f0fd017f5ae06cf88ce67",
+      "originalFile": "art-source/anatomy2206/rin-aurora-locomotion.png",
+      "originalSha256": "34ba689da4b2d70631e6764c534c836432893cc1bb44bcef8ddbc68514a5a986",
+      "cells": [
+        [
+          0,
+          0,
+          315,
+          407
+        ],
+        [
+          343,
+          0,
+          314,
+          404
+        ],
+        [
+          686,
+          0,
+          311,
+          405
+        ],
+        [
+          1029,
+          0,
+          312,
+          406
+        ],
+        [
+          0,
+          409,
+          306,
+          399
+        ],
+        [
+          343,
+          409,
+          314,
+          409
+        ],
+        [
+          686,
+          409,
+          309,
+          403
+        ],
+        [
+          1029,
+          409,
+          319,
+          409
+        ],
+        [
+          0,
+          818,
+          337,
+          352
+        ],
+        [
+          343,
+          818,
+          334,
+          353
+        ],
+        [
+          686,
+          818,
+          333,
+          323
+        ],
+        [
+          1029,
+          818,
+          343,
+          337
+        ],
+        [
+          0,
+          1227,
+          343,
+          353
+        ],
+        [
+          343,
+          1227,
+          335,
+          354
+        ],
+        [
+          686,
+          1227,
+          332,
+          323
+        ],
+        [
+          1029,
+          1227,
+          340,
+          336
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-8cc838c2-f9ce-4cd1-b739-ffa00719d6d2.png",
+          "sha256": "defd38031c57a5138893482853efffb2dde291eec3593341d9c82304959c927e",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-16df02da-0c15-4849-90a8-8bf4070fb885.png",
+          "sha256": "52e33e806671d1ad20a522a24736219fcf514bf685d060c305618dea020ba1d0",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-e29fe6a8-63f5-4287-9f00-941c58574583.png",
+          "sha256": "e4609fbb6211f029fb4a4377e39ecd3f8b8dfd75f53b49f30e991d789400518b",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "rin-abyss-locomotion",
+      "file": "art/locomotion2203/rin-abyss.webp",
+      "sha256": "47f4bea38dcc47fe5bc65409dc781481a4aad6f4b2e6c3230fc132c292301a81",
+      "originalFile": "art-source/anatomy2206/rin-abyss-locomotion.png",
+      "originalSha256": "f2ad6d9a2c29be6d7a1c241c6d1e3c6d2839ce2b355c1c833c9a584bc42f581a",
+      "cells": [
+        [
+          0,
+          0,
+          332,
+          424
+        ],
+        [
+          332,
+          0,
+          319,
+          424
+        ],
+        [
+          664,
+          0,
+          314,
+          423
+        ],
+        [
+          996,
+          0,
+          311,
+          423
+        ],
+        [
+          0,
+          425,
+          318,
+          424
+        ],
+        [
+          332,
+          425,
+          314,
+          424
+        ],
+        [
+          664,
+          425,
+          313,
+          425
+        ],
+        [
+          996,
+          425,
+          313,
+          424
+        ],
+        [
+          0,
+          850,
+          257,
+          364
+        ],
+        [
+          332,
+          850,
+          259,
+          364
+        ],
+        [
+          664,
+          850,
+          267,
+          314
+        ],
+        [
+          996,
+          850,
+          260,
+          352
+        ],
+        [
+          0,
+          1275,
+          262,
+          362
+        ],
+        [
+          332,
+          1275,
+          273,
+          359
+        ],
+        [
+          664,
+          1275,
+          272,
+          321
+        ],
+        [
+          996,
+          1275,
+          270,
+          337
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-e94d44d8-d6ac-495a-98e2-4ef7aff1f7ae.png",
+          "sha256": "be5f6356a6f4ba256e3683a48cccc74086ff27a633b9f21c554159f92ac959cc",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-0c946444-1c93-4952-b66a-181b832af672.png",
+          "sha256": "713672f99b7d0f48620a4e77664977db17bace959727c4f5aee333c2eab05c9b",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "bane-noel-locomotion",
+      "file": "art/locomotion2203/bane-noel.webp",
+      "sha256": "652c596bac9cc81ad07f3b34e50fb0d0949e810304807e02b7da3c2605fdc79d",
+      "originalFile": "art-source/anatomy2206/bane-noel-locomotion.png",
+      "originalSha256": "68b292e8f85dc7200e48b3dc14cb204f72acb3d4c5e524ae904ed96b52064b0b",
+      "cells": [
+        [
+          0,
+          0,
+          308,
+          417
+        ],
+        [
+          312,
+          0,
+          278,
+          415
+        ],
+        [
+          624,
+          0,
+          256,
+          413
+        ],
+        [
+          936,
+          0,
+          290,
+          409
+        ],
+        [
+          0,
+          417,
+          312,
+          412
+        ],
+        [
+          312,
+          417,
+          282,
+          415
+        ],
+        [
+          624,
+          417,
+          257,
+          413
+        ],
+        [
+          936,
+          417,
+          288,
+          415
+        ],
+        [
+          0,
+          834,
+          268,
+          359
+        ],
+        [
+          312,
+          834,
+          228,
+          332
+        ],
+        [
+          624,
+          834,
+          241,
+          319
+        ],
+        [
+          936,
+          834,
+          268,
+          348
+        ],
+        [
+          0,
+          1251,
+          265,
+          362
+        ],
+        [
+          312,
+          1251,
+          232,
+          352
+        ],
+        [
+          624,
+          1251,
+          251,
+          320
+        ],
+        [
+          936,
+          1251,
+          278,
+          356
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-1a21d272-c1e9-4355-a801-d01671b6cb8e.png",
+          "sha256": "f3136d5ccf8be45e45fc5a3e9e6354a1ae0e354252b8e6f9ca78f0f9a55b8306",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-7265b3d6-03b6-48e7-b205-97fe985fb8e9.png",
+          "sha256": "fc09c017ef4ce247a579f5c738d020bab0e650b993801962aa52987f26d31d12",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "bane-ember-locomotion",
+      "file": "art/locomotion2203/bane-ember.webp",
+      "sha256": "c091a645494693d0a7466bc482f1781f9d1d8095a3abc60c19986170126eff11",
+      "originalFile": "art-source/anatomy2206/bane-ember-locomotion.png",
+      "originalSha256": "0d482d4d3da66d692a6c68bce5c092e72122f833f6805c1ae422ed0b43ca99a1",
+      "cells": [
+        [
+          0,
+          0,
+          250,
+          414
+        ],
+        [
+          266,
+          0,
+          204,
+          413
+        ],
+        [
+          532,
+          0,
+          178,
+          414
+        ],
+        [
+          798,
+          0,
+          200,
+          415
+        ],
+        [
+          0,
+          415,
+          262,
+          415
+        ],
+        [
+          266,
+          415,
+          210,
+          415
+        ],
+        [
+          532,
+          415,
+          164,
+          415
+        ],
+        [
+          798,
+          415,
+          213,
+          415
+        ],
+        [
+          0,
+          830,
+          266,
+          345
+        ],
+        [
+          266,
+          830,
+          209,
+          344
+        ],
+        [
+          532,
+          830,
+          218,
+          304
+        ],
+        [
+          798,
+          830,
+          236,
+          344
+        ],
+        [
+          0,
+          1245,
+          227,
+          353
+        ],
+        [
+          266,
+          1245,
+          215,
+          339
+        ],
+        [
+          532,
+          1245,
+          227,
+          304
+        ],
+        [
+          798,
+          1245,
+          260,
+          349
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-364e41a9-bd58-42a3-8ab8-c7a890defedb.png",
+          "sha256": "4d2cc05836b510694089a7bd05af32c2e6b490c8caff06455860547ba2a22226",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-11445e50-fa4a-49a5-9377-c8dde688a731.png",
+          "sha256": "4689981a78c46d121bd93431fa00d689e7a103230eec2b47a85002a9810d3e7c",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "bane-lunar-locomotion",
+      "file": "art/locomotion2203/bane-lunar.webp",
+      "sha256": "db0ed02731276124dea01d1e53b483fbffd22a08e6f1772298f46d246439bf63",
+      "originalFile": "art-source/anatomy2206/bane-lunar-locomotion.png",
+      "originalSha256": "1a8cdbc03e215bce4c43cd0c058ee115c446a5232496d4dca76e4895371f7859",
+      "cells": [
+        [
+          0,
+          0,
+          294,
+          414
+        ],
+        [
+          294,
+          0,
+          242,
+          414
+        ],
+        [
+          588,
+          0,
+          229,
+          419
+        ],
+        [
+          882,
+          0,
+          260,
+          417
+        ],
+        [
+          0,
+          419,
+          281,
+          416
+        ],
+        [
+          294,
+          419,
+          230,
+          416
+        ],
+        [
+          588,
+          419,
+          225,
+          417
+        ],
+        [
+          882,
+          419,
+          284,
+          416
+        ],
+        [
+          0,
+          838,
+          258,
+          345
+        ],
+        [
+          294,
+          838,
+          231,
+          344
+        ],
+        [
+          588,
+          838,
+          233,
+          299
+        ],
+        [
+          882,
+          838,
+          249,
+          342
+        ],
+        [
+          0,
+          1257,
+          266,
+          347
+        ],
+        [
+          294,
+          1257,
+          243,
+          346
+        ],
+        [
+          588,
+          1257,
+          243,
+          296
+        ],
+        [
+          882,
+          1257,
+          262,
+          340
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-de064880-9200-44f3-9c72-7af5b7c00727.png",
+          "sha256": "ad9e63e6ac2c09c5d30e4aa6d30d13d35ad1b143acb801c525b07b4eea5192de",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-58ba1368-9710-419d-8a7c-151dff5b070a.png",
+          "sha256": "e9e695de56fb3ae9b941347d02d90ecea0fa61447155345e5b8f98afdee9ee67",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "bane-aurora-locomotion",
+      "file": "art/locomotion2203/bane-aurora.webp",
+      "sha256": "3287097b45e18f8fdb4366249416844be24c47df4ad7f1a9dd3a6845b32531b7",
+      "originalFile": "art-source/anatomy2206/bane-aurora-locomotion.png",
+      "originalSha256": "53bd8c84bd5db252b3dc1c1084bb8e3c7fa5ef271ec21aba50aafea36a150392",
+      "cells": [
+        [
+          0,
+          0,
+          257,
+          409
+        ],
+        [
+          264,
+          0,
+          211,
+          407
+        ],
+        [
+          528,
+          0,
+          181,
+          407
+        ],
+        [
+          792,
+          0,
+          189,
+          407
+        ],
+        [
+          0,
+          409,
+          253,
+          409
+        ],
+        [
+          264,
+          409,
+          207,
+          409
+        ],
+        [
+          528,
+          409,
+          195,
+          408
+        ],
+        [
+          792,
+          409,
+          247,
+          408
+        ],
+        [
+          0,
+          818,
+          255,
+          363
+        ],
+        [
+          264,
+          818,
+          206,
+          354
+        ],
+        [
+          528,
+          818,
+          197,
+          310
+        ],
+        [
+          792,
+          818,
+          238,
+          351
+        ],
+        [
+          0,
+          1227,
+          256,
+          361
+        ],
+        [
+          264,
+          1227,
+          181,
+          362
+        ],
+        [
+          528,
+          1227,
+          189,
+          326
+        ],
+        [
+          792,
+          1227,
+          264,
+          356
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-ffaf4539-1e9a-48df-a019-8ae02c43a0b7.png",
+          "sha256": "44f62ebcd8f1b70ee31dfee7822218bff0df67af2c914433e3cfe1f4d9b130c4",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-c27ec50f-b862-4e80-a7c3-4c3764395404.png",
+          "sha256": "f5bda15bac35bcc761f6a293973088805b5f59a0851ba22235f3b06214ca8c03",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "bane-abyss-locomotion",
+      "file": "art/locomotion2203/bane-abyss.webp",
+      "sha256": "8c89537f33b69a20c1fe31a565868d88f380543ebfa2e2366b19e68f652267e2",
+      "originalFile": "art-source/anatomy2206/bane-abyss-locomotion.png",
+      "originalSha256": "ed1d006fc533510806bf5c3c96517c24a4fc68a06829886d2fa9e7c922600805",
+      "cells": [
+        [
+          0,
+          0,
+          269,
+          417
+        ],
+        [
+          277,
+          0,
+          223,
+          419
+        ],
+        [
+          554,
+          0,
+          212,
+          420
+        ],
+        [
+          831,
+          0,
+          239,
+          416
+        ],
+        [
+          0,
+          420,
+          277,
+          417
+        ],
+        [
+          277,
+          420,
+          213,
+          419
+        ],
+        [
+          554,
+          420,
+          205,
+          420
+        ],
+        [
+          831,
+          420,
+          267,
+          418
+        ],
+        [
+          0,
+          840,
+          250,
+          359
+        ],
+        [
+          277,
+          840,
+          206,
+          363
+        ],
+        [
+          554,
+          840,
+          208,
+          337
+        ],
+        [
+          831,
+          840,
+          244,
+          355
+        ],
+        [
+          0,
+          1260,
+          248,
+          363
+        ],
+        [
+          277,
+          1260,
+          189,
+          367
+        ],
+        [
+          554,
+          1260,
+          251,
+          345
+        ],
+        [
+          831,
+          1260,
+          234,
+          363
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-43f1e0a0-77b3-4f81-b747-bdd7ab722cbd.png",
+          "sha256": "eea3aacf71a989d5bad367ba5c903c88220875f43b6f8bae6f8f8cd03e53b304",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-fe61a482-4058-4e69-a8cc-8e8c9f4b162a.png",
+          "sha256": "0c0228196d8c30267eb7c7d6249a7d689abcbeab7a82d31fd7970780fadc99fc",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "sera-noel-locomotion",
+      "file": "art/locomotion2203/sera-noel.webp",
+      "sha256": "e02185ec5441ff29fc372808a56fc00858441c1b8fe01ce3c08123498ab581c1",
+      "originalFile": "art-source/anatomy2206/sera-noel-locomotion.png",
+      "originalSha256": "2b0f31cd117224c9131ff2d365427273bfca6bee7e5085e6ea67472aca46dd88",
+      "cells": [
+        [
+          0,
+          0,
+          290,
+          428
+        ],
+        [
+          295,
+          0,
+          270,
+          427
+        ],
+        [
+          590,
+          0,
+          253,
+          427
+        ],
+        [
+          885,
+          0,
+          249,
+          422
+        ],
+        [
+          0,
+          428,
+          272,
+          427
+        ],
+        [
+          295,
+          428,
+          270,
+          428
+        ],
+        [
+          590,
+          428,
+          269,
+          426
+        ],
+        [
+          885,
+          428,
+          295,
+          425
+        ],
+        [
+          0,
+          856,
+          246,
+          363
+        ],
+        [
+          295,
+          856,
+          248,
+          355
+        ],
+        [
+          590,
+          856,
+          239,
+          320
+        ],
+        [
+          885,
+          856,
+          256,
+          352
+        ],
+        [
+          0,
+          1284,
+          246,
+          362
+        ],
+        [
+          295,
+          1284,
+          238,
+          359
+        ],
+        [
+          590,
+          1284,
+          236,
+          311
+        ],
+        [
+          885,
+          1284,
+          263,
+          350
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-b47d2da9-be88-40bf-ab48-5a41ff3a0ac2.png",
+          "sha256": "a9add38fdd1233103d50c7589510df33274613d34fd2c09878b614abcbb46a5c",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-9d479496-8ca3-4fba-8480-5ee9ff2da37c.png",
+          "sha256": "c4e4fcc1cd9d8694e49a758acdd4bbbfe829bb53848b18830567447e05c8cb1b",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "sera-ember-locomotion",
+      "file": "art/locomotion2203/sera-ember.webp",
+      "sha256": "063b8980949df4c0c7b5ecbb97a4730036838d19558ac08024c530bd6b329651",
+      "originalFile": "art-source/anatomy2206/sera-ember-locomotion.png",
+      "originalSha256": "9212f222d16d3696d6a3fa48ae58385240a98df2f296b6db235a019b692bf869",
+      "cells": [
+        [
+          0,
+          0,
+          269,
+          424
+        ],
+        [
+          269,
+          0,
+          261,
+          423
+        ],
+        [
+          538,
+          0,
+          249,
+          424
+        ],
+        [
+          807,
+          0,
+          250,
+          423
+        ],
+        [
+          0,
+          425,
+          260,
+          425
+        ],
+        [
+          269,
+          425,
+          258,
+          425
+        ],
+        [
+          538,
+          425,
+          249,
+          425
+        ],
+        [
+          807,
+          425,
+          265,
+          425
+        ],
+        [
+          0,
+          850,
+          258,
+          334
+        ],
+        [
+          269,
+          850,
+          247,
+          325
+        ],
+        [
+          538,
+          850,
+          254,
+          310
+        ],
+        [
+          807,
+          850,
+          261,
+          325
+        ],
+        [
+          0,
+          1275,
+          256,
+          335
+        ],
+        [
+          269,
+          1275,
+          250,
+          335
+        ],
+        [
+          538,
+          1275,
+          250,
+          302
+        ],
+        [
+          807,
+          1275,
+          262,
+          322
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-5b4f7d72-1523-4f49-84f6-d1239d6af1d8.png",
+          "sha256": "217b3c30d6a7df75a4348d21453bc21eb9f12e8993f53dc7e4874644cc7723dd",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-ebc60073-48c7-4e86-a098-6963b052ed59.png",
+          "sha256": "19e0bff9b6a0cd3158373caa8613f34a93a0e3228d05e81343f3813e2d92e824",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "sera-lunar-locomotion",
+      "file": "art/locomotion2203/sera-lunar.webp",
+      "sha256": "6faf33f877c632f21d28f4cf68190e3c59c8c5dac723348760e62198a0d54e5e",
+      "originalFile": "art-source/anatomy2206/sera-lunar-locomotion.png",
+      "originalSha256": "c6c29ab9a16f7434c92f370470ea94027feb44fc554098cae90d991c49843c1a",
+      "cells": [
+        [
+          0,
+          0,
+          277,
+          418
+        ],
+        [
+          367,
+          0,
+          257,
+          418
+        ],
+        [
+          734,
+          0,
+          254,
+          417
+        ],
+        [
+          1101,
+          0,
+          255,
+          413
+        ],
+        [
+          0,
+          419,
+          271,
+          418
+        ],
+        [
+          367,
+          419,
+          256,
+          419
+        ],
+        [
+          734,
+          419,
+          253,
+          417
+        ],
+        [
+          1101,
+          419,
+          281,
+          419
+        ],
+        [
+          0,
+          838,
+          314,
+          363
+        ],
+        [
+          367,
+          838,
+          299,
+          360
+        ],
+        [
+          734,
+          838,
+          305,
+          334
+        ],
+        [
+          1101,
+          838,
+          367,
+          331
+        ],
+        [
+          0,
+          1257,
+          349,
+          361
+        ],
+        [
+          367,
+          1257,
+          303,
+          360
+        ],
+        [
+          734,
+          1257,
+          310,
+          338
+        ],
+        [
+          1101,
+          1257,
+          350,
+          348
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-1dac3d8a-e87c-486b-b9d0-e99151324f35.png",
+          "sha256": "d92bd69424f1a450b21180aaa84e43a3952d538e7564da1250f328278d59bb2e",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-a17dc019-7f02-42d5-b00b-158ba21d4d4d.png",
+          "sha256": "ed051032d62a7195e158ed1576ee9a372339e51bbc95919204f247d5705f8925",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-e381710d-ebd4-4152-907d-ae74a6a820a5.png",
+          "sha256": "9288d1971de8f51131d0d2ce38f3456bd14fde8c856e497938da74c211317ffa",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "sera-aurora-locomotion",
+      "file": "art/locomotion2203/sera-aurora.webp",
+      "sha256": "ae4960a8571a758d85f45ee84b7509a00fccb9d3ac5efe7998818ffefe9ed972",
+      "originalFile": "art-source/anatomy2206/sera-aurora-locomotion.png",
+      "originalSha256": "788d63468214ccb7fa39019867d098f894db256990e26cdcfaa7ceac3e97de6f",
+      "cells": [
+        [
+          0,
+          0,
+          227,
+          407
+        ],
+        [
+          272,
+          0,
+          206,
+          407
+        ],
+        [
+          544,
+          0,
+          204,
+          407
+        ],
+        [
+          816,
+          0,
+          227,
+          406
+        ],
+        [
+          0,
+          410,
+          230,
+          410
+        ],
+        [
+          272,
+          410,
+          211,
+          410
+        ],
+        [
+          544,
+          410,
+          211,
+          410
+        ],
+        [
+          816,
+          410,
+          233,
+          409
+        ],
+        [
+          0,
+          820,
+          261,
+          368
+        ],
+        [
+          272,
+          820,
+          219,
+          362
+        ],
+        [
+          544,
+          820,
+          216,
+          330
+        ],
+        [
+          816,
+          820,
+          272,
+          350
+        ],
+        [
+          0,
+          1230,
+          251,
+          371
+        ],
+        [
+          272,
+          1230,
+          219,
+          371
+        ],
+        [
+          544,
+          1230,
+          216,
+          325
+        ],
+        [
+          816,
+          1230,
+          244,
+          346
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-cb6e815f-0dfd-43ed-9934-c9b2fd2456c8.png",
+          "sha256": "6757b45e1f515de83f78568c1ef71811f291a2259a20ce2d4ec22014022aed4b",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-8adf54bb-625d-4eb3-9e1e-cd09303b8f7d.png",
+          "sha256": "adae441edd526cf6cba2c8a9c0f04f086b8006ed8ec14d6259155636bd1413f6",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "sera-abyss-locomotion",
+      "file": "art/locomotion2203/sera-abyss.webp",
+      "sha256": "211ab50d6c198dc0f58d7a814304780825c4c4040346fef515ad643a5fb806b5",
+      "originalFile": "art-source/anatomy2206/sera-abyss-locomotion.png",
+      "originalSha256": "955f31749e0e11de6f8b3b950b1c1a6fe506d4684b940ebf0f339e25cc216494",
+      "cells": [
+        [
+          0,
+          0,
+          233,
+          354
+        ],
+        [
+          269,
+          0,
+          231,
+          353
+        ],
+        [
+          538,
+          0,
+          224,
+          353
+        ],
+        [
+          807,
+          0,
+          225,
+          353
+        ],
+        [
+          0,
+          369,
+          224,
+          355
+        ],
+        [
+          269,
+          369,
+          229,
+          355
+        ],
+        [
+          538,
+          369,
+          226,
+          355
+        ],
+        [
+          807,
+          369,
+          224,
+          354
+        ],
+        [
+          0,
+          738,
+          252,
+          361
+        ],
+        [
+          269,
+          738,
+          248,
+          362
+        ],
+        [
+          538,
+          738,
+          245,
+          358
+        ],
+        [
+          807,
+          738,
+          256,
+          334
+        ],
+        [
+          0,
+          1107,
+          256,
+          365
+        ],
+        [
+          269,
+          1107,
+          249,
+          369
+        ],
+        [
+          538,
+          1107,
+          249,
+          339
+        ],
+        [
+          807,
+          1107,
+          269,
+          329
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-076ef19c-906b-4465-ad9f-a0f3b12aae0b.png",
+          "sha256": "4c75a4b27e81ea305eff5034190c06577f4fc4c814afc2b8bc74eb69ee47dede",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-902afa3b-2b7f-4605-ba18-16bf9e8598f6.png",
+          "sha256": "6f586fcab76d0be51d853d6a421caf68984957c5dbbdfd12cf95bd83023525ba",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "aria-noel-locomotion",
+      "file": "art/locomotion2203/aria-noel.webp",
+      "sha256": "4676f8cbce2f0db541f8440bf4667c7fff10b6dd533a50bd5bad1111156ef353",
+      "originalFile": "art-source/anatomy2206/aria-noel-locomotion.png",
+      "originalSha256": "84ae23d943c66b95d5dae2c91f2cb5477660971b70ce799b390068441faef7bb",
+      "cells": [
+        [
+          0,
+          0,
+          312,
+          424
+        ],
+        [
+          312,
+          0,
+          287,
+          425
+        ],
+        [
+          624,
+          0,
+          266,
+          425
+        ],
+        [
+          936,
+          0,
+          273,
+          423
+        ],
+        [
+          0,
+          426,
+          284,
+          423
+        ],
+        [
+          312,
+          426,
+          275,
+          426
+        ],
+        [
+          624,
+          426,
+          266,
+          424
+        ],
+        [
+          936,
+          426,
+          287,
+          423
+        ],
+        [
+          0,
+          852,
+          257,
+          360
+        ],
+        [
+          312,
+          852,
+          241,
+          353
+        ],
+        [
+          624,
+          852,
+          257,
+          319
+        ],
+        [
+          936,
+          852,
+          263,
+          353
+        ],
+        [
+          0,
+          1278,
+          247,
+          360
+        ],
+        [
+          312,
+          1278,
+          245,
+          361
+        ],
+        [
+          624,
+          1278,
+          255,
+          313
+        ],
+        [
+          936,
+          1278,
+          265,
+          355
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-3d4a1c0e-6e94-4e1f-b130-bdc55e13a0ae.png",
+          "sha256": "cc596f5dd89b4872c602842cc4d463f4f8d56f0f50b02e00e904d997eccb718f",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-1bd73e68-a977-4fa3-bc03-fa1f659f0ae0.png",
+          "sha256": "3ca27025133f4a3e9a88093b813bafe0153edc292c0783b0bbba9307f399e7c8",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "aria-ember-locomotion",
+      "file": "art/locomotion2203/aria-ember.webp",
+      "sha256": "f4c5f65024a38c716b92a413da1fad78a35e403833076db47e658f6a069d1a60",
+      "originalFile": "art-source/anatomy2206/aria-ember-locomotion.png",
+      "originalSha256": "894e449a1ec2af8865b104d09087483c08abdaed2a9540092128d30292f7fd65",
+      "cells": [
+        [
+          0,
+          0,
+          301,
+          427
+        ],
+        [
+          301,
+          0,
+          296,
+          426
+        ],
+        [
+          602,
+          0,
+          296,
+          427
+        ],
+        [
+          903,
+          0,
+          292,
+          428
+        ],
+        [
+          0,
+          428,
+          296,
+          427
+        ],
+        [
+          301,
+          428,
+          295,
+          426
+        ],
+        [
+          602,
+          428,
+          286,
+          428
+        ],
+        [
+          903,
+          428,
+          285,
+          427
+        ],
+        [
+          0,
+          856,
+          264,
+          351
+        ],
+        [
+          301,
+          856,
+          255,
+          350
+        ],
+        [
+          602,
+          856,
+          260,
+          328
+        ],
+        [
+          903,
+          856,
+          257,
+          341
+        ],
+        [
+          0,
+          1284,
+          255,
+          355
+        ],
+        [
+          301,
+          1284,
+          255,
+          353
+        ],
+        [
+          602,
+          1284,
+          256,
+          326
+        ],
+        [
+          903,
+          1284,
+          263,
+          342
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-51634a3c-8bc2-4914-9ac8-06d55ac2e2d3.png",
+          "sha256": "0b7213224a9eaddeea772c8d809d1a7262378f07e817450f378fd0549717a0b9",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-a987def7-1d45-4e59-866b-97befb376d5e.png",
+          "sha256": "803ef8bd377c46d908d3873e2c9c6f8ad149ea1823b146b1783bcf3c000d5e0d",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "aria-lunar-locomotion",
+      "file": "art/locomotion2203/aria-lunar.webp",
+      "sha256": "927d06569759c5c0fd2d3c46c25926e674a4f4a1cc08a6a271dba109934c7abd",
+      "originalFile": "art-source/anatomy2206/aria-lunar-locomotion.png",
+      "originalSha256": "fcc1d1b288de90c3692b1ae87ffc51f121122673dccb06f1258a4d1e2111ec50",
+      "cells": [
+        [
+          0,
+          0,
+          278,
+          410
+        ],
+        [
+          282,
+          0,
+          280,
+          409
+        ],
+        [
+          564,
+          0,
+          280,
+          410
+        ],
+        [
+          846,
+          0,
+          279,
+          409
+        ],
+        [
+          0,
+          411,
+          282,
+          411
+        ],
+        [
+          282,
+          411,
+          279,
+          409
+        ],
+        [
+          564,
+          411,
+          280,
+          411
+        ],
+        [
+          846,
+          411,
+          280,
+          408
+        ],
+        [
+          0,
+          822,
+          266,
+          366
+        ],
+        [
+          282,
+          822,
+          250,
+          362
+        ],
+        [
+          564,
+          822,
+          265,
+          342
+        ],
+        [
+          846,
+          822,
+          258,
+          363
+        ],
+        [
+          0,
+          1233,
+          268,
+          364
+        ],
+        [
+          282,
+          1233,
+          254,
+          366
+        ],
+        [
+          564,
+          1233,
+          266,
+          342
+        ],
+        [
+          846,
+          1233,
+          254,
+          365
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-03c985a3-3bb4-408b-bab8-26b7c98773f9.png",
+          "sha256": "a43d2714be9405f1fffc4cae3c77c6cb2c2076380b8465fa86f42efc93b9f4aa",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-9a3eea55-384d-4807-bf27-248158d04129.png",
+          "sha256": "0996f7f70f4691febfd4d7eca52767089fcfa885ec0ff6d1c3c18bf33495f7de",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "aria-aurora-locomotion",
+      "file": "art/locomotion2203/aria-aurora.webp",
+      "sha256": "fc0b990c068907ec8f48adcb66fb44ee644754afc0f41cd3f283fccba11d9b4e",
+      "originalFile": "art-source/anatomy2206/aria-aurora-locomotion.png",
+      "originalSha256": "69a70e20e83b6494756162a0b2d8985af809c48fde8420ff22e946cfe3b17b96",
+      "cells": [
+        [
+          0,
+          0,
+          297,
+          412
+        ],
+        [
+          297,
+          0,
+          288,
+          411
+        ],
+        [
+          594,
+          0,
+          279,
+          411
+        ],
+        [
+          891,
+          0,
+          278,
+          411
+        ],
+        [
+          0,
+          412,
+          273,
+          411
+        ],
+        [
+          297,
+          412,
+          270,
+          412
+        ],
+        [
+          594,
+          412,
+          275,
+          410
+        ],
+        [
+          891,
+          412,
+          282,
+          411
+        ],
+        [
+          0,
+          824,
+          247,
+          355
+        ],
+        [
+          297,
+          824,
+          254,
+          353
+        ],
+        [
+          594,
+          824,
+          260,
+          318
+        ],
+        [
+          891,
+          824,
+          266,
+          346
+        ],
+        [
+          0,
+          1236,
+          250,
+          355
+        ],
+        [
+          297,
+          1236,
+          254,
+          355
+        ],
+        [
+          594,
+          1236,
+          255,
+          318
+        ],
+        [
+          891,
+          1236,
+          254,
+          355
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-43fefcde-8c37-4287-81a9-d52f0b6b931b.png",
+          "sha256": "fce381d99d2d7d2a06037a11ef8126972c5a4eaf42c3f3a6a64694a45e2be5fd",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-28a9aaeb-9539-4f6f-b47c-732f05ffe561.png",
+          "sha256": "00b424d530b767fb2b73d8064e72f91385556dabcdb11dc5cc4efaf224486548",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "aria-abyss-locomotion",
+      "file": "art/locomotion2203/aria-abyss.webp",
+      "sha256": "32ca71645a53eb98f76f488fc1d01545331a0613c7ce24c37e3a4eed702830ac",
+      "originalFile": "art-source/anatomy2206/aria-abyss-locomotion.png",
+      "originalSha256": "8a50fab2bd03bf2caca380a18e764f975ac2bdf43b7bcd0b84323523d7f2cf24",
+      "cells": [
+        [
+          0,
+          0,
+          279,
+          399
+        ],
+        [
+          279,
+          0,
+          270,
+          398
+        ],
+        [
+          558,
+          0,
+          263,
+          398
+        ],
+        [
+          837,
+          0,
+          259,
+          394
+        ],
+        [
+          0,
+          399,
+          262,
+          398
+        ],
+        [
+          279,
+          399,
+          264,
+          397
+        ],
+        [
+          558,
+          399,
+          264,
+          397
+        ],
+        [
+          837,
+          399,
+          275,
+          397
+        ],
+        [
+          0,
+          798,
+          249,
+          329
+        ],
+        [
+          279,
+          798,
+          237,
+          327
+        ],
+        [
+          558,
+          798,
+          246,
+          301
+        ],
+        [
+          837,
+          798,
+          260,
+          318
+        ],
+        [
+          0,
+          1197,
+          246,
+          333
+        ],
+        [
+          279,
+          1197,
+          246,
+          330
+        ],
+        [
+          558,
+          1197,
+          245,
+          295
+        ],
+        [
+          837,
+          1197,
+          256,
+          313
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-932ca9af-2c47-4166-96eb-9ac3d6396827.png",
+          "sha256": "65fd1ab0c0e8f7a1415f52777fefd6e836bc353d8fbbd39f73014a542f1f59f9",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-9d168021-11ac-421d-b902-0203b25f450b.png",
+          "sha256": "fbd9b334cc3fd08d8a8b68d8b1ea2cf4f572474fab10621698fd8c877aee9b90",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "elian-noel-locomotion",
+      "file": "art/locomotion2203/elian-noel.webp",
+      "sha256": "b013a5f03ee6fb2a9972b8747907c9e5b8dc987f619e1245c0b1b19701fcccee",
+      "originalFile": "art-source/anatomy2206/elian-noel-locomotion.png",
+      "originalSha256": "f3288d5d532b4ff0a1b91f3c135a002a279e0d28e882f1d476df1612326359a3",
+      "cells": [
+        [
+          0,
+          0,
+          339,
+          424
+        ],
+        [
+          339,
+          0,
+          319,
+          421
+        ],
+        [
+          678,
+          0,
+          302,
+          425
+        ],
+        [
+          1017,
+          0,
+          307,
+          422
+        ],
+        [
+          0,
+          425,
+          310,
+          424
+        ],
+        [
+          339,
+          425,
+          303,
+          422
+        ],
+        [
+          678,
+          425,
+          301,
+          424
+        ],
+        [
+          1017,
+          425,
+          302,
+          422
+        ],
+        [
+          0,
+          850,
+          265,
+          360
+        ],
+        [
+          339,
+          850,
+          254,
+          365
+        ],
+        [
+          678,
+          850,
+          264,
+          342
+        ],
+        [
+          1017,
+          850,
+          279,
+          342
+        ],
+        [
+          0,
+          1275,
+          256,
+          361
+        ],
+        [
+          339,
+          1275,
+          259,
+          361
+        ],
+        [
+          678,
+          1275,
+          257,
+          331
+        ],
+        [
+          1017,
+          1275,
+          280,
+          338
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-600452a3-0940-423d-8e1b-701bbeda4946.png",
+          "sha256": "02b1951257d61caeb4cd7043a488aa46d5afd775e7140387f843f4b83faaa9af",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-aa6cc89e-8b85-4168-9275-d65f9e4bd068.png",
+          "sha256": "a1e779035b27e0491a7126a283235145ca9d8d898de0b5b0c5b16c59ae3770aa",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "elian-ember-locomotion",
+      "file": "art/locomotion2203/elian-ember.webp",
+      "sha256": "0648371799a260f011e788e62494b4ba015f0779b3a8126267c90bb9fdfa5f72",
+      "originalFile": "art-source/anatomy2206/elian-ember-locomotion.png",
+      "originalSha256": "36b1e6c93332ac807a7e4095e9c6bedf771b8d9d9e434bc6bc9b4eb8414d9663",
+      "cells": [
+        [
+          0,
+          0,
+          313,
+          412
+        ],
+        [
+          313,
+          0,
+          301,
+          410
+        ],
+        [
+          626,
+          0,
+          298,
+          409
+        ],
+        [
+          939,
+          0,
+          298,
+          408
+        ],
+        [
+          0,
+          412,
+          306,
+          412
+        ],
+        [
+          313,
+          412,
+          303,
+          412
+        ],
+        [
+          626,
+          412,
+          300,
+          412
+        ],
+        [
+          939,
+          412,
+          302,
+          412
+        ],
+        [
+          0,
+          824,
+          275,
+          346
+        ],
+        [
+          313,
+          824,
+          259,
+          346
+        ],
+        [
+          626,
+          824,
+          262,
+          330
+        ],
+        [
+          939,
+          824,
+          279,
+          332
+        ],
+        [
+          0,
+          1236,
+          271,
+          342
+        ],
+        [
+          313,
+          1236,
+          266,
+          341
+        ],
+        [
+          626,
+          1236,
+          269,
+          303
+        ],
+        [
+          939,
+          1236,
+          292,
+          341
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-ad6d889f-ccd0-40f0-aa8d-601f1a70ac8e.png",
+          "sha256": "6c019576c29b81bccfd83999f1d6b9f7355d27694b850fece0db4aac771bb6e7",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-c081a0e9-4291-4bcf-9e21-4da24e5916b5.png",
+          "sha256": "b1830573e7129e3e12f2232d0e5ad8e357ff3360c89628c7d48916ff7e56734e",
+          "uniformResolutionScale": 1
+        }
+      ]
+    },
+    {
+      "id": "elian-lunar-locomotion",
+      "file": "art/locomotion2203/elian-lunar.webp",
+      "sha256": "5b27f80d10db05af6d03638ef2f15690c500804ab5a953c754f0de4371cf4134",
+      "originalFile": "art-source/anatomy2206/elian-lunar-locomotion.png",
+      "originalSha256": "1182f60dc0f54ec9e9abbe8b12cb7cc6c2b0d2ca2260a5fdfe487d0fb3a4e2a8",
+      "cells": [
+        [
+          0,
+          0,
+          309,
+          416
+        ],
+        [
+          510,
+          0,
+          297,
+          416
+        ],
+        [
+          1020,
+          0,
+          291,
+          416
+        ],
+        [
+          1530,
+          0,
+          290,
+          412
+        ],
+        [
+          0,
+          482,
+          309,
+          414
+        ],
+        [
+          510,
+          482,
+          296,
+          415
+        ],
+        [
+          1020,
+          482,
+          285,
+          413
+        ],
+        [
+          1530,
+          482,
+          285,
+          413
+        ],
+        [
+          0,
+          964,
+          510,
+          471
+        ],
+        [
+          510,
+          964,
+          408,
+          482
+        ],
+        [
+          1020,
+          964,
+          413,
+          473
+        ],
+        [
+          1530,
+          964,
+          497,
+          478
+        ],
+        [
+          0,
+          1446,
+          479,
+          472
+        ],
+        [
+          510,
+          1446,
+          404,
+          476
+        ],
+        [
+          1020,
+          1446,
+          412,
+          475
+        ],
+        [
+          1530,
+          1446,
+          498,
+          470
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-cd602db2-6c61-4000-b094-69e3ba803b18.png",
+          "sha256": "9225ffd99089bcf815b58e0a47a0dc26634f3bf46d7a5af57c301eb64811b3a4",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "legacy-alpha-85-230"
+        },
+        {
+          "file": "exec-41c3c773-a015-41b7-8ca4-56d04c105f80.png",
+          "sha256": "a22f227eb2440858cd45a4fa5ea42957c49e614917f6f50ea231ae88a106bbe3",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-33d0f7ff-0d6f-4046-a377-3b17d56dd29f.png",
+          "sha256": "fdde6f5c9e4ac9143664dec548196c67f20a4f6f2b48e302b5baf9f6a3acbcab",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      ]
+    },
+    {
+      "id": "elian-aurora-locomotion",
+      "file": "art/locomotion2203/elian-aurora.webp",
+      "sha256": "03a5c4fc7021caf113e3734e2589bab6dd13392be724ceec7aed4d26f3adcdf8",
+      "originalFile": "art-source/anatomy2206/elian-aurora-locomotion.png",
+      "originalSha256": "34508d28c2fa49f1fbfbdf070cd5b8a824bddd3e0e805f1d474c866056b96143",
+      "cells": [
+        [
+          0,
+          0,
+          300,
+          423
+        ],
+        [
+          475,
+          0,
+          281,
+          420
+        ],
+        [
+          950,
+          0,
+          274,
+          424
+        ],
+        [
+          1425,
+          0,
+          268,
+          422
+        ],
+        [
+          0,
+          472,
+          277,
+          420
+        ],
+        [
+          475,
+          472,
+          276,
+          420
+        ],
+        [
+          950,
+          472,
+          266,
+          420
+        ],
+        [
+          1425,
+          472,
+          279,
+          420
+        ],
+        [
+          0,
+          944,
+          473,
+          461
+        ],
+        [
+          475,
+          944,
+          447,
+          470
+        ],
+        [
+          950,
+          944,
+          469,
+          454
+        ],
+        [
+          1425,
+          944,
+          467,
+          452
+        ],
+        [
+          0,
+          1416,
+          475,
+          461
+        ],
+        [
+          475,
+          1416,
+          449,
+          472
+        ],
+        [
+          950,
+          1416,
+          469,
+          457
+        ],
+        [
+          1425,
+          1416,
+          469,
+          456
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-87086c90-abac-456a-b046-46dddf30a20c.png",
+          "sha256": "8881bf5eaaa135eea8344f7cf45252e0c9b5930577278fc92bdbaf97421ecf38",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "legacy-alpha-85-230"
+        },
+        {
+          "file": "exec-885103c7-a880-46b5-9af7-fc19a5d095d9.png",
+          "sha256": "3a5ee7e29ab60dd7fc8a57f16e7ac7c1588ed26b63416374adf572653df57366",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-b563444b-d4aa-4e13-84ae-18354603d247.png",
+          "sha256": "22a9f9b7291eb652e82a127c9755273e125c9d147d85a948e47a7301d782c1dd",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      ]
+    },
+    {
+      "id": "elian-abyss-locomotion",
+      "file": "art/locomotion2203/elian-abyss.webp",
+      "sha256": "f8ef9ec48a62bbb94b66e0d292585c845972b01458e66087706b734c21990a98",
+      "originalFile": "art-source/anatomy2206/elian-abyss-locomotion.png",
+      "originalSha256": "d31153f6273b2599002c97d21890d893acc4a2e8975d251d9470e3837cb5ea11",
+      "cells": [
+        [
+          0,
+          0,
+          284,
+          409
+        ],
+        [
+          359,
+          0,
+          278,
+          410
+        ],
+        [
+          718,
+          0,
+          264,
+          410
+        ],
+        [
+          1077,
+          0,
+          264,
+          411
+        ],
+        [
+          0,
+          412,
+          266,
+          410
+        ],
+        [
+          359,
+          412,
+          269,
+          409
+        ],
+        [
+          718,
+          412,
+          264,
+          412
+        ],
+        [
+          1077,
+          412,
+          274,
+          411
+        ],
+        [
+          0,
+          824,
+          324,
+          361
+        ],
+        [
+          359,
+          824,
+          329,
+          362
+        ],
+        [
+          718,
+          824,
+          344,
+          358
+        ],
+        [
+          1077,
+          824,
+          359,
+          348
+        ],
+        [
+          0,
+          1236,
+          341,
+          359
+        ],
+        [
+          359,
+          1236,
+          338,
+          360
+        ],
+        [
+          718,
+          1236,
+          344,
+          357
+        ],
+        [
+          1077,
+          1236,
+          345,
+          357
+        ]
+      ],
+      "rawGeneratorSources": [
+        {
+          "file": "exec-e6be69c3-e6f4-46f5-ada4-5287b62226ed.png",
+          "sha256": "48f46b325347ad45228b0190edebd2b839c5b2ac08b9325b7c47e953bd290a3f",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-2f758afd-8d8e-4e44-9424-27a7c05fb614.png",
+          "sha256": "a9782c0199375060b13c0dab88652e44c82b9c49e9cd2939c2307bc4a0b4b598",
+          "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-ad38a867-edd0-48e1-8a61-b2474b26e248.png",
+          "sha256": "be627825426f47d8020d06fe8fb937d46d807a2553a48b9424904d4aa187b02d",
+          "uniformResolutionScale": 1
+        }
+      ]
+    }
+  ],
+  "gaitGate": {
+    "passed": true,
+    "looks": 36,
+    "renders": 1152,
+    "rowsPassed": 144,
+    "failures": [],
+    "paid": [
+      {
+        "id": "kael-aurora",
+        "adjacentWorld": 5.166083764897394,
+        "oppositeWorld": 2.169868295924516,
+        "rows": [
+          {
+            "row": 0,
+            "maximumAdjacent": 1.1579354038352392,
+            "maximumOpposite": 1.3636356317685738,
+            "passed": true
+          },
+          {
+            "row": 1,
+            "maximumAdjacent": 1.1579354038352676,
+            "maximumOpposite": 1.3636356317686023,
+            "passed": true
+          },
+          {
+            "row": 2,
+            "maximumAdjacent": 5.166083764897394,
+            "maximumOpposite": 2.169868295924516,
+            "passed": true
+          },
+          {
+            "row": 3,
+            "maximumAdjacent": 5.166083764897394,
+            "maximumOpposite": 2.169868295924516,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "id": "rin-lunar",
+        "adjacentWorld": 4.325423443151863,
+        "oppositeWorld": 2.120965075335249,
+        "rows": [
+          {
+            "row": 0,
+            "maximumAdjacent": 6.064846638418885,
+            "maximumOpposite": 5.695350258804268,
+            "passed": true
+          },
+          {
+            "row": 1,
+            "maximumAdjacent": 6.0648466384189135,
+            "maximumOpposite": 5.695350258804268,
+            "passed": true
+          },
+          {
+            "row": 2,
+            "maximumAdjacent": 4.325423443151863,
+            "maximumOpposite": 2.120965075335249,
+            "passed": true
+          },
+          {
+            "row": 3,
+            "maximumAdjacent": 4.325423443151863,
+            "maximumOpposite": 2.120965075335249,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "id": "elian-lunar",
+        "adjacentWorld": 5.501201395431224,
+        "oppositeWorld": 3.0799812248351657,
+        "rows": [
+          {
+            "row": 0,
+            "maximumAdjacent": 1.606454200855012,
+            "maximumOpposite": 1.61629021207807,
+            "passed": true
+          },
+          {
+            "row": 1,
+            "maximumAdjacent": 1.6064542008550688,
+            "maximumOpposite": 1.6162902120781268,
+            "passed": true
+          },
+          {
+            "row": 2,
+            "maximumAdjacent": 5.501201395431224,
+            "maximumOpposite": 3.0799812248351657,
+            "passed": true
+          },
+          {
+            "row": 3,
+            "maximumAdjacent": 5.501201395431224,
+            "maximumOpposite": 3.0799812248351657,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "id": "elian-aurora",
+        "adjacentWorld": 5.794791410592438,
+        "oppositeWorld": 1.524689030994523,
+        "rows": [
+          {
+            "row": 0,
+            "maximumAdjacent": 1.4762038429090012,
+            "maximumOpposite": 2.0521971673655344,
+            "passed": true
+          },
+          {
+            "row": 1,
+            "maximumAdjacent": 1.4762038429090296,
+            "maximumOpposite": 2.0521971673656196,
+            "passed": true
+          },
+          {
+            "row": 2,
+            "maximumAdjacent": 5.794791410592438,
+            "maximumOpposite": 1.524689030994523,
+            "passed": true
+          },
+          {
+            "row": 3,
+            "maximumAdjacent": 5.794791410592438,
+            "maximumOpposite": 1.524689030994523,
+            "passed": true
+          }
+        ]
+      }
+    ],
+    "priorV107Failures": 8,
+    "priorV115Failures": [
+      {
+        "id": "elian-aurora",
+        "row": 2,
+        "message": "elian-aurora/2 actual composed gait head jumps between gait cels: 8.408 physical world pixels"
+      },
+      {
+        "id": "elian-aurora",
+        "row": 3,
+        "message": "elian-aurora/3 actual composed gait head jumps between gait cels: 8.408 physical world pixels"
+      }
+    ]
+  },
+  "nativePaidSourceReview": {
+    "looks": [
+      "kael-aurora",
+      "rin-lunar",
+      "elian-lunar",
+      "elian-aurora"
+    ],
+    "runtimePoses": 32,
+    "unusedUprightGuards": 16,
+    "independentNativeDensitySources": 8,
+    "all48BodyAndBootCellsViewed": true,
+    "all8PhysicalHeadPairPagesViewed": true,
+    "diagnosticRows": 48,
+    "automaticHeadRowsPassed": 6,
+    "manualHeadRowsRemaining": 42,
+    "confidenceRange": [
+      0.4853,
+      0.8221
+    ],
+    "scope": "LowNCC and pose differences retained. Kguard1.2/Rrun2 1.15/ELrun4 1.125 lowNCC diagnostics need actual skull/face-angle review; do not claim every estimate is confirmed defect or lower thresholds. Source anatomy/style/whole-state approval pending."
+  },
+  "realStick": {
+    "passed": true,
+    "actualStoreEquipFlow": true,
+    "looks": [
+      {
+        "id": "kael-aurora",
+        "cls": 0,
+        "samples": 326,
+        "means": [
+          417.76027066552496,
+          417.37163368856227
+        ],
+        "passed": true
+      },
+      {
+        "id": "rin-lunar",
+        "cls": 1,
+        "samples": 311,
+        "means": [
+          496.9146096323088,
+          496.55850542674386
+        ],
+        "passed": true
+      },
+      {
+        "id": "elian-lunar",
+        "cls": 5,
+        "samples": 339,
+        "means": [
+          402.9277543869326,
+          403.81847872326887
+        ],
+        "passed": true
+      },
+      {
+        "id": "elian-aurora",
+        "cls": 5,
+        "samples": 339,
+        "means": [
+          402.25362231088786,
+          401.6524027312677
+        ],
+        "passed": true
+      }
+    ],
+    "allEightPhasesBothDirections": true,
+    "continuousTurn": true,
+    "singleOpaqueBody": true,
+    "uniformSourceBodyScale": true,
+    "wholeLeftScreenshotsViewed": true,
+    "last7SecondsNative10fpsThreePagesEachViewed": true,
+    "scope": "Only scoped normal running; no fullstate/art approval."
+  },
+  "preservedWalking": {
+    "passed": true,
+    "unchangedCells": 32,
+    "byteExactRGBA": true,
+    "scope": "Unchanged published8walk cells for each4look copied intact after source/index/hash matching; EAlegacyreextract337alpha differences removed by retaining originalcells. No anatomy/alpha warp."
+  },
+  "sourceLegControls": {
+    "passed": true,
+    "contactCases": 10,
+    "runningCycles": 6,
+    "fullRunningPositiveCases": [
+      "sera-native-full-running-cycle-v95",
+      "kael-native-full-running-cycle-v97",
+      "bane-native-full-running-cycle-v103",
+      "bane-native-full-running-cycle-v106",
+      "rin-lunar-native-full-running-cycle-v117"
+    ],
+    "fullRunningNegativeCases": [
+      "bane-native-wrong-supported-leg-v101"
+    ],
+    "newPaidLook": "rin-lunar",
+    "actualPriorRepeatedCrescentThighRejected": true,
+    "scope": "Source-specific reviewed contact/loading/swing layouts, not universal gait form. NewRin sourcehead/manual flags separate. Other symmetric limb identities remain unapproved."
+  },
+  "currentProductionAnatomy": {
+    "passed": false,
+    "unchangedF9Failure": "kael/combo0/0 head1.125/confidence0.8503",
+    "sourceControlSubsetPassed": true,
+    "rejectedPngExclusions": 46
+  },
+  "remaining": [
+    "Manualhead/skull/body/style consistency including lowNCC and all state entries/exits; do not approve whole source solely from height gate.",
+    "Remainingpaid action sources and26HDselectioncutouts, otherbasic symmetric leg identities and knownElianbasic artstyle differences.",
+    "Final74checks/native54to55/signing/publiccomplete-download; separately physical2to4WiFi/device/audio/FPSheat checks."
+  ]
+}

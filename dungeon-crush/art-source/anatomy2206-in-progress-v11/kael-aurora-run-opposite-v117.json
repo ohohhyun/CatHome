@@ -1,0 +1,43 @@
+{
+  "id": "kael-aurora-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 660,
+  "targetAsset": "kael-aurora-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "kael",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-821eab9e-dc52-41a8-b93b-a9b46ba07376.png",
+  "approved": false,
+  "rejected": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-f163eb69-1307-4421-ad2c-697839f330de.png",
+      "sha256": "12510a19dc44c36061deb5023ecd6047a9b97192a61d1f173d65f075a42ad071"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-aurora-neutral-reference.png",
+      "sha256": "d8bca2eeda083c475470fce50a27bd15c01d27c0642603f268c626122a50c5cb"
+    }
+  ],
+  "generationInputs": "Exactly previous half-sheet and actual canonical neutral cutout listed byhash.",
+  "repairReason": "Runtime4 anatomical-head-only reduction requested: Kael12percent/Rin15percent about unchanged eye centers. Native fixed-physical V115 head pairs showed oversized running heads vs source upright guards/canonical; lowNCC estimates retained, not blindly autoapproved. Body/boots/leg markers/unused upright guards requested unchanged; ALL fresh pixel/head/matte/body/legcycle/actualQA pending.",
+  "notPacked": true,
+  "packedButUnreviewed": false,
+  "rawSha256": "e71f5c803d87be7693083d9cb7cc0b7dfc83eac0e21c5979a3a5dfa7dc65a7ae",
+  "rawBytes": 2405474
+}

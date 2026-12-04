@@ -1,0 +1,44 @@
+{
+  "id": "rin-lunar-locomotion-run-first",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 550,
+  "targetAsset": "rin-lunar-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "rin",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-55cea580-7b53-4c3c-9650-ee6e8dd0132e.png",
+  "approved": false,
+  "rejected": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/rin-lunar.png",
+      "sha256": "63c98731f632eb1098d29f8c8cefedb88ceed1f287798e2be749b2ea1fe8a19a"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-3e2ee998-e12f-4183-bded-ae0936da0dad.png",
+      "sha256": "ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476"
+    }
+  ],
+  "generationInputs": "Actual inputs only as SHA-bound list; first is existing look keyart plus reviewed Kael mechanical leg guide; opposite is first-half sheet only.",
+  "repairReason": "Four paid-loop height failures: reauthor eight run poses with consistent adult anatomy, tracked near/far leg identities, correct loaded support1/5, two independent upright density guards per raw. Native body/boots/head/matte/actual Canvas full-cycle QA pending. Existing walk8 untouched.",
+  "notPacked": true,
+  "packedButUnreviewed": false,
+  "rawSha256": "81aa832c5b032c84fbda6f009b4f833c8bdadf717b26dafdfba7cf9e4dc1566e",
+  "rawBytes": 2631508,
+  "rejectionReason": "Actual native body board against dark background shows bright gray fringe around figure/hair/halo. Full six source retained; clean counterpart source reauthoring requested separately. Not integrated."
+}

@@ -1,0 +1,40 @@
+{
+  "id": "kael-aurora-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 560,
+  "targetAsset": "kael-aurora-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "kael",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-3e169c40-43e4-4bf0-8bb6-99944377102d.png",
+  "approved": false,
+  "rejected": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-0a27f083-bb35-48bd-be38-46d0771e59c8.png",
+      "sha256": "7dc97c238754fb6e4369af32884194f2f0f8a16da15f5744a0f4cdd27744899d"
+    }
+  ],
+  "generationInputs": "Actual inputs only as SHA-bound list; first is existing look keyart plus reviewed Kael mechanical leg guide; opposite is first-half sheet only.",
+  "repairReason": "Four paid-loop height failures: reauthor eight run poses with consistent adult anatomy, tracked near/far leg identities, correct loaded support1/5, two independent upright density guards per raw. Native body/boots/head/matte/actual Canvas full-cycle QA pending. Existing walk8 untouched.",
+  "notPacked": true,
+  "packedButUnreviewed": false,
+  "rawSha256": "1eedcd71c9df06d774935fb80d7d5cdc4c01bb37f9d240a7940f96b043421991",
+  "rawBytes": 2422454,
+  "rejectionReason": "Actual alpha background haze connects figures: opaque1553046 of1572864px, pack missing1/5 suspicious4 mainCount4. Rejected before integration, cleanup requested separately with original retained."
+}

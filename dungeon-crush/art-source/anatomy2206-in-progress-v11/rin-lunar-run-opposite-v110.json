@@ -1,0 +1,40 @@
+{
+  "id": "rin-lunar-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 560,
+  "targetAsset": "rin-lunar-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "rin",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-53c59b23-b6ec-4a39-b172-93340c073b13.png",
+  "approved": false,
+  "rejected": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-55cea580-7b53-4c3c-9650-ee6e8dd0132e.png",
+      "sha256": "81aa832c5b032c84fbda6f009b4f833c8bdadf717b26dafdfba7cf9e4dc1566e"
+    }
+  ],
+  "generationInputs": "Actual inputs only as SHA-bound list; first is existing look keyart plus reviewed Kael mechanical leg guide; opposite is first-half sheet only.",
+  "repairReason": "Four paid-loop height failures: reauthor eight run poses with consistent adult anatomy, tracked near/far leg identities, correct loaded support1/5, two independent upright density guards per raw. Native body/boots/head/matte/actual Canvas full-cycle QA pending. Existing walk8 untouched.",
+  "notPacked": true,
+  "packedButUnreviewed": false,
+  "rawSha256": "152fa0473e384d70efbe36875f8639156f2fcdaf83d550ccd910da7713a50c83",
+  "rawBytes": 2578651,
+  "rejectionReason": "Native fixed-physical V115 head pairs show runtime heads larger than own upright guards/canonical. LowNCC scores remain manual diagnostics; rejection based also on viewed pixel pairs. Source leg/contact/height-only results remain scoped, not whole-art approval."
+}

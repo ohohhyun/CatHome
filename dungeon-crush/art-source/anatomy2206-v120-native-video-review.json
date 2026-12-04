@@ -1,0 +1,85 @@
+{
+  "approved": false,
+  "records": [
+    {
+      "id": "kael-aurora",
+      "video": "/workspace/work/polish2206/v120-live-kael-aurora/live-run.webm",
+      "duration": 13.96,
+      "lastSeconds": 7,
+      "fps": 10,
+      "nativeCrop": [
+        450,
+        190,
+        380,
+        300
+      ],
+      "pages": [
+        "/workspace/work/polish2206/v120-live-kael-aurora/native-sequence-01.jpg",
+        "/workspace/work/polish2206/v120-live-kael-aurora/native-sequence-02.jpg",
+        "/workspace/work/polish2206/v120-live-kael-aurora/native-sequence-03.jpg"
+      ],
+      "viewed": true,
+      "scope": "Actual last7seconds/native380x300 crop10fps three pages viewed. Run limb/opaque body evidence; source anatomy/style and complete idle/run/otherstate transitions notapproved."
+    },
+    {
+      "id": "rin-lunar",
+      "video": "/workspace/work/polish2206/v120-live-rin-lunar/live-run.webm",
+      "duration": 12.8,
+      "lastSeconds": 7,
+      "fps": 10,
+      "nativeCrop": [
+        450,
+        190,
+        380,
+        300
+      ],
+      "pages": [
+        "/workspace/work/polish2206/v120-live-rin-lunar/native-sequence-01.jpg",
+        "/workspace/work/polish2206/v120-live-rin-lunar/native-sequence-02.jpg",
+        "/workspace/work/polish2206/v120-live-rin-lunar/native-sequence-03.jpg"
+      ],
+      "viewed": true,
+      "scope": "Actual last7seconds/native380x300 crop10fps three pages viewed. Run limb/opaque body evidence; source anatomy/style and complete idle/run/otherstate transitions notapproved."
+    },
+    {
+      "id": "elian-lunar",
+      "video": "/workspace/work/polish2206/v120-live-elian-lunar/live-run.webm",
+      "duration": 12.88,
+      "lastSeconds": 7,
+      "fps": 10,
+      "nativeCrop": [
+        450,
+        190,
+        380,
+        300
+      ],
+      "pages": [
+        "/workspace/work/polish2206/v120-live-elian-lunar/native-sequence-01.jpg",
+        "/workspace/work/polish2206/v120-live-elian-lunar/native-sequence-02.jpg",
+        "/workspace/work/polish2206/v120-live-elian-lunar/native-sequence-03.jpg"
+      ],
+      "viewed": true,
+      "scope": "Actual last7seconds/native380x300 crop10fps three pages viewed. Run limb/opaque body evidence; source anatomy/style and complete idle/run/otherstate transitions notapproved."
+    },
+    {
+      "id": "elian-aurora",
+      "video": "/workspace/work/polish2206/v120-live-elian-aurora/live-run.webm",
+      "duration": 13.32,
+      "lastSeconds": 7,
+      "fps": 10,
+      "nativeCrop": [
+        450,
+        190,
+        380,
+        300
+      ],
+      "pages": [
+        "/workspace/work/polish2206/v120-live-elian-aurora/native-sequence-01.jpg",
+        "/workspace/work/polish2206/v120-live-elian-aurora/native-sequence-02.jpg",
+        "/workspace/work/polish2206/v120-live-elian-aurora/native-sequence-03.jpg"
+      ],
+      "viewed": true,
+      "scope": "Actual last7seconds/native380x300 crop10fps three pages viewed. Run limb/opaque body evidence; source anatomy/style and complete idle/run/otherstate transitions notapproved."
+    }
+  ]
+}

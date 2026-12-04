@@ -1,0 +1,43 @@
+{
+  "id": "elian-lunar-locomotion-run-first",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 570,
+  "targetAsset": "elian-lunar-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "elian",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-41c3c773-a015-41b7-8ca4-56d04c105f80.png",
+  "approved": false,
+  "rejected": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/elian-lunar.png",
+      "sha256": "b318f7ccd0aa75df50987ca2c1c15c89038617f463cb507910772aa7edad03c9"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-3e2ee998-e12f-4183-bded-ae0936da0dad.png",
+      "sha256": "ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476"
+    }
+  ],
+  "generationInputs": "Exactly actualImageInputs, canonical look + mechanical guide for first half, opposite half uses new first only; Kael V111 is background-only cleanup of rejected V110.",
+  "repairReason": "Four paid run-loop height failures: reauthor with consistent adult anatomy, tracked near/far limbs and independent upright guards; no face-based body fitting. All native/body/boots/head/matte/fullcycle and actual Canvas checks pending; walk8 retained.",
+  "notPacked": true,
+  "packedButUnreviewed": false,
+  "rawSha256": "a22f227eb2440858cd45a4fa5ea42957c49e614917f6f50ea231ae88a106bbe3",
+  "rawBytes": 2371237
+}

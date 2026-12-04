@@ -1,0 +1,40 @@
+{
+  "id": "kael-aurora-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 580,
+  "targetAsset": "kael-aurora-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "kael",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-f163eb69-1307-4421-ad2c-697839f330de.png",
+  "approved": false,
+  "rejected": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-3e169c40-43e4-4bf0-8bb6-99944377102d.png",
+      "sha256": "1eedcd71c9df06d774935fb80d7d5cdc4c01bb37f9d240a7940f96b043421991"
+    }
+  ],
+  "generationInputs": "Exactly actualImageInputs, canonical look + mechanical guide for first half, opposite half uses new first only; Kael V111 is background-only cleanup of rejected V110.",
+  "repairReason": "Four paid run-loop height failures: reauthor with consistent adult anatomy, tracked near/far limbs and independent upright guards; no face-based body fitting. All native/body/boots/head/matte/fullcycle and actual Canvas checks pending; walk8 retained.",
+  "notPacked": true,
+  "packedButUnreviewed": false,
+  "rawSha256": "12510a19dc44c36061deb5023ecd6047a9b97192a61d1f173d65f075a42ad071",
+  "rawBytes": 2449658,
+  "rejectionReason": "Native fixed-physical V115 head pairs show runtime heads larger than own upright guards/canonical. LowNCC scores remain manual diagnostics; rejection based also on viewed pixel pairs. Source leg/contact/height-only results remain scoped, not whole-art approval."
+}

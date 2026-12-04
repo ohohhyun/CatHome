@@ -1,0 +1,40 @@
+{
+  "id": "elian-aurora-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 580,
+  "targetAsset": "elian-aurora-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "elian",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-13a99305-8299-4643-9b35-9c73250bd8be.png",
+  "approved": false,
+  "rejected": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-625fcb27-4487-43f9-a5c8-c11b05250ae6.png",
+      "sha256": "3a6da2e1ba9fdff7eca1eee0eaa7537f32f36c5fc431c760ee4cbb9bbb58c080"
+    }
+  ],
+  "generationInputs": "Exactly actualImageInputs, canonical look + mechanical guide for first half, opposite half uses new first only; Kael V111 is background-only cleanup of rejected V110.",
+  "repairReason": "Four paid run-loop height failures: reauthor with consistent adult anatomy, tracked near/far limbs and independent upright guards; no face-based body fitting. All native/body/boots/head/matte/fullcycle and actual Canvas checks pending; walk8 retained.",
+  "notPacked": true,
+  "packedButUnreviewed": false,
+  "rawSha256": "046b6ab6bca1769919e6f36f71de77680b2af37f3cd40f8d49daa5e545bae4ef",
+  "rawBytes": 2498982,
+  "rejectionReason": "Actual V115 full36/1152 runtime fails EA adjacent head-height8.408 worldpx bothdirections at3\u21924/7\u21920, generatedreachheel too far down. Guard/headcore scope separate. Parent source retained and physical boot proofs valid; whole continuous gait rejected."
+}

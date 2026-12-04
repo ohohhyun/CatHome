@@ -1,0 +1,43 @@
+{
+  "id": "rin-lunar-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 660,
+  "targetAsset": "rin-lunar-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "rin",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-23e333c3-a6c6-4ba3-9169-6c9b6e707d92.png",
+  "approved": false,
+  "rejected": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-53c59b23-b6ec-4a39-b172-93340c073b13.png",
+      "sha256": "152fa0473e384d70efbe36875f8639156f2fcdaf83d550ccd910da7713a50c83"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/rin-lunar-neutral-reference.png",
+      "sha256": "bdc3f7d61574761da36dd117fe964832d3ab5238e1a5fc02900c6541ad2fff18"
+    }
+  ],
+  "generationInputs": "Exactly previous half-sheet and actual canonical neutral cutout listed byhash.",
+  "repairReason": "Runtime4 anatomical-head-only reduction requested: Kael12percent/Rin15percent about unchanged eye centers. Native fixed-physical V115 head pairs showed oversized running heads vs source upright guards/canonical; lowNCC estimates retained, not blindly autoapproved. Body/boots/leg markers/unused upright guards requested unchanged; ALL fresh pixel/head/matte/body/legcycle/actualQA pending.",
+  "notPacked": true,
+  "packedButUnreviewed": false,
+  "rawSha256": "48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281",
+  "rawBytes": 2529825
+}

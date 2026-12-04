@@ -1,0 +1,658 @@
+{
+  "approved": false,
+  "scope": "Viewed native8limbphase and actual repeated-legnegative. No whole-head/anatomy/style approval.",
+  "cycle": {
+    "id": "rin-lunar-native-full-running-cycle-v117",
+    "expectedAccept": true,
+    "scope": "Current paid native8 leg identities and loading; separate head/manual flags retained.",
+    "samples": [
+      {
+        "file": "tests/fixtures/anatomy2206/gait-rin-lunar-running-v117-0.png",
+        "sha256": "4e350ad34273169fb634c00ba6b94b693a9ff622939e60018b799e26744c4d5e",
+        "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-2061f3a7-4722-4b06-895d-93d01e88b25d.png",
+        "rawSha256": "4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a",
+        "rawIndex": 0,
+        "phase": 0,
+        "width": 484,
+        "height": 473,
+        "reference": 495.688004,
+        "densityEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a-standing4.png",
+          "sha256": "9467f0d2ca344e02ab1365e47666829a718207c3f56cb8220c914deafd293bed",
+          "rawSha256": "4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "56535f43c2c447064deee9fc2fb1d036b9807345d9868a29a8f618c638a55817",
+          "sole": 510,
+          "eye": [
+            253.38599395751953,
+            96.80925750732422
+          ]
+        },
+        "review": {
+          "reviewed": true,
+          "width": 484,
+          "height": 473,
+          "sourceCellPixelSha256": "2b66c6493732ab178c9995b16e12719a46ba49bd261258d026cfe1b123fdf035",
+          "legIdentityReviewed": true,
+          "phase": 0,
+          "rawSha256": "4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a",
+          "rawIndex": 0,
+          "reference": 495.688004,
+          "nearBootRegions": [
+            [
+              380,
+              410,
+              478,
+              473
+            ]
+          ],
+          "farBootRegions": [
+            [
+              40,
+              395,
+              80,
+              450
+            ]
+          ],
+          "note": "Native fullbody/thigh-symbol/feet reviewed. Near stocking single goldcrescent0/1front,2..5back,6/7front; opposite plain stocking. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+        }
+      },
+      {
+        "file": "tests/fixtures/anatomy2206/gait-rin-lunar-running-v117-1.png",
+        "sha256": "cd1bddb75bd7433b974fcdf411a37324ab2a409a7800b87a5e737a212f26f883",
+        "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-2061f3a7-4722-4b06-895d-93d01e88b25d.png",
+        "rawSha256": "4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a",
+        "rawIndex": 1,
+        "phase": 1,
+        "width": 449,
+        "height": 473,
+        "reference": 495.688004,
+        "densityEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a-standing4.png",
+          "sha256": "9467f0d2ca344e02ab1365e47666829a718207c3f56cb8220c914deafd293bed",
+          "rawSha256": "4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "56535f43c2c447064deee9fc2fb1d036b9807345d9868a29a8f618c638a55817",
+          "sole": 510,
+          "eye": [
+            253.38599395751953,
+            96.80925750732422
+          ]
+        },
+        "review": {
+          "reviewed": true,
+          "width": 449,
+          "height": 473,
+          "sourceCellPixelSha256": "8d6fa8f64b1441660a63f3bafeb8d59ffd1f10b1023987d7b188febb0a47be9c",
+          "legIdentityReviewed": true,
+          "phase": 1,
+          "rawSha256": "4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a",
+          "rawIndex": 1,
+          "reference": 495.688004,
+          "nearBootRegions": [
+            [
+              225,
+              395,
+              310,
+              473
+            ]
+          ],
+          "farBootRegions": [
+            [
+              120,
+              300,
+              180,
+              350
+            ]
+          ],
+          "note": "Native fullbody/thigh-symbol/feet reviewed. Near stocking single goldcrescent0/1front,2..5back,6/7front; opposite plain stocking. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+        }
+      },
+      {
+        "file": "tests/fixtures/anatomy2206/gait-rin-lunar-running-v117-2.png",
+        "sha256": "17d29a87fd2c6631e1ef574ef25e2436578cfffe786ca68a4a8f454b1fe186b4",
+        "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-2061f3a7-4722-4b06-895d-93d01e88b25d.png",
+        "rawSha256": "4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a",
+        "rawIndex": 2,
+        "phase": 2,
+        "width": 442,
+        "height": 484,
+        "reference": 495.688004,
+        "densityEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a-standing4.png",
+          "sha256": "9467f0d2ca344e02ab1365e47666829a718207c3f56cb8220c914deafd293bed",
+          "rawSha256": "4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "56535f43c2c447064deee9fc2fb1d036b9807345d9868a29a8f618c638a55817",
+          "sole": 510,
+          "eye": [
+            253.38599395751953,
+            96.80925750732422
+          ]
+        },
+        "review": {
+          "reviewed": true,
+          "width": 442,
+          "height": 484,
+          "sourceCellPixelSha256": "45913faf0660ec79088fb0504aa79d63f38728a8ea7c5dc734efe98a0d3b2001",
+          "legIdentityReviewed": true,
+          "phase": 2,
+          "rawSha256": "4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a",
+          "rawIndex": 2,
+          "reference": 495.688004,
+          "nearBootRegions": [
+            [
+              45,
+              425,
+              88,
+              484
+            ]
+          ],
+          "farBootRegions": [
+            [
+              205,
+              300,
+              260,
+              370
+            ]
+          ],
+          "note": "Native fullbody/thigh-symbol/feet reviewed. Near stocking single goldcrescent0/1front,2..5back,6/7front; opposite plain stocking. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+        }
+      },
+      {
+        "file": "tests/fixtures/anatomy2206/gait-rin-lunar-running-v117-3.png",
+        "sha256": "2585d43c34546e544aa3aab4ca238bf3eeaa51885b6d20551e251c49998289b7",
+        "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-2061f3a7-4722-4b06-895d-93d01e88b25d.png",
+        "rawSha256": "4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a",
+        "rawIndex": 3,
+        "phase": 3,
+        "width": 467,
+        "height": 475,
+        "reference": 495.688004,
+        "densityEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a-standing4.png",
+          "sha256": "9467f0d2ca344e02ab1365e47666829a718207c3f56cb8220c914deafd293bed",
+          "rawSha256": "4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "56535f43c2c447064deee9fc2fb1d036b9807345d9868a29a8f618c638a55817",
+          "sole": 510,
+          "eye": [
+            253.38599395751953,
+            96.80925750732422
+          ]
+        },
+        "review": {
+          "reviewed": true,
+          "width": 467,
+          "height": 475,
+          "sourceCellPixelSha256": "1da7edb7685f499e902b6efd2c67278cdfef98faf78b449ebaa8acd7a4ab58ac",
+          "legIdentityReviewed": true,
+          "phase": 3,
+          "rawSha256": "4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a",
+          "rawIndex": 3,
+          "reference": 495.688004,
+          "nearBootRegions": [
+            [
+              90,
+              330,
+              150,
+              392
+            ]
+          ],
+          "farBootRegions": [
+            [
+              355,
+              400,
+              454,
+              475
+            ]
+          ],
+          "note": "Native fullbody/thigh-symbol/feet reviewed. Near stocking single goldcrescent0/1front,2..5back,6/7front; opposite plain stocking. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+        }
+      },
+      {
+        "file": "tests/fixtures/anatomy2206/gait-rin-lunar-running-v117-4.png",
+        "sha256": "442f15876d9063380c7092145c0d052669f034ceeda06ffa509e915adce2c13f",
+        "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-23e333c3-a6c6-4ba3-9169-6c9b6e707d92.png",
+        "rawSha256": "48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281",
+        "rawIndex": 0,
+        "phase": 4,
+        "width": 481,
+        "height": 482,
+        "reference": 495.143131,
+        "densityEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281-standing4.png",
+          "sha256": "9e53ef3962d21f82ee7e54b9cea2a30891f0a0d6946e633f8f134285d9a17275",
+          "rawSha256": "48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "d0cedeca1b323dfc20facd5fb0d7d1d07cc560fc734444f42e89f17592c92306",
+          "sole": 509,
+          "eye": [
+            248.8813018798828,
+            96.26344680786133
+          ]
+        },
+        "review": {
+          "reviewed": true,
+          "width": 481,
+          "height": 482,
+          "sourceCellPixelSha256": "0f04c10bc624f2c504e854828f42602c5ea8cc8b4ff56e428a828f8863e5afdb",
+          "legIdentityReviewed": true,
+          "phase": 4,
+          "rawSha256": "48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281",
+          "rawIndex": 0,
+          "reference": 495.143131,
+          "nearBootRegions": [
+            [
+              40,
+              395,
+              80,
+              440
+            ]
+          ],
+          "farBootRegions": [
+            [
+              365,
+              405,
+              470,
+              480
+            ]
+          ],
+          "note": "Native fullbody/thigh-symbol/feet reviewed. Near stocking single goldcrescent0/1front,2..5back,6/7front; opposite plain stocking. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+        }
+      },
+      {
+        "file": "tests/fixtures/anatomy2206/gait-rin-lunar-running-v117-5.png",
+        "sha256": "f0aee92b24da85aa1505a4e9df848f8c316f000d0f0c22deea79a869226e388a",
+        "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-23e333c3-a6c6-4ba3-9169-6c9b6e707d92.png",
+        "rawSha256": "48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281",
+        "rawIndex": 1,
+        "phase": 5,
+        "width": 448,
+        "height": 478,
+        "reference": 495.143131,
+        "densityEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281-standing4.png",
+          "sha256": "9e53ef3962d21f82ee7e54b9cea2a30891f0a0d6946e633f8f134285d9a17275",
+          "rawSha256": "48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "d0cedeca1b323dfc20facd5fb0d7d1d07cc560fc734444f42e89f17592c92306",
+          "sole": 509,
+          "eye": [
+            248.8813018798828,
+            96.26344680786133
+          ]
+        },
+        "review": {
+          "reviewed": true,
+          "width": 448,
+          "height": 478,
+          "sourceCellPixelSha256": "2aa2f79b01761ea1ee8a893dc65b9e8130e7550213528d64ead7d39c714a11ad",
+          "legIdentityReviewed": true,
+          "phase": 5,
+          "rawSha256": "48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281",
+          "rawIndex": 1,
+          "reference": 495.143131,
+          "nearBootRegions": [
+            [
+              120,
+              300,
+              170,
+              350
+            ]
+          ],
+          "farBootRegions": [
+            [
+              220,
+              400,
+              310,
+              478
+            ]
+          ],
+          "note": "Native fullbody/thigh-symbol/feet reviewed. Near stocking single goldcrescent0/1front,2..5back,6/7front; opposite plain stocking. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+        }
+      },
+      {
+        "file": "tests/fixtures/anatomy2206/gait-rin-lunar-running-v117-6.png",
+        "sha256": "13960ec021bb26d5e52d25fbd97276d0fa883713a54c9b0622c2cec41d4b2ae8",
+        "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-23e333c3-a6c6-4ba3-9169-6c9b6e707d92.png",
+        "rawSha256": "48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281",
+        "rawIndex": 2,
+        "phase": 6,
+        "width": 441,
+        "height": 492,
+        "reference": 495.143131,
+        "densityEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281-standing4.png",
+          "sha256": "9e53ef3962d21f82ee7e54b9cea2a30891f0a0d6946e633f8f134285d9a17275",
+          "rawSha256": "48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "d0cedeca1b323dfc20facd5fb0d7d1d07cc560fc734444f42e89f17592c92306",
+          "sole": 509,
+          "eye": [
+            248.8813018798828,
+            96.26344680786133
+          ]
+        },
+        "review": {
+          "reviewed": true,
+          "width": 441,
+          "height": 492,
+          "sourceCellPixelSha256": "724cbb7fa1fe3211db714e8e6794f423818c1bfe5f04ea2d88f1c550aa245cd7",
+          "legIdentityReviewed": true,
+          "phase": 6,
+          "rawSha256": "48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281",
+          "rawIndex": 2,
+          "reference": 495.143131,
+          "nearBootRegions": [
+            [
+              200,
+              298,
+              250,
+              370
+            ]
+          ],
+          "farBootRegions": [
+            [
+              45,
+              420,
+              90,
+              490
+            ]
+          ],
+          "note": "Native fullbody/thigh-symbol/feet reviewed. Near stocking single goldcrescent0/1front,2..5back,6/7front; opposite plain stocking. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+        }
+      },
+      {
+        "file": "tests/fixtures/anatomy2206/gait-rin-lunar-running-v117-7.png",
+        "sha256": "071c61590b1847d735c7949b15dd9c71bcc85084550ef237c11db6602fcbbd9b",
+        "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-23e333c3-a6c6-4ba3-9169-6c9b6e707d92.png",
+        "rawSha256": "48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281",
+        "rawIndex": 3,
+        "phase": 7,
+        "width": 457,
+        "height": 474,
+        "reference": 495.143131,
+        "densityEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281-standing4.png",
+          "sha256": "9e53ef3962d21f82ee7e54b9cea2a30891f0a0d6946e633f8f134285d9a17275",
+          "rawSha256": "48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "d0cedeca1b323dfc20facd5fb0d7d1d07cc560fc734444f42e89f17592c92306",
+          "sole": 509,
+          "eye": [
+            248.8813018798828,
+            96.26344680786133
+          ]
+        },
+        "review": {
+          "reviewed": true,
+          "width": 457,
+          "height": 474,
+          "sourceCellPixelSha256": "6b29c7b2e525c2104a71bb48d8c2e4e2b565042b6679d35c53f852c869fba6eb",
+          "legIdentityReviewed": true,
+          "phase": 7,
+          "rawSha256": "48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281",
+          "rawIndex": 3,
+          "reference": 495.143131,
+          "nearBootRegions": [
+            [
+              350,
+              395,
+              447,
+              470
+            ]
+          ],
+          "farBootRegions": [
+            [
+              85,
+              330,
+              145,
+              390
+            ]
+          ],
+          "note": "Native fullbody/thigh-symbol/feet reviewed. Near stocking single goldcrescent0/1front,2..5back,6/7front; opposite plain stocking. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+        }
+      }
+    ]
+  },
+  "contacts": {
+    "id": "rin-lunar-corrected-native-contacts-v117",
+    "expectedAccept": true,
+    "scope": "Native0/4near-crescent exchange only.",
+    "samples": [
+      {
+        "file": "tests/fixtures/anatomy2206/gait-rin-lunar-running-v117-0.png",
+        "sha256": "4e350ad34273169fb634c00ba6b94b693a9ff622939e60018b799e26744c4d5e",
+        "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-2061f3a7-4722-4b06-895d-93d01e88b25d.png",
+        "rawSha256": "4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a",
+        "rawIndex": 0,
+        "phase": 0,
+        "width": 484,
+        "height": 473,
+        "reference": 495.688004,
+        "densityEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a-standing4.png",
+          "sha256": "9467f0d2ca344e02ab1365e47666829a718207c3f56cb8220c914deafd293bed",
+          "rawSha256": "4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "56535f43c2c447064deee9fc2fb1d036b9807345d9868a29a8f618c638a55817",
+          "sole": 510,
+          "eye": [
+            253.38599395751953,
+            96.80925750732422
+          ]
+        },
+        "review": {
+          "reviewed": true,
+          "width": 484,
+          "height": 473,
+          "sourceCellPixelSha256": "2b66c6493732ab178c9995b16e12719a46ba49bd261258d026cfe1b123fdf035",
+          "legIdentityReviewed": true,
+          "phase": 0,
+          "rawSha256": "4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a",
+          "rawIndex": 0,
+          "reference": 495.688004,
+          "nearBootRegions": [
+            [
+              380,
+              410,
+              478,
+              473
+            ]
+          ],
+          "farBootRegions": [
+            [
+              40,
+              395,
+              80,
+              450
+            ]
+          ],
+          "note": "Native fullbody/thigh-symbol/feet reviewed. Near stocking single goldcrescent0/1front,2..5back,6/7front; opposite plain stocking. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+        }
+      },
+      {
+        "file": "tests/fixtures/anatomy2206/gait-rin-lunar-running-v117-4.png",
+        "sha256": "442f15876d9063380c7092145c0d052669f034ceeda06ffa509e915adce2c13f",
+        "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-23e333c3-a6c6-4ba3-9169-6c9b6e707d92.png",
+        "rawSha256": "48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281",
+        "rawIndex": 0,
+        "phase": 4,
+        "width": 481,
+        "height": 482,
+        "reference": 495.143131,
+        "densityEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281-standing4.png",
+          "sha256": "9e53ef3962d21f82ee7e54b9cea2a30891f0a0d6946e633f8f134285d9a17275",
+          "rawSha256": "48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "d0cedeca1b323dfc20facd5fb0d7d1d07cc560fc734444f42e89f17592c92306",
+          "sole": 509,
+          "eye": [
+            248.8813018798828,
+            96.26344680786133
+          ]
+        },
+        "review": {
+          "reviewed": true,
+          "width": 481,
+          "height": 482,
+          "sourceCellPixelSha256": "0f04c10bc624f2c504e854828f42602c5ea8cc8b4ff56e428a828f8863e5afdb",
+          "legIdentityReviewed": true,
+          "phase": 4,
+          "rawSha256": "48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281",
+          "rawIndex": 0,
+          "reference": 495.143131,
+          "nearBootRegions": [
+            [
+              40,
+              395,
+              80,
+              440
+            ]
+          ],
+          "farBootRegions": [
+            [
+              365,
+              405,
+              470,
+              480
+            ]
+          ],
+          "note": "Native fullbody/thigh-symbol/feet reviewed. Near stocking single goldcrescent0/1front,2..5back,6/7front; opposite plain stocking. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+        }
+      }
+    ]
+  },
+  "rejectedContactPair": {
+    "id": "rin-lunar-native-repeated-near-thigh-v113",
+    "expectedAccept": false,
+    "error": "same leading leg repeats",
+    "scope": "Actual rejected V113first0 and old V110opposite4 both near-crescent thigh trailing; former private candidate, not fabricated art defect.",
+    "samples": [
+      {
+        "file": "tests/fixtures/anatomy2206/gait-rin-lunar-repeated-v113-0.png",
+        "sha256": "e7b4ac0358ea510ed0799ee398539b1d8a03af25541ff93c38b8b4c90fa5c494",
+        "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-215f8712-9c81-4190-9a36-1634ed46b7bc.png",
+        "rawSha256": "e8770e25e7b371c18a3ae38e8f5bbd8711975fb961eda1a11feb422da989e739",
+        "rawIndex": 0,
+        "phase": 0,
+        "width": 475,
+        "height": 488,
+        "reference": 495.032659,
+        "densityEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/e8770e25e7b371c18a3ae38e8f5bbd8711975fb961eda1a11feb422da989e739-standing4.png",
+          "sha256": "5b88f88ad8c11ffdfebf7fe5b213f9b00bd5ff728a6cbd729a908ab3bd424dc7",
+          "rawSha256": "e8770e25e7b371c18a3ae38e8f5bbd8711975fb961eda1a11feb422da989e739",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "f291138fb5b3177fba6e2b88d090e4370082a10b8e3394855eb111aaa9f85999",
+          "sole": 505,
+          "eye": [
+            246.64240264892578,
+            92.35553359985352
+          ]
+        },
+        "review": {
+          "reviewed": true,
+          "width": 475,
+          "height": 488,
+          "sourceCellPixelSha256": "1b5c8b2a66a031d8defe25dfd36c0697fb304759c7fc45781fc344d98ce32b6a",
+          "legIdentityReviewed": true,
+          "phase": 0,
+          "rawSha256": "e8770e25e7b371c18a3ae38e8f5bbd8711975fb961eda1a11feb422da989e739",
+          "rawIndex": 0,
+          "reference": 495.032659,
+          "nearBootRegions": [
+            [
+              40,
+              395,
+              80,
+              450
+            ]
+          ],
+          "farBootRegions": [
+            [
+              380,
+              410,
+              475,
+              485
+            ]
+          ],
+          "note": "Native fullbody/thigh-symbol/feet reviewed. Near stocking single goldcrescent0/1front,2..5back,6/7front; opposite plain stocking. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+        }
+      },
+      {
+        "file": "tests/fixtures/anatomy2206/gait-rin-lunar-repeated-v110-4.png",
+        "sha256": "25ff16f32836c7e04902d5e27803a000947c72745ded07d986204885d483096c",
+        "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-53c59b23-b6ec-4a39-b172-93340c073b13.png",
+        "rawSha256": "152fa0473e384d70efbe36875f8639156f2fcdaf83d550ccd910da7713a50c83",
+        "rawIndex": 0,
+        "phase": 4,
+        "width": 472,
+        "height": 485,
+        "reference": 494.926982,
+        "densityEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/152fa0473e384d70efbe36875f8639156f2fcdaf83d550ccd910da7713a50c83-standing4.png",
+          "sha256": "3f68736af1705a68d25e78c9daf447360f9002b86e41f61f0e6122ba5185ae02",
+          "rawSha256": "152fa0473e384d70efbe36875f8639156f2fcdaf83d550ccd910da7713a50c83",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "83520d4c5f61b21821c2aa4f59374f134cda03bb05a5db9f8eb411291f50f642",
+          "sole": 504,
+          "eye": [
+            244.61312866210938,
+            91.44362258911133
+          ]
+        },
+        "review": {
+          "reviewed": true,
+          "width": 472,
+          "height": 485,
+          "sourceCellPixelSha256": "18243599398ac7c0b324a14e9b0861620a407b566530eb74d0df9c1442b1fe60",
+          "legIdentityReviewed": true,
+          "phase": 4,
+          "rawSha256": "152fa0473e384d70efbe36875f8639156f2fcdaf83d550ccd910da7713a50c83",
+          "rawIndex": 0,
+          "reference": 494.926982,
+          "nearBootRegions": [
+            [
+              40,
+              395,
+              80,
+              440
+            ]
+          ],
+          "farBootRegions": [
+            [
+              365,
+              405,
+              470,
+              480
+            ]
+          ],
+          "note": "Native fullbody/thigh-symbol/feet reviewed. Near stocking single goldcrescent0/1front,2..5back,6/7front; opposite plain stocking. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+        }
+      }
+    ]
+  },
+  "oldStandingGuardBootProof": {
+    "reviewed": true,
+    "width": 403,
+    "height": 517,
+    "sourceCellPixelSha256": "f291138fb5b3177fba6e2b88d090e4370082a10b8e3394855eb111aaa9f85999",
+    "bootRegions": [
+      [
+        145,
+        425,
+        205,
+        517
+      ],
+      [
+        220,
+        425,
+        300,
+        517
+      ]
+    ]
+  }
+}

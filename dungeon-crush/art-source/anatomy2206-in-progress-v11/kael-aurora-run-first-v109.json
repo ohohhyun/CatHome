@@ -1,0 +1,44 @@
+{
+  "id": "kael-aurora-locomotion-run-first",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 550,
+  "targetAsset": "kael-aurora-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "kael",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-0a27f083-bb35-48bd-be38-46d0771e59c8.png",
+  "approved": false,
+  "rejected": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-aurora.png",
+      "sha256": "3e5b18048e5659fd35e97aebad9c43826d2924e225c67daa037b3afc20148630"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-3e2ee998-e12f-4183-bded-ae0936da0dad.png",
+      "sha256": "ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476"
+    }
+  ],
+  "generationInputs": "Actual inputs only as SHA-bound list; first is existing look keyart plus reviewed Kael mechanical leg guide; opposite is first-half sheet only.",
+  "repairReason": "Four paid-loop height failures: reauthor eight run poses with consistent adult anatomy, tracked near/far leg identities, correct loaded support1/5, two independent upright density guards per raw. Native body/boots/head/matte/actual Canvas full-cycle QA pending. Existing walk8 untouched.",
+  "notPacked": true,
+  "packedButUnreviewed": false,
+  "rawSha256": "7dc97c238754fb6e4369af32884194f2f0f8a16da15f5744a0f4cdd27744899d",
+  "rawBytes": 2537852,
+  "rejectionReason": "Actual native body board against dark background shows bright gray fringe around figure/hair/halo. Full six source retained; clean counterpart source reauthoring requested separately. Not integrated."
+}
