@@ -15,19 +15,37 @@ function refreshPins(){pinned.clear();for(const index of activeEnemies){const e=
 function setActiveClasses(classes){combatClass=null;activeClasses.clear();activeEnemies.clear();for(const cls of classes)if(DATA.heroes[cls])activeClasses.add(cls);refreshPins();for(const cls of activeClasses)ensure(cls);}
 function ensure(cls){const a=DATA.heroes[cls];if(!a)return;for(const name of ['reaction','run','jump','dash'])loadBank(a[name]);}
 function warmCombat(cls){if(!DATA.heroes[cls])return;combatClass=cls;refreshPins();for(const index of new Set([...activeClasses,cls])){const a=DATA.heroes[index];ensure(index);for(const key of ['combo0','combo1','combo2','cast'])loadBank(a[key]);}}
-function warmSkill(cls){const a=DATA.heroes[cls];if(a)loadBank(a.cast);}
+function warmSkill(cls){const a=DATA.heroes[cls];if(a)for(const key of ['dash','combo0','combo1','combo2','cast'])loadBank(a[key]);}
 function ensureEnemies(indices){if(indices){activeEnemies.clear();for(const index of indices)if(DATA.enemies[index])activeEnemies.add(index);refreshPins();}for(const e of indices?indices.map(i=>DATA.enemies[i]).filter(Boolean):DATA.enemies){loadBank(e.walk);loadBank(e.attack);}}
 function hasActor(cls){return bankReady(DATA.heroes[cls]?.reaction);}
 function ready(cls=0){const a=DATA.heroes[cls];return !!a&&['reaction','run','jump','dash'].every(k=>bankReady(a[k]));}
 function combatReady(cls=0){return ready(cls)&&['combo0','combo1','combo2','cast'].every(k=>bankReady(DATA.heroes[cls]?.[k]));}
 function preloadAll(){keepAll=true;for(const a of DATA.heroes){for(const [name,b]of Object.entries(a))if(name!=='id')loadBank(b);}for(const u of DATA.ultimates)if(u)load(u.src);ensureEnemies();}
-function animationPhase(p){const duration=p.actionDuration||.4,q=clamp(1-p.at/duration,0,1),contact=clamp((p.impactTime||.13)/duration,.04,.9);return q<contact?q/contact*.5:.5+(q-contact)/(1-contact)*.5;}
+function animationPhase(p){const duration=p.actionDuration||.4,q=clamp(1-p.at/duration,0,1),contact=clamp((p.impactTime||.13)/duration,.04,.9);return q<contact-1e-9?q/contact*.5:.5+Math.max(0,q-contact)/(1-contact)*.5;}
+// Resolve by the executed skill's behavior, never its rearrangeable hotbar slot.
+// These clips already contain the corresponding full-body weapon action.
+function skillPose(p,phase){
+ if(p.action==='rush')return {bank:phase<.5?'dash':'combo0',phase:phase<.5?Math.min(.999,phase*2):phase};
+ if(p.action==='lift'&&p.cls===0)return {bank:'combo1',phase};
+ // Growth spells can share a damage behavior with an unrelated weapon skill
+ // (e.g. Great Sanctuary and Judgment Hammer). Keep their casting identity.
+ if(p.skillCode>6)return {bank:p.skillCode===7&&((p.cls===0&&p.action==='cone')||(p.cls===1&&p.action==='line'))?'combo0':'cast',phase};
+ const index=p.skillIndex;
+ if(p.cls===0&&index===1&&p.action==='cone')return {bank:'combo0',phase};
+ if(p.cls===1&&index===1&&p.action==='line')return {bank:'combo0',phase};
+ if(p.cls===1&&index===2&&p.action==='circle')return {bank:'combo1',phase};
+ if(p.cls===2&&index===2&&p.action==='cone')return {bank:'combo0',phase};
+ if(p.cls===2&&index===3&&p.action==='circle')return {bank:'combo2',phase};
+ if(p.cls===5&&index===1&&p.action==='cone')return {bank:'combo0',phase};
+ if(p.cls===5&&index===2&&p.action==='circle')return {bank:'combo1',phase};
+ return {bank:'cast',phase};
+}
 function frame(p,time){const a=DATA.heroes[p.cls];let bank='reaction',index=Math.floor(time*2)%4,state='idle',rise=0,tilt=0,phase=0,gaitKind='run';const dash=p.dashTime>0?p.dashTime:p.action==='dash'&&p.at>0?p.at:0,jump=p.jump>0?clamp(1-p.jump/.7,0,.999):null;
  if(p.hp<=0){index=7;state='down';}
  else if(dash>0){phase=clamp(1-dash/.22,0,.999);bank='dash';state='dash';if(jump!==null)rise=-Math.sin(jump*Math.PI)*.5;}
  else if(jump!==null){phase=jump;bank='jump';state='jump';rise=-Math.sin(phase*Math.PI)*.5;}
  else if(p.hurt>0){index=p.hurt>.12?5:4;state='hurt';}
- else if(p.at>0&&!['idle','run'].includes(p.action)){phase=animationPhase(p);bank=p.action==='basic'?'combo'+clamp(p.comboStage||0,0,2):'cast';state='attack';}
+ else if(p.at>0&&!['idle','run'].includes(p.action)){phase=animationPhase(p);if(p.action==='basic')bank='combo'+clamp(p.comboStage||0,0,2);else({bank,phase}=skillPose(p,phase));state='attack';}
  else if(p.landing>0){index=6;state='landing';}
  else if(p.action==='run'){gaitKind=gait(p);bank=gaitKind==='walk'&&a?.walk?'walk':'run';phase=runPhase(p,gaitKind);state='run';}
  const clip=a?.[bank];if(bank!=='reaction')index=bank==='run'?runIndex(clip,phase,gaitKind==='walk'):clip?.stops?Math.max(0,clip.stops.findIndex(end=>phase<end)):Math.min((clip?.frames.length||1)-1,Math.floor(phase*(clip?.frames.length||1)));

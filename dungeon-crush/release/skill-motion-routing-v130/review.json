@@ -1,0 +1,104 @@
+{
+  "releaseApproved": false,
+  "scope": "Presentation routing only. Full prior anatomy/paid art/allstates/native release gates remain pending. No new motion PNG or gameplay simulation changes, no APK.",
+  "sourceFiles": [
+    {
+      "file": "app/src/main/assets/actors.js",
+      "sha256": "2f19c42cda75ba04cbc6e8ae8dac75793fa6d2f950100ea814aec4f94e6db9be"
+    },
+    {
+      "file": "tests/combat-timing.test.cjs",
+      "sha256": "a18d2b8cd90f28f397671d872b3ec8d225f4d489965113a4a82a62649856b7d0"
+    },
+    {
+      "file": "tests/skill-motion-presentation.cjs",
+      "sha256": "e7a1edf29de803525b727e5a1986cf0051f971d5ba5a979ce56f96b956313393"
+    },
+    {
+      "file": "tests/run-skill-presentation.test.cjs",
+      "sha256": "3ebafc8945375513146173b6c1b2c06701c4d2e696d87efafdce151b981e3145"
+    }
+  ],
+  "evidence": [
+    {
+      "file": "release/skill-motion-routing-v130/browser-final.log",
+      "sha256": "304b1657507ff2c1a932bc426be21445a0a58061c904c0364bfaf49ece479515"
+    },
+    {
+      "file": "release/skill-motion-routing-v130/node-combat.log",
+      "sha256": "172bbdb59662da89a13b865ecdae10f3e5603d4a0a829bae46d608d52dcce386"
+    },
+    {
+      "file": "release/skill-motion-routing-v130/node-game.log",
+      "sha256": "d4a293ffb11fcdfd476266269eab6efd8e41889a932ffcad8136137c61d55db3"
+    },
+    {
+      "file": "release/skill-motion-routing-v130/node-premium-art.log",
+      "sha256": "21e42ed6e7c6358262b279b7463cad5654b10299679316c5e92f3ba5b48369f0"
+    },
+    {
+      "file": "release/skill-motion-routing-v130/skill-motion-audit.json",
+      "sha256": "981ea9fe8d9557ebae8405aa7e9b2f2650fd0a0c6ce814b402c5d598fb4b2be1"
+    },
+    {
+      "file": "release/skill-motion-routing-v130/skill-motion-base-0.png",
+      "sha256": "5af81e27e4abfcc60998cf659d9e4d2713603104d38fdbb633c975a21d9356a6"
+    },
+    {
+      "file": "release/skill-motion-routing-v130/skill-motion-kael-noel.png",
+      "sha256": "49cce715d06057b7df213f69c2a46dcc20bc95d4effbb38f451b4745ace6fb5b"
+    },
+    {
+      "file": "release/skill-motion-routing-v130/skill-motion-base-1.png",
+      "sha256": "19c20e1173a0e7c1185aefc01233029dc90c172938b4fb82526163a77beec959"
+    },
+    {
+      "file": "release/skill-motion-routing-v130/skill-motion-rin-noel.png",
+      "sha256": "bdf44700ab1ccfcb05bc01044cd3289aa0d14f3e75c85e3882040c1ab2d36057"
+    },
+    {
+      "file": "release/skill-motion-routing-v130/skill-motion-base-2.png",
+      "sha256": "1c2fd38da478da5c18d21ad911c72b6c3c4e301c588eb8996e6f5dfc52623cf8"
+    },
+    {
+      "file": "release/skill-motion-routing-v130/skill-motion-bane-noel.png",
+      "sha256": "71639076b4c05528468ff0e36c5c45e149b981883b3007bf289feeb0cc3cf3ca"
+    },
+    {
+      "file": "release/skill-motion-routing-v130/skill-motion-base-5.png",
+      "sha256": "5ba8ce8d5dc7a2b78207f5d517bde41aa63f0bb35472348cef95e2907f6a4f47"
+    },
+    {
+      "file": "release/skill-motion-routing-v130/skill-motion-elian-noel.png",
+      "sha256": "a3acb53abdd1e1aaa87b1eaac3d58d4249cc61771521751794939cae5fb655f9"
+    },
+    {
+      "file": "release/skill-motion-routing-v130/runfix-gameplay.webm",
+      "sha256": "292b28e4ef0438a51256b13aebc20b7dab12bb4a581249b4f40d89d1c6b5ff7a",
+      "scope": "Existing four-class gameplay regression recording, not a manual all-skill/full-source approval."
+    }
+  ],
+  "nodeContactCases": 132,
+  "nodeGrowthSpellCases": 18,
+  "browserRenders": 1056,
+  "browserGrowthRenders": 8,
+  "appearanceCount": 24,
+  "manualContactBoardsViewed": 8,
+  "knownArtMismatches": [
+    {
+      "id": "bane-noel",
+      "skillCode": 3,
+      "observation": "The existing combo2 contact looks like an extended forward punch, not a clear ground slam. Route tests pass, source trajectory remains unapproved and needs reauthoring."
+    },
+    {
+      "id": "rin-noel",
+      "skillCode": 2,
+      "observation": "The existing combo1 contact is an angled/upward lance extension, less clearly a broad half-moon sweep than the base body. Full source-cycle/trajectory review remains required."
+    }
+  ],
+  "notImplementedByThisPatch": [
+    "True enemy airborne launch/juggle physics; lift currently retains existing stun/hit behavior.",
+    "A new falling-aerial attack clip/trajectory for Rin meteor; existing rush remains horizontal movement and authored dash-to-thrust.",
+    "New independent ultimate animations or semantic fixes to every paid source."
+  ]
+}

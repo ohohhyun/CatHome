@@ -1,0 +1,2 @@
+PASS: 1,056 real basic/outfit skill body renders, rearranged slots, both directions, rush-to-contact, uppercuts/slams/sweeps, exact contact timing, one opaque unwarped body and immutable simulation.
+PASS: four-class acceleration/cruise/brake/reverse/dodge with one body per frame and no opacity strobe, production loading, larger skills, full 1.8s ultimate lifetime and live dead boss/caster cancellation.

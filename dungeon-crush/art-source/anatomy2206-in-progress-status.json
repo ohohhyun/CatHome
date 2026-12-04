@@ -10552,9 +10552,24 @@
         "unchangedF9Failure": "kael/combo0/0 head1.125/confidence0.8503",
         "rejectedPngExclusions": 52
       }
+    },
+    "skillMotionRoutingV130": {
+      "passed": true,
+      "scope": "Code routing/contact synchronization only; not source semantic/anatomy approval.",
+      "nodeContactCases": 132,
+      "nodeGrowthCases": 18,
+      "browserRenders": 1056,
+      "browserGrowthRenders": 8,
+      "manualBoardsViewed": 8,
+      "report": "release/skill-motion-routing-v130/review.json",
+      "knownPaidSemanticMismatches": [
+        "bane-noel groundslam source looks like forward punch",
+        "rin-noel sweep source looks like angled thrust"
+      ]
     }
   },
   "pending": [
+    "Skill-specific weapon trajectory review across paid clips: routing fixed, but BaneNoelslam/RinNoelsweep art mismatches remain. True airborne launch/falling attack are separate unimplemented features, not provided by this routing patch.",
     "V129candidate36/1152gaitheightPASS andnewKAu341sample live runPASS; newK12lowNCC rows have scoped manualsize dispositions, not wholeart approval. Remainingotherpaidhead/manual/style/allstates continue. No productionheroart update or APK.",
     "Fullroster anatomy/style/allstates remainunapproved. Kael/Sera/Bane correctedbasic run leglayouts, Bane12headchecks, candidateheadheight andrealstick pass only scopedgates. R/A/E symmetriclimbidentities mustnot be declaredfailed fromraisedfrontknee/rearboot silhouette alone; source-specific tracing remains.",
     "Remaining24paid HD selection cutouts; six total source/pixel/browser-reviewed cutouts are integrated.",
