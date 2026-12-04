@@ -1,0 +1,30 @@
+{
+  "id": "bane-noel-combat-action2",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 790,
+  "targetAsset": "bane-noel-combat",
+  "offset": 16,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-ec9eeb3e-d452-4b23-9959-e7315ce86a1f.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/bane-noel.png",
+  "approved": false,
+  "rejected": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-dcea1aa5-1d54-4b98-b843-afaac77b0932.png",
+      "sha256": "2b68a6c3c587d890d46f5d2cd97c6b3fc463409f5b0b743edad4d888f9c33d54"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/bane-noel.png",
+      "sha256": "99695a1f0a05115a311dc7afe622a6577722c2f22a2450132c7482b37c604074"
+    }
+  ],
+  "generationInputs": "Exactly preceding8pose sheetV133 plus actual canonical adult portrait.",
+  "repairReason": "Actualfixedphysicalheadpairs show oversizedheads in crouches4/5 and recovery6; head6scale1.15 NCC.7652,4/5scale1.225lowNCC corroborated byviewedpairs. Requestedall8headsminus10percent about eyes with same8body/boots/floor-gloves poses. Allfreshalpha/nativecontacts/guarddensity/head/style/continuity QA required.",
+  "rawSha256": "933c8ae29970bba4bad8561a3e6b808503194b0f55308cfe282dfe7952891b8d",
+  "rawBytes": 2994879
+}

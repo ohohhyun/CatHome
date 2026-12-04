@@ -1,0 +1,422 @@
+{
+  "approved": false,
+  "updatedAt": "2026-12-04T10:52:06.698572+00:00",
+  "candidate": "BaneNoel groundslam V134 retained private, V135 localized repair rejected",
+  "scope": "New semantic groundslam sources only. Not production integration or full costume/anatomy approval. No frame-dependent body fitting.",
+  "sources": [
+    {
+      "version": 132,
+      "metadata": {
+        "file": "art-source/anatomy2206-in-progress-v11/bane-noel-combat-action2-v132.json",
+        "sha256": "90ef500c7812767c534a7cd3fe9fd573d6ff0508478bc6297396acb6b11a68a0"
+      },
+      "original": {
+        "file": "art-source/anatomy2206/incomplete-action-sources/exec-58b91f20-ecb3-48c2-a5d5-1e9d4b083612.png",
+        "sha256": "ab176084ef73b86037e687378700fa660d4565e23af3560283a7f06a226dd9ad",
+        "bytes": 2867434
+      },
+      "actualImageInputs": [
+        {
+          "path": "art-source/anatomy2206-in-progress-v11/guides/bane-noel.png",
+          "sha256": "99695a1f0a05115a311dc7afe622a6577722c2f22a2450132c7482b37c604074"
+        }
+      ],
+      "approved": false,
+      "rejected": true,
+      "rejectionReason": "Actualalpha218..251 overwholecanvas, zero transparentpixels, strict source isolationfails target20/21. Requestedgroundslamstance is visible but no forcedthreshold or runtimepromotion."
+    },
+    {
+      "version": 133,
+      "metadata": {
+        "file": "art-source/anatomy2206-in-progress-v11/bane-noel-combat-action2-v133.json",
+        "sha256": "f000e059a3488cbaa654600440a9cca3e93293769f8f971e308676442c6efb90"
+      },
+      "original": {
+        "file": "art-source/anatomy2206/incomplete-action-sources/exec-dcea1aa5-1d54-4b98-b843-afaac77b0932.png",
+        "sha256": "2b68a6c3c587d890d46f5d2cd97c6b3fc463409f5b0b743edad4d888f9c33d54",
+        "bytes": 2739237
+      },
+      "actualImageInputs": [
+        {
+          "path": "art-source/anatomy2206/incomplete-action-sources/exec-58b91f20-ecb3-48c2-a5d5-1e9d4b083612.png",
+          "sha256": "ab176084ef73b86037e687378700fa660d4565e23af3560283a7f06a226dd9ad"
+        }
+      ],
+      "approved": false,
+      "rejected": true,
+      "rejectionReason": "Native fixedphysical headpairs confirm enlarged skulls in crouches4/5 and recovery6 compared to canonical adult and ownuprights. Sourcehead6highconfidence1.15/.7652; lowNCC4/5 estimates1.225 retained. Groundslam pose/contact proof was scoped, not fullartapproval."
+    },
+    {
+      "version": 134,
+      "metadata": {
+        "file": "art-source/anatomy2206-in-progress-v11/bane-noel-combat-action2-v134.json",
+        "sha256": "daa368b9fa91747193dc065a1182d08ef9bbd46e6eb645835cb0f388819f7533"
+      },
+      "original": {
+        "file": "art-source/anatomy2206/incomplete-action-sources/exec-ec9eeb3e-d452-4b23-9959-e7315ce86a1f.png",
+        "sha256": "933c8ae29970bba4bad8561a3e6b808503194b0f55308cfe282dfe7952891b8d",
+        "bytes": 2994879
+      },
+      "actualImageInputs": [
+        {
+          "path": "art-source/anatomy2206/incomplete-action-sources/exec-dcea1aa5-1d54-4b98-b843-afaac77b0932.png",
+          "sha256": "2b68a6c3c587d890d46f5d2cd97c6b3fc463409f5b0b743edad4d888f9c33d54"
+        },
+        {
+          "path": "art-source/anatomy2206-in-progress-v11/guides/bane-noel.png",
+          "sha256": "99695a1f0a05115a311dc7afe622a6577722c2f22a2450132c7482b37c604074"
+        }
+      ],
+      "approved": false,
+      "rejected": false,
+      "rejectionReason": null
+    },
+    {
+      "version": 135,
+      "metadata": {
+        "file": "art-source/anatomy2206-in-progress-v11/bane-noel-combat-action2-v135.json",
+        "sha256": "4f480f542d21a9376b85a493cd95b95c62189fa75e4e7f00a53ffe3776a988b4"
+      },
+      "original": {
+        "file": "art-source/anatomy2206/incomplete-action-sources/exec-0786ea92-69a0-4a14-b75d-51015f951306.png",
+        "sha256": "c895dd6ebb343991736607c04fc9babf298003044ed826b2f1d3551607b1cac7",
+        "bytes": 2769448
+      },
+      "actualImageInputs": [
+        {
+          "path": "art-source/anatomy2206/incomplete-action-sources/exec-ec9eeb3e-d452-4b23-9959-e7315ce86a1f.png",
+          "sha256": "933c8ae29970bba4bad8561a3e6b808503194b0f55308cfe282dfe7952891b8d"
+        },
+        {
+          "path": "art-source/anatomy2206-in-progress-v11/guides/bane-noel.png",
+          "sha256": "99695a1f0a05115a311dc7afe622a6577722c2f22a2450132c7482b37c604074"
+        }
+      ],
+      "approved": false,
+      "rejected": true,
+      "rejectionReason": "Localized head repair did not resolve the crouching impact head4: viewed fixed-physical head pair still visibly oversized; diagnostic1.175/NCC.6102 retained as low-confidence flag, not sole grounds for rejection. Unrequested head6changed and flagged as well. Ground contact alone is insufficient. Do not package this attempted repair."
+    }
+  ],
+  "evidence": [
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/v133-bane-noel-slam-audit.json",
+      "sha256": "ca338746544f8bf50b17ce09a61344e050b9796956b59e37972a3d4b3727e1f4",
+      "bytes": 26433
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/v133-bane-noel-slam-head-pairs.png",
+      "sha256": "3ad2087a738407d3ce1873eb6be12217936dc368b29506c8e60f88d3f0ff8077",
+      "bytes": 489546
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/review-bane-noel-slam-v133.py",
+      "sha256": "1f9ce9be7d415bda14d47336fe81e9eec084bcb02c8d19c2502b6b13d1f78763",
+      "bytes": 1416
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/audit-bane-noel-slam-v133.py",
+      "sha256": "152102c8c121fb0cb434a6cb15acc858ba374e289a1dac73775c5ed0c3dd69f6",
+      "bytes": 4645
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/v134-bane-noel-slam-audit.json",
+      "sha256": "df5ce47058c919d3e3b67608a6b95f8e7b1e5da67c4deb61170eaf3c17f27686",
+      "bytes": 26404
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/v134-bane-noel-slam-head-pairs.png",
+      "sha256": "e117c89789dfb98755978ff3238ea7e5708313dbd00a72d8fa75c0fa6043604c",
+      "bytes": 489794
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/review-bane-noel-slam-v134.py",
+      "sha256": "22af1fb5d5ddef90edf4dfc3775f1c5e9a615ac42e10bdd50dbe7b21dbe5defe",
+      "bytes": 1416
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/audit-bane-noel-slam-v134.py",
+      "sha256": "00ffeb19e52134d71c67ceba5802ed7cb5bd0fc631e97919f9db37195514b7d0",
+      "bytes": 4645
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/v135-bane-noel-slam-audit.json",
+      "sha256": "c42f8de839586ba04f200efe95c74e40838628ea89a42e4eadbe55b07848e793",
+      "bytes": 26428
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/v135-bane-noel-slam-head-pairs.png",
+      "sha256": "4ac44e8d52062d20a9592fa445c89587a5248aec7601479f35e165bb9e87083a",
+      "bytes": 492656
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/review-bane-noel-slam-v135.py",
+      "sha256": "036aee84b7072908b2396a2676499fd2be2ced24ed15b57567d990504129e599",
+      "bytes": 1416
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/audit-bane-noel-slam-v135.py",
+      "sha256": "e4c46c0ef0b7d6365c3d01f1b5c2903a507d40ac4d86089fce0af55b8fad4799",
+      "bytes": 4645
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/v133-bane-noel-slam-native-0.png",
+      "sha256": "5a4b8b74d873de8dff019f15d388b964c88d3639ec4abe7ffc3bf8d1cdb05dec",
+      "bytes": 810109
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/v133-bane-noel-slam-native-1.png",
+      "sha256": "bfdd7edbde6b158194ce8308c13eced6ddae576f25679d932887d00d7f4665ea",
+      "bytes": 754901
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/v133-bane-noel-slam-contact-proposals.png",
+      "sha256": "786cdd4d248cf27dc30a11b9a5d4f179876bf73ddedec8e42ee67c1dc43a0afa",
+      "bytes": 258500
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/v134-bane-noel-slam-native-0.png",
+      "sha256": "05c0b5a7730ea1518a66bf162c8d26b99b11f61dfe9501c3276bf4f87a7217e5",
+      "bytes": 823663
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/v134-bane-noel-slam-native-1.png",
+      "sha256": "049d10f4c4709b9584b1e4c7de15b8e75b6b1fb598f9ad96d6b3a9f58c2133a0",
+      "bytes": 756762
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/v134-bane-noel-slam-contact-proposals.png",
+      "sha256": "481eb1af0e6da25982c21bf97dac05a1d6bba3965b89b6d92153c66b2271572a",
+      "bytes": 252383
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/bane-noel-pack-v132.log",
+      "sha256": "e04ad73b12f6cd98ac3a6bd6293609567f4b24d81cf78738717c494a50088555",
+      "bytes": 521
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/bane-noel-pack-v134.log",
+      "sha256": "25c49c4969b4d6cc9b0f7ec7968f3fa56eb7d182e94c9f062384cfa6afd5142d",
+      "bytes": 66
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/bane-noel-pack-v135.log",
+      "sha256": "b1042bdcab6f7f42d87b17417e77ae5938540fc535c57de540f4891498599515",
+      "bytes": 66
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/bane-noel-restore-v134.log",
+      "sha256": "25c49c4969b4d6cc9b0f7ec7968f3fa56eb7d182e94c9f062384cfa6afd5142d",
+      "bytes": 66
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/bane-noel-audit-v134.log",
+      "sha256": "7c2f42d2c6af1b829af7780c867aac08d6159ab4d1bb87930ce6775789393f3d",
+      "bytes": 499
+    },
+    {
+      "file": "art-source/anatomy2206-bane-slam-v135-evidence/bane-noel-audit-v135.log",
+      "sha256": "df9c8c327252a1d85eec78fc8adcb7883e0d2b209ebeddc3d8c13e7166a7481e",
+      "bytes": 494
+    }
+  ],
+  "privatePackedSha256": "e88c4b5863fb865ea16501b448fda819ea1f502685b814ed9ef6f32c981c0ab1",
+  "nativeReview": {
+    "v133BodyPagesViewed": 2,
+    "v134BodyPagesViewed": 2,
+    "v133AndV134HeadPairsViewed": true,
+    "v135HeadPairsViewed": true,
+    "contactBoardsViewed": true,
+    "canonicalBootSole": 1420,
+    "canonicalBootViewedAt4x": true,
+    "guardUnits": [
+      526.3343597949391,
+      525.1309046984347
+    ],
+    "bootSoles": [
+      490,
+      462,
+      500,
+      434,
+      330,
+      346,
+      444,
+      491
+    ],
+    "contactOnly": [
+      {
+        "frame": 4,
+        "boot": 330,
+        "gauntlet": 328,
+        "difference": -2
+      },
+      {
+        "frame": 5,
+        "boot": 346,
+        "gauntlet": 336,
+        "difference": -10
+      }
+    ],
+    "headRows": [
+      {
+        "bank": "combo0",
+        "frame": 0,
+        "score": 0.8206,
+        "scale": 1.0,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 526.3343597949391,
+        "match": [
+          148,
+          61,
+          57,
+          55
+        ],
+        "anchorErrorWorld": 0.5923,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 1,
+        "score": 0.7188,
+        "scale": 0.975,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 526.3343597949391,
+        "match": [
+          165,
+          60,
+          56,
+          54
+        ],
+        "anchorErrorWorld": 0.5762,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo0",
+        "frame": 2,
+        "score": 0.7522,
+        "scale": 0.925,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 526.3343597949391,
+        "match": [
+          177,
+          97,
+          53,
+          51
+        ],
+        "anchorErrorWorld": 0.4299,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 3,
+        "score": 0.6739,
+        "scale": 1.125,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 526.3343597949391,
+        "match": [
+          195,
+          65,
+          64,
+          62
+        ],
+        "anchorErrorWorld": 1.3808,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo0",
+        "frame": 4,
+        "score": 0.5985,
+        "scale": 1.15,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 526.3343597949391,
+        "match": [
+          211,
+          63,
+          66,
+          70
+        ],
+        "anchorErrorWorld": 2.4845,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo0",
+        "frame": 5,
+        "score": 0.5964,
+        "scale": 1.075,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 526.3343597949391,
+        "match": [
+          198,
+          65,
+          61,
+          59
+        ],
+        "anchorErrorWorld": 1.4321,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo0",
+        "frame": 6,
+        "score": 0.7648,
+        "scale": 1.05,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 526.3343597949391,
+        "match": [
+          179,
+          61,
+          60,
+          58
+        ],
+        "anchorErrorWorld": 1.5475,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 7,
+        "score": 0.822,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 526.3343597949391,
+        "match": [
+          147,
+          61,
+          58,
+          56
+        ],
+        "anchorErrorWorld": 0.3792,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      }
+    ],
+    "automaticHeadManualFlagsRetained": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "anatomyApproved": false,
+    "styleTransitionsApproved": false
+  },
+  "matte": "Standard unchanged color-aware-v2 extraction only. V132 isolation failed. V134 raw alpha min25 itself is not approval: standard component isolation and extracted native fur/body edges were examined. No forced cutoff/painting/warp.",
+  "remaining": [
+    "V134crouch/downstroke head size/angle needs further manual measurement/repair; automatic low-confidence flags remain.",
+    "Verify all source-to-source boundaries, full attack timeline and other24combat poses; source-specific physical calibration has not been integrated.",
+    "RinNoel horizontal sweep and otherpaid skill trajectories, remaining24HDselection and full roster tasks remain."
+  ],
+  "runtimeGameplayPromoted": false,
+  "apkBuilt": false
+}

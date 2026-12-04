@@ -1,0 +1,7 @@
+PASS: 1,056 real basic/outfit skill body renders, rearranged slots, both directions, rush-to-contact, uppercuts/slams/sweeps, exact contact timing, one opaque unwarped body and immutable simulation.
+page.evaluate: Error: Airborne source pixels grew, stretched, clipped or ghosted 2/-1
+    at eval (eval at evaluate (:290:30), <anonymous>:8:116)
+    at UtilityScript.evaluate (<anonymous>:292:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at module.exports (/workspace/work/CatHome/dungeon-crush/tests/launch-rendering.cjs:8:14)
+    at async /workspace/work/CatHome/dungeon-crush/tests/run-skill-presentation.test.cjs:15:53

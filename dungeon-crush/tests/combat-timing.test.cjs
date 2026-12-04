@@ -34,4 +34,5 @@ for(let cls=0;cls<6;cls++)for(const code of [7,8,9]){
  const expected=code===7&&(cls===0||cls===1)||code===8&&cls===1?'combo0':'cast';assert.equal(A.frame(p,0).bank,expected,'growth spells sharing an old behavior keep their actual casting identity');
 }
 {const p={...arena().players[0],action:'lift',skillIndex:2,at:.2,actionDuration:.5,impactTime:.13};assert.equal(A.frame({...p,hp:0},0).state,'down');assert.equal(A.frame({...p,hurt:.2},0).state,'hurt');assert.equal(A.frame({...p,dashTime:.1},0).state,'dash');}
+require('./launch-physics.cjs');
 console.log('PASS: delayed single strikes and muzzle release, three-stage hold combo, released-tap buffer, dodge cancellation, one-time resources, continuous skill rush, contact feedback, split-damage two-barrel finisher and deterministic pending/buffer snapshots; '+skillPoses+' base/outfit skill poses resolve to distinct authored uppercuts, ground slams, sweeps and rush/contact clips on rearranged slots in both directions.');

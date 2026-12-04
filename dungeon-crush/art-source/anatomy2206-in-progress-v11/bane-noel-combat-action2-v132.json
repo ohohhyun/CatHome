@@ -1,0 +1,27 @@
+{
+  "id": "bane-noel-combat-action2",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 770,
+  "targetAsset": "bane-noel-combat",
+  "offset": 16,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-58b91f20-ecb3-48c2-a5d5-1e9d4b083612.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/bane-noel.png",
+  "approved": false,
+  "rejected": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/bane-noel.png",
+      "sha256": "99695a1f0a05115a311dc7afe622a6577722c2f22a2450132c7482b37c604074"
+    }
+  ],
+  "generationInputs": "Single actual canonical adult BaneNoel painting. No incorrect old generic punch guide or old chibi source input.",
+  "repairReason": "V130 actualcontact source semantic defect: combo2 is forwardpunch not groundslam. Requested8 adultposes neutral\u2192fistsabovehead\u2192DOWNWARDswing\u2192bothgloves on boot baseline4/5\u2192recover\u2192sameupright7. Actualnewfullbody/contact/head/cell-edges/physicalguarddensity/style/continuousmotion QA pending; not runtime integrated.",
+  "rawSha256": "ab176084ef73b86037e687378700fa660d4565e23af3560283a7f06a226dd9ad",
+  "rawBytes": 2867434,
+  "rejectionReason": "Actualalpha218..251 overwholecanvas, zero transparentpixels, strict source isolationfails target20/21. Requestedgroundslamstance is visible but no forcedthreshold or runtimepromotion."
+}

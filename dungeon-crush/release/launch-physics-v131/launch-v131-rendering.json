@@ -1,0 +1,3327 @@
+{
+  "passed": true,
+  "appearances": 92,
+  "renders": 368,
+  "scope": "Actual source crop, uniform body matrix and exact independent native-Canvas reference at0/98height, both directions, plus10percent enlargement negative control. Not source anatomy or authored airborne-pose quality approval. Boss sheets are renderer coverage only; simulation forbids boss launch.",
+  "rasterOracle": "Same source at final world transform; no pixel threshold relaxation. A shifted already-resampled bitmap was rejected as the oracle after an independent Chromium edge-rounding reproduction.",
+  "audit": [
+    {
+      "index": 0,
+      "id": "knight",
+      "dir": -1,
+      "z": 0,
+      "opaque": 26649,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 0,
+      "id": "knight",
+      "dir": -1,
+      "z": 98,
+      "opaque": 26649,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 0,
+      "id": "knight",
+      "dir": 1,
+      "z": 0,
+      "opaque": 26649,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 0,
+      "id": "knight",
+      "dir": 1,
+      "z": 98,
+      "opaque": 26649,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 1,
+      "id": "caster",
+      "dir": -1,
+      "z": 0,
+      "opaque": 22208,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 1,
+      "id": "caster",
+      "dir": -1,
+      "z": 98,
+      "opaque": 22208,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 1,
+      "id": "caster",
+      "dir": 1,
+      "z": 0,
+      "opaque": 22208,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 1,
+      "id": "caster",
+      "dir": 1,
+      "z": 98,
+      "opaque": 22208,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 2,
+      "id": "brute",
+      "dir": -1,
+      "z": 0,
+      "opaque": 36166,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 2,
+      "id": "brute",
+      "dir": -1,
+      "z": 98,
+      "opaque": 36166,
+      "roundingControl": {
+        "independentRawCanvasShiftComparison": true,
+        "shiftedBaselineDifferentPixels": 121,
+        "differentBytes": 247,
+        "maxChannelDifference": 7
+      },
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 2,
+      "id": "brute",
+      "dir": 1,
+      "z": 0,
+      "opaque": 36166,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 2,
+      "id": "brute",
+      "dir": 1,
+      "z": 98,
+      "opaque": 36166,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 3,
+      "id": "boss",
+      "dir": -1,
+      "z": 0,
+      "opaque": 35247,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 3,
+      "id": "boss",
+      "dir": -1,
+      "z": 98,
+      "opaque": 35247,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 3,
+      "id": "boss",
+      "dir": 1,
+      "z": 0,
+      "opaque": 35247,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 3,
+      "id": "boss",
+      "dir": 1,
+      "z": 98,
+      "opaque": 35247,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 4,
+      "id": "automaton",
+      "dir": -1,
+      "z": 0,
+      "opaque": 44123,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 4,
+      "id": "automaton",
+      "dir": -1,
+      "z": 98,
+      "opaque": 44123,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 4,
+      "id": "automaton",
+      "dir": 1,
+      "z": 0,
+      "opaque": 44123,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 4,
+      "id": "automaton",
+      "dir": 1,
+      "z": 98,
+      "opaque": 44123,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 5,
+      "id": "thornwolf",
+      "dir": -1,
+      "z": 0,
+      "opaque": 70623,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 5,
+      "id": "thornwolf",
+      "dir": -1,
+      "z": 98,
+      "opaque": 70623,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 5,
+      "id": "thornwolf",
+      "dir": 1,
+      "z": 0,
+      "opaque": 70623,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 5,
+      "id": "thornwolf",
+      "dir": 1,
+      "z": 98,
+      "opaque": 70623,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 6,
+      "id": "sandscorpion",
+      "dir": -1,
+      "z": 0,
+      "opaque": 45134,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 6,
+      "id": "sandscorpion",
+      "dir": -1,
+      "z": 98,
+      "opaque": 45134,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 6,
+      "id": "sandscorpion",
+      "dir": 1,
+      "z": 0,
+      "opaque": 45134,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 6,
+      "id": "sandscorpion",
+      "dir": 1,
+      "z": 98,
+      "opaque": 45134,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 7,
+      "id": "drownedwraith",
+      "dir": -1,
+      "z": 0,
+      "opaque": 28974,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 7,
+      "id": "drownedwraith",
+      "dir": -1,
+      "z": 98,
+      "opaque": 28974,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 7,
+      "id": "drownedwraith",
+      "dir": 1,
+      "z": 0,
+      "opaque": 28974,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 7,
+      "id": "drownedwraith",
+      "dir": 1,
+      "z": 98,
+      "opaque": 28974,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 8,
+      "id": "runepuppet",
+      "dir": -1,
+      "z": 0,
+      "opaque": 28577,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 8,
+      "id": "runepuppet",
+      "dir": -1,
+      "z": 98,
+      "opaque": 28577,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 8,
+      "id": "runepuppet",
+      "dir": 1,
+      "z": 0,
+      "opaque": 28577,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 8,
+      "id": "runepuppet",
+      "dir": 1,
+      "z": 98,
+      "opaque": 28577,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 9,
+      "id": "forgewarden",
+      "dir": -1,
+      "z": 0,
+      "opaque": 42124,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 9,
+      "id": "forgewarden",
+      "dir": -1,
+      "z": 98,
+      "opaque": 42124,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 9,
+      "id": "forgewarden",
+      "dir": 1,
+      "z": 0,
+      "opaque": 42124,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 9,
+      "id": "forgewarden",
+      "dir": 1,
+      "z": 98,
+      "opaque": 42124,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 10,
+      "id": "thornqueen",
+      "dir": -1,
+      "z": 0,
+      "opaque": 34159,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 10,
+      "id": "thornqueen",
+      "dir": -1,
+      "z": 98,
+      "opaque": 34159,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 10,
+      "id": "thornqueen",
+      "dir": 1,
+      "z": 0,
+      "opaque": 34159,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 10,
+      "id": "thornqueen",
+      "dir": 1,
+      "z": 98,
+      "opaque": 34159,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 11,
+      "id": "crystalcolossus",
+      "dir": -1,
+      "z": 0,
+      "opaque": 44832,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 11,
+      "id": "crystalcolossus",
+      "dir": -1,
+      "z": 98,
+      "opaque": 44832,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 11,
+      "id": "crystalcolossus",
+      "dir": 1,
+      "z": 0,
+      "opaque": 44832,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 11,
+      "id": "crystalcolossus",
+      "dir": 1,
+      "z": 98,
+      "opaque": 44832,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 12,
+      "id": "tideking",
+      "dir": -1,
+      "z": 0,
+      "opaque": 36859,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 12,
+      "id": "tideking",
+      "dir": -1,
+      "z": 98,
+      "opaque": 36859,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 12,
+      "id": "tideking",
+      "dir": 1,
+      "z": 0,
+      "opaque": 36859,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 12,
+      "id": "tideking",
+      "dir": 1,
+      "z": 98,
+      "opaque": 36859,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 13,
+      "id": "stormharpy",
+      "dir": -1,
+      "z": 0,
+      "opaque": 36168,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 13,
+      "id": "stormharpy",
+      "dir": -1,
+      "z": 98,
+      "opaque": 36168,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 13,
+      "id": "stormharpy",
+      "dir": 1,
+      "z": 0,
+      "opaque": 36168,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 13,
+      "id": "stormharpy",
+      "dir": 1,
+      "z": 98,
+      "opaque": 36168,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 14,
+      "id": "chronoscribe",
+      "dir": -1,
+      "z": 0,
+      "opaque": 32405,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 14,
+      "id": "chronoscribe",
+      "dir": -1,
+      "z": 98,
+      "opaque": 32405,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 14,
+      "id": "chronoscribe",
+      "dir": 1,
+      "z": 0,
+      "opaque": 32405,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 14,
+      "id": "chronoscribe",
+      "dir": 1,
+      "z": 98,
+      "opaque": 32405,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 15,
+      "id": "eclipseruler",
+      "dir": -1,
+      "z": 0,
+      "opaque": 38242,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 15,
+      "id": "eclipseruler",
+      "dir": -1,
+      "z": 98,
+      "opaque": 38242,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 15,
+      "id": "eclipseruler",
+      "dir": 1,
+      "z": 0,
+      "opaque": 38242,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 15,
+      "id": "eclipseruler",
+      "dir": 1,
+      "z": 98,
+      "opaque": 38242,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 16,
+      "id": "ash-acolyte",
+      "dir": -1,
+      "z": 0,
+      "opaque": 22885,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 16,
+      "id": "ash-acolyte",
+      "dir": -1,
+      "z": 98,
+      "opaque": 22885,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 16,
+      "id": "ash-acolyte",
+      "dir": 1,
+      "z": 0,
+      "opaque": 22885,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 16,
+      "id": "ash-acolyte",
+      "dir": 1,
+      "z": 98,
+      "opaque": 22885,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 17,
+      "id": "sanctum-judge",
+      "dir": -1,
+      "z": 0,
+      "opaque": 33264,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 17,
+      "id": "sanctum-judge",
+      "dir": -1,
+      "z": 98,
+      "opaque": 33264,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 17,
+      "id": "sanctum-judge",
+      "dir": 1,
+      "z": 0,
+      "opaque": 33264,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 17,
+      "id": "sanctum-judge",
+      "dir": 1,
+      "z": 98,
+      "opaque": 33264,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 18,
+      "id": "ash-hound",
+      "dir": -1,
+      "z": 0,
+      "opaque": 44903,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 18,
+      "id": "ash-hound",
+      "dir": -1,
+      "z": 98,
+      "opaque": 44903,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 18,
+      "id": "ash-hound",
+      "dir": 1,
+      "z": 0,
+      "opaque": 44903,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 18,
+      "id": "ash-hound",
+      "dir": 1,
+      "z": 98,
+      "opaque": 44903,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 19,
+      "id": "fallen-sentinel",
+      "dir": -1,
+      "z": 0,
+      "opaque": 41085,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 19,
+      "id": "fallen-sentinel",
+      "dir": -1,
+      "z": 98,
+      "opaque": 41085,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 19,
+      "id": "fallen-sentinel",
+      "dir": 1,
+      "z": 0,
+      "opaque": 41085,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 19,
+      "id": "fallen-sentinel",
+      "dir": 1,
+      "z": 98,
+      "opaque": 41085,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 20,
+      "id": "bolt-drone",
+      "dir": -1,
+      "z": 0,
+      "opaque": 26889,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 20,
+      "id": "bolt-drone",
+      "dir": -1,
+      "z": 98,
+      "opaque": 26889,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 20,
+      "id": "bolt-drone",
+      "dir": 1,
+      "z": 0,
+      "opaque": 26889,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 20,
+      "id": "bolt-drone",
+      "dir": 1,
+      "z": 98,
+      "opaque": 26889,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 21,
+      "id": "steam-jailer",
+      "dir": -1,
+      "z": 0,
+      "opaque": 45259,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 21,
+      "id": "steam-jailer",
+      "dir": -1,
+      "z": 98,
+      "opaque": 45259,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 21,
+      "id": "steam-jailer",
+      "dir": 1,
+      "z": 0,
+      "opaque": 45259,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 21,
+      "id": "steam-jailer",
+      "dir": 1,
+      "z": 98,
+      "opaque": 45259,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 22,
+      "id": "foundry-salamander",
+      "dir": -1,
+      "z": 0,
+      "opaque": 47915,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 22,
+      "id": "foundry-salamander",
+      "dir": -1,
+      "z": 98,
+      "opaque": 47915,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 22,
+      "id": "foundry-salamander",
+      "dir": 1,
+      "z": 0,
+      "opaque": 47915,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 22,
+      "id": "foundry-salamander",
+      "dir": 1,
+      "z": 98,
+      "opaque": 47915,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 23,
+      "id": "furnace-serpent",
+      "dir": -1,
+      "z": 0,
+      "opaque": 61585,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 23,
+      "id": "furnace-serpent",
+      "dir": -1,
+      "z": 98,
+      "opaque": 61585,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 23,
+      "id": "furnace-serpent",
+      "dir": 1,
+      "z": 0,
+      "opaque": 61585,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 23,
+      "id": "furnace-serpent",
+      "dir": 1,
+      "z": 98,
+      "opaque": 61585,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 24,
+      "id": "mushroom-shaman",
+      "dir": -1,
+      "z": 0,
+      "opaque": 37173,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 24,
+      "id": "mushroom-shaman",
+      "dir": -1,
+      "z": 98,
+      "opaque": 37173,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 24,
+      "id": "mushroom-shaman",
+      "dir": 1,
+      "z": 0,
+      "opaque": 37173,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 24,
+      "id": "mushroom-shaman",
+      "dir": 1,
+      "z": 98,
+      "opaque": 37173,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 25,
+      "id": "vine-warden",
+      "dir": -1,
+      "z": 0,
+      "opaque": 32900,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 25,
+      "id": "vine-warden",
+      "dir": -1,
+      "z": 98,
+      "opaque": 32900,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 25,
+      "id": "vine-warden",
+      "dir": 1,
+      "z": 0,
+      "opaque": 32900,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 25,
+      "id": "vine-warden",
+      "dir": 1,
+      "z": 98,
+      "opaque": 32900,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 26,
+      "id": "bark-archer",
+      "dir": -1,
+      "z": 0,
+      "opaque": 15543,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 26,
+      "id": "bark-archer",
+      "dir": -1,
+      "z": 98,
+      "opaque": 15543,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 26,
+      "id": "bark-archer",
+      "dir": 1,
+      "z": 0,
+      "opaque": 15543,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 26,
+      "id": "bark-archer",
+      "dir": 1,
+      "z": 98,
+      "opaque": 15543,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 27,
+      "id": "moon-spider",
+      "dir": -1,
+      "z": 0,
+      "opaque": 35497,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 27,
+      "id": "moon-spider",
+      "dir": -1,
+      "z": 98,
+      "opaque": 35497,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 27,
+      "id": "moon-spider",
+      "dir": 1,
+      "z": 0,
+      "opaque": 35497,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 27,
+      "id": "moon-spider",
+      "dir": 1,
+      "z": 98,
+      "opaque": 35497,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 28,
+      "id": "dune-raider",
+      "dir": -1,
+      "z": 0,
+      "opaque": 33643,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 28,
+      "id": "dune-raider",
+      "dir": -1,
+      "z": 98,
+      "opaque": 33643,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 28,
+      "id": "dune-raider",
+      "dir": 1,
+      "z": 0,
+      "opaque": 33643,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 28,
+      "id": "dune-raider",
+      "dir": 1,
+      "z": 98,
+      "opaque": 33643,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 29,
+      "id": "obsidian-manticore",
+      "dir": -1,
+      "z": 0,
+      "opaque": 64011,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 29,
+      "id": "obsidian-manticore",
+      "dir": -1,
+      "z": 98,
+      "opaque": 64011,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 29,
+      "id": "obsidian-manticore",
+      "dir": 1,
+      "z": 0,
+      "opaque": 64011,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 29,
+      "id": "obsidian-manticore",
+      "dir": 1,
+      "z": 98,
+      "opaque": 64011,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 30,
+      "id": "mirror-gargoyle",
+      "dir": -1,
+      "z": 0,
+      "opaque": 47050,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 30,
+      "id": "mirror-gargoyle",
+      "dir": -1,
+      "z": 98,
+      "opaque": 47050,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 30,
+      "id": "mirror-gargoyle",
+      "dir": 1,
+      "z": 0,
+      "opaque": 47050,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 30,
+      "id": "mirror-gargoyle",
+      "dir": 1,
+      "z": 98,
+      "opaque": 47050,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 31,
+      "id": "glass-pharaoh",
+      "dir": -1,
+      "z": 0,
+      "opaque": 33936,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 31,
+      "id": "glass-pharaoh",
+      "dir": -1,
+      "z": 98,
+      "opaque": 33936,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 31,
+      "id": "glass-pharaoh",
+      "dir": 1,
+      "z": 0,
+      "opaque": 33936,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 31,
+      "id": "glass-pharaoh",
+      "dir": 1,
+      "z": 98,
+      "opaque": 33936,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 32,
+      "id": "drowned-marauder",
+      "dir": -1,
+      "z": 0,
+      "opaque": 30664,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 32,
+      "id": "drowned-marauder",
+      "dir": -1,
+      "z": 98,
+      "opaque": 30664,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 32,
+      "id": "drowned-marauder",
+      "dir": 1,
+      "z": 0,
+      "opaque": 30664,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 32,
+      "id": "drowned-marauder",
+      "dir": 1,
+      "z": 98,
+      "opaque": 30664,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 33,
+      "id": "anchor-executioner",
+      "dir": -1,
+      "z": 0,
+      "opaque": 51242,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 33,
+      "id": "anchor-executioner",
+      "dir": -1,
+      "z": 98,
+      "opaque": 51242,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 33,
+      "id": "anchor-executioner",
+      "dir": 1,
+      "z": 0,
+      "opaque": 51242,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 33,
+      "id": "anchor-executioner",
+      "dir": 1,
+      "z": 98,
+      "opaque": 51242,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 34,
+      "id": "lantern-jelly",
+      "dir": -1,
+      "z": 0,
+      "opaque": 25729,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 34,
+      "id": "lantern-jelly",
+      "dir": -1,
+      "z": 98,
+      "opaque": 25729,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 34,
+      "id": "lantern-jelly",
+      "dir": 1,
+      "z": 0,
+      "opaque": 25729,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 34,
+      "id": "lantern-jelly",
+      "dir": 1,
+      "z": 98,
+      "opaque": 25729,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 35,
+      "id": "abyss-leviathan",
+      "dir": -1,
+      "z": 0,
+      "opaque": 41091,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 35,
+      "id": "abyss-leviathan",
+      "dir": -1,
+      "z": 98,
+      "opaque": 41091,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 35,
+      "id": "abyss-leviathan",
+      "dir": 1,
+      "z": 0,
+      "opaque": 41091,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 35,
+      "id": "abyss-leviathan",
+      "dir": 1,
+      "z": 98,
+      "opaque": 41091,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 36,
+      "id": "clockwing-scout",
+      "dir": -1,
+      "z": 0,
+      "opaque": 31265,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 36,
+      "id": "clockwing-scout",
+      "dir": -1,
+      "z": 98,
+      "opaque": 31265,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 36,
+      "id": "clockwing-scout",
+      "dir": 1,
+      "z": 0,
+      "opaque": 31265,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 36,
+      "id": "clockwing-scout",
+      "dir": 1,
+      "z": 98,
+      "opaque": 31265,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 37,
+      "id": "thunder-drake",
+      "dir": -1,
+      "z": 0,
+      "opaque": 39005,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 37,
+      "id": "thunder-drake",
+      "dir": -1,
+      "z": 98,
+      "opaque": 39005,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 37,
+      "id": "thunder-drake",
+      "dir": 1,
+      "z": 0,
+      "opaque": 39005,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 37,
+      "id": "thunder-drake",
+      "dir": 1,
+      "z": 98,
+      "opaque": 39005,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 38,
+      "id": "storm-elemental",
+      "dir": -1,
+      "z": 0,
+      "opaque": 33915,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 38,
+      "id": "storm-elemental",
+      "dir": -1,
+      "z": 98,
+      "opaque": 33915,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 38,
+      "id": "storm-elemental",
+      "dir": 1,
+      "z": 0,
+      "opaque": 33915,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 38,
+      "id": "storm-elemental",
+      "dir": 1,
+      "z": 98,
+      "opaque": 33915,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 39,
+      "id": "tempest-valkyrie",
+      "dir": -1,
+      "z": 0,
+      "opaque": 38241,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 39,
+      "id": "tempest-valkyrie",
+      "dir": -1,
+      "z": 98,
+      "opaque": 38240,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 39,
+      "id": "tempest-valkyrie",
+      "dir": 1,
+      "z": 0,
+      "opaque": 38241,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 39,
+      "id": "tempest-valkyrie",
+      "dir": 1,
+      "z": 98,
+      "opaque": 38240,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 40,
+      "id": "living-quill",
+      "dir": -1,
+      "z": 0,
+      "opaque": 35937,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 40,
+      "id": "living-quill",
+      "dir": -1,
+      "z": 98,
+      "opaque": 35937,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 40,
+      "id": "living-quill",
+      "dir": 1,
+      "z": 0,
+      "opaque": 35937,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 40,
+      "id": "living-quill",
+      "dir": 1,
+      "z": 98,
+      "opaque": 35937,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 41,
+      "id": "hourglass-golem",
+      "dir": -1,
+      "z": 0,
+      "opaque": 37868,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 41,
+      "id": "hourglass-golem",
+      "dir": -1,
+      "z": 98,
+      "opaque": 37868,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 41,
+      "id": "hourglass-golem",
+      "dir": 1,
+      "z": 0,
+      "opaque": 37868,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 41,
+      "id": "hourglass-golem",
+      "dir": 1,
+      "z": 98,
+      "opaque": 37868,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 42,
+      "id": "book-wisp",
+      "dir": -1,
+      "z": 0,
+      "opaque": 42304,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 42,
+      "id": "book-wisp",
+      "dir": -1,
+      "z": 98,
+      "opaque": 42304,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 42,
+      "id": "book-wisp",
+      "dir": 1,
+      "z": 0,
+      "opaque": 42304,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 42,
+      "id": "book-wisp",
+      "dir": 1,
+      "z": 98,
+      "opaque": 42304,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 43,
+      "id": "grimoire-devourer",
+      "dir": -1,
+      "z": 0,
+      "opaque": 48500,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 43,
+      "id": "grimoire-devourer",
+      "dir": -1,
+      "z": 98,
+      "opaque": 48500,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 43,
+      "id": "grimoire-devourer",
+      "dir": 1,
+      "z": 0,
+      "opaque": 48500,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 43,
+      "id": "grimoire-devourer",
+      "dir": 1,
+      "z": 98,
+      "opaque": 48500,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 44,
+      "id": "eclipse-reaper",
+      "dir": -1,
+      "z": 0,
+      "opaque": 26844,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 44,
+      "id": "eclipse-reaper",
+      "dir": -1,
+      "z": 98,
+      "opaque": 26844,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 44,
+      "id": "eclipse-reaper",
+      "dir": 1,
+      "z": 0,
+      "opaque": 26844,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 44,
+      "id": "eclipse-reaper",
+      "dir": 1,
+      "z": 98,
+      "opaque": 26844,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 45,
+      "id": "immortal-regent",
+      "dir": -1,
+      "z": 0,
+      "opaque": 32879,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 45,
+      "id": "immortal-regent",
+      "dir": -1,
+      "z": 98,
+      "opaque": 32879,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 45,
+      "id": "immortal-regent",
+      "dir": 1,
+      "z": 0,
+      "opaque": 32879,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 45,
+      "id": "immortal-regent",
+      "dir": 1,
+      "z": 98,
+      "opaque": 32879,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 46,
+      "id": "royal-praetorian",
+      "dir": -1,
+      "z": 0,
+      "opaque": 38105,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 46,
+      "id": "royal-praetorian",
+      "dir": -1,
+      "z": 98,
+      "opaque": 38105,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 46,
+      "id": "royal-praetorian",
+      "dir": 1,
+      "z": 0,
+      "opaque": 38105,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 46,
+      "id": "royal-praetorian",
+      "dir": 1,
+      "z": 98,
+      "opaque": 38105,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 47,
+      "id": "void-archon",
+      "dir": -1,
+      "z": 0,
+      "opaque": 24522,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 47,
+      "id": "void-archon",
+      "dir": -1,
+      "z": 98,
+      "opaque": 24522,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 47,
+      "id": "void-archon",
+      "dir": 1,
+      "z": 0,
+      "opaque": 24522,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 47,
+      "id": "void-archon",
+      "dir": 1,
+      "z": 98,
+      "opaque": 24522,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 48,
+      "id": "frost-wolf",
+      "dir": -1,
+      "z": 0,
+      "opaque": 42346,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 48,
+      "id": "frost-wolf",
+      "dir": -1,
+      "z": 98,
+      "opaque": 42346,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 48,
+      "id": "frost-wolf",
+      "dir": 1,
+      "z": 0,
+      "opaque": 42346,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 48,
+      "id": "frost-wolf",
+      "dir": 1,
+      "z": 98,
+      "opaque": 42346,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 49,
+      "id": "frozen-matriarch",
+      "dir": -1,
+      "z": 0,
+      "opaque": 40078,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 49,
+      "id": "frozen-matriarch",
+      "dir": -1,
+      "z": 98,
+      "opaque": 40078,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 49,
+      "id": "frozen-matriarch",
+      "dir": 1,
+      "z": 0,
+      "opaque": 40078,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 49,
+      "id": "frozen-matriarch",
+      "dir": 1,
+      "z": 98,
+      "opaque": 40078,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 50,
+      "id": "armor-yeti",
+      "dir": -1,
+      "z": 0,
+      "opaque": 58416,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 50,
+      "id": "armor-yeti",
+      "dir": -1,
+      "z": 98,
+      "opaque": 58416,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 50,
+      "id": "armor-yeti",
+      "dir": 1,
+      "z": 0,
+      "opaque": 58416,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 50,
+      "id": "armor-yeti",
+      "dir": 1,
+      "z": 98,
+      "opaque": 58416,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 51,
+      "id": "blizzard-behemoth",
+      "dir": -1,
+      "z": 0,
+      "opaque": 58341,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 51,
+      "id": "blizzard-behemoth",
+      "dir": -1,
+      "z": 98,
+      "opaque": 58341,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 51,
+      "id": "blizzard-behemoth",
+      "dir": 1,
+      "z": 0,
+      "opaque": 58341,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 51,
+      "id": "blizzard-behemoth",
+      "dir": 1,
+      "z": 98,
+      "opaque": 58341,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 52,
+      "id": "glacier-witch",
+      "dir": -1,
+      "z": 0,
+      "opaque": 26974,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 52,
+      "id": "glacier-witch",
+      "dir": -1,
+      "z": 98,
+      "opaque": 26974,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 52,
+      "id": "glacier-witch",
+      "dir": 1,
+      "z": 0,
+      "opaque": 26974,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 52,
+      "id": "glacier-witch",
+      "dir": 1,
+      "z": 98,
+      "opaque": 26974,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 53,
+      "id": "ice-titan",
+      "dir": -1,
+      "z": 0,
+      "opaque": 48320,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 53,
+      "id": "ice-titan",
+      "dir": -1,
+      "z": 98,
+      "opaque": 48320,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 53,
+      "id": "ice-titan",
+      "dir": 1,
+      "z": 0,
+      "opaque": 48320,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 53,
+      "id": "ice-titan",
+      "dir": 1,
+      "z": 98,
+      "opaque": 48320,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 54,
+      "id": "cinder-bat",
+      "dir": -1,
+      "z": 0,
+      "opaque": 34302,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 54,
+      "id": "cinder-bat",
+      "dir": -1,
+      "z": 98,
+      "opaque": 34302,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 54,
+      "id": "cinder-bat",
+      "dir": 1,
+      "z": 0,
+      "opaque": 34302,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 54,
+      "id": "cinder-bat",
+      "dir": 1,
+      "z": 98,
+      "opaque": 34302,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 55,
+      "id": "lava-dragon",
+      "dir": -1,
+      "z": 0,
+      "opaque": 58943,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 55,
+      "id": "lava-dragon",
+      "dir": -1,
+      "z": 98,
+      "opaque": 58943,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 55,
+      "id": "lava-dragon",
+      "dir": 1,
+      "z": 0,
+      "opaque": 58943,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 55,
+      "id": "lava-dragon",
+      "dir": 1,
+      "z": 98,
+      "opaque": 58943,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 56,
+      "id": "obsidian-orc",
+      "dir": -1,
+      "z": 0,
+      "opaque": 43358,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 56,
+      "id": "obsidian-orc",
+      "dir": -1,
+      "z": 98,
+      "opaque": 43358,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 56,
+      "id": "obsidian-orc",
+      "dir": 1,
+      "z": 0,
+      "opaque": 43358,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 56,
+      "id": "obsidian-orc",
+      "dir": 1,
+      "z": 98,
+      "opaque": 43358,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 57,
+      "id": "basalt-warlord",
+      "dir": -1,
+      "z": 0,
+      "opaque": 41269,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 57,
+      "id": "basalt-warlord",
+      "dir": -1,
+      "z": 98,
+      "opaque": 41269,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 57,
+      "id": "basalt-warlord",
+      "dir": 1,
+      "z": 0,
+      "opaque": 41269,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 57,
+      "id": "basalt-warlord",
+      "dir": 1,
+      "z": 98,
+      "opaque": 41269,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 58,
+      "id": "lava-imp",
+      "dir": -1,
+      "z": 0,
+      "opaque": 30403,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 58,
+      "id": "lava-imp",
+      "dir": -1,
+      "z": 98,
+      "opaque": 30403,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 58,
+      "id": "lava-imp",
+      "dir": 1,
+      "z": 0,
+      "opaque": 30403,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 58,
+      "id": "lava-imp",
+      "dir": 1,
+      "z": 98,
+      "opaque": 30403,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 59,
+      "id": "demon-smith",
+      "dir": -1,
+      "z": 0,
+      "opaque": 45093,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 59,
+      "id": "demon-smith",
+      "dir": -1,
+      "z": 98,
+      "opaque": 45093,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 59,
+      "id": "demon-smith",
+      "dir": 1,
+      "z": 0,
+      "opaque": 45093,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 59,
+      "id": "demon-smith",
+      "dir": 1,
+      "z": 98,
+      "opaque": 45093,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 60,
+      "id": "comet-hound",
+      "dir": -1,
+      "z": 0,
+      "opaque": 43837,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 60,
+      "id": "comet-hound",
+      "dir": -1,
+      "z": 98,
+      "opaque": 43837,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 60,
+      "id": "comet-hound",
+      "dir": 1,
+      "z": 0,
+      "opaque": 43837,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 60,
+      "id": "comet-hound",
+      "dir": 1,
+      "z": 98,
+      "opaque": 43837,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 61,
+      "id": "star-golem",
+      "dir": -1,
+      "z": 0,
+      "opaque": 37859,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 61,
+      "id": "star-golem",
+      "dir": -1,
+      "z": 98,
+      "opaque": 37859,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 61,
+      "id": "star-golem",
+      "dir": 1,
+      "z": 0,
+      "opaque": 37859,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 61,
+      "id": "star-golem",
+      "dir": 1,
+      "z": 98,
+      "opaque": 37859,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 62,
+      "id": "void-bishop",
+      "dir": -1,
+      "z": 0,
+      "opaque": 23339,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 62,
+      "id": "void-bishop",
+      "dir": -1,
+      "z": 98,
+      "opaque": 23339,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 62,
+      "id": "void-bishop",
+      "dir": 1,
+      "z": 0,
+      "opaque": 23339,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 62,
+      "id": "void-bishop",
+      "dir": 1,
+      "z": 98,
+      "opaque": 23339,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 63,
+      "id": "cosmic-moth",
+      "dir": -1,
+      "z": 0,
+      "opaque": 53507,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 63,
+      "id": "cosmic-moth",
+      "dir": -1,
+      "z": 98,
+      "opaque": 53507,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 63,
+      "id": "cosmic-moth",
+      "dir": 1,
+      "z": 0,
+      "opaque": 53507,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 63,
+      "id": "cosmic-moth",
+      "dir": 1,
+      "z": 98,
+      "opaque": 53507,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 64,
+      "id": "orbit-sentinel",
+      "dir": -1,
+      "z": 0,
+      "opaque": 25872,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 64,
+      "id": "orbit-sentinel",
+      "dir": -1,
+      "z": 98,
+      "opaque": 25872,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 64,
+      "id": "orbit-sentinel",
+      "dir": 1,
+      "z": 0,
+      "opaque": 25872,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 64,
+      "id": "orbit-sentinel",
+      "dir": 1,
+      "z": 98,
+      "opaque": 25872,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 65,
+      "id": "astral-judge",
+      "dir": -1,
+      "z": 0,
+      "opaque": 34506,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 65,
+      "id": "astral-judge",
+      "dir": -1,
+      "z": 98,
+      "opaque": 34506,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 65,
+      "id": "astral-judge",
+      "dir": 1,
+      "z": 0,
+      "opaque": 34506,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 65,
+      "id": "astral-judge",
+      "dir": 1,
+      "z": 98,
+      "opaque": 34506,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 66,
+      "id": "rift-knight",
+      "dir": -1,
+      "z": 0,
+      "opaque": 28358,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 66,
+      "id": "rift-knight",
+      "dir": -1,
+      "z": 98,
+      "opaque": 28358,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 66,
+      "id": "rift-knight",
+      "dir": 1,
+      "z": 0,
+      "opaque": 28358,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 66,
+      "id": "rift-knight",
+      "dir": 1,
+      "z": 98,
+      "opaque": 28358,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 67,
+      "id": "dark-seraph",
+      "dir": -1,
+      "z": 0,
+      "opaque": 41590,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 67,
+      "id": "dark-seraph",
+      "dir": -1,
+      "z": 98,
+      "opaque": 41590,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 67,
+      "id": "dark-seraph",
+      "dir": 1,
+      "z": 0,
+      "opaque": 41590,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 67,
+      "id": "dark-seraph",
+      "dir": 1,
+      "z": 98,
+      "opaque": 41590,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 68,
+      "id": "starless-reaper",
+      "dir": -1,
+      "z": 0,
+      "opaque": 31983,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 68,
+      "id": "starless-reaper",
+      "dir": -1,
+      "z": 98,
+      "opaque": 31983,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 68,
+      "id": "starless-reaper",
+      "dir": 1,
+      "z": 0,
+      "opaque": 31983,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 68,
+      "id": "starless-reaper",
+      "dir": 1,
+      "z": 98,
+      "opaque": 31983,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 69,
+      "id": "void-kraken",
+      "dir": -1,
+      "z": 0,
+      "opaque": 47418,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 69,
+      "id": "void-kraken",
+      "dir": -1,
+      "z": 98,
+      "opaque": 47418,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 69,
+      "id": "void-kraken",
+      "dir": 1,
+      "z": 0,
+      "opaque": 47418,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 69,
+      "id": "void-kraken",
+      "dir": 1,
+      "z": 98,
+      "opaque": 47418,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 70,
+      "id": "void-cult-mage",
+      "dir": -1,
+      "z": 0,
+      "opaque": 29826,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 70,
+      "id": "void-cult-mage",
+      "dir": -1,
+      "z": 98,
+      "opaque": 29826,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 70,
+      "id": "void-cult-mage",
+      "dir": 1,
+      "z": 0,
+      "opaque": 29827,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 70,
+      "id": "void-cult-mage",
+      "dir": 1,
+      "z": 98,
+      "opaque": 29827,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 71,
+      "id": "abyss-dragon",
+      "dir": -1,
+      "z": 0,
+      "opaque": 51284,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 71,
+      "id": "abyss-dragon",
+      "dir": -1,
+      "z": 98,
+      "opaque": 51284,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 71,
+      "id": "abyss-dragon",
+      "dir": 1,
+      "z": 0,
+      "opaque": 51284,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 71,
+      "id": "abyss-dragon",
+      "dir": 1,
+      "z": 98,
+      "opaque": 51284,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 72,
+      "id": "bronze-diver",
+      "dir": -1,
+      "z": 0,
+      "opaque": 34923,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 72,
+      "id": "bronze-diver",
+      "dir": -1,
+      "z": 98,
+      "opaque": 34923,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 72,
+      "id": "bronze-diver",
+      "dir": 1,
+      "z": 0,
+      "opaque": 34923,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 72,
+      "id": "bronze-diver",
+      "dir": 1,
+      "z": 98,
+      "opaque": 34923,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 73,
+      "id": "prism-jelly",
+      "dir": -1,
+      "z": 0,
+      "opaque": 33952,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 73,
+      "id": "prism-jelly",
+      "dir": -1,
+      "z": 98,
+      "opaque": 33952,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 73,
+      "id": "prism-jelly",
+      "dir": 1,
+      "z": 0,
+      "opaque": 33952,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 73,
+      "id": "prism-jelly",
+      "dir": 1,
+      "z": 98,
+      "opaque": 33952,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 74,
+      "id": "turbine-jailer",
+      "dir": -1,
+      "z": 0,
+      "opaque": 51255,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 74,
+      "id": "turbine-jailer",
+      "dir": -1,
+      "z": 98,
+      "opaque": 51255,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 74,
+      "id": "turbine-jailer",
+      "dir": 1,
+      "z": 0,
+      "opaque": 51255,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 74,
+      "id": "turbine-jailer",
+      "dir": 1,
+      "z": 98,
+      "opaque": 51255,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 75,
+      "id": "coral-leviathan",
+      "dir": -1,
+      "z": 0,
+      "opaque": 46556,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 75,
+      "id": "coral-leviathan",
+      "dir": -1,
+      "z": 98,
+      "opaque": 46556,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 75,
+      "id": "coral-leviathan",
+      "dir": 1,
+      "z": 0,
+      "opaque": 46557,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 75,
+      "id": "coral-leviathan",
+      "dir": 1,
+      "z": 98,
+      "opaque": 46557,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 76,
+      "id": "abyss-oracle",
+      "dir": -1,
+      "z": 0,
+      "opaque": 43790,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 76,
+      "id": "abyss-oracle",
+      "dir": -1,
+      "z": 98,
+      "opaque": 43790,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 76,
+      "id": "abyss-oracle",
+      "dir": 1,
+      "z": 0,
+      "opaque": 43790,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 76,
+      "id": "abyss-oracle",
+      "dir": 1,
+      "z": 98,
+      "opaque": 43790,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 77,
+      "id": "spore-stalker",
+      "dir": -1,
+      "z": 0,
+      "opaque": 37614,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 77,
+      "id": "spore-stalker",
+      "dir": -1,
+      "z": 98,
+      "opaque": 37614,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 77,
+      "id": "spore-stalker",
+      "dir": 1,
+      "z": 0,
+      "opaque": 37614,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 77,
+      "id": "spore-stalker",
+      "dir": 1,
+      "z": 98,
+      "opaque": 37614,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 78,
+      "id": "plague-savant",
+      "dir": -1,
+      "z": 0,
+      "opaque": 39341,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 78,
+      "id": "plague-savant",
+      "dir": -1,
+      "z": 98,
+      "opaque": 39341,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 78,
+      "id": "plague-savant",
+      "dir": 1,
+      "z": 0,
+      "opaque": 39341,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 78,
+      "id": "plague-savant",
+      "dir": 1,
+      "z": 98,
+      "opaque": 39341,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 79,
+      "id": "brood-queen",
+      "dir": -1,
+      "z": 0,
+      "opaque": 42524,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 79,
+      "id": "brood-queen",
+      "dir": -1,
+      "z": 98,
+      "opaque": 42524,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 79,
+      "id": "brood-queen",
+      "dir": 1,
+      "z": 0,
+      "opaque": 42524,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 79,
+      "id": "brood-queen",
+      "dir": 1,
+      "z": 98,
+      "opaque": 42524,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 80,
+      "id": "mire-colossus",
+      "dir": -1,
+      "z": 0,
+      "opaque": 49109,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 80,
+      "id": "mire-colossus",
+      "dir": -1,
+      "z": 98,
+      "opaque": 49109,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 80,
+      "id": "mire-colossus",
+      "dir": 1,
+      "z": 0,
+      "opaque": 49109,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 80,
+      "id": "mire-colossus",
+      "dir": 1,
+      "z": 98,
+      "opaque": 49109,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 81,
+      "id": "rot-archbishop",
+      "dir": -1,
+      "z": 0,
+      "opaque": 44194,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 81,
+      "id": "rot-archbishop",
+      "dir": -1,
+      "z": 98,
+      "opaque": 44194,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 81,
+      "id": "rot-archbishop",
+      "dir": 1,
+      "z": 0,
+      "opaque": 44194,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 81,
+      "id": "rot-archbishop",
+      "dir": 1,
+      "z": 98,
+      "opaque": 44194,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 82,
+      "id": "clockwork-halberd",
+      "dir": -1,
+      "z": 0,
+      "opaque": 35725,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 82,
+      "id": "clockwork-halberd",
+      "dir": -1,
+      "z": 98,
+      "opaque": 35725,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 82,
+      "id": "clockwork-halberd",
+      "dir": 1,
+      "z": 0,
+      "opaque": 35725,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 82,
+      "id": "clockwork-halberd",
+      "dir": 1,
+      "z": 98,
+      "opaque": 35725,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 83,
+      "id": "crimson-hound",
+      "dir": -1,
+      "z": 0,
+      "opaque": 60693,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 83,
+      "id": "crimson-hound",
+      "dir": -1,
+      "z": 98,
+      "opaque": 60693,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 83,
+      "id": "crimson-hound",
+      "dir": 1,
+      "z": 0,
+      "opaque": 60693,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 83,
+      "id": "crimson-hound",
+      "dir": 1,
+      "z": 98,
+      "opaque": 60693,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 84,
+      "id": "pendulum-reaper",
+      "dir": -1,
+      "z": 0,
+      "opaque": 55428,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 84,
+      "id": "pendulum-reaper",
+      "dir": -1,
+      "z": 98,
+      "opaque": 55428,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 84,
+      "id": "pendulum-reaper",
+      "dir": 1,
+      "z": 0,
+      "opaque": 55428,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 84,
+      "id": "pendulum-reaper",
+      "dir": 1,
+      "z": 98,
+      "opaque": 55428,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 85,
+      "id": "clockwork-empress",
+      "dir": -1,
+      "z": 0,
+      "opaque": 30294,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 85,
+      "id": "clockwork-empress",
+      "dir": -1,
+      "z": 98,
+      "opaque": 30294,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 85,
+      "id": "clockwork-empress",
+      "dir": 1,
+      "z": 0,
+      "opaque": 30294,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 85,
+      "id": "clockwork-empress",
+      "dir": 1,
+      "z": 98,
+      "opaque": 30294,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 86,
+      "id": "bloodsteel-king",
+      "dir": -1,
+      "z": 0,
+      "opaque": 50863,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 86,
+      "id": "bloodsteel-king",
+      "dir": -1,
+      "z": 98,
+      "opaque": 50863,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 86,
+      "id": "bloodsteel-king",
+      "dir": 1,
+      "z": 0,
+      "opaque": 50864,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 86,
+      "id": "bloodsteel-king",
+      "dir": 1,
+      "z": 98,
+      "opaque": 50864,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 87,
+      "id": "gilded-sentinel",
+      "dir": -1,
+      "z": 0,
+      "opaque": 24740,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 87,
+      "id": "gilded-sentinel",
+      "dir": -1,
+      "z": 98,
+      "opaque": 24740,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 87,
+      "id": "gilded-sentinel",
+      "dir": 1,
+      "z": 0,
+      "opaque": 24740,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 87,
+      "id": "gilded-sentinel",
+      "dir": 1,
+      "z": 98,
+      "opaque": 24740,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 88,
+      "id": "halo-arcanist",
+      "dir": -1,
+      "z": 0,
+      "opaque": 29410,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 88,
+      "id": "halo-arcanist",
+      "dir": -1,
+      "z": 98,
+      "opaque": 29410,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 88,
+      "id": "halo-arcanist",
+      "dir": 1,
+      "z": 0,
+      "opaque": 29410,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 88,
+      "id": "halo-arcanist",
+      "dir": 1,
+      "z": 98,
+      "opaque": 29410,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 89,
+      "id": "oath-judge",
+      "dir": -1,
+      "z": 0,
+      "opaque": 37775,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 89,
+      "id": "oath-judge",
+      "dir": -1,
+      "z": 98,
+      "opaque": 37775,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 89,
+      "id": "oath-judge",
+      "dir": 1,
+      "z": 0,
+      "opaque": 37775,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 89,
+      "id": "oath-judge",
+      "dir": 1,
+      "z": 98,
+      "opaque": 37775,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 90,
+      "id": "mirror-seraph",
+      "dir": -1,
+      "z": 0,
+      "opaque": 29105,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 90,
+      "id": "mirror-seraph",
+      "dir": -1,
+      "z": 98,
+      "opaque": 29105,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 90,
+      "id": "mirror-seraph",
+      "dir": 1,
+      "z": 0,
+      "opaque": 29105,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 90,
+      "id": "mirror-seraph",
+      "dir": 1,
+      "z": 98,
+      "opaque": 29105,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 91,
+      "id": "dawn-usurper",
+      "dir": -1,
+      "z": 0,
+      "opaque": 31444,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 91,
+      "id": "dawn-usurper",
+      "dir": -1,
+      "z": 98,
+      "opaque": 31444,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 91,
+      "id": "dawn-usurper",
+      "dir": 1,
+      "z": 0,
+      "opaque": 31444,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    },
+    {
+      "index": 91,
+      "id": "dawn-usurper",
+      "dir": 1,
+      "z": 98,
+      "opaque": 31444,
+      "independentReferenceRGBAExact": true,
+      "enlargedBodyNegativeRejected": true
+    }
+  ]
+}

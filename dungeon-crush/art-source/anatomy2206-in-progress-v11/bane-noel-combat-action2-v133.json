@@ -1,0 +1,27 @@
+{
+  "id": "bane-noel-combat-action2",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 780,
+  "targetAsset": "bane-noel-combat",
+  "offset": 16,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-dcea1aa5-1d54-4b98-b843-afaac77b0932.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/bane-noel.png",
+  "approved": false,
+  "rejected": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-58b91f20-ecb3-48c2-a5d5-1e9d4b083612.png",
+      "sha256": "ab176084ef73b86037e687378700fa660d4565e23af3560283a7f06a226dd9ad"
+    }
+  ],
+  "generationInputs": "Single actual preceding groundslam sheetV132 only; background/edge-only imagegen edit requested.",
+  "repairReason": "V132 alpha218..251 had no clear pixels and strict isolationfailed20/21. Requested trueclearalpha and completecape/gauntletmargins with all8adultposes/contact unchanged. Newnativealpha/body/head/contact/guarddensity/cell-neighbor/trajectory/continuity mustbe reviewed.",
+  "rawSha256": "2b68a6c3c587d890d46f5d2cd97c6b3fc463409f5b0b743edad4d888f9c33d54",
+  "rawBytes": 2739237,
+  "rejectionReason": "Native fixedphysical headpairs confirm enlarged skulls in crouches4/5 and recovery6 compared to canonical adult and ownuprights. Sourcehead6highconfidence1.15/.7652; lowNCC4/5 estimates1.225 retained. Groundslam pose/contact proof was scoped, not fullartapproval."
+}

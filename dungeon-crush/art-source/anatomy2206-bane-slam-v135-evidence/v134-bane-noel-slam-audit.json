@@ -1,0 +1,1074 @@
+{
+  "approved": false,
+  "sourceSha256": "e88c4b5863fb865ea16501b448fda819ea1f502685b814ed9ef6f32c981c0ab1",
+  "canonicalEye": [
+    598.015625,
+    130.83499145507812
+  ],
+  "canonicalSole": 1420,
+  "unit": 526.3343597949391,
+  "otherGuardUnit": 525.1309046984347,
+  "head": {
+    "id": "bane-noel-slam-v134",
+    "version": 3,
+    "mode": "all",
+    "normalizedPaddingWorld": 32,
+    "fingerprint": "32ca7811e30c8c441c787bf692e1c5ca69b364702ae3a3a68198af4c872e2afa",
+    "sourceSha256": {
+      "movement": "99695a1f0a05115a311dc7afe622a6577722c2f22a2450132c7482b37c604074",
+      "locomotion": "99695a1f0a05115a311dc7afe622a6577722c2f22a2450132c7482b37c604074",
+      "combat": "e88c4b5863fb865ea16501b448fda819ea1f502685b814ed9ef6f32c981c0ab1"
+    },
+    "headCorePolygonWorld": [
+      [
+        -18,
+        -18
+      ],
+      [
+        -4,
+        -18
+      ],
+      [
+        8,
+        -12
+      ],
+      [
+        12,
+        -2
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        1,
+        17
+      ],
+      [
+        -9,
+        18
+      ],
+      [
+        -20,
+        11
+      ],
+      [
+        -25,
+        0
+      ],
+      [
+        -24,
+        -10
+      ]
+    ],
+    "method": "Physical body stature held fixed; masked opaque head-core pixel comparison including close hair/helmet and face, excluding floating ornaments, 24 available rotations and 29 sizes; matching eye anchors must agree within four physical world pixels; estimated anchors require manual review. Eye-to-mouth distance is not a skull-size metric.",
+    "rows": [
+      {
+        "bank": "reaction",
+        "frame": 0,
+        "score": 1.0,
+        "scale": 1.0,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 1546.5584382309353,
+        "match": [
+          165,
+          55,
+          57,
+          55
+        ],
+        "anchorErrorWorld": 0.0,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 0,
+        "score": 0.8206,
+        "scale": 1.0,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 526.3343597949391,
+        "match": [
+          148,
+          61,
+          57,
+          55
+        ],
+        "anchorErrorWorld": 0.5923,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 1,
+        "score": 0.7188,
+        "scale": 0.975,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 526.3343597949391,
+        "match": [
+          165,
+          60,
+          56,
+          54
+        ],
+        "anchorErrorWorld": 0.5762,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo0",
+        "frame": 2,
+        "score": 0.7522,
+        "scale": 0.925,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 526.3343597949391,
+        "match": [
+          177,
+          97,
+          53,
+          51
+        ],
+        "anchorErrorWorld": 0.4299,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 3,
+        "score": 0.6739,
+        "scale": 1.125,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 526.3343597949391,
+        "match": [
+          195,
+          65,
+          64,
+          62
+        ],
+        "anchorErrorWorld": 1.3808,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo0",
+        "frame": 4,
+        "score": 0.5985,
+        "scale": 1.15,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 526.3343597949391,
+        "match": [
+          211,
+          63,
+          66,
+          70
+        ],
+        "anchorErrorWorld": 2.4845,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo0",
+        "frame": 5,
+        "score": 0.5964,
+        "scale": 1.075,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 526.3343597949391,
+        "match": [
+          198,
+          65,
+          61,
+          59
+        ],
+        "anchorErrorWorld": 1.4321,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo0",
+        "frame": 6,
+        "score": 0.7648,
+        "scale": 1.05,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 526.3343597949391,
+        "match": [
+          179,
+          61,
+          60,
+          58
+        ],
+        "anchorErrorWorld": 1.5475,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 7,
+        "score": 0.822,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 526.3343597949391,
+        "match": [
+          147,
+          61,
+          58,
+          56
+        ],
+        "anchorErrorWorld": 0.3792,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      }
+    ]
+  },
+  "contacts": [
+    {
+      "frame": 0,
+      "path": "/workspace/work/polish2206/v134-bane-noel-slam-native/0.png",
+      "rawSha256": "933c8ae29970bba4bad8561a3e6b808503194b0f55308cfe282dfe7952891b8d",
+      "rawIndex": 0,
+      "width": 319,
+      "height": 502,
+      "sourceCellPixelSha256": "faeeb458d940d06a8c23e985c34aae600bc9112aa6b89d49e57de18db2ac1127",
+      "pngSha256": "5d2be1902fe2e257c3c3e72a9dbc34fd1c61216fbc4a8e086c34c0da5cf3b05f",
+      "q": {
+        "face": {
+          "points": [
+            [
+              180.55606079101562,
+              51.30324935913086
+            ],
+            [
+              182.36679077148438,
+              51.223487854003906
+            ],
+            [
+              186.5517578125,
+              56.80550765991211
+            ],
+            [
+              179.53289794921875,
+              64.08123016357422
+            ],
+            [
+              180.45968627929688,
+              64.41835021972656
+            ]
+          ],
+          "eye": [
+            181.46142578125,
+            51.26336860656738
+          ],
+          "mouth": [
+            179.9962921142578,
+            64.24979019165039
+          ],
+          "unit": 13.068808753963149,
+          "confidence": 0.8960719704627991,
+          "rotation": 0,
+          "boxQuad": [
+            [
+              161.8199920654297,
+              41.03900909423828
+            ],
+            [
+              187.08424377441406,
+              41.03900909423828
+            ],
+            [
+              187.08424377441406,
+              73.58612823486328
+            ],
+            [
+              161.8199920654297,
+              73.58612823486328
+            ]
+          ]
+        },
+        "pose": null,
+        "feet": [],
+        "sole": 490,
+        "alphaBottom": 490,
+        "hip": null,
+        "shoulders": null,
+        "needsFaceReview": false,
+        "needsGroundReview": true,
+        "eyeSpan": 438.7366313934326,
+        "eyeToFace": 33.57127949862949,
+        "index": 16
+      },
+      "reviewed": false,
+      "proposedBootProof": {
+        "reviewed": true,
+        "width": 319,
+        "height": 502,
+        "sourceCellPixelSha256": "faeeb458d940d06a8c23e985c34aae600bc9112aa6b89d49e57de18db2ac1127",
+        "bootRegions": [
+          [
+            60,
+            410,
+            145,
+            502
+          ],
+          [
+            170,
+            410,
+            317,
+            502
+          ]
+        ]
+      },
+      "proposedSole": 490,
+      "proposedX": 89.5,
+      "contactReviewed": false
+    },
+    {
+      "frame": 1,
+      "path": "/workspace/work/polish2206/v134-bane-noel-slam-native/1.png",
+      "rawSha256": "933c8ae29970bba4bad8561a3e6b808503194b0f55308cfe282dfe7952891b8d",
+      "rawIndex": 1,
+      "width": 351,
+      "height": 474,
+      "sourceCellPixelSha256": "790b8e1c02a9da38d9977a4b356539806f5bac7cc80dadd810f31edf500ab260",
+      "pngSha256": "a95b8bbf2aedc2cf1232d5c84f14f2ac309cf72204f0b92f0fa04ba5f3d2b4f3",
+      "q": {
+        "face": {
+          "points": [
+            [
+              201.01724243164062,
+              49.74994659423828
+            ],
+            [
+              203.38253784179688,
+              48.95909881591797
+            ],
+            [
+              207.32839965820312,
+              54.96331787109375
+            ],
+            [
+              201.69113159179688,
+              61.83286666870117
+            ],
+            [
+              203.87464904785156,
+              62.034671783447266
+            ]
+          ],
+          "eye": [
+            202.19989013671875,
+            49.354522705078125
+          ],
+          "mouth": [
+            202.78289031982422,
+            61.93376922607422
+          ],
+          "unit": 12.592749193464202,
+          "confidence": 0.8932613730430603,
+          "rotation": 0,
+          "boxQuad": [
+            [
+              184.2030029296875,
+              38.5863037109375
+            ],
+            [
+              208.2316131591797,
+              38.5863037109375
+            ],
+            [
+              208.2316131591797,
+              70.53609466552734
+            ],
+            [
+              184.2030029296875,
+              70.53609466552734
+            ]
+          ]
+        },
+        "pose": null,
+        "feet": [],
+        "sole": 462,
+        "alphaBottom": 462,
+        "hip": null,
+        "shoulders": null,
+        "needsFaceReview": false,
+        "needsGroundReview": true,
+        "eyeSpan": 412.6454772949219,
+        "eyeToFace": 32.76849804243621,
+        "index": 17
+      },
+      "reviewed": false,
+      "proposedBootProof": {
+        "reviewed": true,
+        "width": 351,
+        "height": 474,
+        "sourceCellPixelSha256": "790b8e1c02a9da38d9977a4b356539806f5bac7cc80dadd810f31edf500ab260",
+        "bootRegions": [
+          [
+            45,
+            390,
+            160,
+            474
+          ],
+          [
+            200,
+            390,
+            346,
+            474
+          ]
+        ]
+      },
+      "proposedSole": 462,
+      "proposedX": 89.0,
+      "contactReviewed": false
+    },
+    {
+      "frame": 2,
+      "path": "/workspace/work/polish2206/v134-bane-noel-slam-native/2.png",
+      "rawSha256": "933c8ae29970bba4bad8561a3e6b808503194b0f55308cfe282dfe7952891b8d",
+      "rawIndex": 2,
+      "width": 341,
+      "height": 512,
+      "sourceCellPixelSha256": "b02debeadda97ef84b7fa5ceba6e1758cafebc31dcd021fa3c75f5882d4bdd3c",
+      "pngSha256": "a85135a1dcb7aec51905ed3263d37b3bc5194fbb46a9e1226a5f9c40616255b7",
+      "q": {
+        "face": {
+          "points": [
+            [
+              213.78338623046875,
+              97.82825469970703
+            ],
+            [
+              216.64781188964844,
+              97.81643676757812
+            ],
+            [
+              219.8414764404297,
+              102.62625885009766
+            ],
+            [
+              213.5121307373047,
+              108.92961120605469
+            ],
+            [
+              215.74220275878906,
+              109.6913070678711
+            ]
+          ],
+          "eye": [
+            215.2155990600586,
+            97.82234573364258
+          ],
+          "mouth": [
+            214.62716674804688,
+            109.31045913696289
+          ],
+          "unit": 11.503173568775152,
+          "confidence": 0.912809431552887,
+          "rotation": 0,
+          "boxQuad": [
+            [
+              197.51808166503906,
+              87.54048156738281
+            ],
+            [
+              219.83502197265625,
+              87.54048156738281
+            ],
+            [
+              219.83502197265625,
+              117.7508316040039
+            ],
+            [
+              197.51808166503906,
+              117.7508316040039
+            ]
+          ]
+        },
+        "pose": null,
+        "feet": [],
+        "sole": 500,
+        "alphaBottom": 500,
+        "hip": null,
+        "shoulders": null,
+        "needsFaceReview": false,
+        "needsGroundReview": true,
+        "eyeSpan": 402.1776542663574,
+        "eyeToFace": 34.96232164644117,
+        "index": 18
+      },
+      "reviewed": false,
+      "proposedBootProof": {
+        "reviewed": true,
+        "width": 341,
+        "height": 512,
+        "sourceCellPixelSha256": "b02debeadda97ef84b7fa5ceba6e1758cafebc31dcd021fa3c75f5882d4bdd3c",
+        "bootRegions": [
+          [
+            30,
+            420,
+            140,
+            512
+          ],
+          [
+            200,
+            420,
+            341,
+            512
+          ]
+        ]
+      },
+      "proposedSole": 500,
+      "proposedX": 79.0,
+      "contactReviewed": false
+    },
+    {
+      "frame": 3,
+      "path": "/workspace/work/polish2206/v134-bane-noel-slam-native/3.png",
+      "rawSha256": "933c8ae29970bba4bad8561a3e6b808503194b0f55308cfe282dfe7952891b8d",
+      "rawIndex": 3,
+      "width": 379,
+      "height": 446,
+      "sourceCellPixelSha256": "5a7adc47bd0412f3b82ee149d8b473b1736f5d692cfc61285245497873fe086e",
+      "pngSha256": "c317fda2f525d5f9202615b0fcb73769e8b9c76d72b547afee0e8bd856afe7a1",
+      "q": {
+        "face": {
+          "points": [
+            [
+              244.90155029296875,
+              63.01969528198242
+            ],
+            [
+              248.0017852783203,
+              61.92022705078125
+            ],
+            [
+              252.2127685546875,
+              69.48151397705078
+            ],
+            [
+              245.3427276611328,
+              76.67548370361328
+            ],
+            [
+              247.12872314453125,
+              77.64175415039062
+            ]
+          ],
+          "eye": [
+            246.45166778564453,
+            62.469961166381836
+          ],
+          "mouth": [
+            246.23572540283203,
+            77.15861892700195
+          ],
+          "unit": 14.690244991875403,
+          "confidence": 0.8588845729827881,
+          "rotation": 0,
+          "boxQuad": [
+            [
+              224.80853271484375,
+              48.331443786621094
+            ],
+            [
+              253.98773193359375,
+              48.331443786621094
+            ],
+            [
+              253.98773193359375,
+              86.74514770507812
+            ],
+            [
+              224.80853271484375,
+              86.74514770507812
+            ]
+          ]
+        },
+        "pose": null,
+        "feet": [],
+        "sole": 434,
+        "alphaBottom": 434,
+        "hip": null,
+        "shoulders": null,
+        "needsFaceReview": false,
+        "needsGroundReview": true,
+        "eyeSpan": 371.53003883361816,
+        "eyeToFace": 25.290935518032327,
+        "index": 19
+      },
+      "reviewed": false,
+      "proposedBootProof": {
+        "reviewed": true,
+        "width": 379,
+        "height": 446,
+        "sourceCellPixelSha256": "5a7adc47bd0412f3b82ee149d8b473b1736f5d692cfc61285245497873fe086e",
+        "bootRegions": [
+          [
+            40,
+            350,
+            150,
+            446
+          ],
+          [
+            230,
+            350,
+            374,
+            446
+          ]
+        ]
+      },
+      "proposedSole": 434,
+      "proposedX": 92.0,
+      "contactReviewed": false
+    },
+    {
+      "frame": 4,
+      "path": "/workspace/work/polish2206/v134-bane-noel-slam-native/4.png",
+      "rawSha256": "933c8ae29970bba4bad8561a3e6b808503194b0f55308cfe282dfe7952891b8d",
+      "rawIndex": 4,
+      "width": 386,
+      "height": 341,
+      "sourceCellPixelSha256": "0a2c1db3800af46cd975fcefd70633258443f7c5c53024aadd23a0d9fd1bb825",
+      "pngSha256": "f93333225c88a99d10aed9e7cc54e0a8393df459fec4f9028a7922cf39db7da8",
+      "q": {
+        "face": {
+          "points": [
+            [
+              261.346923828125,
+              68.50273132324219
+            ],
+            [
+              269.1078186035156,
+              68.67479705810547
+            ],
+            [
+              269.70611572265625,
+              75.45050811767578
+            ],
+            [
+              260.7350769042969,
+              83.62383270263672
+            ],
+            [
+              266.3026428222656,
+              82.80811309814453
+            ]
+          ],
+          "eye": [
+            265.2273712158203,
+            68.58876419067383
+          ],
+          "mouth": [
+            263.51885986328125,
+            83.21597290039062
+          ],
+          "unit": 14.726650864312964,
+          "confidence": 0.9069880247116089,
+          "rotation": 0,
+          "boxQuad": [
+            [
+              244.00460815429688,
+              55.53849792480469
+            ],
+            [
+              273.1949157714844,
+              55.53849792480469
+            ],
+            [
+              273.1949157714844,
+              91.80462646484375
+            ],
+            [
+              244.00460815429688,
+              91.80462646484375
+            ]
+          ]
+        },
+        "pose": null,
+        "feet": [],
+        "sole": 330,
+        "alphaBottom": 330,
+        "hip": null,
+        "shoulders": null,
+        "needsFaceReview": false,
+        "needsGroundReview": true,
+        "eyeSpan": 261.4112358093262,
+        "eyeToFace": 17.750895177586035,
+        "index": 20
+      },
+      "reviewed": false,
+      "proposedBootProof": {
+        "reviewed": true,
+        "width": 386,
+        "height": 341,
+        "sourceCellPixelSha256": "0a2c1db3800af46cd975fcefd70633258443f7c5c53024aadd23a0d9fd1bb825",
+        "bootRegions": [
+          [
+            60,
+            255,
+            135,
+            341
+          ],
+          [
+            330,
+            260,
+            385,
+            341
+          ]
+        ]
+      },
+      "proposedSole": 330,
+      "proposedX": 97.0,
+      "contactReviewed": false,
+      "proposedHandProof": {
+        "reviewed": true,
+        "width": 386,
+        "height": 341,
+        "sourceCellPixelSha256": "0a2c1db3800af46cd975fcefd70633258443f7c5c53024aadd23a0d9fd1bb825",
+        "bootRegions": [
+          [
+            155,
+            235,
+            250,
+            341
+          ],
+          [
+            250,
+            235,
+            330,
+            341
+          ]
+        ]
+      },
+      "proposedHandSole": 328
+    },
+    {
+      "frame": 5,
+      "path": "/workspace/work/polish2206/v134-bane-noel-slam-native/5.png",
+      "rawSha256": "933c8ae29970bba4bad8561a3e6b808503194b0f55308cfe282dfe7952891b8d",
+      "rawIndex": 5,
+      "width": 385,
+      "height": 357,
+      "sourceCellPixelSha256": "d910c1c4b5669414d39f8741e107226438717eea5bd0410fc5ec2b07d36e77c7",
+      "pngSha256": "fe3dd31fc4dd0981670ffda6be1deb1feb387d60f58efb943fa588363db6dcd0",
+      "q": {
+        "face": {
+          "points": [
+            [
+              245.140869140625,
+              61.566734313964844
+            ],
+            [
+              250.60604858398438,
+              61.5258674621582
+            ],
+            [
+              252.37710571289062,
+              68.10009002685547
+            ],
+            [
+              244.42852783203125,
+              74.65493774414062
+            ],
+            [
+              248.3801727294922,
+              74.92381286621094
+            ]
+          ],
+          "eye": [
+            247.8734588623047,
+            61.54630088806152
+          ],
+          "mouth": [
+            246.40435028076172,
+            74.78937530517578
+          ],
+          "unit": 13.324312366557207,
+          "confidence": 0.9137094020843506,
+          "rotation": 0,
+          "boxQuad": [
+            [
+              227.49761962890625,
+              49.1513671875
+            ],
+            [
+              253.93772888183594,
+              49.1513671875
+            ],
+            [
+              253.93772888183594,
+              83.01364135742188
+            ],
+            [
+              227.49761962890625,
+              83.01364135742188
+            ]
+          ]
+        },
+        "pose": null,
+        "feet": [],
+        "sole": 346,
+        "alphaBottom": 346,
+        "hip": null,
+        "shoulders": null,
+        "needsFaceReview": false,
+        "needsGroundReview": true,
+        "eyeSpan": 284.4536991119385,
+        "eyeToFace": 21.348471222116572,
+        "index": 21
+      },
+      "reviewed": false,
+      "proposedBootProof": {
+        "reviewed": true,
+        "width": 385,
+        "height": 357,
+        "sourceCellPixelSha256": "d910c1c4b5669414d39f8741e107226438717eea5bd0410fc5ec2b07d36e77c7",
+        "bootRegions": [
+          [
+            75,
+            265,
+            150,
+            357
+          ],
+          [
+            330,
+            270,
+            384,
+            357
+          ]
+        ]
+      },
+      "proposedSole": 346,
+      "proposedX": 96.0,
+      "contactReviewed": false,
+      "proposedHandProof": {
+        "reviewed": true,
+        "width": 385,
+        "height": 357,
+        "sourceCellPixelSha256": "d910c1c4b5669414d39f8741e107226438717eea5bd0410fc5ec2b07d36e77c7",
+        "bootRegions": [
+          [
+            155,
+            235,
+            250,
+            357
+          ],
+          [
+            250,
+            235,
+            330,
+            357
+          ]
+        ]
+      },
+      "proposedHandSole": 336
+    },
+    {
+      "frame": 6,
+      "path": "/workspace/work/polish2206/v134-bane-noel-slam-native/6.png",
+      "rawSha256": "933c8ae29970bba4bad8561a3e6b808503194b0f55308cfe282dfe7952891b8d",
+      "rawIndex": 6,
+      "width": 358,
+      "height": 456,
+      "sourceCellPixelSha256": "da64a0c3440410408827e0c5c92f212aea5960fcfae4119a90cb46b6fe61cf4d",
+      "pngSha256": "997fcda9279d4a8c0ad577787758abaa0e751e86f9edce00da883de731a74a9f",
+      "q": {
+        "face": {
+          "points": [
+            [
+              221.2499542236328,
+              56.87652587890625
+            ],
+            [
+              223.2829132080078,
+              56.09771728515625
+            ],
+            [
+              227.0828094482422,
+              62.078033447265625
+            ],
+            [
+              221.86630249023438,
+              68.25931549072266
+            ],
+            [
+              222.921875,
+              68.79075622558594
+            ]
+          ],
+          "eye": [
+            222.2664337158203,
+            56.48712158203125
+          ],
+          "mouth": [
+            222.3940887451172,
+            68.5250358581543
+          ],
+          "unit": 12.038591110499262,
+          "confidence": 0.8832406997680664,
+          "rotation": 0,
+          "boxQuad": [
+            [
+              204.45541381835938,
+              45.414939880371094
+            ],
+            [
+              228.2700653076172,
+              45.414939880371094
+            ],
+            [
+              228.2700653076172,
+              76.900146484375
+            ],
+            [
+              204.45541381835938,
+              76.900146484375
+            ]
+          ]
+        },
+        "pose": null,
+        "feet": [],
+        "sole": 444,
+        "alphaBottom": 444,
+        "hip": null,
+        "shoulders": null,
+        "needsFaceReview": false,
+        "needsGroundReview": true,
+        "eyeSpan": 387.51287841796875,
+        "eyeToFace": 32.18922171714975,
+        "index": 22
+      },
+      "reviewed": false,
+      "proposedBootProof": {
+        "reviewed": true,
+        "width": 358,
+        "height": 456,
+        "sourceCellPixelSha256": "da64a0c3440410408827e0c5c92f212aea5960fcfae4119a90cb46b6fe61cf4d",
+        "bootRegions": [
+          [
+            80,
+            375,
+            170,
+            456
+          ],
+          [
+            220,
+            375,
+            356,
+            456
+          ]
+        ]
+      },
+      "proposedSole": 444,
+      "proposedX": 96.5,
+      "contactReviewed": false
+    },
+    {
+      "frame": 7,
+      "path": "/workspace/work/polish2206/v134-bane-noel-slam-native/7.png",
+      "rawSha256": "933c8ae29970bba4bad8561a3e6b808503194b0f55308cfe282dfe7952891b8d",
+      "rawIndex": 7,
+      "width": 319,
+      "height": 502,
+      "sourceCellPixelSha256": "0e78ab5fbb67c138ae0d270a1df107aa5dcada474fedd421706a9fc86f3ff669",
+      "pngSha256": "45c82e3da7a84c6dcbc9a7755a5271938cad1da537915b1b5b1c271d021125dc",
+      "q": {
+        "face": {
+          "points": [
+            [
+              180.3568878173828,
+              53.176753997802734
+            ],
+            [
+              182.5923614501953,
+              53.3563117980957
+            ],
+            [
+              186.3022003173828,
+              58.91823196411133
+            ],
+            [
+              179.17958068847656,
+              65.55743408203125
+            ],
+            [
+              180.46632385253906,
+              66.45123291015625
+            ]
+          ],
+          "eye": [
+            181.47462463378906,
+            53.26653289794922
+          ],
+          "mouth": [
+            179.8229522705078,
+            66.00433349609375
+          ],
+          "unit": 12.84443792751237,
+          "confidence": 0.9077637195587158,
+          "rotation": 0,
+          "boxQuad": [
+            [
+              162.927978515625,
+              43.37917709350586
+            ],
+            [
+              186.83358764648438,
+              43.37917709350586
+            ],
+            [
+              186.83358764648438,
+              75.03744506835938
+            ],
+            [
+              162.927978515625,
+              75.03744506835938
+            ]
+          ]
+        },
+        "pose": null,
+        "feet": [],
+        "sole": 491,
+        "alphaBottom": 491,
+        "hip": null,
+        "shoulders": null,
+        "needsFaceReview": false,
+        "needsGroundReview": true,
+        "eyeSpan": 437.7334671020508,
+        "eyeToFace": 34.07961248070185,
+        "index": 23
+      },
+      "reviewed": false,
+      "proposedBootProof": {
+        "reviewed": true,
+        "width": 319,
+        "height": 502,
+        "sourceCellPixelSha256": "0e78ab5fbb67c138ae0d270a1df107aa5dcada474fedd421706a9fc86f3ff669",
+        "bootRegions": [
+          [
+            60,
+            410,
+            145,
+            502
+          ],
+          [
+            170,
+            410,
+            316,
+            502
+          ]
+        ]
+      },
+      "proposedSole": 491,
+      "proposedX": 90.0,
+      "contactReviewed": false
+    }
+  ]
+}

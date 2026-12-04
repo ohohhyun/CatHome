@@ -1,0 +1,6 @@
+bane-noel-combat REVIEW [20, 21]
+Traceback (most recent call last):
+  File "/workspace/work/polish2206/prepare-v10-target.py", line 11, in <module>
+    assert not m['requiresReview'],(id,m['requiresReview']);report=[m if q['id']==id else q for q in report];tmp=B/'packed-v4-report.tmp.json';tmp.write_text(json.dumps(report,indent=2));tmp.replace(B/'packed-v4-report.json');print('READY private only',id,m['width'],m['height'],flush=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('bane-noel-combat', [20, 21])

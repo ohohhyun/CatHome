@@ -1,0 +1,237 @@
+{
+  "version": "2.20.6",
+  "releaseApproved": false,
+  "updatedAt": "2026-12-04T10:52:06.698572+00:00",
+  "feature": "Actual PvE uppercut launch / gravity / ground shadow / tracked aim / protocol13",
+  "runtimeGameplayArtUpdated": false,
+  "code": [
+    {
+      "file": "app/src/main/assets/engine.js",
+      "sha256": "eea3a9f04d3c713b3d0336c1739ea8baecf7d66af3f1c19e942441648768b79d"
+    },
+    {
+      "file": "app/src/main/assets/actors.js",
+      "sha256": "84b84da3df28661ddd2dc85fde41623e5606bf0bc254d74b15718a09c17525a7"
+    },
+    {
+      "file": "app/src/main/assets/app.js",
+      "sha256": "7b5ba662b8ff2cecda6004ac4ba9db6f1377cb614710b943a6ba09c72b5e9e38"
+    },
+    {
+      "file": "tests/launch-physics.cjs",
+      "sha256": "3f50f918d1e4611c9c6b16bab8f033dd63ca9136a630bb4ed94e9c69a2964353"
+    },
+    {
+      "file": "tests/launch-rendering.cjs",
+      "sha256": "0e326221ed3c9296bc3eec05c7e85b40739148395539e59256f4d8373c4f93c3"
+    },
+    {
+      "file": "tests/launch-party-presentation.cjs",
+      "sha256": "aaf2a2c4bf5e35fa7e62d536e1928a234620f5347e433665687d82ce512daeb3"
+    },
+    {
+      "file": "tests/combat-timing.test.cjs",
+      "sha256": "de2e58b16a43448723c54f7d026e42edbccf34acf3874225450c3be302f082d0"
+    },
+    {
+      "file": "tests/run-skill-presentation.test.cjs",
+      "sha256": "74310e7ece52d0ba397209ea2a1d2138558d3ed1042c3b1468758c7a91b15201"
+    },
+    {
+      "file": "tests/party-recovery-presentation.test.cjs",
+      "sha256": "8758aedef7f741f0aa075a0859ac0c4d93f34281ee4081cbdeaeddc51ea889fa"
+    },
+    {
+      "file": "tests/pk-presentation.test.cjs",
+      "sha256": "0a13168116035f4cde443246dd03be2d4461cf6bdf761ea8fd4cc2925f6e0ed5"
+    },
+    {
+      "file": "tests/inventory-ui.test.cjs",
+      "sha256": "fec6d5220a549d35ac7e712e0d4650ba66d462400e7f12a30652313aab42715d"
+    },
+    {
+      "file": "tests/premium-lan.cjs",
+      "sha256": "298b7c15934219530b70ac646a4ccd79cc019ec0af0871f70c1e15eb6d669b89"
+    }
+  ],
+  "evidence": [
+    {
+      "file": "release/launch-physics-v131/node-combat.log",
+      "sha256": "9697f0c193f9909c4c3794e9b92eeba7ad0134e56dd10827173c59fc1f199235",
+      "bytes": 581
+    },
+    {
+      "file": "release/launch-physics-v131/node-game.log",
+      "sha256": "d4a293ffb11fcdfd476266269eab6efd8e41889a932ffcad8136137c61d55db3",
+      "bytes": 218
+    },
+    {
+      "file": "release/launch-physics-v131/node-pk.log",
+      "sha256": "5173e9e4c07e7d3e16c1629e8e2307cecf60905090bcff30bcbf2e81da848b2a",
+      "bytes": 348
+    },
+    {
+      "file": "release/launch-physics-v131/node-stability.log",
+      "sha256": "962b404d890180369f058850415086ec5e798c661f31ddd7a6188a944817f2da",
+      "bytes": 226
+    },
+    {
+      "file": "release/launch-physics-v131/ranged-browser.log",
+      "sha256": "f14cc706c6c7dd6698052b2b149d01106efecd59495acfceef9337b7c5247cd4",
+      "bytes": 178
+    },
+    {
+      "file": "release/launch-physics-v131/pk-browser.log",
+      "sha256": "13284b7e262ec1c93bcefe54327544ca6141446974b92e4d545ae4c44ad4c264",
+      "bytes": 339
+    },
+    {
+      "file": "release/launch-physics-v131/party-browser-snapshot-final.log",
+      "sha256": "85907123848781a341415b34905887c4210cfca159b5f77b482eda57ae7e52c6",
+      "bytes": 344
+    },
+    {
+      "file": "release/launch-physics-v131/skill-and-launch-browser-exact-final.log",
+      "sha256": "f5f5cbb2042a5f277c0074e26f3767f03474e618fafe6f2577155da5b8384f4a",
+      "bytes": 597
+    },
+    {
+      "file": "release/launch-physics-v131/production-pixels.log",
+      "sha256": "aba6680337a75d4c735afeb5d3effa3342042e59c29e4660ce76a31436299797",
+      "bytes": 2443
+    },
+    {
+      "file": "release/launch-physics-v131/raster-failure.json",
+      "sha256": "f8c07938c794fc50a42a0a184edac71cb815a23ee54fec82540e2ae4867a5871",
+      "bytes": 1688
+    },
+    {
+      "file": "release/launch-physics-v131/skill-and-launch-browser.log",
+      "sha256": "85fe1ccf3eda8118e11a4ddbccfab4e2d0eabdecc8e01629f76941b30375193a",
+      "bytes": 636
+    },
+    {
+      "file": "release/launch-physics-v131/skill-and-launch-browser-final.log",
+      "sha256": "d50d0d067a1a96724f9cf2959b80895ec27eb8b0f96a3065cfbc962e4b66ac67",
+      "bytes": 637
+    },
+    {
+      "file": "release/launch-physics-v131/launch-v131-party.json",
+      "sha256": "6adc725b68a001f281e59430b0f8b41850d8f11983992474ba2adb864e25ba32",
+      "bytes": 12063
+    },
+    {
+      "file": "release/launch-physics-v131/launch-v131-rendering.json",
+      "sha256": "65b88fc77d8c5d1fba7550106d9556708ca555cd5a2f591fee80fc11ee41195d",
+      "bytes": 75245
+    },
+    {
+      "file": "release/launch-physics-v131/launch-v131-peer-0.png",
+      "sha256": "f2a681c4fdcee4b77dd9eb8d529a04b379e6280ea4c339d2e70fab0efa839248",
+      "bytes": 868617
+    },
+    {
+      "file": "release/launch-physics-v131/launch-v131-peer-0-quiet.png",
+      "sha256": "f8af17f7c7501446ebf66f59bcda2f32e6bb11c1a3873a9dc9bd650d0ac7623a",
+      "bytes": 858287
+    },
+    {
+      "file": "release/launch-physics-v131/launch-v131-peer-2.png",
+      "sha256": "2187d082bf71d8ef18587fbcb6a00867d4af96aa54ff83ca76a2b06852da5b36",
+      "bytes": 869686
+    },
+    {
+      "file": "release/launch-physics-v131/launch-v131-peer-2-quiet.png",
+      "sha256": "54c87f3a8cf6673e4650cd7e23e4867ee0a2645868ebd12745146e3f5d929403",
+      "bytes": 862047
+    },
+    {
+      "file": "release/launch-physics-v131/physics.json",
+      "sha256": "b831d1a8acb7e21e6aa1fd289ab6371ac0a32bdf77aecae87c85d0b66c1f934e",
+      "bytes": 17838
+    },
+    {
+      "file": "release/launch-physics-v131/raster-ground.png",
+      "sha256": "ea1e5b9241fda9d947ea3d7716a681afb086bea492b0bdcee77166d42125c937",
+      "bytes": 137458
+    },
+    {
+      "file": "release/launch-physics-v131/raster-air.png",
+      "sha256": "f59da85f77afe9f661b9cbe32664c5582f87c9c4ea3c3fdba5fc31775b3d42bf",
+      "bytes": 136877
+    }
+  ],
+  "physics": {
+    "passed": true,
+    "cases": 9,
+    "types": [
+      "knight",
+      "caster",
+      "brute"
+    ],
+    "tickRates": [
+      30,
+      60,
+      120
+    ],
+    "peakWorld": {
+      "normal": 98,
+      "brute": 66.125
+    },
+    "bossImmune": true,
+    "pvpUnchanged": true,
+    "castCancelled": true,
+    "oneLanding": true,
+    "airborneRelaunchBlocked": true,
+    "launchLockSeconds": 1.8,
+    "serializedMidAirResumeDeterministic": true,
+    "deadTargetNotLaunched": true
+  },
+  "rendering": {
+    "passed": true,
+    "appearances": 92,
+    "renders": 368,
+    "scope": "Actual source crop, uniform body matrix and exact independent native-Canvas reference at0/98height, both directions, plus10percent enlargement negative control. Not source anatomy or authored airborne-pose quality approval. Boss sheets are renderer coverage only; simulation forbids boss launch.",
+    "rasterOracle": "Same source at final world transform; no pixel threshold relaxation. A shifted already-resampled bitmap was rejected as the oracle after an independent Chromium edge-rounding reproduction.",
+    "independentRoundingControl": {
+      "independentRawCanvasShiftComparison": true,
+      "shiftedBaselineDifferentPixels": 121,
+      "differentBytes": 247,
+      "maxChannelDifference": 7
+    }
+  },
+  "party": {
+    "passed": true,
+    "protocol": 13,
+    "peers": 4,
+    "frozenHeight": 75.77777777777776,
+    "scope": "Actual four-page host/client bridge, source-body translation and ground shadow, HP, uniform scale/single body, immutable pause. Not physical device Wi-Fi evidence."
+  },
+  "regressions": {
+    "nodeCombatGamePkStability": true,
+    "rangedBrowser": true,
+    "pkBrowser": true,
+    "partyRecoveryBrowser": true,
+    "skillPresentationBrowser": true,
+    "sourceAnatomyGate": false
+  },
+  "viewed": {
+    "hostAndClientPausedQuiet": true,
+    "hostNormalEffects": true,
+    "quietScreenshotFixtureOnly": true,
+    "notPhysicalWifi": true
+  },
+  "harnessCorrections": [
+    "Initial direction reference was not cleared between sides; clear every independent reference canvas.",
+    "Second failed oracle shifted an already resampled bitmap; independent raw Canvas reproduction matches same121edge pixels/247bytes/max7. Current oracle compares same source at final transform exactly and rejects10percent body enlargement. No application fix or tolerance relaxation inferred.",
+    "First party capture retained one pre-pause draw. Final test waits for two draws at the frozen height on every peer and asserts equal snapshot ticks."
+  ],
+  "remaining": [
+    "Current F9 Kael combo0/0 skull1.125/confidence.8503 still fails. Gameplay source art has not been replaced.",
+    "New airborne pose art/independent ultimates/Rin falling attack, BaneNoel groundslam and RinNoel sweep repairs remain unapproved.",
+    "Full all-state anatomy/style, remaining24paidHDselection, resolution/transitions, final74/native update/signing/download and separate hardware checks."
+  ],
+  "apkBuilt": false,
+  "tagCreated": false,
+  "releasePublished": false
+}

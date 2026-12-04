@@ -1,0 +1,31 @@
+{
+  "id": "bane-noel-combat-action2",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 800,
+  "targetAsset": "bane-noel-combat",
+  "offset": 16,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-0786ea92-69a0-4a14-b75d-51015f951306.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/bane-noel.png",
+  "approved": false,
+  "rejected": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-ec9eeb3e-d452-4b23-9959-e7315ce86a1f.png",
+      "sha256": "933c8ae29970bba4bad8561a3e6b808503194b0f55308cfe282dfe7952891b8d"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/bane-noel.png",
+      "sha256": "99695a1f0a05115a311dc7afe622a6577722c2f22a2450132c7482b37c604074"
+    }
+  ],
+  "generationInputs": "Exactly preceding8pose sheetV134 plus actual canonical adult portrait.",
+  "repairReason": "Viewed fixed physical head pairs: request localized heads3/4minus10percent and5minus6percent, all other body/eye/gauntlet/boot positions unchanged. Whole-sheet alpha/packing/native/head/style/continuity must be rechecked; no approval implied.",
+  "rawSha256": "c895dd6ebb343991736607c04fc9babf298003044ed826b2f1d3551607b1cac7",
+  "rawBytes": 2769448,
+  "rejectionReason": "Localized head repair did not resolve the crouching impact head4: viewed fixed-physical head pair still visibly oversized; diagnostic1.175/NCC.6102 retained as low-confidence flag, not sole grounds for rejection. Unrequested head6changed and flagged as well. Ground contact alone is insufficient. Do not package this attempted repair."
+}
