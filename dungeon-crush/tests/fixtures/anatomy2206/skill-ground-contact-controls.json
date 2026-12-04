@@ -1,0 +1,154 @@
+{
+  "scope": "Ground-contact semantics and exact source binding only, not allart approval.",
+  "maxContactDifferenceWorld": 2,
+  "worldStature": 260,
+  "upright": {
+    "file": "tests/fixtures/anatomy2206/skill-bane-noel-slam-v137-upright.png",
+    "sha256": "bdf3d73c87d4df45c0050725f527d133aadd1de996196fe29782807b3eaae8b3",
+    "width": 457,
+    "height": 719,
+    "sourceCellPixelSha256": "1fd40bafa84a86732461f578610a850446abc0d774fdace9e5e7110ef696ea8c",
+    "bootProof": {
+      "reviewed": true,
+      "width": 457,
+      "height": 719,
+      "sourceCellPixelSha256": "1fd40bafa84a86732461f578610a850446abc0d774fdace9e5e7110ef696ea8c",
+      "bootRegions": [
+        [
+          65,
+          615,
+          165,
+          719
+        ],
+        [
+          265,
+          615,
+          410,
+          719
+        ]
+      ]
+    },
+    "eye": [
+      242.0534896850586,
+      69.78964233398438
+    ],
+    "expectedSole": 707,
+    "expectedReference": 764.4351568996134,
+    "sourceGeneration": "art-source/anatomy2206-in-progress-v11/bane-noel-combat-slam-repair-v137.json",
+    "rawSha256": "fe277cd53e1aa5b604384a8a98a4f4ef5db2b2169fec96746be4dc5fcaa78556",
+    "rawIndex": 0
+  },
+  "positive": {
+    "file": "tests/fixtures/anatomy2206/skill-bane-noel-slam-v137-contact.png",
+    "sha256": "7ddbff21619c98dbff1c28dfa0e4f24126283676b41931cf5de4506395687375",
+    "width": 508,
+    "height": 444,
+    "sourceCellPixelSha256": "86aef53109e710b535d9a4f7df369708358f3780a0890c7baa9b505271a4a7ce",
+    "bootProof": {
+      "reviewed": true,
+      "width": 508,
+      "height": 444,
+      "sourceCellPixelSha256": "86aef53109e710b535d9a4f7df369708358f3780a0890c7baa9b505271a4a7ce",
+      "bootRegions": [
+        [
+          75,
+          340,
+          155,
+          444
+        ],
+        [
+          420,
+          345,
+          508,
+          444
+        ]
+      ]
+    },
+    "handProof": {
+      "reviewed": true,
+      "width": 508,
+      "height": 444,
+      "sourceCellPixelSha256": "86aef53109e710b535d9a4f7df369708358f3780a0890c7baa9b505271a4a7ce",
+      "bootRegions": [
+        [
+          195,
+          270,
+          315,
+          444
+        ],
+        [
+          315,
+          270,
+          420,
+          444
+        ]
+      ]
+    },
+    "expectedBootSole": 430,
+    "expectedGauntletSole": 433,
+    "sourceGeneration": "art-source/anatomy2206-in-progress-v11/bane-noel-combat-slam-repair-v137.json",
+    "rawSha256": "fe277cd53e1aa5b604384a8a98a4f4ef5db2b2169fec96746be4dc5fcaa78556",
+    "rawIndex": 2,
+    "targetIndex": 20
+  },
+  "oldForwardPunch": {
+    "file": "tests/fixtures/anatomy2206/skill-bane-noel-old-forward-punch.png",
+    "sha256": "69d9480c02028f82fa1e873a79ebc6d817fd69177cc2709994cc394a4e9fe613",
+    "width": 196,
+    "height": 183,
+    "sourceCellPixelSha256": "4c8b0fdbddd8af53ef1ff5d8ceebd02d3b0d2eb4b243fabad5d10ee3d1b2b92f",
+    "bootProof": {
+      "reviewed": true,
+      "width": 196,
+      "height": 183,
+      "sourceCellPixelSha256": "4c8b0fdbddd8af53ef1ff5d8ceebd02d3b0d2eb4b243fabad5d10ee3d1b2b92f",
+      "bootRegions": [
+        [
+          35,
+          135,
+          65,
+          178
+        ],
+        [
+          130,
+          130,
+          170,
+          178
+        ]
+      ]
+    },
+    "handProof": {
+      "reviewed": true,
+      "width": 196,
+      "height": 183,
+      "sourceCellPixelSha256": "4c8b0fdbddd8af53ef1ff5d8ceebd02d3b0d2eb4b243fabad5d10ee3d1b2b92f",
+      "bootRegions": [
+        [
+          120,
+          35,
+          160,
+          90
+        ],
+        [
+          160,
+          35,
+          188,
+          90
+        ]
+      ]
+    },
+    "sourceOriginal": "tests/fixtures/anatomy2206/skill-bane-noel-old-combat-source.png",
+    "sourceOriginalSha256": "3b8e2ecaa400d0e648b6968b0dd5422d7ef5abb3a3f79f2bb0189c03d21d6f28",
+    "sourceRect": [
+      0,
+      970,
+      196,
+      183
+    ],
+    "reviewLook": "bane-noel",
+    "reviewBank": "combo2",
+    "reviewFrame": 4,
+    "reference": 178.41895,
+    "referenceScope": "Frozen physical unit from original F9 source calibration; changing the current runtime art must not change this old negative control."
+  }
+}

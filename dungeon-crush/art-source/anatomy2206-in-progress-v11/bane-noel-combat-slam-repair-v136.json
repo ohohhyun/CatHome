@@ -1,0 +1,44 @@
+{
+  "id": "bane-noel-combat-slam-repair-v136",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 2,
+  "rows": 2,
+  "preferred": 810,
+  "targetAsset": "bane-noel-combat",
+  "offset": 19,
+  "includeIndices": [
+    1,
+    2,
+    3
+  ],
+  "targetIndices": [
+    19,
+    20,
+    21
+  ],
+  "standingProbeIndices": [
+    0
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-aaff936c-c5fc-4f1d-b141-ea57d8b9b3ff.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/bane-noel.png",
+  "approved": false,
+  "rejected": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/bane-noel.png",
+      "sha256": "99695a1f0a05115a311dc7afe622a6577722c2f22a2450132c7482b37c604074"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-ec9eeb3e-d452-4b23-9959-e7315ce86a1f.png",
+      "sha256": "933c8ae29970bba4bad8561a3e6b808503194b0f55308cfe282dfe7952891b8d"
+    }
+  ],
+  "generationInputs": "Exactly canonical adult portrait plus V1348pose source; new four-figure subset.",
+  "repairReason": "Use own unplayed upright0 to calibrate three reauthored downstroke/ground/recoil poses1/2/3, mapped ONLY to originalcombat19/20/21. Head0adultproportionand3changedheadssamefixedstature requirefreshQA, not perpframefitting.",
+  "rawSha256": "d871d5872dbf524c4ea82c937ee1bbbf3483a3fe0d62c69768739990a815a258",
+  "rawBytes": 2542776,
+  "rejectionReason": "Own unused upright anatomical head1.15/NCC.8183 at fixed stature is oversized; actualheadpairs reviewed. Groundimpact hand/boot423matched, but source not approved. Freshlocalized top0/top1head repair required."
+}

@@ -1,0 +1,3 @@
+bane-noel-slam-v137 review 4 of 10 guards [('combo0', 0, 1.0, 0.8206), ('combo0', 7, 1.025, 0.822)]
+newunit 764.4351568996134 oldunit 526.3343597949391 heads [('reaction', 0, 1.0, 1.0, False), ('run', 0, 1.05, 0.7544, False), ('combo0', 0, 1.0, 0.8206, False), ('combo0', 1, 0.975, 0.7188, True), ('combo0', 2, 0.925, 0.7522, False), ('combo0', 3, 1.075, 0.716, True), ('combo0', 4, 1.025, 0.6335, True), ('combo0', 5, 1.025, 0.7048, True), ('combo0', 6, 1.05, 0.7648, False), ('combo0', 7, 1.025, 0.822, False)]
+hands [(0, None, 707), (19, None, 613), (20, 433, 430), (21, 427, 460)]

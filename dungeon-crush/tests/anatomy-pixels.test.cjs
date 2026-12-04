@@ -2,6 +2,7 @@
 const fs=require('node:fs'),crypto=require('node:crypto'),vm=require('node:vm'),assert=require('node:assert/strict'),pixels=require('./png-pixels.cjs');
 require('node:child_process').execFileSync('python3',['tests/physical-density.test.py'],{stdio:'inherit'});
 require('node:child_process').execFileSync('python3',['tests/boot-source-binding.test.py'],{stdio:'inherit'});
+require('./skill-contact-source-controls.cjs')();
 const read=p=>JSON.parse(fs.readFileSync(p)),sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex'),root='app/src/main/assets/';
 const M=read('generated-art-sources.json'),V=read('art-source/anatomy2206-review.json'),C=read('art-source/anatomy2206-head-calibration.json'),N=read('art-source/anatomy2206-head-pixels.json'),entries=new Map(M.assets.map(q=>[q.file,q])),head=new Map(N.map(q=>[q.id,q]));
 assert.deepEqual(Object.values(V.heightCm),[185,170,200,165,160,190]);assert.equal(Object.keys(V.looks).length,36);assert.equal(C.looks.length,36);assert.equal(N.length,36);

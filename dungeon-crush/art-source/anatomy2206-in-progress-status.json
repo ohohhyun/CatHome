@@ -526,6 +526,26 @@
       "preferred": 800
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-noel-combat-slam-repair-v136.json",
+      "id": "bane-noel-combat-slam-repair-v136",
+      "kind": "combat-part",
+      "rawSha256": "d871d5872dbf524c4ea82c937ee1bbbf3483a3fe0d62c69768739990a815a258",
+      "rawBytes": 2542776,
+      "approved": false,
+      "rejected": true,
+      "preferred": 810
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-noel-combat-slam-repair-v137.json",
+      "id": "bane-noel-combat-slam-repair-v137",
+      "kind": "combat-part",
+      "rawSha256": "fe277cd53e1aa5b604384a8a98a4f4ef5db2b2169fec96746be4dc5fcaa78556",
+      "rawBytes": 2549509,
+      "approved": false,
+      "rejected": false,
+      "preferred": 820
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/bane-noel-reaction-v12.json",
       "id": "bane-noel-reaction",
       "kind": "movement-part",
@@ -10675,10 +10695,19 @@
         5
       ],
       "reportFile": "art-source/anatomy2206-candidate-bane-slam-v135.json"
+    },
+    "latestBaneNoelSlamV137": {
+      "reportFile": "art-source/anatomy2206-candidate-bane-slam-v137.json",
+      "approved": false,
+      "selectedPoseHeadSizeScopedReview": true,
+      "automaticFlagsRetained": 4,
+      "actualGroundContactPositiveAndOldPunchNegativePassed": true,
+      "actualRenderer16Pass": true,
+      "currentF9AnatomyGatePassed": false
     }
   },
   "pending": [
-    "V131actualPvElaunchphysics+92/368rendering+4peer protocol13PASS. Airborne hit pose art/Rinfalling attack/independent ultimates remain. BaneNoel V134groundslam candidate retains4headmanual flags; V132/V133/V135 rejected, no productionpromotion. RinNoelsweep andotherpaid semantics stillpending.",
+    "V137 selectedBaneNoel8slamposes have scoped head-size/contact/16privateactual-render checks. V136 rejectedownhead1.15; V137 ownhead1.05PASS. No productionartpromotion; allotherbanks/style/allstate transitions remain. V131actualPvEflight passed; airborne-hit art/Rinfallingattack/independentultimates/RinNoelsweep stillpending.",
     "V129candidate36/1152gaitheightPASS andnewKAu341sample live runPASS; newK12lowNCC rows have scoped manualsize dispositions, not wholeart approval. Remainingotherpaidhead/manual/style/allstates continue. No productionheroart update or APK.",
     "Fullroster anatomy/style/allstates remainunapproved. Kael/Sera/Bane correctedbasic run leglayouts, Bane12headchecks, candidateheadheight andrealstick pass only scopedgates. R/A/E symmetriclimbidentities mustnot be declaredfailed fromraisedfrontknee/rearboot silhouette alone; source-specific tracing remains.",
     "Remaining24paid HD selection cutouts; six total source/pixel/browser-reviewed cutouts are integrated.",
@@ -10691,11 +10720,11 @@
   ],
   "runtimeCharacterArtUpdatedByThisCheckpoint": true,
   "runtimeChangeScope": "Six HD selection cutouts total (previous RinNoel/RinLunar/SeraAurora/ElianLunar, plus KaelNoel/KaelEmber), exact native lossless RGBA/actual eye+boot calibration. Gameplay hero PNG/WebP/banks remain F9; no APK/tag/release. V131 adds actual PvE launch physics, body/HP/shadow/aim presentation and LAN13; gameplay artwork still F9.",
-  "updatedAt": "2026-12-04T10:52:06.698572+00:00",
+  "updatedAt": "2026-12-04T11:19:11.475235+00:00",
   "latestSourceCandidates": {
-    "records": 262,
-    "uniqueOriginals": 259,
-    "rejectedRecords": 55,
+    "records": 264,
+    "uniqueOriginals": 261,
+    "rejectedRecords": 56,
     "allApproved": false,
     "originalsAndActualInputsRehashed": true,
     "scope": "Includes rejected trials/aliases, not readyassetcount."

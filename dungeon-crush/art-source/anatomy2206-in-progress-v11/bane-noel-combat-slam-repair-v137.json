@@ -1,0 +1,43 @@
+{
+  "id": "bane-noel-combat-slam-repair-v137",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 2,
+  "rows": 2,
+  "preferred": 820,
+  "targetAsset": "bane-noel-combat",
+  "offset": 19,
+  "includeIndices": [
+    1,
+    2,
+    3
+  ],
+  "targetIndices": [
+    19,
+    20,
+    21
+  ],
+  "standingProbeIndices": [
+    0
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-c59c6d75-9874-43d3-8cd8-be91e86f36a6.png",
+  "reference": "art-source/anatomy2206-in-progress-v11/guides/bane-noel.png",
+  "approved": false,
+  "rejected": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-aaff936c-c5fc-4f1d-b141-ea57d8b9b3ff.png",
+      "sha256": "d871d5872dbf524c4ea82c937ee1bbbf3483a3fe0d62c69768739990a815a258"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/bane-noel.png",
+      "sha256": "99695a1f0a05115a311dc7afe622a6577722c2f22a2450132c7482b37c604074"
+    }
+  ],
+  "generationInputs": "Exactly preceding2x2sourceV136 + actualcanonicaladultportrait.",
+  "repairReason": "Ownupright/head-downstroke topcells0/1wereoversized: request87percentheadaboutsameeyes, allbodies/boots/gauntletsandlowercrouchesunchanged. MustfreshQA all4cells/ownsourceunit.",
+  "rawSha256": "fe277cd53e1aa5b604384a8a98a4f4ef5db2b2169fec96746be4dc5fcaa78556",
+  "rawBytes": 2549509
+}

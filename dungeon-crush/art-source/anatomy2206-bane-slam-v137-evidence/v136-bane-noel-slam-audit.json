@@ -1,0 +1,679 @@
+{
+  "approved": false,
+  "packedSha256": "921504eca473ee311c2b17a58369760ba3c9a1901f9afd25e58e6442f0571ddb",
+  "sourceRawSha256": "d871d5872dbf524c4ea82c937ee1bbbf3483a3fe0d62c69768739990a815a258",
+  "unit": 765.3573572497327,
+  "existingRawUnit": 526.3343597949391,
+  "unitRule": "Each source uses only its own unused upright; one unit shared by all its new poses; never fit a crouch to standing height.",
+  "head": {
+    "id": "bane-noel-slam-v136",
+    "version": 3,
+    "mode": "all",
+    "normalizedPaddingWorld": 32,
+    "fingerprint": "1bcc73163be5793b7aa331cd54979ca36539237a314c974bedf3c6559f6fbaf3",
+    "sourceSha256": {
+      "movement": "99695a1f0a05115a311dc7afe622a6577722c2f22a2450132c7482b37c604074",
+      "locomotion": "c9023b3293cd905f3025008b75586138e9a5431b73c0a16741a302aede7c1560",
+      "combat": "921504eca473ee311c2b17a58369760ba3c9a1901f9afd25e58e6442f0571ddb"
+    },
+    "headCorePolygonWorld": [
+      [
+        -18,
+        -18
+      ],
+      [
+        -4,
+        -18
+      ],
+      [
+        8,
+        -12
+      ],
+      [
+        12,
+        -2
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        1,
+        17
+      ],
+      [
+        -9,
+        18
+      ],
+      [
+        -20,
+        11
+      ],
+      [
+        -25,
+        0
+      ],
+      [
+        -24,
+        -10
+      ]
+    ],
+    "method": "Physical body stature held fixed; masked opaque head-core pixel comparison including close hair/helmet and face, excluding floating ornaments, 24 available rotations and 29 sizes; matching eye anchors must agree within four physical world pixels; estimated anchors require manual review. Eye-to-mouth distance is not a skull-size metric.",
+    "rows": [
+      {
+        "bank": "reaction",
+        "frame": 0,
+        "score": 1.0,
+        "scale": 1.0,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 1546.5584382309353,
+        "match": [
+          165,
+          55,
+          57,
+          55
+        ],
+        "anchorErrorWorld": 0.0,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "run",
+        "frame": 0,
+        "score": 0.8183,
+        "scale": 1.15,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 765.3573572497327,
+        "match": [
+          134,
+          57,
+          66,
+          63
+        ],
+        "anchorErrorWorld": 0.9016,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo0",
+        "frame": 0,
+        "score": 0.8206,
+        "scale": 1.0,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 526.3343597949391,
+        "match": [
+          148,
+          61,
+          57,
+          55
+        ],
+        "anchorErrorWorld": 0.5923,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 1,
+        "score": 0.7188,
+        "scale": 0.975,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 526.3343597949391,
+        "match": [
+          165,
+          60,
+          56,
+          54
+        ],
+        "anchorErrorWorld": 0.5762,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo0",
+        "frame": 2,
+        "score": 0.7522,
+        "scale": 0.925,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 526.3343597949391,
+        "match": [
+          177,
+          97,
+          53,
+          51
+        ],
+        "anchorErrorWorld": 0.4299,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 3,
+        "score": 0.6966,
+        "scale": 1.15,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 765.3573572497327,
+        "match": [
+          194,
+          61,
+          66,
+          63
+        ],
+        "anchorErrorWorld": 0.9755,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo0",
+        "frame": 4,
+        "score": 0.6069,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 765.3573572497327,
+        "match": [
+          183,
+          61,
+          58,
+          56
+        ],
+        "anchorErrorWorld": 0.565,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo0",
+        "frame": 5,
+        "score": 0.6324,
+        "scale": 1.05,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 765.3573572497327,
+        "match": [
+          175,
+          62,
+          60,
+          58
+        ],
+        "anchorErrorWorld": 0.9038,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true
+      },
+      {
+        "bank": "combo0",
+        "frame": 6,
+        "score": 0.7648,
+        "scale": 1.05,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 526.3343597949391,
+        "match": [
+          179,
+          61,
+          60,
+          58
+        ],
+        "anchorErrorWorld": 1.5475,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 7,
+        "score": 0.822,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 526.3343597949391,
+        "match": [
+          147,
+          61,
+          58,
+          56
+        ],
+        "anchorErrorWorld": 0.3792,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": false
+      }
+    ]
+  },
+  "contacts": [
+    {
+      "index": 0,
+      "path": "/workspace/work/polish2206/packed-v4/probes/d871d5872dbf-0-matte-v2.png",
+      "q": {
+        "face": {
+          "points": [
+            [
+              243.84959411621094,
+              74.62122344970703
+            ],
+            [
+              250.1298828125,
+              73.42062377929688
+            ],
+            [
+              253.7713623046875,
+              83.16222381591797
+            ],
+            [
+              241.5229949951172,
+              93.29429626464844
+            ],
+            [
+              246.88417053222656,
+              94.1788330078125
+            ]
+          ],
+          "eye": [
+            246.98973846435547,
+            74.02092361450195
+          ],
+          "mouth": [
+            244.20358276367188,
+            93.73656463623047
+          ],
+          "unit": 19.911533453908465,
+          "confidence": 0.9108262658119202,
+          "rotation": 0,
+          "boxQuad": [
+            [
+              217.58509826660156,
+              56.031578063964844
+            ],
+            [
+              254.67083740234375,
+              56.031578063964844
+            ],
+            [
+              254.67083740234375,
+              108.55302429199219
+            ],
+            [
+              217.58509826660156,
+              108.55302429199219
+            ]
+          ]
+        },
+        "pose": null,
+        "feet": [],
+        "sole": 712,
+        "alphaBottom": 712,
+        "hip": null,
+        "shoulders": null,
+        "needsFaceReview": false,
+        "needsGroundReview": true,
+        "eyeSpan": 637.979076385498,
+        "eyeToFace": 32.04068023501566
+      },
+      "bootProof": {
+        "reviewed": true,
+        "width": 455,
+        "height": 724,
+        "sourceCellPixelSha256": "25171b31dad492c65628320af53c2c4e5d880b9613c7ad615ce876e7f23c614b",
+        "bootRegions": [
+          [
+            65,
+            620,
+            165,
+            724
+          ],
+          [
+            265,
+            620,
+            410,
+            724
+          ]
+        ]
+      },
+      "sole": 712,
+      "soleX": 111.0,
+      "contactReviewed": true,
+      "reviewScope": "Actual viewed native boots/gauntlets only; not head/style/wholeart approval"
+    },
+    {
+      "index": 19,
+      "rawIndex": 1,
+      "path": "/workspace/work/polish2206/v136-bane-noel-pose-19.png",
+      "rawSha256": "d871d5872dbf524c4ea82c937ee1bbbf3483a3fe0d62c69768739990a815a258",
+      "q": {
+        "face": {
+          "points": [
+            [
+              356.3181457519531,
+              84.47940063476562
+            ],
+            [
+              364.3404541015625,
+              84.85914611816406
+            ],
+            [
+              366.646484375,
+              93.95166015625
+            ],
+            [
+              354.7274475097656,
+              105.73541259765625
+            ],
+            [
+              360.2509460449219,
+              104.69620513916016
+            ]
+          ],
+          "eye": [
+            360.3292999267578,
+            84.66927337646484
+          ],
+          "mouth": [
+            357.48919677734375,
+            105.2158088684082
+          ],
+          "unit": 20.74189737273328,
+          "confidence": 0.9175857305526733,
+          "rotation": 0,
+          "boxQuad": [
+            [
+              331.33734130859375,
+              70.21092987060547
+            ],
+            [
+              368.36407470703125,
+              70.21092987060547
+            ],
+            [
+              368.36407470703125,
+              117.61759185791016
+            ],
+            [
+              331.33734130859375,
+              117.61759185791016
+            ]
+          ]
+        },
+        "pose": null,
+        "feet": [],
+        "sole": 613,
+        "alphaBottom": 613,
+        "hip": null,
+        "shoulders": null,
+        "needsFaceReview": false,
+        "needsGroundReview": true,
+        "eyeSpan": 528.3307266235352,
+        "eyeToFace": 25.47166814729611,
+        "index": 19
+      },
+      "width": 557,
+      "height": 624,
+      "sourceCellPixelSha256": "7d25b3148c15b6f1ba9ca465d20ef478481bed5ea694cb1cbc2e4d7964ca63af",
+      "bootProof": {
+        "reviewed": true,
+        "width": 557,
+        "height": 624,
+        "sourceCellPixelSha256": "7d25b3148c15b6f1ba9ca465d20ef478481bed5ea694cb1cbc2e4d7964ca63af",
+        "bootRegions": [
+          [
+            85,
+            510,
+            180,
+            624
+          ],
+          [
+            360,
+            500,
+            520,
+            624
+          ]
+        ]
+      },
+      "sole": 613,
+      "soleX": 129.5,
+      "contactReviewed": true,
+      "reviewScope": "Actual viewed native boots/gauntlets only; not head/style/wholeart approval"
+    },
+    {
+      "index": 20,
+      "rawIndex": 2,
+      "path": "/workspace/work/polish2206/v136-bane-noel-pose-20.png",
+      "rawSha256": "d871d5872dbf524c4ea82c937ee1bbbf3483a3fe0d62c69768739990a815a258",
+      "q": {
+        "face": {
+          "points": [
+            [
+              327.3281555175781,
+              78.78273010253906
+            ],
+            [
+              334.4473571777344,
+              78.52998352050781
+            ],
+            [
+              336.3169860839844,
+              87.50104522705078
+            ],
+            [
+              324.9891357421875,
+              96.91714477539062
+            ],
+            [
+              330.7511291503906,
+              97.39225006103516
+            ]
+          ],
+          "eye": [
+            330.88775634765625,
+            78.65635681152344
+          ],
+          "mouth": [
+            327.87013244628906,
+            97.15469741821289
+          ],
+          "unit": 18.742856218068752,
+          "confidence": 0.9004260301589966,
+          "rotation": 0,
+          "boxQuad": [
+            [
+              303.2641906738281,
+              63.79901123046875
+            ],
+            [
+              339.2492370605469,
+              63.79901123046875
+            ],
+            [
+              339.2492370605469,
+              108.98956298828125
+            ],
+            [
+              303.2641906738281,
+              108.98956298828125
+            ]
+          ]
+        },
+        "pose": null,
+        "feet": [],
+        "sole": 423,
+        "alphaBottom": 423,
+        "hip": null,
+        "shoulders": null,
+        "needsFaceReview": false,
+        "needsGroundReview": true,
+        "eyeSpan": 344.34364318847656,
+        "eyeToFace": 18.37199406441146,
+        "index": 20
+      },
+      "width": 506,
+      "height": 434,
+      "sourceCellPixelSha256": "2a9b2ddf76e405afad791ab4e243fe28de54925bd408a298dd57a8f87501559b",
+      "bootProof": {
+        "reviewed": true,
+        "width": 506,
+        "height": 434,
+        "sourceCellPixelSha256": "2a9b2ddf76e405afad791ab4e243fe28de54925bd408a298dd57a8f87501559b",
+        "bootRegions": [
+          [
+            75,
+            335,
+            155,
+            434
+          ],
+          [
+            420,
+            340,
+            505,
+            434
+          ]
+        ]
+      },
+      "sole": 423,
+      "soleX": 112.0,
+      "contactReviewed": true,
+      "reviewScope": "Actual viewed native boots/gauntlets only; not head/style/wholeart approval",
+      "handProof": {
+        "reviewed": true,
+        "width": 506,
+        "height": 434,
+        "sourceCellPixelSha256": "2a9b2ddf76e405afad791ab4e243fe28de54925bd408a298dd57a8f87501559b",
+        "bootRegions": [
+          [
+            195,
+            270,
+            315,
+            434
+          ],
+          [
+            315,
+            270,
+            420,
+            434
+          ]
+        ]
+      },
+      "handSole": 423
+    },
+    {
+      "index": 21,
+      "rawIndex": 3,
+      "path": "/workspace/work/polish2206/v136-bane-noel-pose-21.png",
+      "rawSha256": "d871d5872dbf524c4ea82c937ee1bbbf3483a3fe0d62c69768739990a815a258",
+      "q": {
+        "face": {
+          "points": [
+            [
+              313.31671142578125,
+              81.43048858642578
+            ],
+            [
+              319.3603515625,
+              81.40870666503906
+            ],
+            [
+              321.8995361328125,
+              89.1360092163086
+            ],
+            [
+              311.0564880371094,
+              98.22726440429688
+            ],
+            [
+              315.6955261230469,
+              98.5023422241211
+            ]
+          ],
+          "eye": [
+            316.3385314941406,
+            81.41959762573242
+          ],
+          "mouth": [
+            313.3760070800781,
+            98.36480331420898
+          ],
+          "unit": 17.202225051681392,
+          "confidence": 0.9079935550689697,
+          "rotation": 0,
+          "boxQuad": [
+            [
+              290.12109375,
+              67.45173645019531
+            ],
+            [
+              323.3553771972656,
+              67.45173645019531
+            ],
+            [
+              323.3553771972656,
+              109.62749481201172
+            ],
+            [
+              290.12109375,
+              109.62749481201172
+            ]
+          ]
+        },
+        "pose": null,
+        "feet": [],
+        "sole": 460,
+        "alphaBottom": 460,
+        "hip": null,
+        "shoulders": null,
+        "needsFaceReview": false,
+        "needsGroundReview": true,
+        "eyeSpan": 378.5804023742676,
+        "eyeToFace": 22.00764152526095,
+        "index": 21
+      },
+      "width": 494,
+      "height": 471,
+      "sourceCellPixelSha256": "c8ae22cd3eb62ba499072e2aa2e9e79de7f16de3e58b55033ef6e22dd09f4153",
+      "bootProof": {
+        "reviewed": true,
+        "width": 494,
+        "height": 471,
+        "sourceCellPixelSha256": "c8ae22cd3eb62ba499072e2aa2e9e79de7f16de3e58b55033ef6e22dd09f4153",
+        "bootRegions": [
+          [
+            75,
+            370,
+            160,
+            471
+          ],
+          [
+            360,
+            375,
+            490,
+            471
+          ]
+        ]
+      },
+      "sole": 460,
+      "soleX": 112.5,
+      "contactReviewed": true,
+      "reviewScope": "Actual viewed native boots/gauntlets only; not head/style/wholeart approval",
+      "handProof": {
+        "reviewed": true,
+        "width": 494,
+        "height": 471,
+        "sourceCellPixelSha256": "c8ae22cd3eb62ba499072e2aa2e9e79de7f16de3e58b55033ef6e22dd09f4153",
+        "bootRegions": [
+          [
+            185,
+            280,
+            300,
+            441
+          ],
+          [
+            300,
+            280,
+            405,
+            441
+          ]
+        ]
+      },
+      "handSole": 440
+    }
+  ]
+}
