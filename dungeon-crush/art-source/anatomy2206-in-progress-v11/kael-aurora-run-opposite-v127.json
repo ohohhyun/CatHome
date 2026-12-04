@@ -1,0 +1,40 @@
+{
+  "id": "kael-aurora-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 750,
+  "targetAsset": "kael-aurora-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "kael",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-cb7a7fc9-db16-4bc9-b92d-e90c240d6d6a.png",
+  "approved": false,
+  "rejected": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-1406cd09-6059-47cc-a3ce-a0dd7324bf9c.png",
+      "sha256": "d632417247ff72c16cd1030baa2ce123d093ad50912fa4fb843cf6cbfed1a7dc"
+    }
+  ],
+  "generationInputs": "Single actual V126 sheet only.",
+  "repairReason": "V126 strict isolation rejected top3bodyEdge because halo tips clipped outertop. Requested translate complete top3figures down18px without scaling; no bottom3edit. Output fresh6nativebody/contact/head/leg/style/currentruntimeQA required.",
+  "notPacked": true,
+  "packedButUnreviewed": false,
+  "rawSha256": "6f752cb673b84d71481b18f181296eac14a1cd1d4a03b750c8d16a7cc362b059",
+  "rawBytes": 2399622,
+  "rejectionReason": "Nativebody and fixedphysical head views: opposite source became saturated glossy gold/red, enlarged neon thigh gems and more juvenile facial rendering than correctedfirst. Isolationpass alone does not approve source identity/style."
+}

@@ -1088,6 +1088,115 @@
           }
         }
       ]
+    },
+    {
+      "id": "kael-aurora-corrected-native-contacts-v128",
+      "expectedAccept": true,
+      "scope": "Native0/4near-emerald exchange only.",
+      "samples": [
+        {
+          "file": "tests/fixtures/anatomy2206/gait-kael-aurora-running-v128-0.png",
+          "sha256": "3079b59790f0cd0fa6615cdf1a3168b8adec32d2ad31d80de32699d1cdb0e028",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-a3f46dab-b5ac-4fda-884d-0fbf63bb35ad.png",
+          "rawSha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18",
+          "rawIndex": 0,
+          "phase": 0,
+          "width": 452,
+          "height": 459,
+          "reference": 501.263239,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18-standing4.png",
+            "sha256": "e3bef280d8fb3e7f73012cac200905eb28723d85c1ca007e6bd222e1d4dbc436",
+            "rawSha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "cb7eaa0dbb7daa94dd563d86574970cb51797bda0feccb86d6cd53c8c3cfb47a",
+            "sole": 517,
+            "eye": [
+              217.55062103271484,
+              99.16190719604492
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 452,
+            "height": 459,
+            "sourceCellPixelSha256": "1717948bea9bc8dbc2503141ca36a92945325623f6c3fffd28f63234e9c2899b",
+            "legIdentityReviewed": true,
+            "phase": 0,
+            "rawSha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18",
+            "rawIndex": 0,
+            "reference": 501.263239,
+            "nearBootRegions": [
+              [
+                295,
+                395,
+                452,
+                459
+              ]
+            ],
+            "farBootRegions": [
+              [
+                32,
+                330,
+                62,
+                395
+              ]
+            ],
+            "note": "Native fullbody/thigh-symbol/feet reviewed. Near goldarmor emerald-thigh0/1front,2..5back (partly cape/weapon occluded2/3),6/7front; far thigh plain. Phase3 front plain confirmed in native thigh crop, not presumed emerald from thumbnail. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-kael-aurora-running-v128-4.png",
+          "sha256": "dee4dd7ed8186a20cdd537731a0482fec3181166be9a8e736eb6dc9080cba444",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-3d6108b8-a986-4d14-9a2c-dd2a7980c887.png",
+          "rawSha256": "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304",
+          "rawIndex": 0,
+          "phase": 4,
+          "width": 452,
+          "height": 460,
+          "reference": 500.253334,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304-standing4.png",
+            "sha256": "d6637e75003d5b8172d3f9b6695cba96dc66a6b347ffe54c9818c0527d4cbd9f",
+            "rawSha256": "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "4c62fa431da074534c654f81baedb83f4c21aac9d4f61ec6301c2de06515d92b",
+            "sole": 515,
+            "eye": [
+              217.42288208007812,
+              98.00373458862305
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 452,
+            "height": 460,
+            "sourceCellPixelSha256": "37fc0ac99464e0cf5c92ac8905f6b89a6d78a42ce6369f4f80fc3c5277981a63",
+            "legIdentityReviewed": true,
+            "phase": 4,
+            "rawSha256": "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304",
+            "rawIndex": 0,
+            "reference": 500.253334,
+            "nearBootRegions": [
+              [
+                25,
+                340,
+                50,
+                390
+              ]
+            ],
+            "farBootRegions": [
+              [
+                290,
+                395,
+                452,
+                460
+              ]
+            ],
+            "note": "Native fullbody/thigh-symbol/feet reviewed. Near goldarmor emerald-thigh0/1front,2..5back (partly cape/weapon occluded2/3),6/7front; far thigh plain. Phase3 front plain confirmed in native thigh crop, not presumed emerald from thumbnail. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+          }
+        }
+      ]
     }
   ],
   "runningCycles": [
@@ -3578,6 +3687,421 @@
               ]
             ],
             "note": "Native fullbody/thigh-symbol/feet reviewed. Near stocking single goldcrescent0/1front,2..5back,6/7front; opposite plain stocking. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kael-aurora-native-full-running-cycle-v128",
+      "expectedAccept": true,
+      "scope": "Current paid native8 leg identities and loading; separate head/manual flags retained.",
+      "samples": [
+        {
+          "file": "tests/fixtures/anatomy2206/gait-kael-aurora-running-v128-0.png",
+          "sha256": "3079b59790f0cd0fa6615cdf1a3168b8adec32d2ad31d80de32699d1cdb0e028",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-a3f46dab-b5ac-4fda-884d-0fbf63bb35ad.png",
+          "rawSha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18",
+          "rawIndex": 0,
+          "phase": 0,
+          "width": 452,
+          "height": 459,
+          "reference": 501.263239,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18-standing4.png",
+            "sha256": "e3bef280d8fb3e7f73012cac200905eb28723d85c1ca007e6bd222e1d4dbc436",
+            "rawSha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "cb7eaa0dbb7daa94dd563d86574970cb51797bda0feccb86d6cd53c8c3cfb47a",
+            "sole": 517,
+            "eye": [
+              217.55062103271484,
+              99.16190719604492
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 452,
+            "height": 459,
+            "sourceCellPixelSha256": "1717948bea9bc8dbc2503141ca36a92945325623f6c3fffd28f63234e9c2899b",
+            "legIdentityReviewed": true,
+            "phase": 0,
+            "rawSha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18",
+            "rawIndex": 0,
+            "reference": 501.263239,
+            "nearBootRegions": [
+              [
+                295,
+                395,
+                452,
+                459
+              ]
+            ],
+            "farBootRegions": [
+              [
+                32,
+                330,
+                62,
+                395
+              ]
+            ],
+            "note": "Native fullbody/thigh-symbol/feet reviewed. Near goldarmor emerald-thigh0/1front,2..5back (partly cape/weapon occluded2/3),6/7front; far thigh plain. Phase3 front plain confirmed in native thigh crop, not presumed emerald from thumbnail. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-kael-aurora-running-v128-1.png",
+          "sha256": "0282b74fb839bf46ebdd1b1c85c02fc8332c72ba05fcc4f704893f35e3efe1fa",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-a3f46dab-b5ac-4fda-884d-0fbf63bb35ad.png",
+          "rawSha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18",
+          "rawIndex": 1,
+          "phase": 1,
+          "width": 388,
+          "height": 461,
+          "reference": 501.263239,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18-standing4.png",
+            "sha256": "e3bef280d8fb3e7f73012cac200905eb28723d85c1ca007e6bd222e1d4dbc436",
+            "rawSha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "cb7eaa0dbb7daa94dd563d86574970cb51797bda0feccb86d6cd53c8c3cfb47a",
+            "sole": 517,
+            "eye": [
+              217.55062103271484,
+              99.16190719604492
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 388,
+            "height": 461,
+            "sourceCellPixelSha256": "0075a60bfe5f810d9622361f51df3889bf00421549b94a65d372422c15ea17b5",
+            "legIdentityReviewed": true,
+            "phase": 1,
+            "rawSha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18",
+            "rawIndex": 1,
+            "reference": 501.263239,
+            "nearBootRegions": [
+              [
+                180,
+                395,
+                388,
+                461
+              ]
+            ],
+            "farBootRegions": [
+              [
+                102,
+                315,
+                130,
+                368
+              ]
+            ],
+            "note": "Native fullbody/thigh-symbol/feet reviewed. Near goldarmor emerald-thigh0/1front,2..5back (partly cape/weapon occluded2/3),6/7front; far thigh plain. Phase3 front plain confirmed in native thigh crop, not presumed emerald from thumbnail. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-kael-aurora-running-v128-2.png",
+          "sha256": "c93c1c9bff7b8ebf74649dc137579fef32f2416950eb47e9d7bd0589ce2249c4",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-a3f46dab-b5ac-4fda-884d-0fbf63bb35ad.png",
+          "rawSha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18",
+          "rawIndex": 2,
+          "phase": 2,
+          "width": 394,
+          "height": 456,
+          "reference": 501.263239,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18-standing4.png",
+            "sha256": "e3bef280d8fb3e7f73012cac200905eb28723d85c1ca007e6bd222e1d4dbc436",
+            "rawSha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "cb7eaa0dbb7daa94dd563d86574970cb51797bda0feccb86d6cd53c8c3cfb47a",
+            "sole": 517,
+            "eye": [
+              217.55062103271484,
+              99.16190719604492
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 394,
+            "height": 456,
+            "sourceCellPixelSha256": "db9da981851876da3650a3a59bc639945997ee79eba6ce3cec02e7727e3a816a",
+            "legIdentityReviewed": true,
+            "phase": 2,
+            "rawSha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18",
+            "rawIndex": 2,
+            "reference": 501.263239,
+            "nearBootRegions": [
+              [
+                15,
+                350,
+                29,
+                400
+              ]
+            ],
+            "farBootRegions": [
+              [
+                245,
+                305,
+                290,
+                375
+              ]
+            ],
+            "note": "Native fullbody/thigh-symbol/feet reviewed. Near goldarmor emerald-thigh0/1front,2..5back (partly cape/weapon occluded2/3),6/7front; far thigh plain. Phase3 front plain confirmed in native thigh crop, not presumed emerald from thumbnail. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-kael-aurora-running-v128-3.png",
+          "sha256": "97ed68ae7db44c05f6b9366e2f941df39db06c0ecc94aa2033d2996cf768dd04",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-a3f46dab-b5ac-4fda-884d-0fbf63bb35ad.png",
+          "rawSha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18",
+          "rawIndex": 3,
+          "phase": 3,
+          "width": 449,
+          "height": 480,
+          "reference": 501.263239,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18-standing4.png",
+            "sha256": "e3bef280d8fb3e7f73012cac200905eb28723d85c1ca007e6bd222e1d4dbc436",
+            "rawSha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "cb7eaa0dbb7daa94dd563d86574970cb51797bda0feccb86d6cd53c8c3cfb47a",
+            "sole": 517,
+            "eye": [
+              217.55062103271484,
+              99.16190719604492
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 449,
+            "height": 480,
+            "sourceCellPixelSha256": "7cd013bfa1a6a9348fd3c6e4e47beb55cde9f921f3d2818c3ee83f4916e31a5c",
+            "legIdentityReviewed": true,
+            "phase": 3,
+            "rawSha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18",
+            "rawIndex": 3,
+            "reference": 501.263239,
+            "nearBootRegions": [
+              [
+                43,
+                325,
+                67,
+                390
+              ]
+            ],
+            "farBootRegions": [
+              [
+                293,
+                397,
+                449,
+                480
+              ]
+            ],
+            "note": "Native fullbody/thigh-symbol/feet reviewed. Near goldarmor emerald-thigh0/1front,2..5back (partly cape/weapon occluded2/3),6/7front; far thigh plain. Phase3 front plain confirmed in native thigh crop, not presumed emerald from thumbnail. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-kael-aurora-running-v128-4.png",
+          "sha256": "dee4dd7ed8186a20cdd537731a0482fec3181166be9a8e736eb6dc9080cba444",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-3d6108b8-a986-4d14-9a2c-dd2a7980c887.png",
+          "rawSha256": "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304",
+          "rawIndex": 0,
+          "phase": 4,
+          "width": 452,
+          "height": 460,
+          "reference": 500.253334,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304-standing4.png",
+            "sha256": "d6637e75003d5b8172d3f9b6695cba96dc66a6b347ffe54c9818c0527d4cbd9f",
+            "rawSha256": "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "4c62fa431da074534c654f81baedb83f4c21aac9d4f61ec6301c2de06515d92b",
+            "sole": 515,
+            "eye": [
+              217.42288208007812,
+              98.00373458862305
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 452,
+            "height": 460,
+            "sourceCellPixelSha256": "37fc0ac99464e0cf5c92ac8905f6b89a6d78a42ce6369f4f80fc3c5277981a63",
+            "legIdentityReviewed": true,
+            "phase": 4,
+            "rawSha256": "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304",
+            "rawIndex": 0,
+            "reference": 500.253334,
+            "nearBootRegions": [
+              [
+                25,
+                340,
+                50,
+                390
+              ]
+            ],
+            "farBootRegions": [
+              [
+                290,
+                395,
+                452,
+                460
+              ]
+            ],
+            "note": "Native fullbody/thigh-symbol/feet reviewed. Near goldarmor emerald-thigh0/1front,2..5back (partly cape/weapon occluded2/3),6/7front; far thigh plain. Phase3 front plain confirmed in native thigh crop, not presumed emerald from thumbnail. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-kael-aurora-running-v128-5.png",
+          "sha256": "663c8b8b295cd411a27d7f34f0a5accf1c6ae4b2ce85abe8cb9d7e53dd2387fd",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-3d6108b8-a986-4d14-9a2c-dd2a7980c887.png",
+          "rawSha256": "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304",
+          "rawIndex": 1,
+          "phase": 5,
+          "width": 388,
+          "height": 459,
+          "reference": 500.253334,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304-standing4.png",
+            "sha256": "d6637e75003d5b8172d3f9b6695cba96dc66a6b347ffe54c9818c0527d4cbd9f",
+            "rawSha256": "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "4c62fa431da074534c654f81baedb83f4c21aac9d4f61ec6301c2de06515d92b",
+            "sole": 515,
+            "eye": [
+              217.42288208007812,
+              98.00373458862305
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 388,
+            "height": 459,
+            "sourceCellPixelSha256": "755d7e5d9d01c17e9b3d9b6c54bd0c329161035440362b2db8aab199029a68a6",
+            "legIdentityReviewed": true,
+            "phase": 5,
+            "rawSha256": "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304",
+            "rawIndex": 1,
+            "reference": 500.253334,
+            "nearBootRegions": [
+              [
+                100,
+                315,
+                130,
+                370
+              ]
+            ],
+            "farBootRegions": [
+              [
+                180,
+                390,
+                388,
+                459
+              ]
+            ],
+            "note": "Native fullbody/thigh-symbol/feet reviewed. Near goldarmor emerald-thigh0/1front,2..5back (partly cape/weapon occluded2/3),6/7front; far thigh plain. Phase3 front plain confirmed in native thigh crop, not presumed emerald from thumbnail. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-kael-aurora-running-v128-6.png",
+          "sha256": "1f20bdfecc9aae613f41959a2d400cfdf36f18b933c29068e5ddf670da428c81",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-3d6108b8-a986-4d14-9a2c-dd2a7980c887.png",
+          "rawSha256": "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304",
+          "rawIndex": 2,
+          "phase": 6,
+          "width": 394,
+          "height": 456,
+          "reference": 500.253334,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304-standing4.png",
+            "sha256": "d6637e75003d5b8172d3f9b6695cba96dc66a6b347ffe54c9818c0527d4cbd9f",
+            "rawSha256": "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "4c62fa431da074534c654f81baedb83f4c21aac9d4f61ec6301c2de06515d92b",
+            "sole": 515,
+            "eye": [
+              217.42288208007812,
+              98.00373458862305
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 394,
+            "height": 456,
+            "sourceCellPixelSha256": "b5fae6bc2e8b6189c8b353c05ed89e6e7bcacf47c1a7e57ae18a0c9343f17d81",
+            "legIdentityReviewed": true,
+            "phase": 6,
+            "rawSha256": "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304",
+            "rawIndex": 2,
+            "reference": 500.253334,
+            "nearBootRegions": [
+              [
+                240,
+                298,
+                284,
+                372
+              ]
+            ],
+            "farBootRegions": [
+              [
+                12,
+                325,
+                39,
+                390
+              ]
+            ],
+            "note": "Native fullbody/thigh-symbol/feet reviewed. Near goldarmor emerald-thigh0/1front,2..5back (partly cape/weapon occluded2/3),6/7front; far thigh plain. Phase3 front plain confirmed in native thigh crop, not presumed emerald from thumbnail. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-kael-aurora-running-v128-7.png",
+          "sha256": "453d0079831ce9bd8013baad0a060e9ad72682a8c9cba2f69623410c803e49e2",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-3d6108b8-a986-4d14-9a2c-dd2a7980c887.png",
+          "rawSha256": "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304",
+          "rawIndex": 3,
+          "phase": 7,
+          "width": 449,
+          "height": 480,
+          "reference": 500.253334,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304-standing4.png",
+            "sha256": "d6637e75003d5b8172d3f9b6695cba96dc66a6b347ffe54c9818c0527d4cbd9f",
+            "rawSha256": "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "4c62fa431da074534c654f81baedb83f4c21aac9d4f61ec6301c2de06515d92b",
+            "sole": 515,
+            "eye": [
+              217.42288208007812,
+              98.00373458862305
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "width": 449,
+            "height": 480,
+            "sourceCellPixelSha256": "d5e5294296c5dbce71b83ed03d02ad7592404d367fa1b3e6ed45d6773b84c4f5",
+            "legIdentityReviewed": true,
+            "phase": 7,
+            "rawSha256": "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304",
+            "rawIndex": 3,
+            "reference": 500.253334,
+            "nearBootRegions": [
+              [
+                290,
+                385,
+                449,
+                480
+              ]
+            ],
+            "farBootRegions": [
+              [
+                48,
+                320,
+                80,
+                373
+              ]
+            ],
+            "note": "Native fullbody/thigh-symbol/feet reviewed. Near goldarmor emerald-thigh0/1front,2..5back (partly cape/weapon occluded2/3),6/7front; far thigh plain. Phase3 front plain confirmed in native thigh crop, not presumed emerald from thumbnail. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
           }
         }
       ]

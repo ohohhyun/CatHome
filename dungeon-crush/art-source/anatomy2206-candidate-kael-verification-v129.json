@@ -1,0 +1,495 @@
+{
+  "approved": false,
+  "candidate": "kael-v129",
+  "updatedAt": "2026-12-04T03:07:18.477728+00:00",
+  "scope": "Current private KaelAurora run firstV124/oppositeV128. Twelve native body/boot/head cells and two physical source units reviewed; eight limb phases near emerald0/1front,2..5back,6/7front. Phase3 front plain verified at native pixels, not a thumbnail assumption. Scoped head-size manual dispositions retain lowNCC flags. Whole costume/otherstates/style transitions and otherlooks remain unapproved. No production gameplay promotion or APK.",
+  "evidence": [
+    {
+      "file": "art-source/anatomy2206-v129-evidence/v128-running-head-audit.json",
+      "sha256": "571eae80a160bf75d82af24af15522bfc702453e60eaea75696e0ed0a00a1b63"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/v129-first-half-thigh-trace.png",
+      "sha256": "eacdc40904e29d8815195c01ceda01d1b2238fb7d7ad9ae17d2b8f90d43c8bc1"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/v129-footwork.log",
+      "sha256": "484a7963877e9d8a0cd216110c73e7a80836badaae82a66c59a23b1b299421cf"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/v129-live.log",
+      "sha256": "a7c160f858f91ade5bba1dc35274704f759be1e913e24001bb44f2df3d6cb8e3"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/v123-key-art-presentation.log",
+      "sha256": "b46842faed78f58257948f29d7c72c2e8d36b838f1d761a31b08ffcc77693c09"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/v129-production-pixels-final.log",
+      "sha256": "6fffeb4a3d86fc958b6a6983dc9245a283e705835f6fec4cc1735c4549939f39"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/v128-ground.log",
+      "sha256": "703d5fffe70ee88dec19f87c4de1b4bf5691818f78dce1fcb76d65bcb7095125"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/review-kael-native-v128.py",
+      "sha256": "6d134136f0d938bf8d08cd7994fbae91e110466037efcb1dfce8cc87fb464327"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/review-kael-boots-v128.py",
+      "sha256": "f832051bfbbcc35a1f7e80b013783b11579256f28f9d7d08bc403106d277d410"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/audit-kael-heads-v128.py",
+      "sha256": "508fc3a5e142457641c66353eef51946df14738a8a50a7ab71c41346a5f6f95d"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/live-kael-run-v129.cjs",
+      "sha256": "7c7b287fab0b5cd268a508a90e38cf5bae7c8bb96d46048cbc5f274a304ad8a6"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/footwork-head-v129.cjs",
+      "sha256": "333842baa853e37e1a61d0f61626252ee5cb0483903034b3de04c5e1965a9327"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/v128-kael-aurora-run-native-0.png",
+      "sha256": "cac33ef069ebc6461b60d5c875097c2c37884164566cff07d370a87681f34c71"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/v128-kael-aurora-run-head-pairs-0.png",
+      "sha256": "c19f41652bb2b3be0dd885cbef3d4129cf18027a101123ba4f7bc333e2c39683"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/v128-kael-aurora-run-native-1.png",
+      "sha256": "a7e4a1afb57ae1bf5650bd95bcd1274adbc31ac15db28f50ebd6adaea3c3f195"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/v128-kael-aurora-run-head-pairs-1.png",
+      "sha256": "29ac09caeee0be0a42d5c1dc532fc45d5c1608e81ff2af6ee384a2e43663582d"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/footwork-audit.json",
+      "sha256": "bc8d31029691e983aedf1fec7ff344cb514032ef09e70e2f36f0777b4c902f36"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/gait-head-continuity-raw.json",
+      "sha256": "c0a5e3ae665ac0f20eb4b91429993585ba02c41469d78b545e996a3e208ebc5b"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/live-audit.json",
+      "sha256": "b09e10b7428d414f5b45ebfe0932b9838ebd0598b73859152255be2c6b09f031"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/live-live-run.webm",
+      "sha256": "847e14db24d8891b31a07337231d3637f106ece4da41ec2cf12eb2e2cfbd59cf"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/live-running-left.png",
+      "sha256": "8986eb4d17fb4b5dd41aa04f7748f5226e7f7b1a3c59cb500a85917e79c3c6f3"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/live-running-right.png",
+      "sha256": "47ac60c5cd495bebfdc1717e3d9fa58261d274186d1ea8d5a6a8c9dc2092e0e8"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/live-video-native-review.json",
+      "sha256": "a04035373ca1eab1ccd3eef89bec34523ae598442783473de0450a510a43d863"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/live-native-sequence-01.jpg",
+      "sha256": "9837d8032104608eadb1c28095edcf764fb52103de8d55b966325caddb1d4245"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/live-native-sequence-02.jpg",
+      "sha256": "754299caddaded2b1fd83056575c0249ec4e04837b597e262541588074d8bf05"
+    },
+    {
+      "file": "art-source/anatomy2206-v129-evidence/live-native-sequence-03.jpg",
+      "sha256": "ad0006221579f73f48950242d1f2e3c8632acec38ebd21f4e0eeb586a792c07f"
+    }
+  ],
+  "sourceRecords": {
+    "total": 258,
+    "uniqueOriginals": 255,
+    "rejected": 52,
+    "allOriginalsAndActualInputsRehashed": true
+  },
+  "newKaelRunSource": {
+    "packedSha256": "d85dcc6888ee1201c9af496c61183a6c5e0eec632c824cba4bb10b0f67a4b19a",
+    "annotationsSha256": "e784889b4dd76fe73aa496b954fde45c7225206db81c998b32de9cee1fbb5c1f",
+    "raws": [
+      {
+        "rawSha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18",
+        "rawPath": "/workspace/generated_images/exec-a3f46dab-b5ac-4fda-884d-0fbf63bb35ad.png",
+        "kind": "locomotion-part",
+        "basic": false,
+        "columns": 3,
+        "rows": 2,
+        "uniformResolutionScale": 1,
+        "mattePolicy": "color-aware-v2",
+        "standingProbeIndices": [
+          4,
+          5
+        ],
+        "componentOwnership": "nearest-whole-figure",
+        "probes": [
+          {
+            "index": 4,
+            "path": "/workspace/work/polish2206/packed-v4/probes/59f6a888b22f-4-matte-v2.png",
+            "bbox": [
+              566,
+              461,
+              276,
+              508
+            ],
+            "padding": 10
+          },
+          {
+            "index": 5,
+            "path": "/workspace/work/polish2206/packed-v4/probes/59f6a888b22f-5-matte-v2.png",
+            "bbox": [
+              1066,
+              462,
+              278,
+              506
+            ],
+            "padding": 10
+          }
+        ]
+      },
+      {
+        "rawSha256": "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304",
+        "rawPath": "/workspace/generated_images/exec-3d6108b8-a986-4d14-9a2c-dd2a7980c887.png",
+        "kind": "locomotion-part",
+        "basic": false,
+        "columns": 3,
+        "rows": 2,
+        "uniformResolutionScale": 1,
+        "mattePolicy": "color-aware-v2",
+        "standingProbeIndices": [
+          4,
+          5
+        ],
+        "componentOwnership": "nearest-whole-figure",
+        "probes": [
+          {
+            "index": 4,
+            "path": "/workspace/work/polish2206/packed-v4/probes/ff725ef54d3a-4-matte-v2.png",
+            "bbox": [
+              566,
+              463,
+              277,
+              506
+            ],
+            "padding": 10
+          },
+          {
+            "index": 5,
+            "path": "/workspace/work/polish2206/packed-v4/probes/ff725ef54d3a-5-matte-v2.png",
+            "bbox": [
+              1034,
+              462,
+              279,
+              506
+            ],
+            "padding": 10
+          }
+        ]
+      }
+    ]
+  },
+  "headSizeManualReview": {
+    "rows": [
+      {
+        "id": "kael-aurora-run-v128",
+        "bank": "run",
+        "frame": 0,
+        "score": 0.5525,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 501.26323935029427,
+        "match": [
+          274,
+          110,
+          43,
+          47
+        ],
+        "anchorErrorWorld": 3.804,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+      },
+      {
+        "id": "kael-aurora-run-v128",
+        "bank": "run",
+        "frame": 1,
+        "score": 0.5673,
+        "scale": 0.95,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 501.26323935029427,
+        "match": [
+          269,
+          111,
+          40,
+          47
+        ],
+        "anchorErrorWorld": 0.5996,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+      },
+      {
+        "id": "kael-aurora-run-v128",
+        "bank": "run",
+        "frame": 2,
+        "score": 0.5608,
+        "scale": 0.975,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 501.26323935029427,
+        "match": [
+          267,
+          107,
+          41,
+          48
+        ],
+        "anchorErrorWorld": 1.5897,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+      },
+      {
+        "id": "kael-aurora-run-v128",
+        "bank": "run",
+        "frame": 3,
+        "score": 0.5646,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 501.26323935029427,
+        "match": [
+          268,
+          108,
+          43,
+          47
+        ],
+        "anchorErrorWorld": 3.415,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+      },
+      {
+        "id": "kael-aurora-run-v128",
+        "bank": "run",
+        "frame": 4,
+        "score": 0.5665,
+        "scale": 1.025,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 500.2533335206324,
+        "match": [
+          277,
+          107,
+          43,
+          50
+        ],
+        "anchorErrorWorld": 2.1676,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+      },
+      {
+        "id": "kael-aurora-run-v128",
+        "bank": "run",
+        "frame": 5,
+        "score": 0.5716,
+        "scale": 0.95,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 500.2533335206324,
+        "match": [
+          268,
+          110,
+          40,
+          47
+        ],
+        "anchorErrorWorld": 0.6967,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+      },
+      {
+        "id": "kael-aurora-run-v128",
+        "bank": "run",
+        "frame": 6,
+        "score": 0.562,
+        "scale": 0.95,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 500.2533335206324,
+        "match": [
+          267,
+          108,
+          40,
+          47
+        ],
+        "anchorErrorWorld": 1.2165,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+      },
+      {
+        "id": "kael-aurora-run-v128",
+        "bank": "run",
+        "frame": 7,
+        "score": 0.5664,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 500.2533335206324,
+        "match": [
+          270,
+          107,
+          43,
+          47
+        ],
+        "anchorErrorWorld": 3.7906,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+      },
+      {
+        "id": "kael-aurora-guard-v128-59f6a888-4",
+        "bank": "combo0",
+        "frame": 0,
+        "score": 0.6022,
+        "scale": 1.05,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 501.26323935029427,
+        "match": [
+          184,
+          106,
+          44,
+          48
+        ],
+        "anchorErrorWorld": 2.9337,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+      },
+      {
+        "id": "kael-aurora-guard-v128-59f6a888-5",
+        "bank": "combo0",
+        "frame": 0,
+        "score": 0.594,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 501.26323935029427,
+        "match": [
+          187,
+          107,
+          43,
+          47
+        ],
+        "anchorErrorWorld": 1.8858,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+      },
+      {
+        "id": "kael-aurora-guard-v128-ff725ef5-4",
+        "bank": "combo0",
+        "frame": 0,
+        "score": 0.5933,
+        "scale": 1.05,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 500.2533335206324,
+        "match": [
+          184,
+          105,
+          44,
+          48
+        ],
+        "anchorErrorWorld": 3.1496,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+      },
+      {
+        "id": "kael-aurora-guard-v128-ff725ef5-5",
+        "bank": "combo0",
+        "frame": 0,
+        "score": 0.6155,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 500.2533335206324,
+        "match": [
+          187,
+          107,
+          43,
+          47
+        ],
+        "anchorErrorWorld": 2.3203,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+      }
+    ],
+    "automaticFlagsRetained": 12,
+    "allTwoFixedPhysicalPairPagesViewed": true,
+    "noPerFrameHeadOrBodyFitting": true,
+    "wholeArtApproved": false
+  },
+  "gaitGate": {
+    "passed": true,
+    "looks": 36,
+    "renders": 1152,
+    "rowsPassed": 144,
+    "failures": [],
+    "kaelAurora": {
+      "adjacentWorld": 5.089773878244387,
+      "oppositeWorld": 1.1047500952513474
+    }
+  },
+  "actualJoystick": {
+    "passed": true,
+    "samples": 341,
+    "means": [
+      417.3197966758322,
+      417.0388000781986
+    ],
+    "actualStoreEquip": true,
+    "eightPhasesBothDirections": true,
+    "continuousTurn": true,
+    "oneOpaqueBody": true,
+    "uniformSourceDensity": true,
+    "wholeLeftScreenshotViewed": true,
+    "lastSevenSeconds10fpsThreeNativePagesViewed": true
+  },
+  "controls": {
+    "contactCases": 11,
+    "runningCycles": 7,
+    "scopedPass": true
+  },
+  "currentProductionAnatomy": {
+    "passed": false,
+    "unchangedF9Failure": "kael/combo0/0 head1.125/confidence0.8503",
+    "rejectedPngExclusions": 52
+  },
+  "selection": {
+    "totalReviewedPaidCutouts": 6,
+    "remaining": 24,
+    "keyArtPresentationPassed": true
+  },
+  "remaining": [
+    "Paid attacks and remaining24HDselectioncutouts; allstates/anatomy/style/currentotherpaidhead flags/basic symmetric limb identities.",
+    "Final74checks/native54to55/signing/public complete-download and separate physicaldevice checks."
+  ]
+}

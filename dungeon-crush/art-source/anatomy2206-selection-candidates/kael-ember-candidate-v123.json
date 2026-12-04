@@ -1,0 +1,21 @@
+{
+  "id": "kael-ember",
+  "kind": "selection-cutout",
+  "approved": false,
+  "source": "art-source/anatomy2206-selection-candidates/exec-00eccb96-3060-4aac-8bd9-d674d9f1e16b.png",
+  "rawSha256": "1b3172cb12a55e52ede9776bab3bac655155f9e94d5c592e9414fb6a8033ce3f",
+  "rawBytes": 2052194,
+  "actualImageInputs": [
+    {
+      "file": "art-source/anatomy2206-selection-candidates/kael-ember-canonical.png",
+      "sha256": "1b4ec81dd49a6e63081d75c5bd43b05781de1fa01fe06e1c3009d4ba659318cf"
+    }
+  ],
+  "repairReason": "NativeHD transparent cutout, original adult proportions/pose/outfit preserved; Noel left-clipped cloak completion requested. Fresh head/boots/alpha/nativeedge/browser checks pending, no runtimeintegration.",
+  "alpha": {
+    "clearFraction": 0.7133280436197916,
+    "opaqueFraction": 0.2649574279785156,
+    "outerFivePixelMaximum": 1,
+    "outerAbove10": 0
+  }
+}

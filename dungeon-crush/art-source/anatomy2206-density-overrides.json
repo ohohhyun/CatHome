@@ -1301,6 +1301,40 @@
           ]
         },
         "scope": "Independent unused upright4 eye-to-actual-boot density; upright5 within1percent. No head/body fitting and no per-frame rescaling. Full anatomy/style/legcycle approval separate."
+      },
+      "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18": {
+        "reviewed": true,
+        "reference": 501.263239,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18-standing4.png",
+          "sha256": "e3bef280d8fb3e7f73012cac200905eb28723d85c1ca007e6bd222e1d4dbc436",
+          "rawSha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "cb7eaa0dbb7daa94dd563d86574970cb51797bda0feccb86d6cd53c8c3cfb47a",
+          "sole": 517,
+          "eye": [
+            217.55062103271484,
+            99.16190719604492
+          ]
+        },
+        "scope": "Independent unused upright4 eye-to-actual-boot density; upright5 within1percent. No head/body fitting and no per-frame rescaling. Full anatomy/style/legcycle approval separate."
+      },
+      "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304": {
+        "reviewed": true,
+        "reference": 500.253334,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304-standing4.png",
+          "sha256": "d6637e75003d5b8172d3f9b6695cba96dc66a6b347ffe54c9818c0527d4cbd9f",
+          "rawSha256": "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "4c62fa431da074534c654f81baedb83f4c21aac9d4f61ec6301c2de06515d92b",
+          "sole": 515,
+          "eye": [
+            217.42288208007812,
+            98.00373458862305
+          ]
+        },
+        "scope": "Independent unused upright4 eye-to-actual-boot density; upright5 within1percent. No head/body fitting and no per-frame rescaling. Full anatomy/style/legcycle approval separate."
       }
     }
   },

@@ -23158,6 +23158,318 @@
           "note": "Native full bodies and visible toe/heel regions inspected. Kael run2 visible toe394 excludes blade436; K opposite6 visible toe379 excludes blade418; slit robe and polearm pixels excluded where lower than boots. Ground pixel/physical-source density proof only; near/far identity, head/style and whole-motion approval separate."
         }
       }
+    },
+    "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18": {
+      "id": "kael-aurora",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 452,
+          "height": 459,
+          "sourceCellPixelSha256": "1717948bea9bc8dbc2503141ca36a92945325623f6c3fffd28f63234e9c2899b",
+          "bootRegions": [
+            [
+              295,
+              395,
+              452,
+              459
+            ],
+            [
+              32,
+              330,
+              62,
+              395
+            ]
+          ],
+          "rawIndex": 0,
+          "sole": 448,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-paid-running-contact-review-v128.json",
+          "note": "Native full bodies and visible toe/heel regions inspected. Kael run2 visible toe395 excludes blade443; K opposite6 visible toe389 excludes blade444; slit robe and polearm pixels excluded where lower than boots. Ground pixel/physical-source density proof only; near/far identity, head/style and whole-motion approval separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 388,
+          "height": 461,
+          "sourceCellPixelSha256": "0075a60bfe5f810d9622361f51df3889bf00421549b94a65d372422c15ea17b5",
+          "bootRegions": [
+            [
+              180,
+              395,
+              388,
+              461
+            ],
+            [
+              102,
+              315,
+              130,
+              368
+            ]
+          ],
+          "rawIndex": 1,
+          "sole": 449,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-paid-running-contact-review-v128.json",
+          "note": "Native full bodies and visible toe/heel regions inspected. Kael run2 visible toe395 excludes blade443; K opposite6 visible toe389 excludes blade444; slit robe and polearm pixels excluded where lower than boots. Ground pixel/physical-source density proof only; near/far identity, head/style and whole-motion approval separate."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 394,
+          "height": 456,
+          "sourceCellPixelSha256": "db9da981851876da3650a3a59bc639945997ee79eba6ce3cec02e7727e3a816a",
+          "bootRegions": [
+            [
+              245,
+              305,
+              290,
+              375
+            ],
+            [
+              15,
+              350,
+              29,
+              400
+            ]
+          ],
+          "rawIndex": 2,
+          "sole": 395,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-paid-running-contact-review-v128.json",
+          "note": "Native full bodies and visible toe/heel regions inspected. Kael run2 visible toe395 excludes blade443; K opposite6 visible toe389 excludes blade444; slit robe and polearm pixels excluded where lower than boots. Ground pixel/physical-source density proof only; near/far identity, head/style and whole-motion approval separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 449,
+          "height": 480,
+          "sourceCellPixelSha256": "7cd013bfa1a6a9348fd3c6e4e47beb55cde9f921f3d2818c3ee83f4916e31a5c",
+          "bootRegions": [
+            [
+              293,
+              397,
+              449,
+              480
+            ],
+            [
+              43,
+              325,
+              67,
+              390
+            ]
+          ],
+          "rawIndex": 3,
+          "sole": 453,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-paid-running-contact-review-v128.json",
+          "note": "Native full bodies and visible toe/heel regions inspected. Kael run2 visible toe395 excludes blade443; K opposite6 visible toe389 excludes blade444; slit robe and polearm pixels excluded where lower than boots. Ground pixel/physical-source density proof only; near/far identity, head/style and whole-motion approval separate."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 296,
+          "height": 528,
+          "sourceCellPixelSha256": "cb7eaa0dbb7daa94dd563d86574970cb51797bda0feccb86d6cd53c8c3cfb47a",
+          "bootRegions": [
+            [
+              100,
+              440,
+              190,
+              528
+            ],
+            [
+              180,
+              440,
+              296,
+              528
+            ]
+          ],
+          "rawIndex": 4,
+          "sole": 517,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-paid-running-contact-review-v128.json",
+          "note": "Native full bodies and visible toe/heel regions inspected. Kael run2 visible toe395 excludes blade443; K opposite6 visible toe389 excludes blade444; slit robe and polearm pixels excluded where lower than boots. Ground pixel/physical-source density proof only; near/far identity, head/style and whole-motion approval separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 298,
+          "height": 526,
+          "sourceCellPixelSha256": "ad37a52d1a4923e156c0421902fc09cefd475d5b97bebf7f26a9a8a429b477cb",
+          "bootRegions": [
+            [
+              100,
+              440,
+              190,
+              526
+            ],
+            [
+              180,
+              440,
+              298,
+              526
+            ]
+          ],
+          "rawIndex": 5,
+          "sole": 514,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-paid-running-contact-review-v128.json",
+          "note": "Native full bodies and visible toe/heel regions inspected. Kael run2 visible toe395 excludes blade443; K opposite6 visible toe389 excludes blade444; slit robe and polearm pixels excluded where lower than boots. Ground pixel/physical-source density proof only; near/far identity, head/style and whole-motion approval separate."
+        }
+      }
+    },
+    "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304": {
+      "id": "kael-aurora",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 452,
+          "height": 460,
+          "sourceCellPixelSha256": "37fc0ac99464e0cf5c92ac8905f6b89a6d78a42ce6369f4f80fc3c5277981a63",
+          "bootRegions": [
+            [
+              290,
+              395,
+              452,
+              460
+            ],
+            [
+              25,
+              340,
+              50,
+              390
+            ]
+          ],
+          "rawIndex": 0,
+          "sole": 446,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-paid-running-contact-review-v128.json",
+          "note": "Native full bodies and visible toe/heel regions inspected. Kael run2 visible toe395 excludes blade443; K opposite6 visible toe389 excludes blade444; slit robe and polearm pixels excluded where lower than boots. Ground pixel/physical-source density proof only; near/far identity, head/style and whole-motion approval separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 388,
+          "height": 459,
+          "sourceCellPixelSha256": "755d7e5d9d01c17e9b3d9b6c54bd0c329161035440362b2db8aab199029a68a6",
+          "bootRegions": [
+            [
+              180,
+              390,
+              388,
+              459
+            ],
+            [
+              100,
+              315,
+              130,
+              370
+            ]
+          ],
+          "rawIndex": 1,
+          "sole": 447,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-paid-running-contact-review-v128.json",
+          "note": "Native full bodies and visible toe/heel regions inspected. Kael run2 visible toe395 excludes blade443; K opposite6 visible toe389 excludes blade444; slit robe and polearm pixels excluded where lower than boots. Ground pixel/physical-source density proof only; near/far identity, head/style and whole-motion approval separate."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 394,
+          "height": 456,
+          "sourceCellPixelSha256": "b5fae6bc2e8b6189c8b353c05ed89e6e7bcacf47c1a7e57ae18a0c9343f17d81",
+          "bootRegions": [
+            [
+              240,
+              298,
+              284,
+              372
+            ],
+            [
+              12,
+              325,
+              39,
+              390
+            ]
+          ],
+          "rawIndex": 2,
+          "sole": 389,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-paid-running-contact-review-v128.json",
+          "note": "Native full bodies and visible toe/heel regions inspected. Kael run2 visible toe395 excludes blade443; K opposite6 visible toe389 excludes blade444; slit robe and polearm pixels excluded where lower than boots. Ground pixel/physical-source density proof only; near/far identity, head/style and whole-motion approval separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 449,
+          "height": 480,
+          "sourceCellPixelSha256": "d5e5294296c5dbce71b83ed03d02ad7592404d367fa1b3e6ed45d6773b84c4f5",
+          "bootRegions": [
+            [
+              290,
+              385,
+              449,
+              480
+            ],
+            [
+              48,
+              320,
+              80,
+              373
+            ]
+          ],
+          "rawIndex": 3,
+          "sole": 452,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-paid-running-contact-review-v128.json",
+          "note": "Native full bodies and visible toe/heel regions inspected. Kael run2 visible toe395 excludes blade443; K opposite6 visible toe389 excludes blade444; slit robe and polearm pixels excluded where lower than boots. Ground pixel/physical-source density proof only; near/far identity, head/style and whole-motion approval separate."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 297,
+          "height": 526,
+          "sourceCellPixelSha256": "4c62fa431da074534c654f81baedb83f4c21aac9d4f61ec6301c2de06515d92b",
+          "bootRegions": [
+            [
+              100,
+              440,
+              190,
+              526
+            ],
+            [
+              180,
+              440,
+              297,
+              526
+            ]
+          ],
+          "rawIndex": 4,
+          "sole": 515,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-paid-running-contact-review-v128.json",
+          "note": "Native full bodies and visible toe/heel regions inspected. Kael run2 visible toe395 excludes blade443; K opposite6 visible toe389 excludes blade444; slit robe and polearm pixels excluded where lower than boots. Ground pixel/physical-source density proof only; near/far identity, head/style and whole-motion approval separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 299,
+          "height": 526,
+          "sourceCellPixelSha256": "9c573d1fa075f08b7c4c8c8fdc63190405dfec72e89f4fd43fe826e1bff8d6d9",
+          "bootRegions": [
+            [
+              100,
+              440,
+              190,
+              526
+            ],
+            [
+              180,
+              440,
+              299,
+              526
+            ]
+          ],
+          "rawIndex": 5,
+          "sole": 514,
+          "supportKind": "boot",
+          "contactReview": "art-source/anatomy2206-paid-running-contact-review-v128.json",
+          "note": "Native full bodies and visible toe/heel regions inspected. Kael run2 visible toe395 excludes blade443; K opposite6 visible toe389 excludes blade444; slit robe and polearm pixels excluded where lower than boots. Ground pixel/physical-source density proof only; near/far identity, head/style and whole-motion approval separate."
+        }
+      }
     }
   },
   "reviewNote": "All108 marked contacts viewed,20 narrow toe/heel corrections additionally checked at2x. Both new Rin gait edge corrections were rechecked in complete18-pose and boot matrices.",
@@ -23481,6 +23793,18 @@
     {
       "file": "art-source/anatomy2206-v119-elian-aurora-boot-proposals.png",
       "sha256": "565bb4b5234080f4c45bf2ffc4fdcc4aefe7d620867a221048284e2e5e2d8159"
+    },
+    {
+      "file": "art-source/anatomy2206-v128-kael-aurora-run-native-0.png",
+      "sha256": "cac33ef069ebc6461b60d5c875097c2c37884164566cff07d370a87681f34c71"
+    },
+    {
+      "file": "art-source/anatomy2206-v128-kael-aurora-run-native-1.png",
+      "sha256": "a7e4a1afb57ae1bf5650bd95bcd1274adbc31ac15db28f50ebd6adaea3c3f195"
+    },
+    {
+      "file": "art-source/anatomy2206-v128-kael-aurora-boot-proposals.png",
+      "sha256": "595caaff852889b61b5d8fb397c01bebeaf5d0aa45f3116b868ccff3344dd33e"
     }
   ],
   "historicalEvidence": [

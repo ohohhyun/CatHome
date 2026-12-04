@@ -26820,6 +26820,32 @@
       "encoding": "lossless WebP; exact native RGBA, no rescaling or body deformation",
       "packaged": true,
       "selectionPixelReview": "art-source/anatomy2206-selection-four-v45.json"
+    },
+    {
+      "id": "selection-kael-noel",
+      "file": "art/selection/kael-noel.webp",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "e12ee9d1a21975d2a4fdae7c62ad4b75b0ff54756241318e56ac2739785539e6",
+      "originalFile": "art-source/selection-kael-noel.png",
+      "originalSha256": "9f66d436dadb093cb3d7c957577025cfe2ef0be7c740852eceed4141e060ef6a",
+      "tool": "OpenAI image_gen",
+      "encoding": "lossless WebP; exact native RGBA, no rescaling or body deformation",
+      "packaged": true,
+      "selectionPixelReview": "art-source/anatomy2206-selection-two-v123.json"
+    },
+    {
+      "id": "selection-kael-ember",
+      "file": "art/selection/kael-ember.webp",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "e2abe97b2c8ac50c2c807e60efbe16a5ff785ffd406479e43ee4c2be7d06b5c9",
+      "originalFile": "art-source/selection-kael-ember.png",
+      "originalSha256": "1b3172cb12a55e52ede9776bab3bac655155f9e94d5c592e9414fb6a8033ce3f",
+      "tool": "OpenAI image_gen",
+      "encoding": "lossless WebP; exact native RGBA, no rescaling or body deformation",
+      "packaged": true,
+      "selectionPixelReview": "art-source/anatomy2206-selection-two-v123.json"
     }
   ],
   "activeCharacterFrames": 408,

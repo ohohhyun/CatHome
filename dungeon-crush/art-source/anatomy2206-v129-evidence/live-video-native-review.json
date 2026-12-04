@@ -1,0 +1,18 @@
+{
+  "approved": false,
+  "duration": 14.4,
+  "fps": 10,
+  "lastSeconds": 7,
+  "crop": [
+    450,
+    190,
+    380,
+    300
+  ],
+  "frames": 70,
+  "pages": 3,
+  "viewed": true,
+  "scope": "Native chronology snapshots of recorded7seconds only; allstates and realtime perceptual judgment remain separate.",
+  "allThreePagesViewed": true,
+  "wholeLeftScreenshotViewed": true
+}

@@ -1,0 +1,255 @@
+{
+  "passed": true,
+  "scope": "Only2HDselection cutout candidates at4phone/tablet/desktop sizes, not whole anatomy/motion/build approval.",
+  "results": [
+    {
+      "size": {
+        "width": 1280,
+        "height": 591
+      },
+      "id": "kael-noel",
+      "src": "http://127.0.0.1:8769/art/selection/kael-noel.webp",
+      "native": [
+        1024,
+        1536
+      ],
+      "r": {
+        "x": 385.2438659667969,
+        "y": 153.5040283203125,
+        "width": 338.6997375488281,
+        "height": 401.01031494140625,
+        "top": 153.5040283203125,
+        "right": 723.943603515625,
+        "bottom": 554.5143432617188,
+        "left": 385.2438659667969
+      },
+      "scale": 0.83289,
+      "fit": 481,
+      "eye": 216.67986458369853,
+      "sole": 524.5200005859375,
+      "body": 307.840136002239,
+      "expectedBody": 307.84000000000003,
+      "sourcePixelsPerCssPixel": 3.834056349994829,
+      "visible": "visible",
+      "objectFit": "contain"
+    },
+    {
+      "size": {
+        "width": 1280,
+        "height": 591
+      },
+      "id": "kael-ember",
+      "src": "http://127.0.0.1:8769/art/selection/kael-ember.webp",
+      "native": [
+        1024,
+        1536
+      ],
+      "r": {
+        "x": 378.08392333984375,
+        "y": 132.380859375,
+        "width": 353.0196533203125,
+        "height": 417.96466064453125,
+        "top": 132.380859375,
+        "right": 731.1035766601562,
+        "bottom": 550.3455200195312,
+        "left": 378.08392333984375
+      },
+      "scale": 0.868103,
+      "fit": 481,
+      "eye": 216.6801482460765,
+      "sole": 524.5200209407552,
+      "body": 307.8398726946787,
+      "expectedBody": 307.84000000000003,
+      "sourcePixelsPerCssPixel": 3.678534912731777,
+      "visible": "visible",
+      "objectFit": "contain"
+    },
+    {
+      "size": {
+        "width": 1024,
+        "height": 768
+      },
+      "id": "kael-noel",
+      "src": "http://127.0.0.1:8769/art/selection/kael-noel.webp",
+      "native": [
+        1024,
+        1536
+      ],
+      "r": {
+        "x": 308.18414306640625,
+        "y": 202.065185546875,
+        "width": 270.9754638671875,
+        "height": 525.78759765625,
+        "top": 202.065185546875,
+        "right": 579.1596069335938,
+        "bottom": 727.852783203125,
+        "left": 308.18414306640625
+      },
+      "scale": 0.83289,
+      "fit": 487.5,
+      "eye": 385.4529737321585,
+      "sole": 697.4531115722656,
+      "body": 312.0001378401071,
+      "expectedBody": 312,
+      "sourcePixelsPerCssPixel": 3.7829355986615645,
+      "visible": "visible",
+      "objectFit": "contain"
+    },
+    {
+      "size": {
+        "width": 1024,
+        "height": 768
+      },
+      "id": "kael-ember",
+      "src": "http://127.0.0.1:8769/art/selection/kael-ember.webp",
+      "native": [
+        1024,
+        1536
+      ],
+      "r": {
+        "x": 302.45587158203125,
+        "y": 175.6102294921875,
+        "width": 282.4320068359375,
+        "height": 548.0173950195312,
+        "top": 175.6102294921875,
+        "right": 584.8878784179688,
+        "bottom": 723.6276245117188,
+        "left": 302.45587158203125
+      },
+      "scale": 0.868103,
+      "fit": 487.5,
+      "eye": 385.4532612278119,
+      "sole": 697.4531322021485,
+      "body": 311.9998709743366,
+      "expectedBody": 312,
+      "sourcePixelsPerCssPixel": 3.6294877805620196,
+      "visible": "visible",
+      "objectFit": "contain"
+    },
+    {
+      "size": {
+        "width": 1920,
+        "height": 1080
+      },
+      "id": "kael-noel",
+      "src": "http://127.0.0.1:8769/art/selection/kael-noel.webp",
+      "native": [
+        1024,
+        1536
+      ],
+      "r": {
+        "x": 575.791015625,
+        "y": 251.49395751953125,
+        "width": 510.80859375,
+        "height": 776.0969848632812,
+        "top": 251.49395751953125,
+        "right": 1086.599609375,
+        "bottom": 1027.5909423828125,
+        "left": 575.791015625
+      },
+      "scale": 0.83289,
+      "fit": 919.5,
+      "eye": 381.772224826805,
+      "sole": 970.2524848144532,
+      "body": 588.4802599876482,
+      "expectedBody": 588.48,
+      "sourcePixelsPerCssPixel": 2.005634697495936,
+      "visible": "visible",
+      "objectFit": "contain"
+    },
+    {
+      "size": {
+        "width": 1920,
+        "height": 1080
+      },
+      "id": "kael-ember",
+      "src": "http://127.0.0.1:8769/art/selection/kael-ember.webp",
+      "native": [
+        1024,
+        1536
+      ],
+      "r": {
+        "x": 564.9927978515625,
+        "y": 210.7120361328125,
+        "width": 532.405029296875,
+        "height": 808.9096069335938,
+        "top": 210.7120361328125,
+        "right": 1097.3978271484375,
+        "bottom": 1019.6216430664062,
+        "left": 564.9927978515625
+      },
+      "scale": 0.868103,
+      "fit": 919.5,
+      "eye": 381.7727670878372,
+      "sole": 970.2525237255859,
+      "body": 588.4797566377487,
+      "expectedBody": 588.48,
+      "sourcePixelsPerCssPixel": 1.9242798184056382,
+      "visible": "visible",
+      "objectFit": "contain"
+    },
+    {
+      "size": {
+        "width": 2560,
+        "height": 1440
+      },
+      "id": "kael-noel",
+      "src": "http://127.0.0.1:8769/art/selection/kael-noel.webp",
+      "native": [
+        1024,
+        1536
+      ],
+      "r": {
+        "x": 757.3504638671875,
+        "y": 305.805419921875,
+        "width": 694.877197265625,
+        "height": 1075.937255859375,
+        "top": 305.805419921875,
+        "right": 1452.2276611328125,
+        "bottom": 1381.74267578125,
+        "left": 757.3504638671875
+      },
+      "scale": 0.83289,
+      "fit": 1251,
+      "eye": 503.0920877849853,
+      "sole": 1303.7324415039063,
+      "body": 800.640353718921,
+      "expectedBody": 800.64,
+      "sourcePixelsPerCssPixel": 1.4741655510371805,
+      "visible": "visible",
+      "objectFit": "contain"
+    },
+    {
+      "size": {
+        "width": 2560,
+        "height": 1440
+      },
+      "id": "kael-ember",
+      "src": "http://127.0.0.1:8769/art/selection/kael-ember.webp",
+      "native": [
+        1024,
+        1536
+      ],
+      "r": {
+        "x": 742.6611328125,
+        "y": 249.4735107421875,
+        "width": 724.255859375,
+        "height": 1121.4267578125,
+        "top": 249.4735107421875,
+        "right": 1466.9169921875,
+        "bottom": 1370.9002685546875,
+        "left": 742.6611328125
+      },
+      "scale": 0.868103,
+      "fit": 1251,
+      "eye": 503.09282554306196,
+      "sole": 1303.7324944433594,
+      "body": 800.6396689002975,
+      "expectedBody": 800.64,
+      "sourcePixelsPerCssPixel": 1.4143687394276456,
+      "visible": "visible",
+      "objectFit": "contain"
+    }
+  ],
+  "errors": []
+}

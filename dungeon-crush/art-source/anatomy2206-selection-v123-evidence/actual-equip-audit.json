@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "scope": "Actual purchase/equip/return-to-selection/enter-town for2outfits; purchase operates in isolated test save only. DPR2 phone screenshot only, not all high-DPI desktop approval.",
+  "rows": [
+    {
+      "id": "kael-noel",
+      "source": "art/selection/kael-noel.webp",
+      "native": [
+        1024,
+        1536
+      ],
+      "dpr": 2,
+      "look": "kael-noel"
+    },
+    {
+      "id": "kael-ember",
+      "source": "art/selection/kael-ember.webp",
+      "native": [
+        1024,
+        1536
+      ],
+      "dpr": 2,
+      "look": "kael-ember"
+    }
+  ],
+  "errors": []
+}

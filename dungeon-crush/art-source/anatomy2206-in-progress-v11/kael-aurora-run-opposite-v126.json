@@ -1,0 +1,40 @@
+{
+  "id": "kael-aurora-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 740,
+  "targetAsset": "kael-aurora-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "kael",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-1406cd09-6059-47cc-a3ce-a0dd7324bf9c.png",
+  "approved": false,
+  "rejected": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-e44d2000-e2a8-401e-8478-296c88f65850.png",
+      "sha256": "6e0e601515f2eb6d261472ba09d536bfc2dd227386722b94e444551f4d55c296"
+    }
+  ],
+  "generationInputs": "Exact listed tool images only; preserves complete raw output.",
+  "repairReason": "SingleactualV125 input; requested ONLY raw2/3 green near-thigh badge to leading knee/thigh, remove trailing duplicate, same anatomy/geometry/head as V125. Fresh6nativebody/boots/independentguardunit/head/style/fullcycle/runtimeQA required.",
+  "notPacked": true,
+  "packedButUnreviewed": false,
+  "rawSha256": "d632417247ff72c16cd1030baa2ce123d093ad50912fa4fb843cf6cbfed1a7dc",
+  "rawBytes": 2389476,
+  "rejectionReason": "Strict native isolation fails runtime12/13/14 bodyEdge: outertop gold halo tips clipped. No packing threshold relaxation. Full raw preserved."
+}

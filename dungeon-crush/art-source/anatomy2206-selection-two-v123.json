@@ -1,0 +1,653 @@
+{
+  "releaseApproved": false,
+  "selectionSources": [
+    {
+      "id": "kael-noel",
+      "selectionSourceReviewed": true,
+      "releaseApproved": false,
+      "source": {
+        "file": "art-source/anatomy2206-selection-candidates/exec-ced1e9d4-6d49-4265-9ec2-a3a4301dc28a.png",
+        "sha256": "9f66d436dadb093cb3d7c957577025cfe2ef0be7c740852eceed4141e060ef6a",
+        "width": 1024,
+        "height": 1536
+      },
+      "input": [
+        {
+          "file": "art-source/anatomy2206-selection-candidates/kael-noel-canonical.png",
+          "sha256": "42e2a2cd50730292c25ce38c2949cfff34e019402cb24b53569ffe7370d3d8c0"
+        }
+      ],
+      "previousSelectionMarker": {
+        "src": "art/key-art/kael-noel.webp",
+        "cls": 0,
+        "eyeY": 260,
+        "soleY": 1440,
+        "width": 1024,
+        "height": 1536,
+        "sha256": "1bb7cb96d83a2e8592fa20cee11d10371f9b1cfb0ad0f6d3259639f402f275d4"
+      },
+      "selectionMarker": {
+        "src": "art/selection/kael-noel.webp",
+        "cls": 0,
+        "eyeY": 240.72357177734375,
+        "soleY": 1421,
+        "width": 1024,
+        "height": 1536,
+        "sha256": "e12ee9d1a21975d2a4fdae7c62ad4b75b0ff54756241318e56ac2739785539e6"
+      },
+      "headDiagnostic": {
+        "id": "selection-v123-kael-noel",
+        "version": 3,
+        "mode": "all",
+        "normalizedPaddingWorld": 32,
+        "fingerprint": "e2c71dcb8944cf1e8243b59811c58c9e6b1d13699466d2522a483a30696cf0ca",
+        "sourceSha256": {
+          "movement": "42e2a2cd50730292c25ce38c2949cfff34e019402cb24b53569ffe7370d3d8c0",
+          "locomotion": "42e2a2cd50730292c25ce38c2949cfff34e019402cb24b53569ffe7370d3d8c0",
+          "combat": "9f66d436dadb093cb3d7c957577025cfe2ef0be7c740852eceed4141e060ef6a"
+        },
+        "headCorePolygonWorld": [
+          [
+            -18,
+            -18
+          ],
+          [
+            -4,
+            -18
+          ],
+          [
+            8,
+            -12
+          ],
+          [
+            12,
+            -2
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            1,
+            17
+          ],
+          [
+            -9,
+            18
+          ],
+          [
+            -20,
+            11
+          ],
+          [
+            -25,
+            0
+          ],
+          [
+            -24,
+            -10
+          ]
+        ],
+        "method": "Physical body stature held fixed; masked opaque head-core pixel comparison including close hair/helmet and face, excluding floating ornaments, 24 available rotations and 29 sizes; matching eye anchors must agree within four physical world pixels; estimated anchors require manual review. Eye-to-mouth distance is not a skull-size metric.",
+        "rows": [
+          {
+            "bank": "reaction",
+            "frame": 0,
+            "score": 1.0,
+            "scale": 1.0,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 1417.4159568621353,
+            "match": [
+              176,
+              89,
+              57,
+              55
+            ],
+            "anchorErrorWorld": 0.0,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": false
+          },
+          {
+            "bank": "combo0",
+            "frame": 0,
+            "score": 0.8735,
+            "scale": 1.0,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 1415.9292700420915,
+            "match": [
+              181,
+              89,
+              57,
+              55
+            ],
+            "anchorErrorWorld": 0.1789,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": false
+          }
+        ]
+      },
+      "alpha": {
+        "clearFraction": 0.5806223551432291,
+        "opaqueFraction": 0.4027105967203776,
+        "outerFivePixelMaximum": 0,
+        "outerFivePixelsAbove10": 0
+      },
+      "nativeBootRegion": [
+        180,
+        1250,
+        910,
+        1480
+      ],
+      "reviewedScope": "Actual head crops at fixed physical body units; native complete figure/weapon; actual eye/boot marks; alpha on light/dark backgrounds; eight actual phone/tablet/desktop renders. Selection image only. Gameplay/reaction/gait/attack sources remain independently unapproved."
+    },
+    {
+      "id": "kael-ember",
+      "selectionSourceReviewed": true,
+      "releaseApproved": false,
+      "source": {
+        "file": "art-source/anatomy2206-selection-candidates/exec-00eccb96-3060-4aac-8bd9-d674d9f1e16b.png",
+        "sha256": "1b3172cb12a55e52ede9776bab3bac655155f9e94d5c592e9414fb6a8033ce3f",
+        "width": 1024,
+        "height": 1536
+      },
+      "input": [
+        {
+          "file": "art-source/anatomy2206-selection-candidates/kael-ember-canonical.png",
+          "sha256": "1b4ec81dd49a6e63081d75c5bd43b05781de1fa01fe06e1c3009d4ba659318cf"
+        }
+      ],
+      "previousSelectionMarker": {
+        "src": "art/key-art/kael-ember.webp",
+        "cls": 0,
+        "eyeY": 280,
+        "soleY": 1410,
+        "width": 1024,
+        "height": 1536,
+        "sha256": "66d8b74fef0d10b7e6298dfb9724cc4400c509a02bb19a0cf3831346237b096d"
+      },
+      "selectionMarker": {
+        "src": "art/selection/kael-ember.webp",
+        "cls": 0,
+        "eyeY": 308.60028076171875,
+        "soleY": 1441,
+        "width": 1024,
+        "height": 1536,
+        "sha256": "e2abe97b2c8ac50c2c807e60efbe16a5ff785ffd406479e43ee4c2be7d06b5c9"
+      },
+      "headDiagnostic": {
+        "id": "selection-v123-kael-ember",
+        "version": 3,
+        "mode": "all",
+        "normalizedPaddingWorld": 32,
+        "fingerprint": "59031c2f66b16a9c673da2d67187b6da94f6454d395defbabc63b7e8cad617cd",
+        "sourceSha256": {
+          "movement": "1b4ec81dd49a6e63081d75c5bd43b05781de1fa01fe06e1c3009d4ba659318cf",
+          "locomotion": "1b4ec81dd49a6e63081d75c5bd43b05781de1fa01fe06e1c3009d4ba659318cf",
+          "combat": "1b3172cb12a55e52ede9776bab3bac655155f9e94d5c592e9414fb6a8033ce3f"
+        },
+        "headCorePolygonWorld": [
+          [
+            -18,
+            -18
+          ],
+          [
+            -4,
+            -18
+          ],
+          [
+            8,
+            -12
+          ],
+          [
+            12,
+            -2
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            1,
+            17
+          ],
+          [
+            -9,
+            18
+          ],
+          [
+            -20,
+            11
+          ],
+          [
+            -25,
+            0
+          ],
+          [
+            -24,
+            -10
+          ]
+        ],
+        "method": "Physical body stature held fixed; masked opaque head-core pixel comparison including close hair/helmet and face, excluding floating ornaments, 24 available rotations and 29 sizes; matching eye anchors must agree within four physical world pixels; estimated anchors require manual review. Eye-to-mouth distance is not a skull-size metric.",
+        "rows": [
+          {
+            "bank": "reaction",
+            "frame": 0,
+            "score": 1.0,
+            "scale": 1.0,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 1339.5197620202532,
+            "match": [
+              177,
+              103,
+              57,
+              55
+            ],
+            "anchorErrorWorld": 0.0,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": false
+          },
+          {
+            "bank": "combo0",
+            "frame": 0,
+            "score": 0.8193,
+            "scale": 1.0,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 1358.4935439839621,
+            "match": [
+              169,
+              111,
+              57,
+              55
+            ],
+            "anchorErrorWorld": 1.2175,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": false
+          }
+        ]
+      },
+      "alpha": {
+        "clearFraction": 0.7133280436197916,
+        "opaqueFraction": 0.2649574279785156,
+        "outerFivePixelMaximum": 1,
+        "outerFivePixelsAbove10": 0
+      },
+      "nativeBootRegion": [
+        180,
+        1250,
+        910,
+        1480
+      ],
+      "reviewedScope": "Actual head crops at fixed physical body units; native complete figure/weapon; actual eye/boot marks; alpha on light/dark backgrounds; eight actual phone/tablet/desktop renders. Selection image only. Gameplay/reaction/gait/attack sources remain independently unapproved."
+    }
+  ],
+  "browser": {
+    "passed": true,
+    "scope": "Only2HDselection cutout candidates at4phone/tablet/desktop sizes, not whole anatomy/motion/build approval.",
+    "results": [
+      {
+        "size": {
+          "width": 1280,
+          "height": 591
+        },
+        "id": "kael-noel",
+        "src": "http://127.0.0.1:8769/art/selection/kael-noel.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 385.2438659667969,
+          "y": 153.5040283203125,
+          "width": 338.6997375488281,
+          "height": 401.01031494140625,
+          "top": 153.5040283203125,
+          "right": 723.943603515625,
+          "bottom": 554.5143432617188,
+          "left": 385.2438659667969
+        },
+        "scale": 0.83289,
+        "fit": 481,
+        "eye": 216.67986458369853,
+        "sole": 524.5200005859375,
+        "body": 307.840136002239,
+        "expectedBody": 307.84000000000003,
+        "sourcePixelsPerCssPixel": 3.834056349994829,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 1280,
+          "height": 591
+        },
+        "id": "kael-ember",
+        "src": "http://127.0.0.1:8769/art/selection/kael-ember.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 378.08392333984375,
+          "y": 132.380859375,
+          "width": 353.0196533203125,
+          "height": 417.96466064453125,
+          "top": 132.380859375,
+          "right": 731.1035766601562,
+          "bottom": 550.3455200195312,
+          "left": 378.08392333984375
+        },
+        "scale": 0.868103,
+        "fit": 481,
+        "eye": 216.6801482460765,
+        "sole": 524.5200209407552,
+        "body": 307.8398726946787,
+        "expectedBody": 307.84000000000003,
+        "sourcePixelsPerCssPixel": 3.678534912731777,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 1024,
+          "height": 768
+        },
+        "id": "kael-noel",
+        "src": "http://127.0.0.1:8769/art/selection/kael-noel.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 308.18414306640625,
+          "y": 202.065185546875,
+          "width": 270.9754638671875,
+          "height": 525.78759765625,
+          "top": 202.065185546875,
+          "right": 579.1596069335938,
+          "bottom": 727.852783203125,
+          "left": 308.18414306640625
+        },
+        "scale": 0.83289,
+        "fit": 487.5,
+        "eye": 385.4529737321585,
+        "sole": 697.4531115722656,
+        "body": 312.0001378401071,
+        "expectedBody": 312,
+        "sourcePixelsPerCssPixel": 3.7829355986615645,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 1024,
+          "height": 768
+        },
+        "id": "kael-ember",
+        "src": "http://127.0.0.1:8769/art/selection/kael-ember.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 302.45587158203125,
+          "y": 175.6102294921875,
+          "width": 282.4320068359375,
+          "height": 548.0173950195312,
+          "top": 175.6102294921875,
+          "right": 584.8878784179688,
+          "bottom": 723.6276245117188,
+          "left": 302.45587158203125
+        },
+        "scale": 0.868103,
+        "fit": 487.5,
+        "eye": 385.4532612278119,
+        "sole": 697.4531322021485,
+        "body": 311.9998709743366,
+        "expectedBody": 312,
+        "sourcePixelsPerCssPixel": 3.6294877805620196,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 1920,
+          "height": 1080
+        },
+        "id": "kael-noel",
+        "src": "http://127.0.0.1:8769/art/selection/kael-noel.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 575.791015625,
+          "y": 251.49395751953125,
+          "width": 510.80859375,
+          "height": 776.0969848632812,
+          "top": 251.49395751953125,
+          "right": 1086.599609375,
+          "bottom": 1027.5909423828125,
+          "left": 575.791015625
+        },
+        "scale": 0.83289,
+        "fit": 919.5,
+        "eye": 381.772224826805,
+        "sole": 970.2524848144532,
+        "body": 588.4802599876482,
+        "expectedBody": 588.48,
+        "sourcePixelsPerCssPixel": 2.005634697495936,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 1920,
+          "height": 1080
+        },
+        "id": "kael-ember",
+        "src": "http://127.0.0.1:8769/art/selection/kael-ember.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 564.9927978515625,
+          "y": 210.7120361328125,
+          "width": 532.405029296875,
+          "height": 808.9096069335938,
+          "top": 210.7120361328125,
+          "right": 1097.3978271484375,
+          "bottom": 1019.6216430664062,
+          "left": 564.9927978515625
+        },
+        "scale": 0.868103,
+        "fit": 919.5,
+        "eye": 381.7727670878372,
+        "sole": 970.2525237255859,
+        "body": 588.4797566377487,
+        "expectedBody": 588.48,
+        "sourcePixelsPerCssPixel": 1.9242798184056382,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 2560,
+          "height": 1440
+        },
+        "id": "kael-noel",
+        "src": "http://127.0.0.1:8769/art/selection/kael-noel.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 757.3504638671875,
+          "y": 305.805419921875,
+          "width": 694.877197265625,
+          "height": 1075.937255859375,
+          "top": 305.805419921875,
+          "right": 1452.2276611328125,
+          "bottom": 1381.74267578125,
+          "left": 757.3504638671875
+        },
+        "scale": 0.83289,
+        "fit": 1251,
+        "eye": 503.0920877849853,
+        "sole": 1303.7324415039063,
+        "body": 800.640353718921,
+        "expectedBody": 800.64,
+        "sourcePixelsPerCssPixel": 1.4741655510371805,
+        "visible": "visible",
+        "objectFit": "contain"
+      },
+      {
+        "size": {
+          "width": 2560,
+          "height": 1440
+        },
+        "id": "kael-ember",
+        "src": "http://127.0.0.1:8769/art/selection/kael-ember.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "r": {
+          "x": 742.6611328125,
+          "y": 249.4735107421875,
+          "width": 724.255859375,
+          "height": 1121.4267578125,
+          "top": 249.4735107421875,
+          "right": 1466.9169921875,
+          "bottom": 1370.9002685546875,
+          "left": 742.6611328125
+        },
+        "scale": 0.868103,
+        "fit": 1251,
+        "eye": 503.09282554306196,
+        "sole": 1303.7324944433594,
+        "body": 800.6396689002975,
+        "expectedBody": 800.64,
+        "sourcePixelsPerCssPixel": 1.4143687394276456,
+        "visible": "visible",
+        "objectFit": "contain"
+      }
+    ],
+    "errors": []
+  },
+  "evidence": [
+    {
+      "file": "art-source/anatomy2206-selection-v123-evidence/audit.json",
+      "sha256": "cfa808a561fe4ccc4c98cb42ebb470c8527b0a9a165ec46b4002f9218a680dff"
+    },
+    {
+      "file": "art-source/anatomy2206-selection-v123-evidence/actual-equip-audit.json",
+      "sha256": "5e7448199223820c733c1a0243288d8920746082f3460c3f42e618209ba3deb0"
+    },
+    {
+      "file": "art-source/anatomy2206-selection-v123-evidence/1280-kael-noel.png",
+      "sha256": "694cd2999778c9702ca925e6e904d93b25e177e7704ef264b27f5279a0922ba2"
+    },
+    {
+      "file": "art-source/anatomy2206-selection-v123-evidence/1280-kael-ember.png",
+      "sha256": "80bcb0e8700a4cc9aeb321890fe6e9a5d1ffbe14608c6c6b46e592a05473b4fd"
+    },
+    {
+      "file": "art-source/anatomy2206-selection-v123-evidence/1024-kael-noel.png",
+      "sha256": "6a2ae590876c2c75f82aa1a4ae96e7410b49eeb2beb6456d23994248554f82f8"
+    },
+    {
+      "file": "art-source/anatomy2206-selection-v123-evidence/1024-kael-ember.png",
+      "sha256": "9843c4867b189351b495a7ac3aa5428961c6e9280a5a435c27ab4ae00b2e3e88"
+    },
+    {
+      "file": "art-source/anatomy2206-selection-v123-evidence/1920-kael-noel.png",
+      "sha256": "344241873b61e0de443a2632735af07653c5142c23ca614939acc55187606083"
+    },
+    {
+      "file": "art-source/anatomy2206-selection-v123-evidence/1920-kael-ember.png",
+      "sha256": "b92709e612512143ac066151683daa03b46cd4eea05c666dd18981f8c6c0f72f"
+    },
+    {
+      "file": "art-source/anatomy2206-selection-v123-evidence/2560-kael-noel.png",
+      "sha256": "8d66e539cfeec0359d7cacd1f1d569b55865c9f3047efecd15c47cb3e80a4481"
+    },
+    {
+      "file": "art-source/anatomy2206-selection-v123-evidence/2560-kael-ember.png",
+      "sha256": "a579c8c9298484e1a4479a3370b0c8b2cf788b68429b63343a346f14794081a0"
+    },
+    {
+      "file": "art-source/anatomy2206-selection-v123-evidence/actual-equip-dpr2-kael-noel.png",
+      "sha256": "7cf8dead2547736892eb9f246997fea456be3587ac3ad9e8a5af162f108b8994"
+    },
+    {
+      "file": "art-source/anatomy2206-selection-v123-evidence/actual-equip-dpr2-kael-ember.png",
+      "sha256": "8ff46340a3d2be07cdeac88c6c8271cfbb6836966bb36a36f928c45b474170b1"
+    },
+    {
+      "file": "art-source/anatomy2206-selection-v123-evidence/verify-selection-v123.cjs",
+      "sha256": "1bc0d3fece87d323c91b4690a8f67915aebb7e7a423c426902bbf99f66982cf3"
+    },
+    {
+      "file": "art-source/anatomy2206-selection-v123-evidence/verify-selection-equip-v123.cjs",
+      "sha256": "a7505be40b9ee4341ca71a1477ea39a5a627e8358ceb83ecfa9ae94ba994a5d7"
+    },
+    {
+      "file": "art-source/anatomy2206-selection-v123-evidence/audit-selection-pilots-v123.py",
+      "sha256": "a2221fd0916b69eb019b2304e723c808223fa38f794c082f7b8e0de117cb5ad7"
+    },
+    {
+      "file": "art-source/anatomy2206-selection-v123-evidence/v123-canonical-boot-edge-4x.png",
+      "sha256": "735302496bab911110dac2d29a0ad3b9087d1a0000606904111ed8570f7fd083"
+    },
+    {
+      "file": "art-source/anatomy2206-selection-v123-evidence/kael-noel-selection-fixed-head-v123.png",
+      "sha256": "5ddddd732628aaebe41757077ecc92cd15cb891fe26eccb4a667707d00a2f36c"
+    },
+    {
+      "file": "art-source/anatomy2206-selection-v123-evidence/kael-noel-selection-alpha-v123.png",
+      "sha256": "b57e7706a9720ac5cae0e4628ac5d830f3dcea462b0b917b796b658822f39e8f"
+    },
+    {
+      "file": "art-source/anatomy2206-selection-v123-evidence/kael-ember-selection-fixed-head-v123.png",
+      "sha256": "6fe008b65a5dcc214b7b5af824fac64828fff30b9c4f3a3ea963d9679349353d"
+    },
+    {
+      "file": "art-source/anatomy2206-selection-v123-evidence/kael-ember-selection-alpha-v123.png",
+      "sha256": "1903d9625377e462b490aef3534d6632fe2c07986bdef019018e8bb9105f1bdb"
+    }
+  ],
+  "actualEquip": {
+    "passed": true,
+    "scope": "Actual purchase/equip/return-to-selection/enter-town for2outfits; purchase operates in isolated test save only. DPR2 phone screenshot only, not all high-DPI desktop approval.",
+    "rows": [
+      {
+        "id": "kael-noel",
+        "source": "art/selection/kael-noel.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "dpr": 2,
+        "look": "kael-noel"
+      },
+      {
+        "id": "kael-ember",
+        "source": "art/selection/kael-ember.webp",
+        "native": [
+          1024,
+          1536
+        ],
+        "dpr": 2,
+        "look": "kael-ember"
+      }
+    ],
+    "errors": []
+  },
+  "manualScreenshotsViewed": 10,
+  "scope": "Only two selection cutouts promoted. Eight DPR1 phone/tablet/desktop renders and two actual-equipped DPR2 phone renders manually viewed. Full native body/boot/head and white/dark alpha views inspected. All-motion, remaining24paid selection and high-DPI desktop rendering remain pending. No APK."
+}

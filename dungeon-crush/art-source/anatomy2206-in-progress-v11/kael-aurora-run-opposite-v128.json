@@ -1,0 +1,39 @@
+{
+  "id": "kael-aurora-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 760,
+  "targetAsset": "kael-aurora-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "kael",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-3d6108b8-a986-4d14-9a2c-dd2a7980c887.png",
+  "approved": false,
+  "rejected": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-a3f46dab-b5ac-4fda-884d-0fbf63bb35ad.png",
+      "sha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18"
+    }
+  ],
+  "generationInputs": "Singleactual corrected firsthalfV124 input only, no juvenile-face reference.",
+  "repairReason": "Direct correctedfirst input for opposite half: greennear badge trailing0/1 thenleading2/3, source-sized jewel, restrained painterly colors and adulthead requested unchanged. Fullfresh6nativebody/boot/head/guardunit/style/gait/runtimeQA pending.",
+  "notPacked": true,
+  "packedButUnreviewed": false,
+  "rawSha256": "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304",
+  "rawBytes": 2361859
+}

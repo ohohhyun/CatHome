@@ -1,0 +1,21 @@
+{
+  "id": "kael-noel",
+  "kind": "selection-cutout",
+  "approved": false,
+  "source": "art-source/anatomy2206-selection-candidates/exec-ced1e9d4-6d49-4265-9ec2-a3a4301dc28a.png",
+  "rawSha256": "9f66d436dadb093cb3d7c957577025cfe2ef0be7c740852eceed4141e060ef6a",
+  "rawBytes": 2395707,
+  "actualImageInputs": [
+    {
+      "file": "art-source/anatomy2206-selection-candidates/kael-noel-canonical.png",
+      "sha256": "42e2a2cd50730292c25ce38c2949cfff34e019402cb24b53569ffe7370d3d8c0"
+    }
+  ],
+  "repairReason": "NativeHD transparent cutout, original adult proportions/pose/outfit preserved; Noel left-clipped cloak completion requested. Fresh head/boots/alpha/nativeedge/browser checks pending, no runtimeintegration.",
+  "alpha": {
+    "clearFraction": 0.5806223551432291,
+    "opaqueFraction": 0.4027105967203776,
+    "outerFivePixelMaximum": 0,
+    "outerAbove10": 0
+  }
+}

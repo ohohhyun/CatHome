@@ -23,7 +23,7 @@
   "bank": "run",
   "path": "art-source/anatomy2206/incomplete-action-sources/exec-37e04dd4-f36e-43a8-b881-6357cdf94c8d.png",
   "approved": false,
-  "rejected": false,
+  "rejected": true,
   "actualImageInputs": [
     {
       "path": "art-source/anatomy2206/incomplete-action-sources/exec-a1ee9c12-e1b9-4109-bbdb-3f8b8f42f669.png",
@@ -39,5 +39,6 @@
   "notPacked": true,
   "packedButUnreviewed": false,
   "rawSha256": "69008758daeb1da3980ba423a699381445070df203ac7b3893aba95273a430ec",
-  "rawBytes": 2545877
+  "rawBytes": 2545877,
+  "rejectionReason": "Manual V119 fixed-physical head pairs show enlarged broad/tall skulls and juvenile face differing from actual canonical adult neutral. DiagnosticNCC low and prior bodyheight/leg/actualspeed PASS were scoped, not headstyle approval. Retained original and prior scoped evidence."
 }

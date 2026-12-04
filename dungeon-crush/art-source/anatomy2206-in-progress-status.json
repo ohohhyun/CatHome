@@ -1162,8 +1162,18 @@
       "rawSha256": "69008758daeb1da3980ba423a699381445070df203ac7b3893aba95273a430ec",
       "rawBytes": 2545877,
       "approved": false,
-      "rejected": false,
+      "rejected": true,
       "preferred": 650
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-first-v124.json",
+      "id": "kael-aurora-locomotion-run-first",
+      "kind": "locomotion-part",
+      "rawSha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18",
+      "rawBytes": 2343744,
+      "approved": false,
+      "rejected": false,
+      "preferred": 710
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-v110.json",
@@ -1192,8 +1202,58 @@
       "rawSha256": "e71f5c803d87be7693083d9cb7cc0b7dfc83eac0e21c5979a3a5dfa7dc65a7ae",
       "rawBytes": 2405474,
       "approved": false,
-      "rejected": false,
+      "rejected": true,
       "preferred": 660
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-v124.json",
+      "id": "kael-aurora-locomotion-run-opposite",
+      "kind": "locomotion-part",
+      "rawSha256": "443e0ad143094b357dfd6f0be97f8c45ff45e41dd313777beffe1583a845360e",
+      "rawBytes": 2479405,
+      "approved": false,
+      "rejected": true,
+      "preferred": 720
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-v125.json",
+      "id": "kael-aurora-locomotion-run-opposite",
+      "kind": "locomotion-part",
+      "rawSha256": "6e0e601515f2eb6d261472ba09d536bfc2dd227386722b94e444551f4d55c296",
+      "rawBytes": 2449301,
+      "approved": false,
+      "rejected": true,
+      "preferred": 730
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-v126.json",
+      "id": "kael-aurora-locomotion-run-opposite",
+      "kind": "locomotion-part",
+      "rawSha256": "d632417247ff72c16cd1030baa2ce123d093ad50912fa4fb843cf6cbfed1a7dc",
+      "rawBytes": 2389476,
+      "approved": false,
+      "rejected": true,
+      "preferred": 740
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-v127.json",
+      "id": "kael-aurora-locomotion-run-opposite",
+      "kind": "locomotion-part",
+      "rawSha256": "6f752cb673b84d71481b18f181296eac14a1cd1d4a03b750c8d16a7cc362b059",
+      "rawBytes": 2399622,
+      "approved": false,
+      "rejected": true,
+      "preferred": 750
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-v128.json",
+      "id": "kael-aurora-locomotion-run-opposite",
+      "kind": "locomotion-part",
+      "rawSha256": "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304",
+      "rawBytes": 2361859,
+      "approved": false,
+      "rejected": false,
+      "preferred": 760
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-combat-action0.json",
@@ -10179,29 +10239,342 @@
       "unchangedCells": 32,
       "byteExactRGBA": true,
       "scope": "Unchanged published8walk cells for each4look copied intact after source/index/hash matching; EAlegacyreextract337alpha differences removed by retaining originalcells. No anatomy/alpha warp."
+    },
+    "selectionTwoV123": {
+      "passed": true,
+      "looks": [
+        "kael-noel",
+        "kael-ember"
+      ],
+      "bodyCm": 185,
+      "sourcePixels": [
+        1024,
+        1536
+      ],
+      "headScales": [
+        1,
+        1
+      ],
+      "headNcc": [
+        0.8735,
+        0.8193
+      ],
+      "dpr1BrowserRenders": 8,
+      "actualEquippedDpr2PhoneRenders": 2,
+      "allTenScreenshotsViewed": true,
+      "remainingPaidSelection": 24,
+      "report": "art-source/anatomy2206-selection-two-v123.json",
+      "scope": "Selection only. High-DPI desktop and full-state gameplay remain unapproved.",
+      "whole36KeyArtPresentationPassed": true
+    },
+    "latestKaelAuroraRunningV129": {
+      "gaitGate": {
+        "passed": true,
+        "looks": 36,
+        "renders": 1152,
+        "rowsPassed": 144,
+        "failures": [],
+        "kaelAurora": {
+          "adjacentWorld": 5.089773878244387,
+          "oppositeWorld": 1.1047500952513474
+        }
+      },
+      "actualJoystick": {
+        "passed": true,
+        "samples": 341,
+        "means": [
+          417.3197966758322,
+          417.0388000781986
+        ],
+        "actualStoreEquip": true,
+        "eightPhasesBothDirections": true,
+        "continuousTurn": true,
+        "oneOpaqueBody": true,
+        "uniformSourceDensity": true,
+        "wholeLeftScreenshotViewed": true,
+        "lastSevenSeconds10fpsThreeNativePagesViewed": true
+      },
+      "headSizeManualReview": {
+        "rows": [
+          {
+            "id": "kael-aurora-run-v128",
+            "bank": "run",
+            "frame": 0,
+            "score": 0.5525,
+            "scale": 1.025,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 501.26323935029427,
+            "match": [
+              274,
+              110,
+              43,
+              47
+            ],
+            "anchorErrorWorld": 3.804,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": true,
+            "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+          },
+          {
+            "id": "kael-aurora-run-v128",
+            "bank": "run",
+            "frame": 1,
+            "score": 0.5673,
+            "scale": 0.95,
+            "angle": -15,
+            "estimatedAnchor": false,
+            "reference": 501.26323935029427,
+            "match": [
+              269,
+              111,
+              40,
+              47
+            ],
+            "anchorErrorWorld": 0.5996,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": true,
+            "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+          },
+          {
+            "id": "kael-aurora-run-v128",
+            "bank": "run",
+            "frame": 2,
+            "score": 0.5608,
+            "scale": 0.975,
+            "angle": -15,
+            "estimatedAnchor": false,
+            "reference": 501.26323935029427,
+            "match": [
+              267,
+              107,
+              41,
+              48
+            ],
+            "anchorErrorWorld": 1.5897,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": true,
+            "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+          },
+          {
+            "id": "kael-aurora-run-v128",
+            "bank": "run",
+            "frame": 3,
+            "score": 0.5646,
+            "scale": 1.025,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 501.26323935029427,
+            "match": [
+              268,
+              108,
+              43,
+              47
+            ],
+            "anchorErrorWorld": 3.415,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": true,
+            "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+          },
+          {
+            "id": "kael-aurora-run-v128",
+            "bank": "run",
+            "frame": 4,
+            "score": 0.5665,
+            "scale": 1.025,
+            "angle": -15,
+            "estimatedAnchor": false,
+            "reference": 500.2533335206324,
+            "match": [
+              277,
+              107,
+              43,
+              50
+            ],
+            "anchorErrorWorld": 2.1676,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": true,
+            "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+          },
+          {
+            "id": "kael-aurora-run-v128",
+            "bank": "run",
+            "frame": 5,
+            "score": 0.5716,
+            "scale": 0.95,
+            "angle": -15,
+            "estimatedAnchor": false,
+            "reference": 500.2533335206324,
+            "match": [
+              268,
+              110,
+              40,
+              47
+            ],
+            "anchorErrorWorld": 0.6967,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": true,
+            "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+          },
+          {
+            "id": "kael-aurora-run-v128",
+            "bank": "run",
+            "frame": 6,
+            "score": 0.562,
+            "scale": 0.95,
+            "angle": -15,
+            "estimatedAnchor": false,
+            "reference": 500.2533335206324,
+            "match": [
+              267,
+              108,
+              40,
+              47
+            ],
+            "anchorErrorWorld": 1.2165,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": true,
+            "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+          },
+          {
+            "id": "kael-aurora-run-v128",
+            "bank": "run",
+            "frame": 7,
+            "score": 0.5664,
+            "scale": 1.025,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 500.2533335206324,
+            "match": [
+              270,
+              107,
+              43,
+              47
+            ],
+            "anchorErrorWorld": 3.7906,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": true,
+            "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+          },
+          {
+            "id": "kael-aurora-guard-v128-59f6a888-4",
+            "bank": "combo0",
+            "frame": 0,
+            "score": 0.6022,
+            "scale": 1.05,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 501.26323935029427,
+            "match": [
+              184,
+              106,
+              44,
+              48
+            ],
+            "anchorErrorWorld": 2.9337,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": true,
+            "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+          },
+          {
+            "id": "kael-aurora-guard-v128-59f6a888-5",
+            "bank": "combo0",
+            "frame": 0,
+            "score": 0.594,
+            "scale": 1.025,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 501.26323935029427,
+            "match": [
+              187,
+              107,
+              43,
+              47
+            ],
+            "anchorErrorWorld": 1.8858,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": true,
+            "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+          },
+          {
+            "id": "kael-aurora-guard-v128-ff725ef5-4",
+            "bank": "combo0",
+            "frame": 0,
+            "score": 0.5933,
+            "scale": 1.05,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 500.2533335206324,
+            "match": [
+              184,
+              105,
+              44,
+              48
+            ],
+            "anchorErrorWorld": 3.1496,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": true,
+            "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+          },
+          {
+            "id": "kael-aurora-guard-v128-ff725ef5-5",
+            "bank": "combo0",
+            "frame": 0,
+            "score": 0.6155,
+            "scale": 1.025,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 500.2533335206324,
+            "match": [
+              187,
+              107,
+              43,
+              47
+            ],
+            "anchorErrorWorld": 2.3203,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": true,
+            "manualHeadSizeDisposition": "Consistent adult anatomical skull size in viewed native fixed-body pairs; top/close hair/ear/jaw compared separately from floating halo. Canonical has different face angle. Automatic lowNCC flag remains unchanged; no automatic all-art approval."
+          }
+        ],
+        "automaticFlagsRetained": 12,
+        "allTwoFixedPhysicalPairPagesViewed": true,
+        "noPerFrameHeadOrBodyFitting": true,
+        "wholeArtApproved": false
+      },
+      "controls": {
+        "contactCases": 11,
+        "runningCycles": 7,
+        "scopedPass": true
+      },
+      "currentProductionAnatomy": {
+        "passed": false,
+        "unchangedF9Failure": "kael/combo0/0 head1.125/confidence0.8503",
+        "rejectedPngExclusions": 52
+      }
     }
   },
   "pending": [
-    "V119candidate1152gaitheightPASS and4livepaidrunsPASS only;48headrows still42manual flags and allsource/style/otherstates remainunapproved. No productionheroart update, no newAPK.",
+    "V129candidate36/1152gaitheightPASS andnewKAu341sample live runPASS; newK12lowNCC rows have scoped manualsize dispositions, not wholeart approval. Remainingotherpaidhead/manual/style/allstates continue. No productionheroart update or APK.",
     "Fullroster anatomy/style/allstates remainunapproved. Kael/Sera/Bane correctedbasic run leglayouts, Bane12headchecks, candidateheadheight andrealstick pass only scopedgates. R/A/E symmetriclimbidentities mustnot be declaredfailed fromraisedfrontknee/rearboot silhouette alone; source-specific tracing remains.",
-    "Remaining26paid HD selection cutouts; two Kael candidates require native edge/head/boot/alpha/browser review.",
+    "Remaining24paid HD selection cutouts; six total source/pixel/browser-reviewed cutouts are integrated.",
     "Paid sources: read-only1920pose baseline exposed actual oversized heads in old attacks despite correct body units; remaining costume sources and all gait/jump/dash transitions need repair. New ElianAbyss32 source poses are still unapproved pending semantic roots/manual head dispositions/continuous motion.",
-    "Four paid running loops still fail actual composed head continuity: KaelAurora/RinLunar/ElianLunar/ElianAurora.",
+    "Previously failed4paid running head-height continuity now passes in V119candidate; manual head anatomy/style remains pending.",
     "Formal source-bound manual review of low-confidence heads, source guard pose and original canonical boot/eye markers; no blind resizing from weak NCC.",
     "RinNoel isolation variant requires new cell-variant contact/edge proofs.",
     "Only exact hash-bound fully reviewed motion sources may be integrated. Full74exact-source checks/native54to55/signing/public complete download remain pending.",
     "Physical Wi-Fi2to4, system keyboard/touch/audio and sustained FPS/heat remain outside automated evidence."
   ],
   "runtimeCharacterArtUpdatedByThisCheckpoint": true,
-  "runtimeChangeScope": "Only four source/pixel/browser-reviewed HD selection cutouts added (RinNoel/RinLunar/SeraAurora/ElianLunar), with exact native lossless RGBA and actual eye/boot markers. Gameplay hero PNG/WebP/banks remain F9; no new APK/tag/release.",
-  "updatedAt": "2026-12-04T02:29:40.791568+00:00",
+  "runtimeChangeScope": "Six HD selection cutouts total (previous RinNoel/RinLunar/SeraAurora/ElianLunar, plus KaelNoel/KaelEmber), exact native lossless RGBA/actual eye+boot calibration. Gameplay hero PNG/WebP/banks remain F9; no APK/tag/release.",
+  "updatedAt": "2026-12-04T03:07:18.477728+00:00",
   "latestSourceCandidates": {
-    "records": 252,
-    "uniqueOriginals": 249,
-    "rejectedRecords": 46,
+    "records": 258,
+    "uniqueOriginals": 255,
+    "rejectedRecords": 52,
     "allApproved": false,
     "originalsAndActualInputsRehashed": true,
-    "scope": "Includes rejected trials/aliases; not readyassetcount."
+    "scope": "Includes rejected trials/aliases, not readyassetcount."
   },
   "knownRejectedPackingSources": [
     {

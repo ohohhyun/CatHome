@@ -1,0 +1,44 @@
+{
+  "id": "kael-aurora-locomotion-run-opposite",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 730,
+  "targetAsset": "kael-aurora-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "kael",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-e44d2000-e2a8-401e-8478-296c88f65850.png",
+  "approved": false,
+  "rejected": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-a3f46dab-b5ac-4fda-884d-0fbf63bb35ad.png",
+      "sha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-821eab9e-dc52-41a8-b93b-a9b46ba07376.png",
+      "sha256": "e71f5c803d87be7693083d9cb7cc0b7dfc83eac0e21c5979a3a5dfa7dc65a7ae"
+    }
+  ],
+  "generationInputs": "Exact listed tool images only; preserves complete raw output.",
+  "repairReason": "Use corrected adult-head first half as main geometry/head reference; second image opposite costume identity only. Runtime2/3 badge exchange failed; rejected source retained.",
+  "notPacked": true,
+  "packedButUnreviewed": false,
+  "rejectionReason": "Native tool output: green near-thigh badge remains trailing in raw2/3 when opposite half requires leading; opposite limb identity incomplete. Head-only improvement is not a valid full run source.",
+  "rawSha256": "6e0e601515f2eb6d261472ba09d536bfc2dd227386722b94e444551f4d55c296",
+  "rawBytes": 2449301
+}

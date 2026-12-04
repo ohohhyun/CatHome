@@ -1,0 +1,43 @@
+{
+  "id": "kael-aurora-locomotion-run-first",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 710,
+  "targetAsset": "kael-aurora-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "kael",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-a3f46dab-b5ac-4fda-884d-0fbf63bb35ad.png",
+  "approved": false,
+  "rejected": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-37e04dd4-f36e-43a8-b881-6357cdf94c8d.png",
+      "sha256": "69008758daeb1da3980ba423a699381445070df203ac7b3893aba95273a430ec"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-aurora-neutral-reference.png",
+      "sha256": "d8bca2eeda083c475470fce50a27bd15c01d27c0642603f268c626122a50c5cb"
+    }
+  ],
+  "generationInputs": "Exactly preceding half-sheet and actual canonical neutral cutout listed byhash.",
+  "repairReason": "Manual fixed-physical head pairs V119 confirm KaelAurora runtime and guards have broader/taller skull and juvenile large-eye face than canonical adult neutral despite lowNCC scale estimates. Requested all6 anatomical heads approximately20percent smaller centered at eyes, mature adult facial anatomy and neck transitions, unchanged6body/boot/leg/weapon poses. Fresh sourcebody/guardunit/contact/head/gait/actualruntimeQA pending.",
+  "notPacked": true,
+  "packedButUnreviewed": false,
+  "rawSha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18",
+  "rawBytes": 2343744
+}

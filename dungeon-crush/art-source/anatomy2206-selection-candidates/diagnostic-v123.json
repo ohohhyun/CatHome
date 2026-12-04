@@ -1,0 +1,328 @@
+{
+  "approved": false,
+  "scope": "Two current nativeHD selection cutouts only. Actual canonical sole outlines manually inspected at4x pixels (Noel1423,Ember1389), reflection/shadowbelow excluded; newcutout soles measured from boot alpha, detector eyes require manual visual confirmation. No facial fitting, nonuniform resize or runtime asset integration. All-motion and final desktop/tablet rendering remain required.",
+  "candidates": [
+    {
+      "id": "kael-noel",
+      "approved": false,
+      "raw": {
+        "file": "art-source/anatomy2206-selection-candidates/exec-ced1e9d4-6d49-4265-9ec2-a3a4301dc28a.png",
+        "sha256": "9f66d436dadb093cb3d7c957577025cfe2ef0be7c740852eceed4141e060ef6a",
+        "width": 1024,
+        "height": 1536
+      },
+      "actualImageInputs": [
+        {
+          "file": "art-source/anatomy2206-selection-candidates/kael-noel-canonical.png",
+          "sha256": "42e2a2cd50730292c25ce38c2949cfff34e019402cb24b53569ffe7370d3d8c0"
+        }
+      ],
+      "canonicalLandmarks": {
+        "sourceFrame": 0,
+        "eye": [
+          586.11181640625,
+          241.48431396484375
+        ],
+        "face": {
+          "eye": [
+            586.11181640625,
+            241.48431396484375
+          ],
+          "mouth": [
+            585.541748046875,
+            276.830078125
+          ]
+        },
+        "sole": 1423,
+        "reference": 1417.4159568621353
+      },
+      "candidateLandmarks": {
+        "sourceFrame": 0,
+        "eye": [
+          602.3643188476562,
+          240.72357177734375
+        ],
+        "face": {
+          "eye": [
+            602.3643188476562,
+            240.72357177734375
+          ],
+          "mouth": [
+            601.6044311523438,
+            276.29266357421875
+          ]
+        },
+        "sole": 1421,
+        "reference": 1415.9292700420915
+      },
+      "candidateBootRegion": [
+        180,
+        1250,
+        910,
+        1480
+      ],
+      "alpha": {
+        "clearFraction": 0.5806223551432291,
+        "opaqueFraction": 0.4027105967203776,
+        "outerFivePixelMaximum": 0,
+        "outerFivePixelsAbove10": 0
+      },
+      "nativeSourcePixelsPerBodyUnit": 5.445881807854198,
+      "reviewed": false,
+      "headDiagnostic": {
+        "id": "selection-v123-kael-noel",
+        "version": 3,
+        "mode": "all",
+        "normalizedPaddingWorld": 32,
+        "fingerprint": "e2c71dcb8944cf1e8243b59811c58c9e6b1d13699466d2522a483a30696cf0ca",
+        "sourceSha256": {
+          "movement": "42e2a2cd50730292c25ce38c2949cfff34e019402cb24b53569ffe7370d3d8c0",
+          "locomotion": "42e2a2cd50730292c25ce38c2949cfff34e019402cb24b53569ffe7370d3d8c0",
+          "combat": "9f66d436dadb093cb3d7c957577025cfe2ef0be7c740852eceed4141e060ef6a"
+        },
+        "headCorePolygonWorld": [
+          [
+            -18,
+            -18
+          ],
+          [
+            -4,
+            -18
+          ],
+          [
+            8,
+            -12
+          ],
+          [
+            12,
+            -2
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            1,
+            17
+          ],
+          [
+            -9,
+            18
+          ],
+          [
+            -20,
+            11
+          ],
+          [
+            -25,
+            0
+          ],
+          [
+            -24,
+            -10
+          ]
+        ],
+        "method": "Physical body stature held fixed; masked opaque head-core pixel comparison including close hair/helmet and face, excluding floating ornaments, 24 available rotations and 29 sizes; matching eye anchors must agree within four physical world pixels; estimated anchors require manual review. Eye-to-mouth distance is not a skull-size metric.",
+        "rows": [
+          {
+            "bank": "reaction",
+            "frame": 0,
+            "score": 1.0,
+            "scale": 1.0,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 1417.4159568621353,
+            "match": [
+              176,
+              89,
+              57,
+              55
+            ],
+            "anchorErrorWorld": 0.0,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": false
+          },
+          {
+            "bank": "combo0",
+            "frame": 0,
+            "score": 0.8735,
+            "scale": 1.0,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 1415.9292700420915,
+            "match": [
+              181,
+              89,
+              57,
+              55
+            ],
+            "anchorErrorWorld": 0.1789,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "kael-ember",
+      "approved": false,
+      "raw": {
+        "file": "art-source/anatomy2206-selection-candidates/exec-00eccb96-3060-4aac-8bd9-d674d9f1e16b.png",
+        "sha256": "1b3172cb12a55e52ede9776bab3bac655155f9e94d5c592e9414fb6a8033ce3f",
+        "width": 1024,
+        "height": 1536
+      },
+      "actualImageInputs": [
+        {
+          "file": "art-source/anatomy2206-selection-candidates/kael-ember-canonical.png",
+          "sha256": "1b4ec81dd49a6e63081d75c5bd43b05781de1fa01fe06e1c3009d4ba659318cf"
+        }
+      ],
+      "canonicalLandmarks": {
+        "sourceFrame": 0,
+        "eye": [
+          556.5047607421875,
+          272.416259765625
+        ],
+        "face": {
+          "eye": [
+            556.5047607421875,
+            272.416259765625
+          ],
+          "mouth": [
+            555.2545776367188,
+            305.12811279296875
+          ]
+        },
+        "sole": 1389,
+        "reference": 1339.5197620202532
+      },
+      "candidateLandmarks": {
+        "sourceFrame": 0,
+        "eye": [
+          533.4912719726562,
+          308.60028076171875
+        ],
+        "face": {
+          "eye": [
+            533.4912719726562,
+            308.60028076171875
+          ],
+          "mouth": [
+            530.365966796875,
+            337.11688232421875
+          ]
+        },
+        "sole": 1441,
+        "reference": 1358.4935439839621
+      },
+      "candidateBootRegion": [
+        180,
+        1250,
+        910,
+        1480
+      ],
+      "alpha": {
+        "clearFraction": 0.7133280436197916,
+        "opaqueFraction": 0.2649574279785156,
+        "outerFivePixelMaximum": 1,
+        "outerFivePixelsAbove10": 0
+      },
+      "nativeSourcePixelsPerBodyUnit": 5.224975169169085,
+      "reviewed": false,
+      "headDiagnostic": {
+        "id": "selection-v123-kael-ember",
+        "version": 3,
+        "mode": "all",
+        "normalizedPaddingWorld": 32,
+        "fingerprint": "59031c2f66b16a9c673da2d67187b6da94f6454d395defbabc63b7e8cad617cd",
+        "sourceSha256": {
+          "movement": "1b4ec81dd49a6e63081d75c5bd43b05781de1fa01fe06e1c3009d4ba659318cf",
+          "locomotion": "1b4ec81dd49a6e63081d75c5bd43b05781de1fa01fe06e1c3009d4ba659318cf",
+          "combat": "1b3172cb12a55e52ede9776bab3bac655155f9e94d5c592e9414fb6a8033ce3f"
+        },
+        "headCorePolygonWorld": [
+          [
+            -18,
+            -18
+          ],
+          [
+            -4,
+            -18
+          ],
+          [
+            8,
+            -12
+          ],
+          [
+            12,
+            -2
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            1,
+            17
+          ],
+          [
+            -9,
+            18
+          ],
+          [
+            -20,
+            11
+          ],
+          [
+            -25,
+            0
+          ],
+          [
+            -24,
+            -10
+          ]
+        ],
+        "method": "Physical body stature held fixed; masked opaque head-core pixel comparison including close hair/helmet and face, excluding floating ornaments, 24 available rotations and 29 sizes; matching eye anchors must agree within four physical world pixels; estimated anchors require manual review. Eye-to-mouth distance is not a skull-size metric.",
+        "rows": [
+          {
+            "bank": "reaction",
+            "frame": 0,
+            "score": 1.0,
+            "scale": 1.0,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 1339.5197620202532,
+            "match": [
+              177,
+              103,
+              57,
+              55
+            ],
+            "anchorErrorWorld": 0.0,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": false
+          },
+          {
+            "bank": "combo0",
+            "frame": 0,
+            "score": 0.8193,
+            "scale": 1.0,
+            "angle": 0,
+            "estimatedAnchor": false,
+            "reference": 1358.4935439839621,
+            "match": [
+              169,
+              111,
+              57,
+              55
+            ],
+            "anchorErrorWorld": 1.2175,
+            "maxAnchorErrorWorld": 4,
+            "needsReview": false
+          }
+        ]
+      }
+    }
+  ]
+}
