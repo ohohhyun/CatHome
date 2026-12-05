@@ -1,0 +1,5 @@
+qa-aurora212-old-canonical review 48 of 49 guards [('combo0', 0, 0.9, 0.5977), ('combo0', 7, 0.875, 0.673), ('combo1', 0, 0.9, 0.6297), ('combo1', 7, 0.975, 0.6293), ('combo2', 0, 0.975, 0.6491), ('combo2', 7, 0.9, 0.6301), ('cast', 0, 0.9, 0.609), ('cast', 7, 0.925, 0.6135)]
+qa-aurora212-full-new-neutral review 34 of 64 guards [('combo0', 0, 0.95, 0.8755), ('combo0', 7, 0.95, 0.7699), ('combo1', 0, 1.05, 0.8501), ('combo1', 7, 1.025, 0.7883), ('combo2', 0, 1.1, 0.8114), ('combo2', 7, 1.025, 0.8533), ('cast', 0, 1.025, 0.8851), ('cast', 7, 1.025, 0.8797)]
+HIGHCONFIDENCE SIZE FAILS []
+GUARDS [('reaction', 0, 436.7059656433827), ('dash', 4, 458.8978087807139), ('jump', 4, 478.6977612598058), ('walk-first', 5, 445.74421094861617), ('walk-opposite', 5, 444.2534283078475), ('run-first', 4, 446.472081766604), ('run-opposite', 4, 451.0470448711581)]
+FLAGS [('qa-aurora212-full-new-neutral', 34), ('qa-aurora212-old-canonical', 48)]

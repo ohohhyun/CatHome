@@ -1,0 +1,36 @@
+{
+  "id": "kael-aurora-run-opposite-native-v181",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 1181,
+  "targetAsset": "kael-aurora-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-36b323ec-2344-4bb4-913f-85faf73aa9a4.png",
+  "approved": false,
+  "rejected": false,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-40014b67-2abf-44d7-a83d-b21eb6888c81.png",
+      "sha256": "ffa6acb9c7be3300969af8b9a265d56ccc727158dba439a4f1dfbec89a52ac4b"
+    }
+  ],
+  "generationInputs": "Exactly1actualimage input listedbySHA.",
+  "repairReason": "Native high-resolution head/body page shows broad pale-gray matte outside sunring/hair/metal/feathertips. Cleanup only requested; source geometry/phase must remain verified.",
+  "rawSha256": "3908c274cf42ff9878eb514e7aa4d249a64110f4dd352fbdb5cf133b4e4fc4c3",
+  "rawBytes": 2115294
+}

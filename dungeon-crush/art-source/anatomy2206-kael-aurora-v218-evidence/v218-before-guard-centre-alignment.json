@@ -1,0 +1,114 @@
+{
+  "approved": false,
+  "scope": "Native physical-scale upright/endpoints, cell-centre candidate roots. Gaitlast/dashlast/jump endpoints may be posed, not all neutral guards. Measures actual sourceeye positions; no size fitting.",
+  "rows": [
+    {
+      "bank": "reaction",
+      "index": 0,
+      "eyeLocalX": -2.5718000970505783,
+      "eyeLocalY": -216.72824895326036
+    },
+    {
+      "bank": "reaction",
+      "index": 3,
+      "eyeLocalX": -2.571805584129812,
+      "eyeLocalY": -217.14242123384926
+    },
+    {
+      "bank": "jump",
+      "index": 0,
+      "eyeLocalX": 16.6978311479705,
+      "eyeLocalY": -172.6613297563337
+    },
+    {
+      "bank": "jump",
+      "index": 3,
+      "eyeLocalX": 14.353523336867458,
+      "eyeLocalY": -171.24814874261
+    },
+    {
+      "bank": "dash",
+      "index": 0,
+      "eyeLocalX": 76.82857726637083,
+      "eyeLocalY": -148.01643309118518
+    },
+    {
+      "bank": "dash",
+      "index": 3,
+      "eyeLocalX": 41.710202808472964,
+      "eyeLocalY": -181.0947106778991
+    },
+    {
+      "bank": "walk",
+      "index": 0,
+      "eyeLocalX": -2.5717742682596687,
+      "eyeLocalY": -206.95078441716103
+    },
+    {
+      "bank": "walk",
+      "index": 7,
+      "eyeLocalX": -2.571752279867916,
+      "eyeLocalY": -206.5488408714777
+    },
+    {
+      "bank": "run",
+      "index": 0,
+      "eyeLocalX": -2.5717551486236787,
+      "eyeLocalY": -187.45521339709347
+    },
+    {
+      "bank": "run",
+      "index": 7,
+      "eyeLocalX": -2.5717853369394907,
+      "eyeLocalY": -190.64822029882913
+    },
+    {
+      "bank": "combo0",
+      "index": 0,
+      "eyeLocalX": 7.9535201767366255,
+      "eyeLocalY": -216.29746954342366
+    },
+    {
+      "bank": "combo0",
+      "index": 7,
+      "eyeLocalX": 12.341401328131607,
+      "eyeLocalY": -216.7282489532604
+    },
+    {
+      "bank": "combo1",
+      "index": 0,
+      "eyeLocalX": 8.839390276561566,
+      "eyeLocalY": -218.5370157387404
+    },
+    {
+      "bank": "combo1",
+      "index": 7,
+      "eyeLocalX": 5.339983881605527,
+      "eyeLocalY": -216.7282489532604
+    },
+    {
+      "bank": "combo2",
+      "index": 0,
+      "eyeLocalX": 9.783074493010597,
+      "eyeLocalY": -216.7282489532604
+    },
+    {
+      "bank": "combo2",
+      "index": 7,
+      "eyeLocalX": -1.442527868388722,
+      "eyeLocalY": -214.49477054967076
+    },
+    {
+      "bank": "cast",
+      "index": 0,
+      "eyeLocalX": 7.752754289001838,
+      "eyeLocalY": -216.72824895326036
+    },
+    {
+      "bank": "cast",
+      "index": 7,
+      "eyeLocalX": -11.262858464476022,
+      "eyeLocalY": -217.00468388005223
+    }
+  ]
+}

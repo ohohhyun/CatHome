@@ -1,0 +1,294 @@
+{
+  "approved": false,
+  "scope": "Sourcebound actualeye and visibleemeraldBeltpixel component distance diagnostic, not invisiblebone inference or automatic anatomicalfitting. Manualmarkerreview pending.",
+  "records": [
+    {
+      "version": 174,
+      "packedSha256": "fe302d49e50912e1432187f6734a2f6719dc076e33ae5af4c84679552e2f0df4",
+      "rows": [
+        {
+          "index": 0,
+          "eye": [
+            213.6973648071289,
+            99.42050552368164
+          ],
+          "emeraldBelt": [
+            175.04545454545453,
+            248.36363636363637
+          ],
+          "sourceCellPixelSha256": "28793b7f80e74fcdeccb873ddb0bad9fa79f6927751faf4d4d8420474c325f00",
+          "pixelDistance": 153.876659670284,
+          "proposedMarkerReviewed": false,
+          "ratioToOwnUprightMean": 1.0682180913948252
+        },
+        {
+          "index": 1,
+          "eye": [
+            206.72303009033203,
+            90.48049545288086
+          ],
+          "emeraldBelt": [
+            174.25423728813558,
+            217.67796610169492
+          ],
+          "sourceCellPixelSha256": "8c527faf4e318189db987bc5e4e47192cb0cb58ed52fdbdca322be9848a2aaa6",
+          "pixelDistance": 131.2761175747054,
+          "proposedMarkerReviewed": false,
+          "ratioToOwnUprightMean": 0.9113241999264386
+        },
+        {
+          "index": 2,
+          "eye": [
+            189.27023315429688,
+            91.84894180297852
+          ],
+          "emeraldBelt": [
+            163.58928571428572,
+            220.25
+          ],
+          "sourceCellPixelSha256": "7df7da188af3cb1227d5f5719aa1149df1db3d1f92634965f324ad374a167f0a",
+          "pixelDistance": 130.9440445668741,
+          "proposedMarkerReviewed": false,
+          "ratioToOwnUprightMean": 0.9090189354672974
+        },
+        {
+          "index": 3,
+          "eye": [
+            215.286865234375,
+            99.66558456420898
+          ],
+          "emeraldBelt": [
+            181.23076923076923,
+            250.53846153846155
+          ],
+          "sourceCellPixelSha256": "0fd061d299f5937ea64d3f14c96e22042cf8edbfa73db1a87e0207286cd11e11",
+          "pixelDistance": 154.66881612495376,
+          "proposedMarkerReviewed": false,
+          "ratioToOwnUprightMean": 1.0737172740382916
+        },
+        {
+          "index": 4,
+          "eye": [
+            156.08748626708984,
+            91.17221450805664
+          ],
+          "emeraldBelt": [
+            156.1764705882353,
+            235.1764705882353
+          ],
+          "sourceCellPixelSha256": "5ad8f20188361cf203cb890996c7dea706e25b676184588fa84c9f574a4181d2",
+          "pixelDistance": 144.00428357314613,
+          "proposedMarkerReviewed": false,
+          "ratioToOwnUprightMean": 0.999683651054013
+        },
+        {
+          "index": 5,
+          "eye": [
+            154.56752014160156,
+            92.00279998779297
+          ],
+          "emeraldBelt": [
+            161.25714285714287,
+            235.94285714285715
+          ],
+          "sourceCellPixelSha256": "3df8d52ab9078984d9a11069291e68455019450198153c4ee2545a8ec298fdc3",
+          "pixelDistance": 144.09542361185322,
+          "proposedMarkerReviewed": false,
+          "ratioToOwnUprightMean": 1.0003163489459868
+        }
+      ]
+    },
+    {
+      "version": 182,
+      "packedSha256": "7c661bdc74aef700686249de5f97d91e35b5cb467dd8cb18e2261f408c2fe93d",
+      "rows": [
+        {
+          "index": 0,
+          "eye": [
+            213.9132080078125,
+            100.6016731262207
+          ],
+          "emeraldBelt": [
+            175.74468085106383,
+            249.6595744680851
+          ],
+          "sourceCellPixelSha256": "821b87e41834113247fbf97019603e495da6ec7dff2ab0da89aac5d52457508a",
+          "pixelDistance": 153.86713235046804,
+          "proposedMarkerReviewed": false,
+          "ratioToOwnUprightMean": 1.0717360162989256
+        },
+        {
+          "index": 1,
+          "eye": [
+            209.7470932006836,
+            91.97647857666016
+          ],
+          "emeraldBelt": [
+            181.35802469135803,
+            264.87654320987656
+          ],
+          "sourceCellPixelSha256": "b8102cefb645b428838cc3d8c7459667dcbe752bcb27d4c94e62c631e3280565",
+          "pixelDistance": 175.2152149814553,
+          "proposedMarkerReviewed": false,
+          "ratioToOwnUprightMean": 1.220432548723025
+        },
+        {
+          "index": 2,
+          "eye": [
+            196.63975524902344,
+            91.99995803833008
+          ],
+          "emeraldBelt": [
+            172.1290322580645,
+            263.35483870967744
+          ],
+          "sourceCellPixelSha256": "befb9351ee3bc551910fc1ea82514df14545385d0c70de0acc733d48bab88d73",
+          "pixelDistance": 173.09901984537987,
+          "proposedMarkerReviewed": false,
+          "ratioToOwnUprightMean": 1.2056925421329059
+        },
+        {
+          "index": 3,
+          "eye": [
+            218.05646514892578,
+            102.45696258544922
+          ],
+          "emeraldBelt": [
+            184.34375,
+            254.5
+          ],
+          "sourceCellPixelSha256": "1313fe1e8a160e0b6eb8a0dae4104a7f2409a8f12df97c6b96de37418bacebe4",
+          "pixelDistance": 155.73577748531355,
+          "proposedMarkerReviewed": false,
+          "ratioToOwnUprightMean": 1.084751754371785
+        },
+        {
+          "index": 4,
+          "eye": [
+            154.77312469482422,
+            92.99475479125977
+          ],
+          "emeraldBelt": [
+            156.85365853658536,
+            237.0487804878049
+          ],
+          "sourceCellPixelSha256": "3a22729bbde7b3a4fcec00394014b02d824b68ea0341881ea34b19399d919cf1",
+          "pixelDistance": 144.06904921060456,
+          "proposedMarkerReviewed": false,
+          "ratioToOwnUprightMean": 1.003489091622611
+        },
+        {
+          "index": 5,
+          "eye": [
+            155.892333984375,
+            88.31003952026367
+          ],
+          "emeraldBelt": [
+            163.44444444444446,
+            231.17777777777778
+          ],
+          "sourceCellPixelSha256": "dfbe1dc7c8d78137647d3b4b9bfd9865c8a4f54cd14add725377912f112178d7",
+          "pixelDistance": 143.067204513189,
+          "proposedMarkerReviewed": false,
+          "ratioToOwnUprightMean": 0.9965109083773892
+        }
+      ]
+    },
+    {
+      "version": 187,
+      "packedSha256": "9280ad14ac4dd092d34dd453df56b08f69f1896cbb24e65b3cf64f99317de0bc",
+      "rows": [
+        {
+          "index": 0,
+          "eye": [
+            201.0996322631836,
+            107.10541534423828
+          ],
+          "emeraldBelt": [
+            170.0204081632653,
+            258.38775510204084
+          ],
+          "sourceCellPixelSha256": "a5783086e8a00d5ade9c9d6d2dfb7f36d565a97710dfbc309d6812390d89fc22",
+          "pixelDistance": 154.44178350837623,
+          "proposedMarkerReviewed": false,
+          "ratioToOwnUprightMean": 1.077539984448892
+        },
+        {
+          "index": 1,
+          "eye": [
+            208.39006805419922,
+            97.76019668579102
+          ],
+          "emeraldBelt": [
+            175.7462686567164,
+            231.56716417910448
+          ],
+          "sourceCellPixelSha256": "944ed12bd5821f4c578ae39f6ae4ca2c42cb1e73418347adc6c3ba69ec59d130",
+          "pixelDistance": 137.73134061955452,
+          "proposedMarkerReviewed": false,
+          "ratioToOwnUprightMean": 0.9609512611026709
+        },
+        {
+          "index": 2,
+          "eye": [
+            189.28020477294922,
+            98.37881851196289
+          ],
+          "emeraldBelt": [
+            162.29090909090908,
+            235.29090909090908
+          ],
+          "sourceCellPixelSha256": "30dad10b8329ce5cc9b51196c2ddb7bbb492aa0493292420d0f3c42e93dfe6ca",
+          "pixelDistance": 139.54691909214677,
+          "proposedMarkerReviewed": false,
+          "ratioToOwnUprightMean": 0.9736185481197022
+        },
+        {
+          "index": 3,
+          "eye": [
+            206.90882110595703,
+            103.7072868347168
+          ],
+          "emeraldBelt": [
+            180.14583333333334,
+            256.2708333333333
+          ],
+          "sourceCellPixelSha256": "013ec31ff6ff8641dce3c10225df0296cf179da62125ef298a3cd5e698b59f45",
+          "pixelDistance": 154.89316716612495,
+          "proposedMarkerReviewed": false,
+          "ratioToOwnUprightMean": 1.0806892872379568
+        },
+        {
+          "index": 4,
+          "eye": [
+            155.05001831054688,
+            95.97181701660156
+          ],
+          "emeraldBelt": [
+            156.7826086956522,
+            239.2826086956522
+          ],
+          "sourceCellPixelSha256": "8ab738b1c07cc14ea0078ed2c77bde4b6493e8df46a709ee7f5082bb22b989ce",
+          "pixelDistance": 143.32126458107606,
+          "proposedMarkerReviewed": false,
+          "ratioToOwnUprightMean": 0.9999521483090903
+        },
+        {
+          "index": 5,
+          "eye": [
+            155.64897918701172,
+            97.6963996887207
+          ],
+          "emeraldBelt": [
+            162.71428571428572,
+            240.85714285714286
+          ],
+          "sourceCellPixelSha256": "8594fd51df2d9d8af88c5fe5b0b4c9abebd24c8033f711cfa59244c7c5e16181",
+          "pixelDistance": 143.3349815671641,
+          "proposedMarkerReviewed": false,
+          "ratioToOwnUprightMean": 1.00004785169091
+        }
+      ]
+    }
+  ]
+}

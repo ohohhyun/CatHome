@@ -1,0 +1,2350 @@
+[
+  {
+    "version": 172,
+    "name": "reaction",
+    "id": "qa-aurora-reaction-v172",
+    "model": {
+      "algorithmVersion": 5,
+      "signature": "8440781c4366a53a1ec54aaa16033c7ff6081db3ef21dd12714637a443436bcc",
+      "id": "qa-aurora-reaction-v172",
+      "kind": "movement",
+      "basic": false,
+      "columns": 4,
+      "rows": 2,
+      "rawPath": "/workspace/generated_images/exec-2ab65649-4a12-46e4-ac2a-523b66757f3d.png",
+      "models": [
+        {
+          "rawSha256": "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73",
+          "rawPath": "/workspace/generated_images/exec-2ab65649-4a12-46e4-ac2a-523b66757f3d.png",
+          "kind": "movement",
+          "basic": false,
+          "columns": 4,
+          "rows": 2,
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2",
+          "standingProbeIndices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "componentOwnership": "nearest-whole-figure",
+          "probes": [
+            {
+              "index": 0,
+              "path": "/workspace/work/polish2206/packed-v4/probes/2a010abc193f-0-matte-v2.png",
+              "bbox": [
+                72,
+                21,
+                240,
+                443
+              ],
+              "padding": 10
+            },
+            {
+              "index": 1,
+              "path": "/workspace/work/polish2206/packed-v4/probes/2a010abc193f-1-matte-v2.png",
+              "bbox": [
+                460,
+                18,
+                233,
+                446
+              ],
+              "padding": 10
+            },
+            {
+              "index": 2,
+              "path": "/workspace/work/polish2206/packed-v4/probes/2a010abc193f-2-matte-v2.png",
+              "bbox": [
+                844,
+                17,
+                235,
+                447
+              ],
+              "padding": 10
+            },
+            {
+              "index": 3,
+              "path": "/workspace/work/polish2206/packed-v4/probes/2a010abc193f-3-matte-v2.png",
+              "bbox": [
+                1227,
+                24,
+                238,
+                440
+              ],
+              "padding": 10
+            }
+          ]
+        }
+      ],
+      "reports": {
+        "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73": {
+          "missing": [],
+          "suspicious": [],
+          "backgroundExtracted": false,
+          "mainCount": 8,
+          "rawWidth": 1536,
+          "rawHeight": 1024,
+          "componentOwnership": "nearest-whole-figure",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      },
+      "source": "/workspace/work/polish2206/packed-v4/qa-aurora-reaction-v172.png",
+      "requiresReview": [],
+      "width": 1780,
+      "height": 934,
+      "sha256": "51ca10a5fed0ece5bf870b4bb4740ab8911998cc652d41f39614ba2236b37a67",
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            260,
+            463
+          ],
+          "bounds": [
+            13,
+            13,
+            249,
+            452
+          ],
+          "translation": [
+            -62,
+            -11
+          ],
+          "rawSha256": "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73",
+          "rawIndex": 0,
+          "sourceJob": "qa-aurora-reaction-v172",
+          "nativeBBox": [
+            72,
+            21,
+            240,
+            443
+          ],
+          "nominalOrigin": [
+            0,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 12,
+          "componentArea": 40971
+        },
+        {
+          "index": 1,
+          "rect": [
+            445,
+            0,
+            253,
+            466
+          ],
+          "bounds": [
+            12,
+            11,
+            243,
+            455
+          ],
+          "translation": [
+            -5,
+            -8
+          ],
+          "rawSha256": "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73",
+          "rawIndex": 1,
+          "sourceJob": "qa-aurora-reaction-v172",
+          "nativeBBox": [
+            460,
+            18,
+            233,
+            446
+          ],
+          "nominalOrigin": [
+            384,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 13,
+          "componentArea": 40444
+        },
+        {
+          "index": 2,
+          "rect": [
+            890,
+            0,
+            255,
+            467
+          ],
+          "bounds": [
+            13,
+            12,
+            244,
+            456
+          ],
+          "translation": [
+            56,
+            -7
+          ],
+          "rawSha256": "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73",
+          "rawIndex": 2,
+          "sourceJob": "qa-aurora-reaction-v172",
+          "nativeBBox": [
+            844,
+            17,
+            235,
+            447
+          ],
+          "nominalOrigin": [
+            768,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 3,
+          "componentArea": 40337
+        },
+        {
+          "index": 3,
+          "rect": [
+            1335,
+            0,
+            258,
+            460
+          ],
+          "bounds": [
+            13,
+            11,
+            247,
+            449
+          ],
+          "translation": [
+            118,
+            -14
+          ],
+          "rawSha256": "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73",
+          "rawIndex": 3,
+          "sourceJob": "qa-aurora-reaction-v172",
+          "nativeBBox": [
+            1227,
+            24,
+            238,
+            440
+          ],
+          "nominalOrigin": [
+            1152,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 14,
+          "componentArea": 40631
+        },
+        {
+          "index": 4,
+          "rect": [
+            0,
+            467,
+            288,
+            448
+          ],
+          "bounds": [
+            12,
+            12,
+            277,
+            438
+          ],
+          "translation": [
+            -53,
+            -58
+          ],
+          "rawSha256": "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73",
+          "rawIndex": 4,
+          "sourceJob": "qa-aurora-reaction-v172",
+          "nativeBBox": [
+            63,
+            535,
+            268,
+            428
+          ],
+          "nominalOrigin": [
+            0,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 72,
+          "componentArea": 40731
+        },
+        {
+          "index": 5,
+          "rect": [
+            445,
+            467,
+            288,
+            443
+          ],
+          "bounds": [
+            12,
+            17,
+            277,
+            433
+          ],
+          "translation": [
+            22,
+            -61
+          ],
+          "rawSha256": "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73",
+          "rawIndex": 5,
+          "sourceJob": "qa-aurora-reaction-v172",
+          "nativeBBox": [
+            433,
+            538,
+            268,
+            423
+          ],
+          "nominalOrigin": [
+            384,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 71,
+          "componentArea": 44919
+        },
+        {
+          "index": 6,
+          "rect": [
+            890,
+            467,
+            355,
+            355
+          ],
+          "bounds": [
+            11,
+            11,
+            344,
+            344
+          ],
+          "translation": [
+            109,
+            -147
+          ],
+          "rawSha256": "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73",
+          "rawIndex": 6,
+          "sourceJob": "qa-aurora-reaction-v172",
+          "nativeBBox": [
+            791,
+            624,
+            335,
+            335
+          ],
+          "nominalOrigin": [
+            768,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 88,
+          "componentArea": 36533
+        },
+        {
+          "index": 7,
+          "rect": [
+            1335,
+            467,
+            445,
+            185
+          ],
+          "bounds": [
+            10,
+            11,
+            434,
+            175
+          ],
+          "translation": [
+            249,
+            -299
+          ],
+          "rawSha256": "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73",
+          "rawIndex": 7,
+          "sourceJob": "qa-aurora-reaction-v172",
+          "nativeBBox": [
+            1096,
+            776,
+            425,
+            165
+          ],
+          "nominalOrigin": [
+            1152,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 117,
+          "componentArea": 25139
+        }
+      ]
+    },
+    "part": {
+      "id": "kael-aurora-reaction-native-v172",
+      "kind": "movement-part",
+      "basic": false,
+      "columns": 4,
+      "rows": 2,
+      "preferred": 1172,
+      "targetAsset": "kael-aurora-movement",
+      "offset": 8,
+      "includeIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "standingProbeIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "packingScale": 1,
+      "mattePolicy": "color-aware-v2",
+      "path": "/workspace/generated_images/exec-2ab65649-4a12-46e4-ac2a-523b66757f3d.png",
+      "approved": false,
+      "rejected": false,
+      "notPacked": true,
+      "actualImageInputs": [
+        {
+          "path": "/workspace/generated_images/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+          "sha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07"
+        }
+      ],
+      "generationInputs": "Exactly1actualimage inputs listedbySHA.",
+      "repairReason": "Unify current new combat159/168/170/166 adult body/material/physicalheight with idle/hurt/landing/down/jump/dash/walk/run. Exact sourceparts only; leg-depth/boots/eyes/body/head/edges/actual continuous state/rendering review pending. No production approval."
+    }
+  },
+  {
+    "version": 173,
+    "name": "dash",
+    "id": "qa-aurora-dash-v173",
+    "model": {
+      "algorithmVersion": 5,
+      "signature": "46b4162cad0db72ed8538af9dab65f2b5d774d77bd6b63583286cb9ce565b613",
+      "id": "qa-aurora-dash-v173",
+      "kind": "movement",
+      "basic": false,
+      "columns": 3,
+      "rows": 2,
+      "rawPath": "/workspace/generated_images/exec-65a3d089-97bf-406f-acd7-ce1dea397f07.png",
+      "models": [
+        {
+          "rawSha256": "e36347261f6752b7c68f61a17276f2b54d8c1c27123c2f747a1addc5204aca29",
+          "rawPath": "/workspace/generated_images/exec-65a3d089-97bf-406f-acd7-ce1dea397f07.png",
+          "kind": "movement",
+          "basic": false,
+          "columns": 3,
+          "rows": 2,
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2",
+          "standingProbeIndices": [
+            4,
+            5
+          ],
+          "componentOwnership": "nearest-whole-figure",
+          "probes": [
+            {
+              "index": 4,
+              "path": "/workspace/work/polish2206/packed-v4/probes/e36347261f67-4-matte-v2.png",
+              "bbox": [
+                638,
+                483,
+                243,
+                470
+              ],
+              "padding": 10
+            },
+            {
+              "index": 5,
+              "path": "/workspace/work/polish2206/packed-v4/probes/e36347261f67-5-matte-v2.png",
+              "bbox": [
+                1134,
+                481,
+                242,
+                471
+              ],
+              "padding": 10
+            }
+          ]
+        }
+      ],
+      "reports": {
+        "e36347261f6752b7c68f61a17276f2b54d8c1c27123c2f747a1addc5204aca29": {
+          "missing": [],
+          "suspicious": [],
+          "backgroundExtracted": false,
+          "mainCount": 6,
+          "rawWidth": 1536,
+          "rawHeight": 1024,
+          "componentOwnership": "nearest-whole-figure",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      },
+      "source": "/workspace/work/polish2206/packed-v4/qa-aurora-dash-v173.png",
+      "requiresReview": [],
+      "width": 1557,
+      "height": 982,
+      "sha256": "39a1f1100c4afe75a15c53246e53b10dca159ba82097294b75d38dfaa1e9f409",
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            390,
+            378
+          ],
+          "bounds": [
+            14,
+            13,
+            375,
+            367
+          ],
+          "translation": [
+            -32,
+            -40
+          ],
+          "rawSha256": "e36347261f6752b7c68f61a17276f2b54d8c1c27123c2f747a1addc5204aca29",
+          "rawIndex": 0,
+          "sourceJob": "qa-aurora-dash-v173",
+          "nativeBBox": [
+            42,
+            50,
+            370,
+            358
+          ],
+          "nominalOrigin": [
+            0,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 10,
+          "componentArea": 42364
+        },
+        {
+          "index": 1,
+          "rect": [
+            519,
+            0,
+            519,
+            376
+          ],
+          "bounds": [
+            14,
+            12,
+            508,
+            365
+          ],
+          "translation": [
+            34,
+            -39
+          ],
+          "rawSha256": "e36347261f6752b7c68f61a17276f2b54d8c1c27123c2f747a1addc5204aca29",
+          "rawIndex": 1,
+          "sourceJob": "qa-aurora-dash-v173",
+          "nativeBBox": [
+            495,
+            49,
+            499,
+            356
+          ],
+          "nominalOrigin": [
+            512,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 7,
+          "componentArea": 42654
+        },
+        {
+          "index": 2,
+          "rect": [
+            1038,
+            0,
+            404,
+            388
+          ],
+          "bounds": [
+            11,
+            16,
+            391,
+            378
+          ],
+          "translation": [
+            22,
+            -30
+          ],
+          "rawSha256": "e36347261f6752b7c68f61a17276f2b54d8c1c27123c2f747a1addc5204aca29",
+          "rawIndex": 2,
+          "sourceJob": "qa-aurora-dash-v173",
+          "nativeBBox": [
+            1026,
+            40,
+            384,
+            368
+          ],
+          "nominalOrigin": [
+            1024,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 8,
+          "componentArea": 39491
+        },
+        {
+          "index": 3,
+          "rect": [
+            0,
+            491,
+            377,
+            431
+          ],
+          "bounds": [
+            11,
+            16,
+            362,
+            421
+          ],
+          "translation": [
+            -117,
+            -31
+          ],
+          "rawSha256": "e36347261f6752b7c68f61a17276f2b54d8c1c27123c2f747a1addc5204aca29",
+          "rawIndex": 3,
+          "sourceJob": "qa-aurora-dash-v173",
+          "nativeBBox": [
+            127,
+            532,
+            357,
+            411
+          ],
+          "nominalOrigin": [
+            0,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 68,
+          "componentArea": 43872
+        },
+        {
+          "index": 4,
+          "rect": [
+            519,
+            491,
+            263,
+            490
+          ],
+          "bounds": [
+            13,
+            16,
+            252,
+            480
+          ],
+          "translation": [
+            -109,
+            18
+          ],
+          "rawSha256": "e36347261f6752b7c68f61a17276f2b54d8c1c27123c2f747a1addc5204aca29",
+          "rawIndex": 4,
+          "sourceJob": "qa-aurora-dash-v173",
+          "nativeBBox": [
+            638,
+            483,
+            243,
+            470
+          ],
+          "nominalOrigin": [
+            512,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 54,
+          "componentArea": 44456
+        },
+        {
+          "index": 5,
+          "rect": [
+            1038,
+            491,
+            262,
+            491
+          ],
+          "bounds": [
+            15,
+            11,
+            250,
+            481
+          ],
+          "translation": [
+            -86,
+            20
+          ],
+          "rawSha256": "e36347261f6752b7c68f61a17276f2b54d8c1c27123c2f747a1addc5204aca29",
+          "rawIndex": 5,
+          "sourceJob": "qa-aurora-dash-v173",
+          "nativeBBox": [
+            1134,
+            481,
+            242,
+            471
+          ],
+          "nominalOrigin": [
+            1024,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 48,
+          "componentArea": 43995
+        }
+      ]
+    },
+    "part": {
+      "id": "kael-aurora-dash-native-v173",
+      "kind": "movement-part",
+      "basic": false,
+      "columns": 3,
+      "rows": 2,
+      "preferred": 1173,
+      "targetAsset": "kael-aurora-movement",
+      "offset": 20,
+      "includeIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "standingProbeIndices": [
+        4,
+        5
+      ],
+      "packingScale": 1,
+      "mattePolicy": "color-aware-v2",
+      "path": "/workspace/generated_images/exec-65a3d089-97bf-406f-acd7-ce1dea397f07.png",
+      "approved": false,
+      "rejected": false,
+      "notPacked": true,
+      "actualImageInputs": [
+        {
+          "path": "/workspace/generated_images/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+          "sha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07"
+        }
+      ],
+      "generationInputs": "Exactly1actualimage inputs listedbySHA.",
+      "repairReason": "Unify current new combat159/168/170/166 adult body/material/physicalheight with idle/hurt/landing/down/jump/dash/walk/run. Exact sourceparts only; leg-depth/boots/eyes/body/head/edges/actual continuous state/rendering review pending. No production approval."
+    }
+  },
+  {
+    "version": 187,
+    "name": "jump",
+    "id": "qa-aurora-jump-v187",
+    "model": {
+      "algorithmVersion": 5,
+      "signature": "419984e88946a572b0e08e4a797e93be70d5e20891c455df3f2afacea50901ca",
+      "id": "qa-aurora-jump-v187",
+      "kind": "movement",
+      "basic": false,
+      "columns": 3,
+      "rows": 2,
+      "rawPath": "/workspace/generated_images/exec-9459ffd0-176e-4734-be34-8fd719f83836.png",
+      "models": [
+        {
+          "rawSha256": "eb6d121ee26cc526f719fb9fd60d50012fb146c90d5731d581b8a195731d710b",
+          "rawPath": "/workspace/generated_images/exec-9459ffd0-176e-4734-be34-8fd719f83836.png",
+          "kind": "movement",
+          "basic": false,
+          "columns": 3,
+          "rows": 2,
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2",
+          "standingProbeIndices": [
+            4,
+            5
+          ],
+          "componentOwnership": "nearest-whole-figure",
+          "probes": [
+            {
+              "index": 4,
+              "path": "/workspace/work/polish2206/packed-v4/probes/eb6d121ee26c-4-matte-v2.png",
+              "bbox": [
+                560,
+                482,
+                263,
+                486
+              ],
+              "padding": 10
+            },
+            {
+              "index": 5,
+              "path": "/workspace/work/polish2206/packed-v4/probes/eb6d121ee26c-5-matte-v2.png",
+              "bbox": [
+                1021,
+                481,
+                273,
+                488
+              ],
+              "padding": 10
+            }
+          ]
+        }
+      ],
+      "reports": {
+        "eb6d121ee26cc526f719fb9fd60d50012fb146c90d5731d581b8a195731d710b": {
+          "missing": [],
+          "suspicious": [],
+          "backgroundExtracted": false,
+          "mainCount": 6,
+          "rawWidth": 1536,
+          "rawHeight": 1024,
+          "componentOwnership": "nearest-whole-figure",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      },
+      "source": "/workspace/work/polish2206/packed-v4/qa-aurora-jump-v187.png",
+      "requiresReview": [],
+      "width": 1065,
+      "height": 1016,
+      "sha256": "9280ad14ac4dd092d34dd453df56b08f69f1896cbb24e65b3cf64f99317de0bc",
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            329,
+            436
+          ],
+          "bounds": [
+            13,
+            22,
+            318,
+            426
+          ],
+          "translation": [
+            -48,
+            -36
+          ],
+          "rawSha256": "eb6d121ee26cc526f719fb9fd60d50012fb146c90d5731d581b8a195731d710b",
+          "rawIndex": 0,
+          "sourceJob": "qa-aurora-jump-v187",
+          "nativeBBox": [
+            58,
+            46,
+            309,
+            416
+          ],
+          "nominalOrigin": [
+            0,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 5,
+          "componentArea": 45875
+        },
+        {
+          "index": 1,
+          "rect": [
+            355,
+            0,
+            355,
+            403
+          ],
+          "bounds": [
+            12,
+            13,
+            344,
+            392
+          ],
+          "translation": [
+            -149,
+            4
+          ],
+          "rawSha256": "eb6d121ee26cc526f719fb9fd60d50012fb146c90d5731d581b8a195731d710b",
+          "rawIndex": 1,
+          "sourceJob": "qa-aurora-jump-v187",
+          "nativeBBox": [
+            514,
+            6,
+            335,
+            383
+          ],
+          "nominalOrigin": [
+            512,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 1,
+          "componentArea": 41807
+        },
+        {
+          "index": 2,
+          "rect": [
+            710,
+            0,
+            345,
+            472
+          ],
+          "bounds": [
+            11,
+            12,
+            334,
+            461
+          ],
+          "translation": [
+            -273,
+            5
+          ],
+          "rawSha256": "eb6d121ee26cc526f719fb9fd60d50012fb146c90d5731d581b8a195731d710b",
+          "rawIndex": 2,
+          "sourceJob": "qa-aurora-jump-v187",
+          "nativeBBox": [
+            993,
+            5,
+            325,
+            452
+          ],
+          "nominalOrigin": [
+            1024,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 2,
+          "componentArea": 44514
+        },
+        {
+          "index": 3,
+          "rect": [
+            0,
+            508,
+            335,
+            431
+          ],
+          "bounds": [
+            12,
+            22,
+            324,
+            420
+          ],
+          "translation": [
+            -38,
+            -41
+          ],
+          "rawSha256": "eb6d121ee26cc526f719fb9fd60d50012fb146c90d5731d581b8a195731d710b",
+          "rawIndex": 3,
+          "sourceJob": "qa-aurora-jump-v187",
+          "nativeBBox": [
+            48,
+            559,
+            315,
+            411
+          ],
+          "nominalOrigin": [
+            0,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 23,
+          "componentArea": 45973
+        },
+        {
+          "index": 4,
+          "rect": [
+            355,
+            508,
+            283,
+            506
+          ],
+          "bounds": [
+            11,
+            20,
+            272,
+            496
+          ],
+          "translation": [
+            -195,
+            36
+          ],
+          "rawSha256": "eb6d121ee26cc526f719fb9fd60d50012fb146c90d5731d581b8a195731d710b",
+          "rawIndex": 4,
+          "sourceJob": "qa-aurora-jump-v187",
+          "nativeBBox": [
+            560,
+            482,
+            263,
+            486
+          ],
+          "nominalOrigin": [
+            512,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 15,
+          "componentArea": 46960
+        },
+        {
+          "index": 5,
+          "rect": [
+            710,
+            508,
+            293,
+            508
+          ],
+          "bounds": [
+            13,
+            19,
+            282,
+            497
+          ],
+          "translation": [
+            -301,
+            37
+          ],
+          "rawSha256": "eb6d121ee26cc526f719fb9fd60d50012fb146c90d5731d581b8a195731d710b",
+          "rawIndex": 5,
+          "sourceJob": "qa-aurora-jump-v187",
+          "nativeBBox": [
+            1021,
+            481,
+            273,
+            488
+          ],
+          "nominalOrigin": [
+            1024,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 16,
+          "componentArea": 47427
+        }
+      ]
+    },
+    "part": {
+      "id": "kael-aurora-jump-native-v187",
+      "kind": "movement-part",
+      "basic": false,
+      "columns": 3,
+      "rows": 2,
+      "preferred": 1187,
+      "targetAsset": "kael-aurora-movement",
+      "offset": 16,
+      "includeIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "standingProbeIndices": [
+        4,
+        5
+      ],
+      "packingScale": 1,
+      "mattePolicy": "color-aware-v2",
+      "path": "/workspace/generated_images/exec-9459ffd0-176e-4734-be34-8fd719f83836.png",
+      "approved": false,
+      "rejected": false,
+      "notPacked": true,
+      "actualImageInputs": [
+        {
+          "path": "/workspace/generated_images/exec-10c18738-f26c-4f5a-a878-bc378a8bf51e.png",
+          "sha256": "ac0276558500534f887b68c59acf6b1541b548ede9c58513003caad619c18a3a"
+        }
+      ],
+      "generationInputs": "Exactly1actualimage input listedbySHA.",
+      "repairReason": "Alpha-only repair of185whose opaqueRGBAbackground merged first/second andguards during strictseparation. Preserveall6posephysicaldimensions andsmallwaistcorrection. Actualforegroundgeometry/waist/edge/head/ground stillunapproved."
+    }
+  },
+  {
+    "version": 210,
+    "name": "walk-first",
+    "id": "qa-aurora-walk-first-v210",
+    "model": {
+      "algorithmVersion": 5,
+      "signature": "4598d22b78491c600630b31be117fe7d30f7d8e179182b6494d41a1b84d7c5b9",
+      "id": "qa-aurora-walk-first-v210",
+      "kind": "locomotion",
+      "basic": false,
+      "columns": 3,
+      "rows": 2,
+      "rawPath": "/workspace/generated_images/exec-bafb783a-d4dd-4966-b0da-398c58677ae8.png",
+      "models": [
+        {
+          "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+          "rawPath": "/workspace/generated_images/exec-bafb783a-d4dd-4966-b0da-398c58677ae8.png",
+          "kind": "locomotion",
+          "basic": false,
+          "columns": 3,
+          "rows": 2,
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2",
+          "standingProbeIndices": [
+            4,
+            5
+          ],
+          "componentOwnership": "nearest-whole-figure",
+          "probes": [
+            {
+              "index": 4,
+              "path": "/workspace/work/polish2206/packed-v4/probes/e1cabeeebc4d-4-matte-v2.png",
+              "bbox": [
+                618,
+                513,
+                241,
+                455
+              ],
+              "padding": 10
+            },
+            {
+              "index": 5,
+              "path": "/workspace/work/polish2206/packed-v4/probes/e1cabeeebc4d-5-matte-v2.png",
+              "bbox": [
+                1117,
+                513,
+                234,
+                455
+              ],
+              "padding": 10
+            }
+          ]
+        }
+      ],
+      "reports": {
+        "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8": {
+          "missing": [],
+          "suspicious": [],
+          "backgroundExtracted": false,
+          "mainCount": 6,
+          "rawWidth": 1536,
+          "rawHeight": 1024,
+          "componentOwnership": "nearest-whole-figure",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      },
+      "source": "/workspace/work/polish2206/packed-v4/qa-aurora-walk-first-v210.png",
+      "requiresReview": [],
+      "width": 825,
+      "height": 950,
+      "sha256": "8b1796d4f56944469d877741fd8c5c365e324096e572792af5eb0d81285d32e5",
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            273,
+            457
+          ],
+          "bounds": [
+            11,
+            11,
+            262,
+            447
+          ],
+          "translation": [
+            -91,
+            -5
+          ],
+          "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+          "rawIndex": 0,
+          "sourceJob": "qa-aurora-walk-first-v210",
+          "nativeBBox": [
+            101,
+            15,
+            253,
+            437
+          ],
+          "nominalOrigin": [
+            0,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 1,
+          "componentArea": 37770
+        },
+        {
+          "index": 1,
+          "rect": [
+            275,
+            0,
+            257,
+            458
+          ],
+          "bounds": [
+            13,
+            12,
+            246,
+            447
+          ],
+          "translation": [
+            -335,
+            -5
+          ],
+          "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+          "rawIndex": 1,
+          "sourceJob": "qa-aurora-walk-first-v210",
+          "nativeBBox": [
+            620,
+            15,
+            237,
+            438
+          ],
+          "nominalOrigin": [
+            512,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 2,
+          "componentArea": 35821
+        },
+        {
+          "index": 2,
+          "rect": [
+            550,
+            0,
+            254,
+            459
+          ],
+          "bounds": [
+            15,
+            12,
+            240,
+            449
+          ],
+          "translation": [
+            -537,
+            -4
+          ],
+          "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+          "rawIndex": 2,
+          "sourceJob": "qa-aurora-walk-first-v210",
+          "nativeBBox": [
+            1097,
+            14,
+            234,
+            439
+          ],
+          "nominalOrigin": [
+            1024,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 3,
+          "componentArea": 36244
+        },
+        {
+          "index": 3,
+          "rect": [
+            0,
+            475,
+            275,
+            466
+          ],
+          "bounds": [
+            10,
+            11,
+            265,
+            456
+          ],
+          "translation": [
+            -82,
+            -29
+          ],
+          "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+          "rawIndex": 3,
+          "sourceJob": "qa-aurora-walk-first-v210",
+          "nativeBBox": [
+            92,
+            514,
+            255,
+            446
+          ],
+          "nominalOrigin": [
+            0,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 15,
+          "componentArea": 37239
+        },
+        {
+          "index": 4,
+          "rect": [
+            275,
+            475,
+            261,
+            475
+          ],
+          "bounds": [
+            15,
+            11,
+            251,
+            464
+          ],
+          "translation": [
+            -333,
+            -28
+          ],
+          "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+          "rawIndex": 4,
+          "sourceJob": "qa-aurora-walk-first-v210",
+          "nativeBBox": [
+            618,
+            513,
+            241,
+            455
+          ],
+          "nominalOrigin": [
+            512,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 16,
+          "componentArea": 42853
+        },
+        {
+          "index": 5,
+          "rect": [
+            550,
+            475,
+            254,
+            475
+          ],
+          "bounds": [
+            12,
+            17,
+            243,
+            465
+          ],
+          "translation": [
+            -557,
+            -28
+          ],
+          "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+          "rawIndex": 5,
+          "sourceJob": "qa-aurora-walk-first-v210",
+          "nativeBBox": [
+            1117,
+            513,
+            234,
+            455
+          ],
+          "nominalOrigin": [
+            1024,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 17,
+          "componentArea": 43093
+        }
+      ]
+    },
+    "part": {
+      "id": "kael-aurora-walk-first-native-v210",
+      "kind": "locomotion-part",
+      "basic": false,
+      "columns": 3,
+      "rows": 2,
+      "preferred": 1210,
+      "targetAsset": "kael-aurora-locomotion",
+      "offset": 0,
+      "includeIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "standingProbeIndices": [
+        4,
+        5
+      ],
+      "packingScale": 1,
+      "mattePolicy": "color-aware-v2",
+      "path": "/workspace/generated_images/exec-bafb783a-d4dd-4966-b0da-398c58677ae8.png",
+      "approved": false,
+      "rejected": false,
+      "notPacked": true,
+      "actualImageInputs": [
+        {
+          "path": "/workspace/generated_images/exec-82c9ca86-be53-4294-b320-574d01246f3d.png",
+          "sha256": "46220af0f599df785ba9d3bcc3f5fe28a752a3f319f64582502cf465641a5a34"
+        }
+      ],
+      "generationInputs": "Exactly 1 actual image inputs listed by SHA.",
+      "repairReason": "Alpha/matte cleanup and consistent dark farforward leg in208topright/bottomleft; keep low-knee walking geometry, upperbody adult smallhead, two uprightguards. Allsource/units/edges/realgait acceptance pending."
+    }
+  },
+  {
+    "version": 209,
+    "name": "walk-opposite",
+    "id": "qa-aurora-walk-opposite-v209",
+    "model": {
+      "algorithmVersion": 5,
+      "signature": "99f00132a484f016b473bdc94c89b7a7318ba7a6d1d55765399f5f4b6b9cfd8f",
+      "id": "qa-aurora-walk-opposite-v209",
+      "kind": "locomotion",
+      "basic": false,
+      "columns": 3,
+      "rows": 2,
+      "rawPath": "/workspace/generated_images/exec-5aa85bdb-1922-452e-ac04-6652eaf9428a.png",
+      "models": [
+        {
+          "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+          "rawPath": "/workspace/generated_images/exec-5aa85bdb-1922-452e-ac04-6652eaf9428a.png",
+          "kind": "locomotion",
+          "basic": false,
+          "columns": 3,
+          "rows": 2,
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2",
+          "standingProbeIndices": [
+            4,
+            5
+          ],
+          "componentOwnership": "nearest-whole-figure",
+          "probes": [
+            {
+              "index": 4,
+              "path": "/workspace/work/polish2206/packed-v4/probes/f9fcf9ed8c5b-4-matte-v2.png",
+              "bbox": [
+                618,
+                514,
+                239,
+                454
+              ],
+              "padding": 10
+            },
+            {
+              "index": 5,
+              "path": "/workspace/work/polish2206/packed-v4/probes/f9fcf9ed8c5b-5-matte-v2.png",
+              "bbox": [
+                1119,
+                515,
+                233,
+                453
+              ],
+              "padding": 10
+            }
+          ]
+        }
+      ],
+      "reports": {
+        "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b": {
+          "missing": [],
+          "suspicious": [],
+          "backgroundExtracted": false,
+          "mainCount": 6,
+          "rawWidth": 1536,
+          "rawHeight": 1024,
+          "componentOwnership": "nearest-whole-figure",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      },
+      "source": "/workspace/work/polish2206/packed-v4/qa-aurora-walk-opposite-v209.png",
+      "requiresReview": [],
+      "width": 879,
+      "height": 948,
+      "sha256": "6011ad952a6400771c8103586714ad7bad947fa738aeb5a76667f0ef384ceec9",
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            293,
+            453
+          ],
+          "bounds": [
+            11,
+            11,
+            282,
+            442
+          ],
+          "translation": [
+            -70,
+            -5
+          ],
+          "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+          "rawIndex": 0,
+          "sourceJob": "qa-aurora-walk-opposite-v209",
+          "nativeBBox": [
+            80,
+            15,
+            273,
+            433
+          ],
+          "nominalOrigin": [
+            0,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 1,
+          "componentArea": 37065
+        },
+        {
+          "index": 1,
+          "rect": [
+            293,
+            0,
+            263,
+            454
+          ],
+          "bounds": [
+            11,
+            13,
+            252,
+            444
+          ],
+          "translation": [
+            -313,
+            -6
+          ],
+          "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+          "rawIndex": 1,
+          "sourceJob": "qa-aurora-walk-opposite-v209",
+          "nativeBBox": [
+            616,
+            16,
+            243,
+            434
+          ],
+          "nominalOrigin": [
+            512,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 2,
+          "componentArea": 35793
+        },
+        {
+          "index": 2,
+          "rect": [
+            586,
+            0,
+            242,
+            452
+          ],
+          "bounds": [
+            17,
+            17,
+            229,
+            442
+          ],
+          "translation": [
+            -532,
+            -7
+          ],
+          "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+          "rawIndex": 2,
+          "sourceJob": "qa-aurora-walk-opposite-v209",
+          "nativeBBox": [
+            1128,
+            17,
+            222,
+            432
+          ],
+          "nominalOrigin": [
+            1024,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 4,
+          "componentArea": 36510
+        },
+        {
+          "index": 3,
+          "rect": [
+            0,
+            474,
+            291,
+            457
+          ],
+          "bounds": [
+            10,
+            11,
+            280,
+            446
+          ],
+          "translation": [
+            -79,
+            -30
+          ],
+          "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+          "rawIndex": 3,
+          "sourceJob": "qa-aurora-walk-opposite-v209",
+          "nativeBBox": [
+            89,
+            514,
+            271,
+            437
+          ],
+          "nominalOrigin": [
+            0,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 39,
+          "componentArea": 36540
+        },
+        {
+          "index": 4,
+          "rect": [
+            293,
+            474,
+            259,
+            474
+          ],
+          "bounds": [
+            15,
+            11,
+            248,
+            464
+          ],
+          "translation": [
+            -315,
+            -30
+          ],
+          "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+          "rawIndex": 4,
+          "sourceJob": "qa-aurora-walk-opposite-v209",
+          "nativeBBox": [
+            618,
+            514,
+            239,
+            454
+          ],
+          "nominalOrigin": [
+            512,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 40,
+          "componentArea": 42013
+        },
+        {
+          "index": 5,
+          "rect": [
+            586,
+            474,
+            253,
+            473
+          ],
+          "bounds": [
+            13,
+            14,
+            242,
+            463
+          ],
+          "translation": [
+            -523,
+            -31
+          ],
+          "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+          "rawIndex": 5,
+          "sourceJob": "qa-aurora-walk-opposite-v209",
+          "nativeBBox": [
+            1119,
+            515,
+            233,
+            453
+          ],
+          "nominalOrigin": [
+            1024,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 41,
+          "componentArea": 41873
+        }
+      ]
+    },
+    "part": {
+      "id": "kael-aurora-walk-opposite-native-v209",
+      "kind": "locomotion-part",
+      "basic": false,
+      "columns": 3,
+      "rows": 2,
+      "preferred": 1209,
+      "targetAsset": "kael-aurora-locomotion",
+      "offset": 4,
+      "includeIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "standingProbeIndices": [
+        4,
+        5
+      ],
+      "packingScale": 1,
+      "mattePolicy": "color-aware-v2",
+      "path": "/workspace/generated_images/exec-5aa85bdb-1922-452e-ac04-6652eaf9428a.png",
+      "approved": false,
+      "rejected": false,
+      "notPacked": true,
+      "actualImageInputs": [
+        {
+          "path": "/workspace/generated_images/exec-5c60ef35-6916-4b3f-a6b9-4211f7b1dd21.png",
+          "sha256": "f669e83f9f71506f1b6546fdd2404b2a5cc5853e6ad85928be0d88d2679e36d9"
+        },
+        {
+          "path": "/workspace/generated_images/exec-ad953334-cb82-42e9-8aeb-3941af007b20.png",
+          "sha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb"
+        }
+      ],
+      "generationInputs": "Exactly 2 actual image inputs listed by SHA.",
+      "repairReason": "Natural low-knee opposite walking half, farleft leg contact/support then nearbright recovery, coherent darkfar lighting. Target176 plus197 leglightingreference only. Allsource/units/alpha/realcontinuousgait acceptance pending."
+    }
+  },
+  {
+    "version": 200,
+    "name": "run-first",
+    "id": "qa-aurora-run-first-v200",
+    "model": {
+      "algorithmVersion": 5,
+      "signature": "af0cf09e0b0d72008bd0cdca6eef059e97755f4cb899c0d44cc0563e699703c8",
+      "id": "qa-aurora-run-first-v200",
+      "kind": "locomotion",
+      "basic": false,
+      "columns": 3,
+      "rows": 2,
+      "rawPath": "/workspace/generated_images/exec-021feaad-956e-40c2-aa39-fbb0c05247cc.png",
+      "models": [
+        {
+          "rawSha256": "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989",
+          "rawPath": "/workspace/generated_images/exec-021feaad-956e-40c2-aa39-fbb0c05247cc.png",
+          "kind": "locomotion",
+          "basic": false,
+          "columns": 3,
+          "rows": 2,
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2",
+          "standingProbeIndices": [
+            4,
+            5
+          ],
+          "componentOwnership": "nearest-whole-figure",
+          "probes": [
+            {
+              "index": 4,
+              "path": "/workspace/work/polish2206/packed-v4/probes/9722c1d69597-4-matte-v2.png",
+              "bbox": [
+                611,
+                498,
+                249,
+                462
+              ],
+              "padding": 10
+            },
+            {
+              "index": 5,
+              "path": "/workspace/work/polish2206/packed-v4/probes/9722c1d69597-5-matte-v2.png",
+              "bbox": [
+                1092,
+                499,
+                244,
+                460
+              ],
+              "padding": 10
+            }
+          ]
+        }
+      ],
+      "reports": {
+        "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989": {
+          "missing": [],
+          "suspicious": [],
+          "backgroundExtracted": false,
+          "mainCount": 6,
+          "rawWidth": 1536,
+          "rawHeight": 1024,
+          "componentOwnership": "nearest-whole-figure",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      },
+      "source": "/workspace/work/polish2206/packed-v4/qa-aurora-run-first-v200.png",
+      "requiresReview": [],
+      "width": 1389,
+      "height": 964,
+      "sha256": "f3a903fc25f44de8ec65313a067aaa4a2e8eca5a8235cdd66c933cab1bc9af88",
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            448,
+            439
+          ],
+          "bounds": [
+            10,
+            17,
+            438,
+            429
+          ],
+          "translation": [
+            -41,
+            -12
+          ],
+          "rawSha256": "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989",
+          "rawIndex": 0,
+          "sourceJob": "qa-aurora-run-first-v200",
+          "nativeBBox": [
+            51,
+            22,
+            428,
+            419
+          ],
+          "nominalOrigin": [
+            0,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 2,
+          "componentArea": 46090
+        },
+        {
+          "index": 1,
+          "rect": [
+            463,
+            0,
+            378,
+            434
+          ],
+          "bounds": [
+            13,
+            12,
+            368,
+            423
+          ],
+          "translation": [
+            -49,
+            -13
+          ],
+          "rawSha256": "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989",
+          "rawIndex": 1,
+          "sourceJob": "qa-aurora-run-first-v200",
+          "nativeBBox": [
+            522,
+            23,
+            358,
+            414
+          ],
+          "nominalOrigin": [
+            512,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 3,
+          "componentArea": 40613
+        },
+        {
+          "index": 2,
+          "rect": [
+            926,
+            0,
+            407,
+            423
+          ],
+          "bounds": [
+            11,
+            16,
+            397,
+            413
+          ],
+          "translation": [
+            -76,
+            -7
+          ],
+          "rawSha256": "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989",
+          "rawIndex": 2,
+          "sourceJob": "qa-aurora-run-first-v200",
+          "nativeBBox": [
+            1012,
+            17,
+            387,
+            403
+          ],
+          "nominalOrigin": [
+            1024,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 1,
+          "componentArea": 43751
+        },
+        {
+          "index": 3,
+          "rect": [
+            0,
+            482,
+            463,
+            439
+          ],
+          "bounds": [
+            11,
+            17,
+            453,
+            429
+          ],
+          "translation": [
+            -25,
+            -34
+          ],
+          "rawSha256": "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989",
+          "rawIndex": 3,
+          "sourceJob": "qa-aurora-run-first-v200",
+          "nativeBBox": [
+            35,
+            526,
+            443,
+            419
+          ],
+          "nominalOrigin": [
+            0,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 21,
+          "componentArea": 46888
+        },
+        {
+          "index": 4,
+          "rect": [
+            463,
+            482,
+            269,
+            482
+          ],
+          "bounds": [
+            11,
+            11,
+            259,
+            471
+          ],
+          "translation": [
+            -138,
+            -6
+          ],
+          "rawSha256": "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989",
+          "rawIndex": 4,
+          "sourceJob": "qa-aurora-run-first-v200",
+          "nativeBBox": [
+            611,
+            498,
+            249,
+            462
+          ],
+          "nominalOrigin": [
+            512,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 19,
+          "componentArea": 46307
+        },
+        {
+          "index": 5,
+          "rect": [
+            926,
+            482,
+            264,
+            480
+          ],
+          "bounds": [
+            11,
+            12,
+            254,
+            470
+          ],
+          "translation": [
+            -156,
+            -7
+          ],
+          "rawSha256": "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989",
+          "rawIndex": 5,
+          "sourceJob": "qa-aurora-run-first-v200",
+          "nativeBBox": [
+            1092,
+            499,
+            244,
+            460
+          ],
+          "nominalOrigin": [
+            1024,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 20,
+          "componentArea": 46042
+        }
+      ]
+    },
+    "part": {
+      "id": "kael-aurora-run-first-native-v200",
+      "kind": "locomotion-part",
+      "basic": false,
+      "columns": 3,
+      "rows": 2,
+      "preferred": 1200,
+      "targetAsset": "kael-aurora-locomotion",
+      "offset": 8,
+      "includeIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "standingProbeIndices": [
+        4,
+        5
+      ],
+      "packingScale": 1,
+      "mattePolicy": "color-aware-v2",
+      "path": "/workspace/generated_images/exec-021feaad-956e-40c2-aa39-fbb0c05247cc.png",
+      "approved": false,
+      "rejected": false,
+      "notPacked": true,
+      "actualImageInputs": [
+        {
+          "path": "/workspace/generated_images/exec-579a8764-78aa-49dd-ba0d-d080c633ec30.png",
+          "sha256": "cf55ff4903ade71df9a74d4e6c120537b97649e3bf995b8369a89bda37a644e4"
+        },
+        {
+          "path": "/workspace/generated_images/exec-ad953334-cb82-42e9-8aeb-3941af007b20.png",
+          "sha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb"
+        }
+      ],
+      "generationInputs": "Exactly 2 actual image inputs: original177 target and197 opposite-half shading reference, listed by SHA.",
+      "repairReason": "Following197 opposite-half correction, first177 half also needs explicit persistent near/far leg depth: bright near leg supports phases0/1 then trails2/3 while dark far leg recovers/extends forward. Exact two input images retained. New200 unapproved pending native depth/geometry/guards/alpha and continuous actual game review."
+    }
+  },
+  {
+    "version": 197,
+    "name": "run-opposite",
+    "id": "qa-aurora-run-opposite-v197",
+    "model": {
+      "algorithmVersion": 5,
+      "signature": "5280929282544e09fbcc9cbfed11511ff71f55083ba2dfd4a18d1d8f495f29d3",
+      "id": "qa-aurora-run-opposite-v197",
+      "kind": "locomotion",
+      "basic": false,
+      "columns": 3,
+      "rows": 2,
+      "rawPath": "/workspace/generated_images/exec-ad953334-cb82-42e9-8aeb-3941af007b20.png",
+      "models": [
+        {
+          "rawSha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb",
+          "rawPath": "/workspace/generated_images/exec-ad953334-cb82-42e9-8aeb-3941af007b20.png",
+          "kind": "locomotion",
+          "basic": false,
+          "columns": 3,
+          "rows": 2,
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2",
+          "standingProbeIndices": [
+            4,
+            5
+          ],
+          "componentOwnership": "nearest-whole-figure",
+          "probes": [
+            {
+              "index": 4,
+              "path": "/workspace/work/polish2206/packed-v4/probes/60928dbade48-4-matte-v2.png",
+              "bbox": [
+                616,
+                488,
+                240,
+                474
+              ],
+              "padding": 10
+            },
+            {
+              "index": 5,
+              "path": "/workspace/work/polish2206/packed-v4/probes/60928dbade48-5-matte-v2.png",
+              "bbox": [
+                1096,
+                488,
+                247,
+                474
+              ],
+              "padding": 10
+            }
+          ]
+        }
+      ],
+      "reports": {
+        "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb": {
+          "missing": [],
+          "suspicious": [],
+          "backgroundExtracted": false,
+          "mainCount": 6,
+          "rawWidth": 1536,
+          "rawHeight": 1024,
+          "componentOwnership": "nearest-whole-figure",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      },
+      "source": "/workspace/work/polish2206/packed-v4/qa-aurora-run-opposite-v197.png",
+      "requiresReview": [],
+      "width": 1359,
+      "height": 988,
+      "sha256": "a2f32f52733ac61e1fc817dbbde3e7431784dbe1f40ba162d4f1422eea25bccc",
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            453,
+            445
+          ],
+          "bounds": [
+            11,
+            12,
+            442,
+            435
+          ],
+          "translation": [
+            -46,
+            -5
+          ],
+          "rawSha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb",
+          "rawIndex": 0,
+          "sourceJob": "qa-aurora-run-opposite-v197",
+          "nativeBBox": [
+            56,
+            15,
+            433,
+            425
+          ],
+          "nominalOrigin": [
+            0,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 3,
+          "componentArea": 44994
+        },
+        {
+          "index": 1,
+          "rect": [
+            453,
+            0,
+            379,
+            451
+          ],
+          "bounds": [
+            11,
+            11,
+            368,
+            441
+          ],
+          "translation": [
+            -51,
+            -5
+          ],
+          "rawSha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb",
+          "rawIndex": 1,
+          "sourceJob": "qa-aurora-run-opposite-v197",
+          "nativeBBox": [
+            514,
+            15,
+            359,
+            431
+          ],
+          "nominalOrigin": [
+            512,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 1,
+          "componentArea": 40065
+        },
+        {
+          "index": 2,
+          "rect": [
+            906,
+            0,
+            409,
+            450
+          ],
+          "bounds": [
+            13,
+            13,
+            398,
+            440
+          ],
+          "translation": [
+            -91,
+            -2
+          ],
+          "rawSha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb",
+          "rawIndex": 2,
+          "sourceJob": "qa-aurora-run-opposite-v197",
+          "nativeBBox": [
+            1007,
+            12,
+            389,
+            430
+          ],
+          "nominalOrigin": [
+            1024,
+            0
+          ],
+          "bodyEdge": false,
+          "component": 2,
+          "componentArea": 44234
+        },
+        {
+          "index": 3,
+          "rect": [
+            0,
+            494,
+            453,
+            456
+          ],
+          "bounds": [
+            10,
+            12,
+            443,
+            446
+          ],
+          "translation": [
+            -42,
+            -9
+          ],
+          "rawSha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb",
+          "rawIndex": 3,
+          "sourceJob": "qa-aurora-run-opposite-v197",
+          "nativeBBox": [
+            52,
+            513,
+            433,
+            436
+          ],
+          "nominalOrigin": [
+            0,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 19,
+          "componentArea": 44346
+        },
+        {
+          "index": 4,
+          "rect": [
+            453,
+            494,
+            260,
+            494
+          ],
+          "bounds": [
+            17,
+            15,
+            250,
+            483
+          ],
+          "translation": [
+            -153,
+            16
+          ],
+          "rawSha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb",
+          "rawIndex": 4,
+          "sourceJob": "qa-aurora-run-opposite-v197",
+          "nativeBBox": [
+            616,
+            488,
+            240,
+            474
+          ],
+          "nominalOrigin": [
+            512,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 18,
+          "componentArea": 46999
+        },
+        {
+          "index": 5,
+          "rect": [
+            906,
+            494,
+            267,
+            494
+          ],
+          "bounds": [
+            18,
+            13,
+            256,
+            483
+          ],
+          "translation": [
+            -180,
+            16
+          ],
+          "rawSha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb",
+          "rawIndex": 5,
+          "sourceJob": "qa-aurora-run-opposite-v197",
+          "nativeBBox": [
+            1096,
+            488,
+            247,
+            474
+          ],
+          "nominalOrigin": [
+            1024,
+            512
+          ],
+          "bodyEdge": false,
+          "component": 17,
+          "componentArea": 47106
+        }
+      ]
+    },
+    "part": {
+      "id": "kael-aurora-run-opposite-native-v197",
+      "kind": "locomotion-part",
+      "basic": false,
+      "columns": 3,
+      "rows": 2,
+      "preferred": 1197,
+      "targetAsset": "kael-aurora-locomotion",
+      "offset": 12,
+      "includeIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "standingProbeIndices": [
+        4,
+        5
+      ],
+      "packingScale": 1,
+      "mattePolicy": "color-aware-v2",
+      "path": "/workspace/generated_images/exec-ad953334-cb82-42e9-8aeb-3941af007b20.png",
+      "approved": false,
+      "rejected": false,
+      "notPacked": true,
+      "actualImageInputs": [
+        {
+          "path": "/workspace/generated_images/exec-36b323ec-2344-4bb4-913f-85faf73aa9a4.png",
+          "sha256": "3908c274cf42ff9878eb514e7aa4d249a64110f4dd352fbdb5cf133b4e4fc4c3"
+        }
+      ],
+      "generationInputs": "Exactly 1 actual image input listed by SHA.",
+      "repairReason": "V193 actual full-cycle video and V196 native eight-leg sequence left near/far armoured leg identity visually ambiguous across halfcycles. Request explicit far-leg contact/stance then near-leg recovery; coherent occlusion at hip and natural cooler/darker far-leg shading. Existing181 not automatically rejected; new197 remains unapproved pending phase-depth, strict alpha, head/torso/guards, actual rendering."
+    }
+  }
+]

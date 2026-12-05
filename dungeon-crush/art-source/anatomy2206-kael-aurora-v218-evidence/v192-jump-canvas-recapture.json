@@ -1,0 +1,485 @@
+{
+  "passed": true,
+  "renders": 8,
+  "scope": "Jump-only QAcanvas extension recovery8draws: source and physicalbodyroot unchanged; previous800CSS board clipped airborne halo/head, full1100CSS board captures entire jump without scaling. Earlier512numericpass retained, unchanged PAIDrenderer with9response-onlybanksubstitutions. Exact fixednativephysicaldensity/no bodymutation/one sourcebody. Normalstatesopaque; intendeddeadalpha.62 preserved. Root/marker/legidentity/anatomy/allstate/native/hardware approval remains separate.",
+  "sources": {
+    "movement": "art/__qa-aurora-full191-movement.png",
+    "locomotion": "art/__qa-aurora-full191-locomotion.png",
+    "combat": "art/__qa-aurora-full191-combat.png"
+  },
+  "results": [
+    {
+      "size": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 2
+      },
+      "renders": [
+        {
+          "bank": "jump",
+          "index": 0,
+          "dir": 1,
+          "reference": 478.6977612598058,
+          "scale": 0.5431402046162673,
+          "packet": {
+            "args": [
+              0,
+              0,
+              329,
+              436,
+              -92.52746426771115,
+              -230.83458696191363,
+              178.69312731875195,
+              236.80912921269257
+            ],
+            "tile": [
+              329,
+              436
+            ],
+            "alpha": 1,
+            "m": {
+              "a": 2,
+              "b": 0,
+              "c": 0,
+              "d": 2,
+              "e": 320,
+              "f": 959.3270263671875,
+              "m11": 2,
+              "m12": 0,
+              "m13": 0,
+              "m14": 0,
+              "m21": 0,
+              "m22": 2,
+              "m23": 0,
+              "m24": 0,
+              "m31": 0,
+              "m32": 0,
+              "m33": 1,
+              "m34": 0,
+              "m41": 320,
+              "m42": 959.3270263671875,
+              "m43": 0,
+              "m44": 1,
+              "is2D": true,
+              "isIdentity": false
+            }
+          },
+          "immutable": true,
+          "oneSourceBody": true,
+          "source": "art/__qa-aurora-full191-movement.png"
+        },
+        {
+          "bank": "jump",
+          "index": 1,
+          "dir": 1,
+          "reference": 478.6977612598058,
+          "scale": 0.5431402046162673,
+          "packet": {
+            "args": [
+              0,
+              0,
+              355,
+              403,
+              -95.63737645130297,
+              -251.47282845692254,
+              192.8147726387749,
+              218.88550246035572
+            ],
+            "tile": [
+              355,
+              403
+            ],
+            "alpha": 1,
+            "m": {
+              "a": 2,
+              "b": 0,
+              "c": 0,
+              "d": 2,
+              "e": 960,
+              "f": 789.6555786132812,
+              "m11": 2,
+              "m12": 0,
+              "m13": 0,
+              "m14": 0,
+              "m21": 0,
+              "m22": 2,
+              "m23": 0,
+              "m24": 0,
+              "m31": 0,
+              "m32": 0,
+              "m33": 1,
+              "m34": 0,
+              "m41": 960,
+              "m42": 789.6555786132812,
+              "m43": 0,
+              "m44": 1,
+              "is2D": true,
+              "isIdentity": false
+            }
+          },
+          "immutable": true,
+          "oneSourceBody": true,
+          "source": "art/__qa-aurora-full191-movement.png"
+        },
+        {
+          "bank": "jump",
+          "index": 2,
+          "dir": 1,
+          "reference": 478.6977612598058,
+          "scale": 0.5431402046162673,
+          "packet": {
+            "args": [
+              0,
+              0,
+              345,
+              472,
+              -88.3292620561297,
+              -262.3588789500055,
+              187.38337059261224,
+              256.3621765788782
+            ],
+            "tile": [
+              345,
+              472
+            ],
+            "alpha": 1,
+            "m": {
+              "a": 2,
+              "b": 0,
+              "c": 0,
+              "d": 2,
+              "e": 1600,
+              "f": 743.2010498046875,
+              "m11": 2,
+              "m12": 0,
+              "m13": 0,
+              "m14": 0,
+              "m21": 0,
+              "m22": 2,
+              "m23": 0,
+              "m24": 0,
+              "m31": 0,
+              "m32": 0,
+              "m33": 1,
+              "m34": 0,
+              "m41": 1600,
+              "m42": 743.2010498046875,
+              "m43": 0,
+              "m44": 1,
+              "is2D": true,
+              "isIdentity": false
+            }
+          },
+          "immutable": true,
+          "oneSourceBody": true,
+          "source": "art/__qa-aurora-full191-movement.png"
+        },
+        {
+          "bank": "jump",
+          "index": 3,
+          "dir": 1,
+          "reference": 478.6977612598058,
+          "scale": 0.5431402046162673,
+          "packet": {
+            "args": [
+              0,
+              0,
+              335,
+              431,
+              -98.0269760955327,
+              -227.575745734216,
+              181.95196854644956,
+              234.09342818961122
+            ],
+            "tile": [
+              335,
+              431
+            ],
+            "alpha": 1,
+            "m": {
+              "a": 2,
+              "b": 0,
+              "c": 0,
+              "d": 2,
+              "e": 2240,
+              "f": 847.1758422851562,
+              "m11": 2,
+              "m12": 0,
+              "m13": 0,
+              "m14": 0,
+              "m21": 0,
+              "m22": 2,
+              "m23": 0,
+              "m24": 0,
+              "m31": 0,
+              "m32": 0,
+              "m33": 1,
+              "m34": 0,
+              "m41": 2240,
+              "m42": 847.1758422851562,
+              "m43": 0,
+              "m44": 1,
+              "is2D": true,
+              "isIdentity": false
+            }
+          },
+          "immutable": true,
+          "oneSourceBody": true,
+          "source": "art/__qa-aurora-full191-movement.png"
+        },
+        {
+          "bank": "jump",
+          "index": 0,
+          "dir": -1,
+          "reference": 478.6977612598058,
+          "scale": 0.5431402046162673,
+          "packet": {
+            "args": [
+              0,
+              0,
+              329,
+              436,
+              -92.52746426771115,
+              -230.83458696191363,
+              178.69312731875195,
+              236.80912921269257
+            ],
+            "tile": [
+              329,
+              436
+            ],
+            "alpha": 1,
+            "m": {
+              "a": -2,
+              "b": 0,
+              "c": 0,
+              "d": 2,
+              "e": 320,
+              "f": 1959.3270263671875,
+              "m11": -2,
+              "m12": 0,
+              "m13": 0,
+              "m14": 0,
+              "m21": 0,
+              "m22": 2,
+              "m23": 0,
+              "m24": 0,
+              "m31": 0,
+              "m32": 0,
+              "m33": 1,
+              "m34": 0,
+              "m41": 320,
+              "m42": 1959.3270263671875,
+              "m43": 0,
+              "m44": 1,
+              "is2D": true,
+              "isIdentity": false
+            }
+          },
+          "immutable": true,
+          "oneSourceBody": true,
+          "source": "art/__qa-aurora-full191-movement.png"
+        },
+        {
+          "bank": "jump",
+          "index": 1,
+          "dir": -1,
+          "reference": 478.6977612598058,
+          "scale": 0.5431402046162673,
+          "packet": {
+            "args": [
+              0,
+              0,
+              355,
+              403,
+              -95.63737645130297,
+              -251.47282845692254,
+              192.8147726387749,
+              218.88550246035572
+            ],
+            "tile": [
+              355,
+              403
+            ],
+            "alpha": 1,
+            "m": {
+              "a": -2,
+              "b": 0,
+              "c": 0,
+              "d": 2,
+              "e": 960,
+              "f": 1789.6556396484375,
+              "m11": -2,
+              "m12": 0,
+              "m13": 0,
+              "m14": 0,
+              "m21": 0,
+              "m22": 2,
+              "m23": 0,
+              "m24": 0,
+              "m31": 0,
+              "m32": 0,
+              "m33": 1,
+              "m34": 0,
+              "m41": 960,
+              "m42": 1789.6556396484375,
+              "m43": 0,
+              "m44": 1,
+              "is2D": true,
+              "isIdentity": false
+            }
+          },
+          "immutable": true,
+          "oneSourceBody": true,
+          "source": "art/__qa-aurora-full191-movement.png"
+        },
+        {
+          "bank": "jump",
+          "index": 2,
+          "dir": -1,
+          "reference": 478.6977612598058,
+          "scale": 0.5431402046162673,
+          "packet": {
+            "args": [
+              0,
+              0,
+              345,
+              472,
+              -88.3292620561297,
+              -262.3588789500055,
+              187.38337059261224,
+              256.3621765788782
+            ],
+            "tile": [
+              345,
+              472
+            ],
+            "alpha": 1,
+            "m": {
+              "a": -2,
+              "b": 0,
+              "c": 0,
+              "d": 2,
+              "e": 1600,
+              "f": 1743.2010498046875,
+              "m11": -2,
+              "m12": 0,
+              "m13": 0,
+              "m14": 0,
+              "m21": 0,
+              "m22": 2,
+              "m23": 0,
+              "m24": 0,
+              "m31": 0,
+              "m32": 0,
+              "m33": 1,
+              "m34": 0,
+              "m41": 1600,
+              "m42": 1743.2010498046875,
+              "m43": 0,
+              "m44": 1,
+              "is2D": true,
+              "isIdentity": false
+            }
+          },
+          "immutable": true,
+          "oneSourceBody": true,
+          "source": "art/__qa-aurora-full191-movement.png"
+        },
+        {
+          "bank": "jump",
+          "index": 3,
+          "dir": -1,
+          "reference": 478.6977612598058,
+          "scale": 0.5431402046162673,
+          "packet": {
+            "args": [
+              0,
+              0,
+              335,
+              431,
+              -98.0269760955327,
+              -227.575745734216,
+              181.95196854644956,
+              234.09342818961122
+            ],
+            "tile": [
+              335,
+              431
+            ],
+            "alpha": 1,
+            "m": {
+              "a": -2,
+              "b": 0,
+              "c": 0,
+              "d": 2,
+              "e": 2240,
+              "f": 1847.17578125,
+              "m11": -2,
+              "m12": 0,
+              "m13": 0,
+              "m14": 0,
+              "m21": 0,
+              "m22": 2,
+              "m23": 0,
+              "m24": 0,
+              "m31": 0,
+              "m32": 0,
+              "m33": 1,
+              "m34": 0,
+              "m41": 2240,
+              "m42": 1847.17578125,
+              "m43": 0,
+              "m44": 1,
+              "is2D": true,
+              "isIdentity": false
+            }
+          },
+          "immutable": true,
+          "oneSourceBody": true,
+          "source": "art/__qa-aurora-full191-movement.png"
+        }
+      ],
+      "status": {
+        "draws": 8,
+        "petDraws": 0,
+        "misses": 0,
+        "bytes": 38671244,
+        "budget": 201326592,
+        "textureLimit": 768,
+        "cacheQuality": [
+          {
+            "src": "art/__qa-aurora-full191-locomotion.png",
+            "limit": 768,
+            "fullResolution": true,
+            "bytes": 9949904
+          },
+          {
+            "src": "art/__qa-aurora-full191-movement.png",
+            "limit": 768,
+            "fullResolution": true,
+            "bytes": 8786152
+          },
+          {
+            "src": "art/premium/fx-aurora.webp",
+            "limit": 512,
+            "fullResolution": true,
+            "bytes": 2698752
+          },
+          {
+            "src": "art/__qa-aurora-full191-combat.png",
+            "limit": 768,
+            "fullResolution": true,
+            "bytes": 17236436
+          }
+        ],
+        "cached": 4,
+        "pending": [],
+        "failures": [],
+        "costumes": 30,
+        "pets": 10
+      },
+      "errors": []
+    }
+  ]
+}

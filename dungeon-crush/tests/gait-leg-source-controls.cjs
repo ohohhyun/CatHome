@@ -24,7 +24,7 @@ for(const spec of controls.cases){
  const overlap=structuredClone(spec.samples);overlap[0].review.nearBootRegions=overlap[0].review.farBootRegions;assert.throws(()=>check(overlap),/separate limbs/);
  const repeated=structuredClone(spec.samples);[repeated[1].review.nearBootRegions,repeated[1].review.farBootRegions]=[repeated[1].review.farBootRegions,repeated[1].review.nearBootRegions];assert.throws(()=>check(repeated),/same leading leg repeats/);
 }
-for(const spec of controls.runningCycles){
+for(const spec of [...controls.runningCycles,...(controls.walkingCycles||[])]){
  for(const q of spec.samples){
   assert.equal(sha(q.file),q.sha256);assert.equal(sha(q.rawFile),q.rawSha256);
   const im=pixels(fs.readFileSync(q.file)),e=q.densityEvidence;
@@ -46,4 +46,4 @@ for(const spec of controls.runningCycles){
  assert.throws(()=>check(shuffled,'running-cycle'),/chronological order/);
 }
 console.log('PASS: actual walking/running repeated-leg failures and corrected opposite-leg contact controls, independent upright density, and stale/unreviewed/wrong-index/overlapping-limb rejection; leg identity only, no whole-gait or stride approval.');
-console.log('PASS: all8 native running limb identities, actual wrong loaded support legs, opposite-half swing misassignment, missing and reordered phase controls; no anatomy or whole-animation approval.');
+console.log('PASS: all8 native walking/running limb identities, actual wrong loaded support legs, opposite-half swing misassignment, missing and reordered phase controls; no anatomy or whole-animation approval.');

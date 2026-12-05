@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "run",
+    "videoSha256": "6c1959c2f9643d174708a169dbeb247031856bcec1aef18a9784cea7622d2240",
+    "duration": 18.4,
+    "start": 11.2,
+    "count": 72,
+    "fps": 10,
+    "crop": [
+      410,
+      200,
+      430,
+      280
+    ],
+    "scope": "Native video pixels cropped, no rescale/pose edit. Actual held joystick and equip. Visual review required; not source/root acceptance.",
+    "threeNativePagesViewed": true,
+    "visualReview": "All72 native video frames viewed, including bothdirections/continuousreverse/stop. Current200/197 source halves show brightnear/darkfar persistent leg identity; exact source leg/hip regions and whole source acceptance remain explicit separate review. No wholeoutfit/root/release approval."
+  }
+]

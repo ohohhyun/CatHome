@@ -1,0 +1,37 @@
+{
+  "id": "kael-aurora-jump-native-v185",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 1185,
+  "targetAsset": "kael-aurora-movement",
+  "offset": 16,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-10c18738-f26c-4f5a-a878-bc378a8bf51e.png",
+  "approved": false,
+  "rejected": true,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-921ad431-72d9-4176-87ec-b867190055db.png",
+      "sha256": "0f54056fb08151fd092f77c40ca948ad1859ffdc0c7baff26bb4bab09df256af"
+    }
+  ],
+  "generationInputs": "Exactly1actualimage input listedbySHA.",
+  "repairReason": "Direct native actual eye-to-emerald-belt pixels:174air1/2ratios.911/.909vsuprightguard; firstrepair182overextendedto1.220/1.206andwasrejected. Requestsmall10pxwaistdown/7to8percent eye-to-belt extension fromORIGINAL174, not20percent. Keepallheads/limbs/other4poses unchanged. Freshmeasuredactualpixel acceptance pending.",
+  "rawSha256": "ac0276558500534f887b68c59acf6b1541b548ede9c58513003caad619c18a3a",
+  "rawBytes": 2382894,
+  "rejectionReason": "Raw185RGBAbackground alpha hasminimum10/median215; nofullytransparentgaps and4mains only. Existing strict extraction rejects missing0/4,suspicious1,notready0/1/4/5. Kept original, neverpacked/integrated. Imagegen alpha-only187candidate requested, no threshold relaxation."
+}

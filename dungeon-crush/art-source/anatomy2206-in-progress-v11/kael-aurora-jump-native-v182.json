@@ -1,0 +1,37 @@
+{
+  "id": "kael-aurora-jump-native-v182",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 1182,
+  "targetAsset": "kael-aurora-movement",
+  "offset": 16,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-dfb80791-f635-4901-8601-a60a416f78d2.png",
+  "approved": false,
+  "rejected": true,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-921ad431-72d9-4176-87ec-b867190055db.png",
+      "sha256": "0f54056fb08151fd092f77c40ca948ad1859ffdc0c7baff26bb4bab09df256af"
+    }
+  ],
+  "generationInputs": "Exactly1actualimage input listedbySHA.",
+  "repairReason": "Native fullfigure and shoulder/waist proposals show airborne1/2shortened chest/waist relative to own2uprightguards; requested native15to20percent chest/waist extension only, unchangedadulthead/limbs/weapons/guards. Wholebody scale fitting forbidden. Fresh native source torso/leg/head/physicalunit review pending.",
+  "rawSha256": "91ad7c6a667890d722038275d3c9d4a924be73b5deebf7f3dc342e887f556f20",
+  "rawBytes": 2181054,
+  "rejectionReason": "Actualnative waist marker proof: eye-to-emerald-belt distance inairborne1/2is1.220/1.206times ownuprightguards. Firstrepairovercorrectedtorso, after initially relying tooheavilyonpose-detectorhipproposals. Excluded, original retained. Actualvisiblebelt/eyes measured before freshrepair185."
+}

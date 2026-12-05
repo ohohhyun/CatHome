@@ -1,0 +1,961 @@
+{
+  "approved": false,
+  "productionIntegrated": false,
+  "releaseApproved": false,
+  "updatedAt": "2026-12-05T15:32:29.316230+00:00",
+  "scope": "KaelAurora64 candidate source poses, corrected low-knee walk/complete brightnear-darkfar run cycle, actualUIequip/keyboard/joystick/delta rendering and source-bound leg identity only. Product remains V157 basicKael integration. No root/anatomy/wholeoutfit/native/release approval.",
+  "sourceRecords": {
+    "total": 304,
+    "uniqueOriginals": 301,
+    "rejectedRecords": 73,
+    "actualInputsRehashed": 237,
+    "allSourcesMatchGeneratedOriginals": true
+  },
+  "currentSourceMetadata": [
+    {
+      "name": "reaction",
+      "version": 172,
+      "rawSha256": "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73"
+    },
+    {
+      "name": "dash",
+      "version": 173,
+      "rawSha256": "e36347261f6752b7c68f61a17276f2b54d8c1c27123c2f747a1addc5204aca29"
+    },
+    {
+      "name": "jump",
+      "version": 187,
+      "rawSha256": "eb6d121ee26cc526f719fb9fd60d50012fb146c90d5731d581b8a195731d710b"
+    },
+    {
+      "name": "walk-first",
+      "version": 210,
+      "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8"
+    },
+    {
+      "name": "walk-opposite",
+      "version": 209,
+      "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b"
+    },
+    {
+      "name": "run-first",
+      "version": 200,
+      "rawSha256": "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989"
+    },
+    {
+      "name": "run-opposite",
+      "version": 197,
+      "rawSha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb"
+    }
+  ],
+  "combatSourcesUnchangedFromV171": [
+    159,
+    168,
+    170,
+    166
+  ],
+  "packedSourceSha256": {
+    "movement": "a10148d9a33206e0325d7b1de3932ace15f6c0d70ccd1fc59dda63f7b3bc1630",
+    "locomotion": "c00e4073ee281e21ac7659472e49c01111d62582bf248583913b378f841989bb",
+    "combat": "49887363092c7ae506ba112cc5d6c47bcd6083ff65773a7c8d7a2ecf03fa5c08"
+  },
+  "sourceGeometry": {
+    "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73": {
+      "reference": 436.7059656433827,
+      "guardSourceFrame": 0,
+      "guardEye": [
+        143.3780059814453,
+        86.97492599487305
+      ],
+      "guardSole": 451,
+      "guardConfidence": 0.9284721612930298,
+      "selectionRule": "HighestYuNetconfidence actual unused uprightguard or idleguard BEFOREheadmetrics; onefixedphysicalunit for whole rawsource.",
+      "guardCandidates": [
+        {
+          "index": 0,
+          "eye": [
+            143.3780059814453,
+            86.97492599487305
+          ],
+          "sole": 451,
+          "faceConfidence": 0.9284721612930298
+        },
+        {
+          "index": 1,
+          "eye": [
+            137.74811553955078,
+            91.21151733398438
+          ],
+          "sole": 454,
+          "faceConfidence": 0.9193231463432312
+        },
+        {
+          "index": 2,
+          "eye": [
+            138.6450424194336,
+            92.23809432983398
+          ],
+          "sole": 455,
+          "faceConfidence": 0.9258079528808594
+        },
+        {
+          "index": 3,
+          "eye": [
+            140.74199676513672,
+            83.27926635742188
+          ],
+          "sole": 448,
+          "faceConfidence": 0.9100651144981384
+        }
+      ]
+    },
+    "e36347261f6752b7c68f61a17276f2b54d8c1c27123c2f747a1addc5204aca29": {
+      "reference": 458.8978087807139,
+      "guardSourceFrame": 4,
+      "guardEye": [
+        152.08904266357422,
+        96.47646713256836
+      ],
+      "guardSole": 479,
+      "guardConfidence": 0.9198473691940308,
+      "selectionRule": "HighestYuNetconfidence actual unused uprightguard or idleguard BEFOREheadmetrics; onefixedphysicalunit for whole rawsource.",
+      "guardCandidates": [
+        {
+          "index": 4,
+          "eye": [
+            152.08904266357422,
+            96.47646713256836
+          ],
+          "sole": 479,
+          "faceConfidence": 0.9198473691940308
+        },
+        {
+          "index": 5,
+          "eye": [
+            149.7680892944336,
+            98.51728439331055
+          ],
+          "sole": 480,
+          "faceConfidence": 0.9181943535804749
+        }
+      ]
+    },
+    "eb6d121ee26cc526f719fb9fd60d50012fb146c90d5731d581b8a195731d710b": {
+      "reference": 478.6977612598058,
+      "guardSourceFrame": 4,
+      "guardEye": [
+        155.05001831054688,
+        95.97181701660156
+      ],
+      "guardSole": 495,
+      "guardConfidence": 0.9106268286705017,
+      "selectionRule": "HighestYuNetconfidence actual unused uprightguard or idleguard BEFOREheadmetrics; onefixedphysicalunit for whole rawsource.",
+      "guardCandidates": [
+        {
+          "index": 4,
+          "eye": [
+            155.05001831054688,
+            95.97181701660156
+          ],
+          "sole": 495,
+          "faceConfidence": 0.9106268286705017
+        },
+        {
+          "index": 5,
+          "eye": [
+            155.64897918701172,
+            97.6963996887207
+          ],
+          "sole": 496,
+          "faceConfidence": 0.9098193645477295
+        }
+      ]
+    },
+    "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8": {
+      "reference": 445.74421094861617,
+      "guardSourceFrame": 5,
+      "guardEye": [
+        133.9636688232422,
+        92.44091415405273
+      ],
+      "guardSole": 464,
+      "guardConfidence": 0.919556736946106,
+      "selectionRule": "HighestYuNetconfidence actual unused uprightguard or idleguard BEFOREheadmetrics; onefixedphysicalunit for whole rawsource.",
+      "guardCandidates": [
+        {
+          "index": 4,
+          "eye": [
+            140.6243896484375,
+            91.91922760009766
+          ],
+          "sole": 463,
+          "faceConfidence": 0.9154865145683289
+        },
+        {
+          "index": 5,
+          "eye": [
+            133.9636688232422,
+            92.44091415405273
+          ],
+          "sole": 464,
+          "faceConfidence": 0.919556736946106
+        }
+      ]
+    },
+    "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b": {
+      "reference": 444.2534283078475,
+      "guardSourceFrame": 5,
+      "guardEye": [
+        132.20542907714844,
+        91.68358612060547
+      ],
+      "guardSole": 462,
+      "guardConfidence": 0.9193564653396606,
+      "selectionRule": "HighestYuNetconfidence actual unused uprightguard or idleguard BEFOREheadmetrics; onefixedphysicalunit for whole rawsource.",
+      "guardCandidates": [
+        {
+          "index": 4,
+          "eye": [
+            141.4043426513672,
+            90.58656311035156
+          ],
+          "sole": 463,
+          "faceConfidence": 0.9162219762802124
+        },
+        {
+          "index": 5,
+          "eye": [
+            132.20542907714844,
+            91.68358612060547
+          ],
+          "sole": 462,
+          "faceConfidence": 0.9193564653396606
+        }
+      ]
+    },
+    "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989": {
+      "reference": 446.472081766604,
+      "guardSourceFrame": 4,
+      "guardEye": [
+        159.0538558959961,
+        97.83418273925781
+      ],
+      "guardSole": 470,
+      "guardConfidence": 0.9285144209861755,
+      "selectionRule": "HighestYuNetconfidence actual unused uprightguard or idleguard BEFOREheadmetrics; onefixedphysicalunit for whole rawsource.",
+      "guardCandidates": [
+        {
+          "index": 4,
+          "eye": [
+            159.0538558959961,
+            97.83418273925781
+          ],
+          "sole": 470,
+          "faceConfidence": 0.9285144209861755
+        },
+        {
+          "index": 5,
+          "eye": [
+            151.79299926757812,
+            95.56598663330078
+          ],
+          "sole": 469,
+          "faceConfidence": 0.9180248379707336
+        }
+      ]
+    },
+    "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb": {
+      "reference": 451.0470448711581,
+      "guardSourceFrame": 4,
+      "guardEye": [
+        148.1112823486328,
+        106.0206298828125
+      ],
+      "guardSole": 482,
+      "guardConfidence": 0.9304436445236206,
+      "selectionRule": "HighestYuNetconfidence actual unused uprightguard or idleguard BEFOREheadmetrics; onefixedphysicalunit for whole rawsource.",
+      "guardCandidates": [
+        {
+          "index": 4,
+          "eye": [
+            148.1112823486328,
+            106.0206298828125
+          ],
+          "sole": 482,
+          "faceConfidence": 0.9304436445236206
+        },
+        {
+          "index": 5,
+          "eye": [
+            149.3954620361328,
+            105.85971069335938
+          ],
+          "sole": 482,
+          "faceConfidence": 0.9180503487586975
+        }
+      ]
+    },
+    "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9": {
+      "reference": 410.33999609587045,
+      "guardFrame": 16,
+      "guardRawIndex": 0,
+      "guardConfidence": 0.9169403314590454,
+      "guardEye": [
+        144.43994903564453,
+        100.95281219482422
+      ],
+      "guardSole": 443,
+      "selectionRule": "HighestYuNet confidence actual upright endpoint0/7 before diagnostic, one unit for all8 poses, no anatomical fitting."
+    },
+    "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7": {
+      "reference": 442.1119867901734,
+      "guardFrame": 24,
+      "guardRawIndex": 0,
+      "guardConfidence": 0.9282433986663818,
+      "guardEye": [
+        152.18302154541016,
+        92.4686279296875
+      ],
+      "guardSole": 461,
+      "selectionRule": "HighestYuNet confidence actual upright endpoint0/7 before diagnostic, one unit for all8 poses, no anatomical fitting."
+    },
+    "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07": {
+      "reference": 439.3946088098892,
+      "guardFrame": 7,
+      "guardRawIndex": 7,
+      "guardConfidence": 0.9193682670593262,
+      "guardEye": [
+        146.8567123413086,
+        82.7337532043457
+      ],
+      "guardSole": 449,
+      "selectionRule": "HighestYuNet confidence actual upright endpoint0/7 before diagnostic, one unit for all8 poses, no anatomical fitting."
+    },
+    "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e": {
+      "reference": 432.6066348688732,
+      "guardFrame": 15,
+      "guardRawIndex": 7,
+      "guardConfidence": 0.9182760715484619,
+      "guardEye": [
+        153.88504791259766,
+        90.39200592041016
+      ],
+      "guardSole": 451,
+      "selectionRule": "HighestYuNet confidence actual upright endpoint0/7 before diagnostic, one unit for all8 poses, no anatomical fitting."
+    }
+  },
+  "headDiagnostic": {
+    "currentNewNeutralFlagsRetained": 34,
+    "additionalOldCanonicalFlagsRetained": 48,
+    "newHighConfidenceSizeFailures": 0,
+    "manualWholeAnatomyAcceptance": false,
+    "downwardGuardStillAtUpperBoundary": "1.1 / .8114 against currentneutral",
+    "note": "No old gate replacement, no head/body fitting; lowconfidence/occluded rows stay flagged. Proneeyes are unknown: actual ear/hair detector candidate retained but not adopted."
+  },
+  "rendering": {
+    "initialAll64Draws": 512,
+    "changedRunAndProneDraws": 72,
+    "changedWalkDraws": 64,
+    "current64PoseCoverageComposedFromExactPerPoseRgbaAndGeometryProofs": true,
+    "oneSourceBody": true,
+    "constantNativeUnits": true,
+    "noSkewOrBodyFitting": true,
+    "currentNineBanksViewedInVersionBoundBoardsAndDeltaPages": true,
+    "scope": "Four viewport/DPR profiles and both directions, unchanged real paidrenderer; readonly responsebank substitution. Intended deadalpha.62 retained. Not native/hardware/anatomy approval."
+  },
+  "actualJoystick": {
+    "walkSamples": 373,
+    "walkMeans": [
+      145.39394967140947,
+      145.52159923553555
+    ],
+    "runSamples": 308,
+    "runMeans": [
+      416.94064004620486,
+      415.7531700916766
+    ],
+    "current144NativeVideoFramesViewed": true,
+    "all8PosesBothDirections": true,
+    "oneOpaqueBody": true,
+    "continuousReverseAndStop": true
+  },
+  "actualActions": {
+    "samples": 195,
+    "distinctNumericPoses": 49,
+    "nativeCropsViewed": 48,
+    "unviewedExcludedWalkCrop": "walk/6",
+    "normalEngineAndKeyboard": true,
+    "testFixture": "Actual UItestpurchase+equip, then level100 actor/enemy fixture; no actiontime/pose-progress injection.",
+    "banksObserved": [
+      "reaction",
+      "walk",
+      "run",
+      "jump",
+      "dash",
+      "combo0",
+      "combo1",
+      "combo2",
+      "cast"
+    ],
+    "scope": "Observed48 actual native scene crops plus normal event flow; currentgaits rechecked separately and exact41non-run sourceposes unchanged. Native/UI/allstate approval separate."
+  },
+  "sourceLegControls": {
+    "passed": true,
+    "reviewedNativePoses": 16,
+    "ownIndependentStandingGuards": 4,
+    "allEightLegOrderAndLoadConditions": true,
+    "actualWrongPhase3ManualLabelRejected": true,
+    "staleAndReorderedAndSwappedAndMissingSourceControlsPassed": true,
+    "originalPredicatesUnchanged": true,
+    "scope": "Only limb identity; boot centers never infer stride or rescale artwork. Full source/roots/body approval is separate."
+  },
+  "corrections": {
+    "jumpOriginal174ShortWaistRatios": [
+      0.911,
+      0.909
+    ],
+    "rejected182Overextension": [
+      1.22,
+      1.206
+    ],
+    "current187WaistRatios": [
+      0.961,
+      0.974
+    ],
+    "rejected185Alpha": true,
+    "rejected208AlphaAndShadow": true,
+    "currentProneBootSole": 169,
+    "previousProposalIncorrectSwordHiltRow": 174,
+    "proneEyesUnknown": true,
+    "qaJumpCanvasOnlyExpanded": true
+  },
+  "productionRegression": {
+    "passed": false,
+    "rejectedSourceExclusionsPassed": 73,
+    "nextFailure": "kael-aurora/combo0/0 skull1.175 confidence0.7832",
+    "currentRuntimeUnchanged": true
+  },
+  "remaining": [
+    "Formal64pose head/wholebody/weapon/material/ground qualification, retaining34uncertain current rows and48oldcanonical rows.",
+    "Source-bound body roots:13waistmarkers missing/occluded stay unknown; present cell-centre proposals are not pelvis landmarks. Upright action endpoints still differ in localeyeX (cast0/7 about19worldpixels); inspect/correct guard/waist registration and real transitions before promotion.",
+    "Actual finalselection/NPCcomparisons/dungeon/allstate/fourplayer/loading/source density/source integration checks; current tests are scoped as described.",
+    "Other35 runtime looks, remaining24HDselection, final74/native54to55/signing/completepublicdownload and realdevices WiFi2to4/touch/audio/longFPSheat."
+  ],
+  "evidence": [
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v217-source-records.json",
+      "sha256": "17af35592563349526e3af14bea7acae3fb0cd873f9b4440d0602591a5135b73",
+      "bytes": 104362
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v217-source-hash-verification.json",
+      "sha256": "8fbc116f80c073eb530390d004b438d2edb9047ef51520506183e37a5fc51d0d",
+      "bytes": 70450
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/verify-source-records-v217.py",
+      "sha256": "b195e14e8b0d2cfb3bf3f0db98a8acdffa2e00948c4ff5d85ebb916c64278d70",
+      "bytes": 1484
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v212-full-models.json",
+      "sha256": "436043137ad1e1d23a4261d6001ee4e77d09fb663fe120fa5d7afb70ff69df8a",
+      "bytes": 90348
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v211-selected-models.json",
+      "sha256": "1db723816ae1dc42b01f3b72a2a15599c78abf73f658aeccba4c2890ccd7bf06",
+      "bytes": 59077
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v212-full-source-audit.json",
+      "sha256": "e2dccfeb7535829f8635ff5e2169a36fdd2501367c41e7e6cf2c08fe658d21fe",
+      "bytes": 451078
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v212-full-source-audit.log",
+      "sha256": "ccc0d7492e79d272f147311fbc0a49a943db694588b905de86574789438d10b9",
+      "bytes": 937
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v213-private-banks.json",
+      "sha256": "64a28fb192f76eae546f8cc939290881de7d21bd042542855dedb6de1fc090e9",
+      "bytes": 157636
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v213-private-premium.js",
+      "sha256": "5cde85989f4aabc0c0be3bf6bd28b08802920900a0e8df82dd6c8422fcf3cfdd",
+      "bytes": 219014
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v213-root-proposals.log",
+      "sha256": "c7ad37335c38afc0bbc0ed9929a7deab1d13f984b94166dd42fb082f0ae6e21e",
+      "bytes": 317
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v192-actual-full-render.json",
+      "sha256": "a2a43c0ff40e10ec98f4ec1eaf25f5d520b91f760dca08a13eac83fc0d74aa25",
+      "bytes": 671626
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v192-actual-render.log",
+      "sha256": "3a770ce7ab528682ce80d2a7582387ae0b9a77ebf37b13d6925735b6f50af133",
+      "bytes": 182
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v192-recaptured-dpr2.json",
+      "sha256": "749a330557e0919b0f2a8e6ff7d278e8f6748619649b83b5868aecf200e27414",
+      "bytes": 168435
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v192-jump-canvas-recapture.json",
+      "sha256": "6b628c6b227c85438ae89f3377be2534c736d06c8dbebf619d2744deda41ac79",
+      "bytes": 12432
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v203-exact-render-reuse.json",
+      "sha256": "58a4a88d31d74e2481289881c808f9670963d7c7a7d7bd397ac3015315925b9c",
+      "bytes": 39257
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v204-actual-full-render.json",
+      "sha256": "c655b53244022ef50bdd84b24368aded8795ab66a2d176e7895900a34195229c",
+      "bytes": 98435
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v204-actual-changed-render.log",
+      "sha256": "8f64a3bdf673b9dabf987e176f3c907406adad29344a46bb87854dff7f3b8db3",
+      "bytes": 183
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v213-exact-render-reuse.json",
+      "sha256": "3fef29c1566d9f7dc7325a7af6aaeb68fe26997bbc4e0458ae7c266f92a6fe96",
+      "bytes": 45329
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v214-actual-full-render.json",
+      "sha256": "437396de514aefcd71d4767d0810952c487bcbab7992532b09c133edb87da1e2",
+      "bytes": 88017
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v214-actual-walk-render.log",
+      "sha256": "d7b9d2634dd1419ae0757ae62440a266c9c9f5db695dc14f4665efba242e88d7",
+      "bytes": 183
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v189-actual-eye-belt-diagnostic.json",
+      "sha256": "8bf38b403b72ee6f7b3b03933a2ffc9877e00943b593dce7a2bba0d585bb5270",
+      "bytes": 9370
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v186-prepare.log",
+      "sha256": "d6e53566cd4391d3790461823be5be6efe90aaaeff677fea7968dc7ad72de458",
+      "bytes": 1214
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v218-before-guard-centre-alignment.json",
+      "sha256": "1e03eb8113993e36787cc3e8d2afd30b592d2ffddb22ed25ad495fd72fd323bc",
+      "bytes": 2612
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v218-limb-identity-reviewed.json",
+      "sha256": "46b4fe39c5fc9ad4eedc0d87706c144a7145d5eae669084b8efcd9134347ea99",
+      "bytes": 36461
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v218-limb-identity.log",
+      "sha256": "069bd2dc91fbfa159e112e45ab7bd437dd6a0ae313d8e15e80d64eaac2aee519",
+      "bytes": 162
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v218-limb-before-phase3-label-correction.json",
+      "sha256": "5cb57f3d2619e99be2868b829abe65d4e3044aaf798eb4a390f265501c271294",
+      "bytes": 28057
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v218-public-leg-controls-final.log",
+      "sha256": "3422620a69484070c183995380e7469ab2096cfc0ce5cacc1aa31a028f2a423d",
+      "bytes": 437
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/v217-production-pixels.log",
+      "sha256": "92c17e674dd0aede0e505b9ed3e4cc94c882e9fd1ce66e3086c5c3ac20471758",
+      "bytes": 2661
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/prepare-aurora-states-v179.py",
+      "sha256": "291d1346cd851463d0a8ff407498a12f77499a0692ce345acbe6f0c515e4d913",
+      "bytes": 3797
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/prepare-aurora-repairs-v183.py",
+      "sha256": "7b8f33ebdb215d757b52741a2024ad9c7f1fb5be11a5cf6d3745f924390728c4",
+      "bytes": 3620
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/prepare-jump-v185.py",
+      "sha256": "1b80d0fdab9f9598c4efc37329f6cdd1320d65fdf6dcb4f5359158447288d91b",
+      "bytes": 3128
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/prepare-jump-v187.py",
+      "sha256": "92371380444c88f9d0d8b72581282c71e1fac865ccc4f5eb2275a1284861e0b3",
+      "bytes": 2504
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/measure-jump-waist-v189.py",
+      "sha256": "cc8dab3e1ed1b6be30659eab8700e00c91c88d5b63a1021ff56b57635df7efd7",
+      "bytes": 2062
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/prepare-run-depth-v198.py",
+      "sha256": "209c6ea5466816b70b167babc6d18bc95abec50c4867d947cc05eecaa65586b4",
+      "bytes": 2793
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/prepare-run-first-v201.py",
+      "sha256": "7c6703c2d1f877afbef9aead1e1c52bab29293878db20d47808c21d771443154",
+      "bytes": 2979
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/retain-aurora-walk-v211.py",
+      "sha256": "681293dd27689a65789195996ca44e4107f3291283840a37e9213d77cc6a85c0",
+      "bytes": 3581
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/build-aurora-full-qa-v212.py",
+      "sha256": "bbf925a1382d123baa0d72fc74bbc7eea883c7bd880a15bc8814e86d4c4b44d4",
+      "bytes": 2574
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/audit-aurora-full-v212.py",
+      "sha256": "e4e272832ad5234cfe084a85b2cbe064dcf145252407a8fd3ae3a118f274f65a",
+      "bytes": 6839
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/prepare-aurora-full-render-v213.py",
+      "sha256": "bb531adf1b1da108225914bf3f546ef2679b65cdec92c52ac56aa8df2bbded05",
+      "bytes": 7726
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/render-aurora-full-v192.cjs",
+      "sha256": "9d8f9d37a4290c2cfb67715f3e7077178c201c664f1aa856c7c47550eff44ca0",
+      "bytes": 5308
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/render-aurora-changed-v204.cjs",
+      "sha256": "9b82adf60aa0c6ce6ea1ad07be5718ff8e781dc42dfbd203bab3f105f0e2f6a0",
+      "bytes": 5329
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/render-aurora-walk-v214.cjs",
+      "sha256": "91103dbb937d349ffd53114cdafaf4f8dd0f2bd17f19c7d6dd8d337766816325",
+      "bytes": 5241
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/live-aurora-actions-v195.cjs",
+      "sha256": "b01c380be5413deeafc0b7e87ec52b2fa830e833737dfc30c2de2aafb6af15d4",
+      "bytes": 6514
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/live-aurora-run-v205.cjs",
+      "sha256": "e971cfb23b5d2300c761e5df02682893e1f30b35bbc82620c4496c460b53c237",
+      "bytes": 5932
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/live-aurora-walk-v215.cjs",
+      "sha256": "4c8959902b21886cf27fdfff76521b8082556a1c6f6b4cc711e83360f7c38e19",
+      "bytes": 5933
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/inspect-live-run-v206.py",
+      "sha256": "34d229c216859e52908225a4cd5b97adf7c547c144aeb23f1405be0b2491e5ef",
+      "bytes": 1499
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/inspect-live-walk-v216.py",
+      "sha256": "ef0fba04936317beedc8b00c5d31dfafa16385df0732d97fd089e6ee2d5474de",
+      "bytes": 1501
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/propose-aurora-leg-identity-v218.py",
+      "sha256": "8230f5d39a45cb70f51471e7bb983e92702648af8801e75e3238fb6e92f492a0",
+      "bytes": 3618
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/verify-aurora-limbs-v218.py",
+      "sha256": "d81df23f2b7ee302d1de2d5b1b8596a22b6cba9f8d8fa6df06b5ceb161291878",
+      "bytes": 3057
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/retain-aurora-limb-controls-v218.py",
+      "sha256": "2f6efb4b8655362f9c61ee9a6c63bb4ee250475181c95cefb6b049f90c2fc1da",
+      "bytes": 3662
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/crop-walk-render-v216.py",
+      "sha256": "c9a56e74a38d2ae55185a58d802bc02de95c42d36a0fc9913f15c63facbb2964",
+      "bytes": 1062
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/current-movement.png",
+      "sha256": "a10148d9a33206e0325d7b1de3932ace15f6c0d70ccd1fc59dda63f7b3bc1630",
+      "bytes": 5067904
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/current-movement-annotations.json",
+      "sha256": "d76d206f68cabc3638f2d91d44a0ee5ab3ee13fd57b02a1547d42df7e428679e",
+      "bytes": 87228
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/current-locomotion.png",
+      "sha256": "c00e4073ee281e21ac7659472e49c01111d62582bf248583913b378f841989bb",
+      "bytes": 3707659
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/current-locomotion-annotations.json",
+      "sha256": "034754f18c1d3e2f9495b973a45439fd8d3d00c5c55d3d825570ffd401d058e5",
+      "bytes": 75515
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/current-combat.png",
+      "sha256": "49887363092c7ae506ba112cc5d6c47bcd6083ff65773a7c8d7a2ecf03fa5c08",
+      "bytes": 7093543
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/current-combat-annotations.json",
+      "sha256": "587f9075b03e947b15133ccf6d4a645b73e71174726bb3d4a3db69d76089b283",
+      "bytes": 79025
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/unchanged-jump-desktop-dpr2.png",
+      "sha256": "e64c997d39fbae63cde28ee0f34059c56e9f853bf5d011176efb61b7b0dc8801",
+      "bytes": 1171825
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/unchanged-dash-desktop-dpr2.png",
+      "sha256": "0fa549972447c2e9291b184d9728f9fa081aa1dd8a0d19575159241a0bc09317",
+      "bytes": 1169809
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/unchanged-combo0-desktop-dpr2.png",
+      "sha256": "a972c6195b7fd7071cd5774d8a1d77e6e43329a2c44ea54f962d21dfdf9477ce",
+      "bytes": 2610881
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/unchanged-combo1-desktop-dpr2.png",
+      "sha256": "9f27481b52e7a0b3c7ad8e223f77343e16deba324bdddac4359c7d34b5558541",
+      "bytes": 2599149
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/unchanged-combo2-desktop-dpr2.png",
+      "sha256": "5ce66e239747dad071734739937673f838164df42db04016c7232f5a40794edf",
+      "bytes": 2739063
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/unchanged-cast-desktop-dpr2.png",
+      "sha256": "3c8bc8aa3e900fce597b38ab127c95ec615b4e9643b6c72d112af0ad53387453",
+      "bytes": 2675876
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/previous-reaction-prone-root-before.png",
+      "sha256": "dfea8f59fe09dc29fb648a4676cba5cb2f2ecbcd1a3ec58d0fe56a4ebe7e3bbe",
+      "bytes": 2317108
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/jump-QAcanvas-clipped-before.png",
+      "sha256": "a02e7fd523ca6b0450f281e2d01f2a7c84666efbd26f174a6fc8f539d56b3c52",
+      "bytes": 1158232
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/run-native-capture-page-0.png",
+      "sha256": "47f4a9b94133652358fb67e69b7f79d829f5137b2b5c802e3af1a06f243344a0",
+      "bytes": 609833
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/walk-native-capture-page-0.png",
+      "sha256": "b9a6ab618a8f11320a2326233424353985f9849c7daa3ca43d229dda6627acbd",
+      "bytes": 511173
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/limb-rois-0.png",
+      "sha256": "eddef05f373d94f007f2b93bc356deb1f6ccc9e2ccd2fc4b49588132ff5daf57",
+      "bytes": 94829
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/run-native-capture-page-1.png",
+      "sha256": "eb520cddeb050eeca2b36669996cd8cc34b4a60e1b389883937aeab878c64e1a",
+      "bytes": 575586
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/walk-native-capture-page-1.png",
+      "sha256": "0feed89203283ec930a9e52478f20a0121469865c9b0f0602a64aef893833a37",
+      "bytes": 498252
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/limb-rois-1.png",
+      "sha256": "42153fcb6639447bab33fe13afa8a08ba960d53d8e3a9a7af38d6e384eed27b2",
+      "bytes": 91611
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/run-native-capture-page-2.png",
+      "sha256": "86458fdf76deb7b5df26e440152ed1296dc01aa34b94bac197a99bb29172fe87",
+      "bytes": 613278
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/walk-native-capture-page-2.png",
+      "sha256": "88ce96c3ca09662c8ae7b0319ba003fa30802a787e0f15930de008b2b7aaf5d7",
+      "bytes": 509365
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/limb-rois-2.png",
+      "sha256": "a5abb88f63a440896fc0614d15469736742acf1170bd1b440d0b526307ab937e",
+      "bytes": 187137
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/run-native-capture-page-3.png",
+      "sha256": "00c30de2456f8a9b83ea28534c75e5e1e0ce79169a41e6e19a8b1c08e6d1b946",
+      "bytes": 578298
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/walk-native-capture-page-3.png",
+      "sha256": "377053490d62979b672588b1192956943a20e7d91cbb1f3693d319161b5d3f0e",
+      "bytes": 496435
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/limb-rois-3.png",
+      "sha256": "dd4a015380630dde0811cc01d6d1ee1f37eff4236cc3a4022bfd91bcc2bb1a58",
+      "bytes": 172620
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/current-prone-fixed-nativeDPR2.png",
+      "sha256": "b897948e39a303f8e45a8579682b6fc179db6d51efd3ae0c779bcc58fff4b5cf",
+      "bytes": 156813
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/prone7-native.png",
+      "sha256": "8f332b2739c2259c465f42c31b9661d3d66ffae976defb1e7f69cddba2444ccd",
+      "bytes": 69663
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/prone7-boot-region-proposal.png",
+      "sha256": "19f367c409553ff807dda19a6f046aa7d7cfc8924876b0e40563b37bc62696a7",
+      "bytes": 69575
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/phase3-before-label-correction.png",
+      "sha256": "12e8000a7054199ad6a825077a54b40436fe537967928d6eef431767cf8ca31d",
+      "bytes": 187096
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/walk-audit.json",
+      "sha256": "4f120faf3720b2f0ec7a445cb34d6763faea4c345dbaea8e4de15b974fde99ce",
+      "bytes": 615662
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/walk-live-walk.webm",
+      "sha256": "80cdf8e997b7824a8379943754c2e1fb0129f67f10ed38fc91533ff10c6ba35b",
+      "bytes": 2511146
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/walk-moving-right.png",
+      "sha256": "14b8f45c13da7e1dbcd1d7f76c30c62def61fb8947fa3150335413236bc7330a",
+      "bytes": 1335388
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/walk-moving-left.png",
+      "sha256": "0f9f0ae5179efef259ea29763714f08ee3b85181ed5be80fed06cd29082a9a24",
+      "bytes": 1356806
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/walk-native-video-review.json",
+      "sha256": "55e976270a0d2a9c129f381fe2d029c4fb33837548680d0eb028515b0606cc84",
+      "bytes": 777
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/walk-native-video-page-0.png",
+      "sha256": "1dd89d013936d9502847d36872b2e47024941d8a7a34daaea0945576d8a8b67d",
+      "bytes": 4091248
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/walk-native-video-page-1.png",
+      "sha256": "17e0bc5186aad08dd123762cd9dcb52ecc15375d3459bb4190155aa5e8479947",
+      "bytes": 4372373
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/walk-native-video-page-2.png",
+      "sha256": "3e147a68d17493cfb91cdf5c6cdbad8275a703d2711f60cbf590ce8e38cd243e",
+      "bytes": 2918207
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/run-audit.json",
+      "sha256": "218855e7391f51176f53ac8bddc74ff583c73a7edf619c0da0cb37f080b1b8e9",
+      "bytes": 516439
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/run-live-run.webm",
+      "sha256": "6c1959c2f9643d174708a169dbeb247031856bcec1aef18a9784cea7622d2240",
+      "bytes": 2502995
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/run-moving-right.png",
+      "sha256": "4542d9621574c5b33de16c036334600f6c78f27a5a3c71618151a8c32a996eb8",
+      "bytes": 1344894
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/run-moving-left.png",
+      "sha256": "e94fe95f2c58ecf3b4e3e0c5857ef86a8ca887679432f0e0639ca656383145cf",
+      "bytes": 1357277
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/run-native-video-review.json",
+      "sha256": "08d88e6d00b162493e24baf41455cfeaac53062183b85b16727627deea53359f",
+      "bytes": 753
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/run-native-video-page-0.png",
+      "sha256": "bad02fce6008792d11980128ae683e694235afb2ae8d5c869beb706886bc18ce",
+      "bytes": 4288193
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/run-native-video-page-1.png",
+      "sha256": "9d0470d335f07b1d840ce29429d5181cce9cb7f3f78955b4a92f8885e9beb945",
+      "bytes": 4270613
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/run-native-video-page-2.png",
+      "sha256": "518a44e27eb175dfcc60988ecd423a28547d65f5aef02d71e1560d09675d9b2c",
+      "bytes": 2349480
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/actions-audit.json",
+      "sha256": "a369beb9ef877b0f073b5888c12281298e6402b12023c17d37b053ad7db6ab66",
+      "bytes": 360974
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/actions-live-actions.webm",
+      "sha256": "a3132eec39edb7304788a2fa33ec1ef4320e859a4f52d83322cc00bf33db0d14",
+      "bytes": 2320914
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/actions-native-action-page-0.png",
+      "sha256": "ce4c5d2abdb679017618be4ece998063a7ab423f0003ed14b107e36b20ace8cd",
+      "bytes": 2563348
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/actions-native-action-page-1.png",
+      "sha256": "54a36a5ac98f319997bd480ada54cacfd1cb37bf962c0f01b5f0db2a487fd8c3",
+      "bytes": 2612889
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/actions-native-action-page-2.png",
+      "sha256": "7d0eb663f15ca17d84f2d5c8c8617e44b111cb4a5ee1786464f142dbe2e4f04b",
+      "bytes": 2658935
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v218-evidence/actions-native-action-page-3.png",
+      "sha256": "7af2aaaa3b9048c487e4142457beeeb703699d06585e74aee7a9e43db2a2d47b",
+      "bytes": 2491689
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "walk",
+    "videoSha256": "80cdf8e997b7824a8379943754c2e1fb0129f67f10ed38fc91533ff10c6ba35b",
+    "duration": 15.92,
+    "start": 8.719999999999999,
+    "count": 72,
+    "fps": 10,
+    "crop": [
+      410,
+      200,
+      430,
+      280
+    ],
+    "scope": "Native video pixels cropped, no rescale/pose edit. Actual held joystick and equip. Visual review required; not source/root acceptance.",
+    "threeNativePagesViewed": true,
+    "visualReview": "All72 native video frames viewed:373 actual engine samples,8sourceposes bothdirections/reverse/stop. Stable adult head/body scale, low-knee walk, clear brightnear/darkfar leg alternation. Source/bodyroot/anatomy/release acceptance is still separate; never infer final approval from numeric checks."
+  }
+]

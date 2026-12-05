@@ -1,0 +1,6 @@
+qa-aurora-jump-v185 REVIEW [0, 1, 4, 5]
+Traceback (most recent call last):
+  File "/workspace/work/polish2206/prepare-jump-v185.py", line 9, in <module>
+    spec=importlib.util.spec_from_file_location('pack',B/'prepare-art-v4.py');p=importlib.util.module_from_spec(spec);spec.loader.exec_module(p);job=dict(q,id='qa-aurora-jump-v185',kind='movement');[job.pop(k)for k in['targetAsset','offset','includeIndices']];m=p.pack(job,[]);assert not m['requiresReview'];items=json.load(open(B/'v183-selected-models.json'));items=[dict(version=185,name='jump',id=job['id'],model=m,part=q)if e['name']=='jump'else e for e in items];(B/'v186-selected-models.json').write_text(json.dumps(items,indent=2)+'\n');im=Image.open(m['source']).convert('RGBA');tw=max(f['rect'][2]for f in m['frames']);th=max(f['rect'][3]for f in m['frames']);cv=Image.new('RGB',(tw*3,(th+35)*2),'#203345');dr=ImageDraw.Draw(cv)
+                                                                                                                                                                                                                                                                                            ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

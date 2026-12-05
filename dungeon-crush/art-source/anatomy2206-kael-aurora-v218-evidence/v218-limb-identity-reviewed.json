@@ -1,0 +1,1125 @@
+{
+  "passed": true,
+  "sourceAnatomyApproved": false,
+  "releaseApproved": false,
+  "scope": "Source-bound near/far limb identity and actual foot-pixel labels only, all16 current walk/run poses. Existing predicate unmodified; oneconstant independent upright unit per raw, rounded6 for native evidence. Does NOT approve stride/body geometry/head/roots/wholeanimation.",
+  "fourFinalRoiPagesViewed": true,
+  "all16NativeFiguresViewed": true,
+  "current144NativeVideoFramesViewed": true,
+  "walkAndRunOppositeContacts": true,
+  "eightPhaseOrderAndLoadPassed": true,
+  "negativeActualWrongPhase3LabelRejected": "Running support/swing leg identity is out of phase",
+  "staleSourceLabelsRejected": true,
+  "samples": [
+    {
+      "kind": "walk",
+      "phase": 0,
+      "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+      "rawIndex": 0,
+      "width": 273,
+      "height": 457,
+      "reference": 445.744211,
+      "file": "/workspace/work/polish2206/v218-limb-review/walk-0.png",
+      "pngSha256": "d98617e3821e1248ed1fc1258b1439844e893d8077556b310370b02ad10d73a9",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 0,
+        "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+        "rawIndex": 0,
+        "width": 273,
+        "height": 457,
+        "reference": 445.744211,
+        "sourceCellPixelSha256": "4f436849bb4f95ba76274207bffc04e20c13090974a8a7a5cba9099f2425fa03",
+        "nearBootRegions": [
+          [
+            210,
+            390,
+            267,
+            457
+          ]
+        ],
+        "farBootRegions": [
+          [
+            6,
+            370,
+            82,
+            457
+          ]
+        ],
+        "note": "Viewed all16 complete native figures, current144 actual video frames, all4 final exact boot-ROI pages. Persistent bright camera-near right armour vs cooler farleft armour traced through hip/thigh overlaps; source identities near0/1front2..5rear6/7front. Corrected manualphase3 ROI label typo after direct native brightrear/darkfront inspection; prior falseproposal preserved and rejected by same canonical predicate. This accepts limb identity/boot labels only, not stride, torso/head anatomy, roots, or release."
+      },
+      "proposedContact": {
+        "phase": 0,
+        "feet": {
+          "near": {
+            "x": 210.0,
+            "sole": 445
+          },
+          "far": {
+            "x": 60.5,
+            "sole": 442
+          }
+        },
+        "soleDifferenceWorld": 1.7498825127759203,
+        "leadWorld": 87.20247855333336
+      }
+    },
+    {
+      "kind": "walk",
+      "phase": 1,
+      "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+      "rawIndex": 1,
+      "width": 257,
+      "height": 458,
+      "reference": 445.744211,
+      "file": "/workspace/work/polish2206/v218-limb-review/walk-1.png",
+      "pngSha256": "bfdca6079000eaae8dad183aa5e0cffc2ee23b3dc2a82c391dddae68fec66f06",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 1,
+        "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+        "rawIndex": 1,
+        "width": 257,
+        "height": 458,
+        "reference": 445.744211,
+        "sourceCellPixelSha256": "56b4ee31790bfc184dffc4587fea8dbb165ad46e58cd010a2110afad2eb8d083",
+        "nearBootRegions": [
+          [
+            110,
+            395,
+            187,
+            458
+          ]
+        ],
+        "farBootRegions": [
+          [
+            5,
+            345,
+            63,
+            433
+          ]
+        ],
+        "note": "Viewed all16 complete native figures, current144 actual video frames, all4 final exact boot-ROI pages. Persistent bright camera-near right armour vs cooler farleft armour traced through hip/thigh overlaps; source identities near0/1front2..5rear6/7front. Corrected manualphase3 ROI label typo after direct native brightrear/darkfront inspection; prior falseproposal preserved and rejected by same canonical predicate. This accepts limb identity/boot labels only, not stride, torso/head anatomy, roots, or release."
+      },
+      "proposedContact": {
+        "phase": 1,
+        "feet": {
+          "near": {
+            "x": 157.0,
+            "sole": 446
+          },
+          "far": {
+            "x": 51.5,
+            "sole": 428
+          }
+        },
+        "soleDifferenceWorld": 10.499295076655521,
+        "leadWorld": 61.537535032619864
+      }
+    },
+    {
+      "kind": "walk",
+      "phase": 2,
+      "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+      "rawIndex": 2,
+      "width": 254,
+      "height": 459,
+      "reference": 445.744211,
+      "file": "/workspace/work/polish2206/v218-limb-review/walk-2.png",
+      "pngSha256": "2a42f603b20bbeede09c0d25452ff4d2cedceaa73ad670cb0ba0b3b3e7573bb7",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 2,
+        "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+        "rawIndex": 2,
+        "width": 254,
+        "height": 459,
+        "reference": 445.744211,
+        "sourceCellPixelSha256": "2fae1fa9f5d51c95a748d384f1f32e003b129d0e3ea5d65e68d99f35da8cf44e",
+        "nearBootRegions": [
+          [
+            8,
+            395,
+            90,
+            459
+          ]
+        ],
+        "farBootRegions": [
+          [
+            125,
+            375,
+            230,
+            449
+          ]
+        ],
+        "note": "Viewed all16 complete native figures, current144 actual video frames, all4 final exact boot-ROI pages. Persistent bright camera-near right armour vs cooler farleft armour traced through hip/thigh overlaps; source identities near0/1front2..5rear6/7front. Corrected manualphase3 ROI label typo after direct native brightrear/darkfront inspection; prior falseproposal preserved and rejected by same canonical predicate. This accepts limb identity/boot labels only, not stride, torso/head anatomy, roots, or release."
+      },
+      "proposedContact": {
+        "phase": 2,
+        "feet": {
+          "near": {
+            "x": 77.0,
+            "sole": 448
+          },
+          "far": {
+            "x": 164.0,
+            "sole": 425
+          }
+        },
+        "soleDifferenceWorld": 13.415765931282055,
+        "leadWorld": -50.746592870501686
+      }
+    },
+    {
+      "kind": "walk",
+      "phase": 3,
+      "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+      "rawIndex": 3,
+      "width": 275,
+      "height": 466,
+      "reference": 445.744211,
+      "file": "/workspace/work/polish2206/v218-limb-review/walk-3.png",
+      "pngSha256": "762037b5da3282ab36129662548de18f4b1069f41813d8f25f71645899c82a3b",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 3,
+        "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+        "rawIndex": 3,
+        "width": 275,
+        "height": 466,
+        "reference": 445.744211,
+        "sourceCellPixelSha256": "40c044afae18f16923fe1f95dc429c5066908af47d2c79e5048debe63aca6de9",
+        "nearBootRegions": [
+          [
+            5,
+            375,
+            73,
+            466
+          ]
+        ],
+        "farBootRegions": [
+          [
+            170,
+            390,
+            272,
+            466
+          ]
+        ],
+        "note": "Viewed all16 complete native figures, current144 actual video frames, all4 final exact boot-ROI pages. Persistent bright camera-near right armour vs cooler farleft armour traced through hip/thigh overlaps; source identities near0/1front2..5rear6/7front. Corrected manualphase3 ROI label typo after direct native brightrear/darkfront inspection; prior falseproposal preserved and rejected by same canonical predicate. This accepts limb identity/boot labels only, not stride, torso/head anatomy, roots, or release."
+      },
+      "proposedContact": {
+        "phase": 3,
+        "feet": {
+          "near": {
+            "x": 47.0,
+            "sole": 453
+          },
+          "far": {
+            "x": 200.0,
+            "sole": 455
+          }
+        },
+        "soleDifferenceWorld": -1.1665883418506136,
+        "leadWorld": -89.24400815157193
+      }
+    },
+    {
+      "kind": "walk",
+      "phase": 4,
+      "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+      "rawIndex": 0,
+      "width": 293,
+      "height": 453,
+      "reference": 444.253428,
+      "file": "/workspace/work/polish2206/v218-limb-review/walk-4.png",
+      "pngSha256": "f39493397237aecb4dcc8d0af55bc9c6fb4c4b6d485c6acb079b2a591bd8df0e",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 4,
+        "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+        "rawIndex": 0,
+        "width": 293,
+        "height": 453,
+        "reference": 444.253428,
+        "sourceCellPixelSha256": "339f053ceefcca85d61e9f5f546ea1ffa12a32c51c895ce05871f03bb4ceb927",
+        "nearBootRegions": [
+          [
+            5,
+            350,
+            73,
+            453
+          ]
+        ],
+        "farBootRegions": [
+          [
+            200,
+            390,
+            288,
+            453
+          ]
+        ],
+        "note": "Viewed all16 complete native figures, current144 actual video frames, all4 final exact boot-ROI pages. Persistent bright camera-near right armour vs cooler farleft armour traced through hip/thigh overlaps; source identities near0/1front2..5rear6/7front. Corrected manualphase3 ROI label typo after direct native brightrear/darkfront inspection; prior falseproposal preserved and rejected by same canonical predicate. This accepts limb identity/boot labels only, not stride, torso/head anatomy, roots, or release."
+      },
+      "proposedContact": {
+        "phase": 4,
+        "feet": {
+          "near": {
+            "x": 47.0,
+            "sole": 441
+          },
+          "far": {
+            "x": 222.0,
+            "sole": 441
+          }
+        },
+        "soleDifferenceWorld": 0.0,
+        "leadWorld": -102.41901836264503
+      }
+    },
+    {
+      "kind": "walk",
+      "phase": 5,
+      "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+      "rawIndex": 1,
+      "width": 263,
+      "height": 454,
+      "reference": 444.253428,
+      "file": "/workspace/work/polish2206/v218-limb-review/walk-5.png",
+      "pngSha256": "1f4c66094c4863c8e535451414ddb603a67066418868af69dda1741ff72b060d",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 5,
+        "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+        "rawIndex": 1,
+        "width": 263,
+        "height": 454,
+        "reference": 444.253428,
+        "sourceCellPixelSha256": "e9a4ae05454f3aff24f696f18382f2913fd2338e175825a9c657a4ac05ac544b",
+        "nearBootRegions": [
+          [
+            5,
+            340,
+            66,
+            434
+          ]
+        ],
+        "farBootRegions": [
+          [
+            125,
+            390,
+            210,
+            454
+          ]
+        ],
+        "note": "Viewed all16 complete native figures, current144 actual video frames, all4 final exact boot-ROI pages. Persistent bright camera-near right armour vs cooler farleft armour traced through hip/thigh overlaps; source identities near0/1front2..5rear6/7front. Corrected manualphase3 ROI label typo after direct native brightrear/darkfront inspection; prior falseproposal preserved and rejected by same canonical predicate. This accepts limb identity/boot labels only, not stride, torso/head anatomy, roots, or release."
+      },
+      "proposedContact": {
+        "phase": 5,
+        "feet": {
+          "near": {
+            "x": 30.0,
+            "sole": 420
+          },
+          "far": {
+            "x": 152.0,
+            "sole": 443
+          }
+        },
+        "soleDifferenceWorld": -13.460785270519061,
+        "leadWorld": -71.4006870871011
+      }
+    },
+    {
+      "kind": "walk",
+      "phase": 6,
+      "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+      "rawIndex": 2,
+      "width": 242,
+      "height": 452,
+      "reference": 444.253428,
+      "file": "/workspace/work/polish2206/v218-limb-review/walk-6.png",
+      "pngSha256": "870cac2fcece5f7600274c4551b8bbbdeef5f5bdedc5007ffeeccb46552652b8",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 6,
+        "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+        "rawIndex": 2,
+        "width": 242,
+        "height": 452,
+        "reference": 444.253428,
+        "sourceCellPixelSha256": "e391e05db610b2b465cb93dcf70d29b5f1e97cb951cfd8eca62b5fce684489d5",
+        "nearBootRegions": [
+          [
+            130,
+            375,
+            220,
+            440
+          ]
+        ],
+        "farBootRegions": [
+          [
+            5,
+            390,
+            96,
+            452
+          ]
+        ],
+        "note": "Viewed all16 complete native figures, current144 actual video frames, all4 final exact boot-ROI pages. Persistent bright camera-near right armour vs cooler farleft armour traced through hip/thigh overlaps; source identities near0/1front2..5rear6/7front. Corrected manualphase3 ROI label typo after direct native brightrear/darkfront inspection; prior falseproposal preserved and rejected by same canonical predicate. This accepts limb identity/boot labels only, not stride, torso/head anatomy, roots, or release."
+      },
+      "proposedContact": {
+        "phase": 6,
+        "feet": {
+          "near": {
+            "x": 185.0,
+            "sole": 417
+          },
+          "far": {
+            "x": 60.5,
+            "sole": 441
+          }
+        },
+        "soleDifferenceWorld": -14.04603680401989,
+        "leadWorld": 72.86381592085318
+      }
+    },
+    {
+      "kind": "walk",
+      "phase": 7,
+      "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+      "rawIndex": 3,
+      "width": 291,
+      "height": 457,
+      "reference": 444.253428,
+      "file": "/workspace/work/polish2206/v218-limb-review/walk-7.png",
+      "pngSha256": "455b4fd66dd96e0b6b14f703a4a672c93af2fb34636cd0d2728784090be3e93b",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 7,
+        "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+        "rawIndex": 3,
+        "width": 291,
+        "height": 457,
+        "reference": 444.253428,
+        "sourceCellPixelSha256": "8a16c9088d22fdba44b732981c6ec3b803f0f7f9617cb83f2180ca2715579b8c",
+        "nearBootRegions": [
+          [
+            200,
+            390,
+            287,
+            457
+          ]
+        ],
+        "farBootRegions": [
+          [
+            4,
+            360,
+            76,
+            457
+          ]
+        ],
+        "note": "Viewed all16 complete native figures, current144 actual video frames, all4 final exact boot-ROI pages. Persistent bright camera-near right armour vs cooler farleft armour traced through hip/thigh overlaps; source identities near0/1front2..5rear6/7front. Corrected manualphase3 ROI label typo after direct native brightrear/darkfront inspection; prior falseproposal preserved and rejected by same canonical predicate. This accepts limb identity/boot labels only, not stride, torso/head anatomy, roots, or release."
+      },
+      "proposedContact": {
+        "phase": 7,
+        "feet": {
+          "near": {
+            "x": 223.5,
+            "sole": 445
+          },
+          "far": {
+            "x": 38.5,
+            "sole": 440
+          }
+        },
+        "soleDifferenceWorld": 2.9262576675041436,
+        "leadWorld": 108.27153369765331
+      }
+    },
+    {
+      "kind": "run",
+      "phase": 0,
+      "rawSha256": "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989",
+      "rawIndex": 0,
+      "width": 448,
+      "height": 439,
+      "reference": 446.472082,
+      "file": "/workspace/work/polish2206/v218-limb-review/run-0.png",
+      "pngSha256": "42dd088a5fd23a16b224de1cf3d1e04c99788155d045e057dd16a0ab399666cb",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 0,
+        "rawSha256": "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989",
+        "rawIndex": 0,
+        "width": 448,
+        "height": 439,
+        "reference": 446.472082,
+        "sourceCellPixelSha256": "cffa20a94ee9d76c8c9cf8b25ba27658fcc248796a6ceb9bc98e41492950ed50",
+        "nearBootRegions": [
+          [
+            350,
+            360,
+            444,
+            439
+          ]
+        ],
+        "farBootRegions": [
+          [
+            20,
+            320,
+            87,
+            439
+          ]
+        ],
+        "note": "Viewed all16 complete native figures, current144 actual video frames, all4 final exact boot-ROI pages. Persistent bright camera-near right armour vs cooler farleft armour traced through hip/thigh overlaps; source identities near0/1front2..5rear6/7front. Corrected manualphase3 ROI label typo after direct native brightrear/darkfront inspection; prior falseproposal preserved and rejected by same canonical predicate. This accepts limb identity/boot labels only, not stride, torso/head anatomy, roots, or release."
+      },
+      "proposedContact": {
+        "phase": 0,
+        "feet": {
+          "near": {
+            "x": 385.5,
+            "sole": 428
+          },
+          "far": {
+            "x": 46.5,
+            "sole": 416
+          }
+        },
+        "soleDifferenceWorld": 6.988118912214538,
+        "leadWorld": 197.4143592700607
+      }
+    },
+    {
+      "kind": "run",
+      "phase": 1,
+      "rawSha256": "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989",
+      "rawIndex": 1,
+      "width": 378,
+      "height": 434,
+      "reference": 446.472082,
+      "file": "/workspace/work/polish2206/v218-limb-review/run-1.png",
+      "pngSha256": "aa843294257db3233fd64db696b3d57c6da74c4481598ff8146728f0937d02f3",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 1,
+        "rawSha256": "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989",
+        "rawIndex": 1,
+        "width": 378,
+        "height": 434,
+        "reference": 446.472082,
+        "sourceCellPixelSha256": "5948a12907a3f711b3d2364d90b2249f55240c56f832c7e0a75df5096bd8e084",
+        "nearBootRegions": [
+          [
+            195,
+            355,
+            300,
+            434
+          ]
+        ],
+        "farBootRegions": [
+          [
+            70,
+            260,
+            142,
+            360
+          ]
+        ],
+        "note": "Viewed all16 complete native figures, current144 actual video frames, all4 final exact boot-ROI pages. Persistent bright camera-near right armour vs cooler farleft armour traced through hip/thigh overlaps; source identities near0/1front2..5rear6/7front. Corrected manualphase3 ROI label typo after direct native brightrear/darkfront inspection; prior falseproposal preserved and rejected by same canonical predicate. This accepts limb identity/boot labels only, not stride, torso/head anatomy, roots, or release."
+      },
+      "proposedContact": {
+        "phase": 1,
+        "feet": {
+          "near": {
+            "x": 273.5,
+            "sole": 422
+          },
+          "far": {
+            "x": 95.0,
+            "sole": 320
+          }
+        },
+        "soleDifferenceWorld": 59.399010753823575,
+        "leadWorld": 103.94826881919126
+      }
+    },
+    {
+      "kind": "run",
+      "phase": 2,
+      "rawSha256": "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989",
+      "rawIndex": 2,
+      "width": 407,
+      "height": 423,
+      "reference": 446.472082,
+      "file": "/workspace/work/polish2206/v218-limb-review/run-2.png",
+      "pngSha256": "addc725505075636014de2549121c7b10c30d34c6828609386087b15e7739bd4",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 2,
+        "rawSha256": "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989",
+        "rawIndex": 2,
+        "width": 407,
+        "height": 423,
+        "reference": 446.472082,
+        "sourceCellPixelSha256": "7b142679ab0d9197784321a38bdcc3505563e5ad7e1f9cc155288f8b1df85a35",
+        "nearBootRegions": [
+          [
+            30,
+            310,
+            112,
+            423
+          ]
+        ],
+        "farBootRegions": [
+          [
+            285,
+            280,
+            375,
+            380
+          ]
+        ],
+        "note": "Viewed all16 complete native figures, current144 actual video frames, all4 final exact boot-ROI pages. Persistent bright camera-near right armour vs cooler farleft armour traced through hip/thigh overlaps; source identities near0/1front2..5rear6/7front. Corrected manualphase3 ROI label typo after direct native brightrear/darkfront inspection; prior falseproposal preserved and rejected by same canonical predicate. This accepts limb identity/boot labels only, not stride, torso/head anatomy, roots, or release."
+      },
+      "proposedContact": {
+        "phase": 2,
+        "feet": {
+          "near": {
+            "x": 59.0,
+            "sole": 412
+          },
+          "far": {
+            "x": 288.0,
+            "sole": 360
+          }
+        },
+        "soleDifferenceWorld": 30.28184861959633,
+        "leadWorld": -133.35660257476076
+      }
+    },
+    {
+      "kind": "run",
+      "phase": 3,
+      "rawSha256": "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989",
+      "rawIndex": 3,
+      "width": 463,
+      "height": 439,
+      "reference": 446.472082,
+      "file": "/workspace/work/polish2206/v218-limb-review/run-3.png",
+      "pngSha256": "865379026d0ce385a50ec2dcd6a4bb5c6603ab43550163f85a58cc0416ba5916",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 3,
+        "rawSha256": "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989",
+        "rawIndex": 3,
+        "width": 463,
+        "height": 439,
+        "reference": 446.472082,
+        "sourceCellPixelSha256": "ad2a00fece221f93bbe54537609467b24adaf4d514b4d0be11503c55ba6efd46",
+        "nearBootRegions": [
+          [
+            70,
+            260,
+            144,
+            360
+          ]
+        ],
+        "farBootRegions": [
+          [
+            365,
+            365,
+            458,
+            439
+          ]
+        ],
+        "note": "Viewed all16 complete native figures, current144 actual video frames, all4 final exact boot-ROI pages. Persistent bright camera-near right armour vs cooler farleft armour traced through hip/thigh overlaps; source identities near0/1front2..5rear6/7front. Corrected manualphase3 ROI label typo after direct native brightrear/darkfront inspection; prior falseproposal preserved and rejected by same canonical predicate. This accepts limb identity/boot labels only, not stride, torso/head anatomy, roots, or release."
+      },
+      "proposedContact": {
+        "phase": 3,
+        "feet": {
+          "near": {
+            "x": 101.0,
+            "sole": 327
+          },
+          "far": {
+            "x": 395.0,
+            "sole": 428
+          }
+        },
+        "soleDifferenceWorld": -58.81666751113903,
+        "leadWorld": -171.2089133492562
+      }
+    },
+    {
+      "kind": "run",
+      "phase": 4,
+      "rawSha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb",
+      "rawIndex": 0,
+      "width": 453,
+      "height": 445,
+      "reference": 451.047045,
+      "file": "/workspace/work/polish2206/v218-limb-review/run-4.png",
+      "pngSha256": "8d3c5cd208e9f1bf7915b8b96061271ec834b18007457c5ffe9f1d67d2d12701",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 4,
+        "rawSha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb",
+        "rawIndex": 0,
+        "width": 453,
+        "height": 445,
+        "reference": 451.047045,
+        "sourceCellPixelSha256": "746c69b4c5b94a55a11810bc8f2c0a4fe9b8cd7708c382242faaf95dfcec446d",
+        "nearBootRegions": [
+          [
+            15,
+            340,
+            90,
+            445
+          ]
+        ],
+        "farBootRegions": [
+          [
+            355,
+            365,
+            448,
+            445
+          ]
+        ],
+        "note": "Viewed all16 complete native figures, current144 actual video frames, all4 final exact boot-ROI pages. Persistent bright camera-near right armour vs cooler farleft armour traced through hip/thigh overlaps; source identities near0/1front2..5rear6/7front. Corrected manualphase3 ROI label typo after direct native brightrear/darkfront inspection; prior falseproposal preserved and rejected by same canonical predicate. This accepts limb identity/boot labels only, not stride, torso/head anatomy, roots, or release."
+      },
+      "proposedContact": {
+        "phase": 4,
+        "feet": {
+          "near": {
+            "x": 34.5,
+            "sole": 405
+          },
+          "far": {
+            "x": 391.5,
+            "sole": 434
+          }
+        },
+        "soleDifferenceWorld": -16.716659788781012,
+        "leadWorld": -205.78784636533865
+      }
+    },
+    {
+      "kind": "run",
+      "phase": 5,
+      "rawSha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb",
+      "rawIndex": 1,
+      "width": 379,
+      "height": 451,
+      "reference": 451.047045,
+      "file": "/workspace/work/polish2206/v218-limb-review/run-5.png",
+      "pngSha256": "d95e72347103490b3bdf94436d751f63fb081093d78eeee68fb63f97a35dbe7f",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 5,
+        "rawSha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb",
+        "rawIndex": 1,
+        "width": 379,
+        "height": 451,
+        "reference": 451.047045,
+        "sourceCellPixelSha256": "bdd134f86f2f6ba2ebfda63f75f5ab4faf7dc31a1b52c4f919bf13037116e68a",
+        "nearBootRegions": [
+          [
+            65,
+            270,
+            145,
+            370
+          ]
+        ],
+        "farBootRegions": [
+          [
+            205,
+            370,
+            315,
+            451
+          ]
+        ],
+        "note": "Viewed all16 complete native figures, current144 actual video frames, all4 final exact boot-ROI pages. Persistent bright camera-near right armour vs cooler farleft armour traced through hip/thigh overlaps; source identities near0/1front2..5rear6/7front. Corrected manualphase3 ROI label typo after direct native brightrear/darkfront inspection; prior falseproposal preserved and rejected by same canonical predicate. This accepts limb identity/boot labels only, not stride, torso/head anatomy, roots, or release."
+      },
+      "proposedContact": {
+        "phase": 5,
+        "feet": {
+          "near": {
+            "x": 99.0,
+            "sole": 332
+          },
+          "far": {
+            "x": 288.0,
+            "sole": 440
+          }
+        },
+        "soleDifferenceWorld": -62.25514679959825,
+        "leadWorld": -108.94650689929693
+      }
+    },
+    {
+      "kind": "run",
+      "phase": 6,
+      "rawSha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb",
+      "rawIndex": 2,
+      "width": 409,
+      "height": 450,
+      "reference": 451.047045,
+      "file": "/workspace/work/polish2206/v218-limb-review/run-6.png",
+      "pngSha256": "1d57d59e9ed345783760a12174a3d7a60a40e2ea46d297e144b2abeac09385c6",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 6,
+        "rawSha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb",
+        "rawIndex": 2,
+        "width": 409,
+        "height": 450,
+        "reference": 451.047045,
+        "sourceCellPixelSha256": "4d16f4c2dc98004e57c53b7c0f99243914a2b4ca57ef993f20f700055da3016e",
+        "nearBootRegions": [
+          [
+            280,
+            285,
+            365,
+            385
+          ]
+        ],
+        "farBootRegions": [
+          [
+            40,
+            340,
+            122,
+            450
+          ]
+        ],
+        "note": "Viewed all16 complete native figures, current144 actual video frames, all4 final exact boot-ROI pages. Persistent bright camera-near right armour vs cooler farleft armour traced through hip/thigh overlaps; source identities near0/1front2..5rear6/7front. Corrected manualphase3 ROI label typo after direct native brightrear/darkfront inspection; prior falseproposal preserved and rejected by same canonical predicate. This accepts limb identity/boot labels only, not stride, torso/head anatomy, roots, or release."
+      },
+      "proposedContact": {
+        "phase": 6,
+        "feet": {
+          "near": {
+            "x": 301.5,
+            "sole": 362
+          },
+          "far": {
+            "x": 74.0,
+            "sole": 439
+          }
+        },
+        "soleDifferenceWorld": -44.38561392193579,
+        "leadWorld": 131.13931386026482
+      }
+    },
+    {
+      "kind": "run",
+      "phase": 7,
+      "rawSha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb",
+      "rawIndex": 3,
+      "width": 453,
+      "height": 456,
+      "reference": 451.047045,
+      "file": "/workspace/work/polish2206/v218-limb-review/run-7.png",
+      "pngSha256": "06a6bb41ccdc18171a0e05ad8b07f732fec39aed586112d08f6332dbbad4b83d",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 7,
+        "rawSha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb",
+        "rawIndex": 3,
+        "width": 453,
+        "height": 456,
+        "reference": 451.047045,
+        "sourceCellPixelSha256": "34c5b50a05b124cc7d4196c4711083964df7f7d93e2a472243f6a81ab890d182",
+        "nearBootRegions": [
+          [
+            350,
+            375,
+            448,
+            456
+          ]
+        ],
+        "farBootRegions": [
+          [
+            75,
+            280,
+            147,
+            374
+          ]
+        ],
+        "note": "Viewed all16 complete native figures, current144 actual video frames, all4 final exact boot-ROI pages. Persistent bright camera-near right armour vs cooler farleft armour traced through hip/thigh overlaps; source identities near0/1front2..5rear6/7front. Corrected manualphase3 ROI label typo after direct native brightrear/darkfront inspection; prior falseproposal preserved and rejected by same canonical predicate. This accepts limb identity/boot labels only, not stride, torso/head anatomy, roots, or release."
+      },
+      "proposedContact": {
+        "phase": 7,
+        "feet": {
+          "near": {
+            "x": 391.0,
+            "sole": 445
+          },
+          "far": {
+            "x": 114.0,
+            "sole": 369
+          }
+        },
+        "soleDifferenceWorld": 43.80917737749507,
+        "leadWorld": 159.6729228100807
+      }
+    }
+  ],
+  "contacts": {
+    "walk": [
+      {
+        "phase": 0,
+        "feet": {
+          "near": {
+            "x": 210.0,
+            "sole": 445
+          },
+          "far": {
+            "x": 60.5,
+            "sole": 442
+          }
+        },
+        "soleDifferenceWorld": 1.7498825127759203,
+        "leadWorld": 87.20247855333336
+      },
+      {
+        "phase": 1,
+        "feet": {
+          "near": {
+            "x": 157.0,
+            "sole": 446
+          },
+          "far": {
+            "x": 51.5,
+            "sole": 428
+          }
+        },
+        "soleDifferenceWorld": 10.499295076655521,
+        "leadWorld": 61.537535032619864
+      },
+      {
+        "phase": 2,
+        "feet": {
+          "near": {
+            "x": 77.0,
+            "sole": 448
+          },
+          "far": {
+            "x": 164.0,
+            "sole": 425
+          }
+        },
+        "soleDifferenceWorld": 13.415765931282055,
+        "leadWorld": -50.746592870501686
+      },
+      {
+        "phase": 3,
+        "feet": {
+          "near": {
+            "x": 47.0,
+            "sole": 453
+          },
+          "far": {
+            "x": 200.0,
+            "sole": 455
+          }
+        },
+        "soleDifferenceWorld": -1.1665883418506136,
+        "leadWorld": -89.24400815157193
+      },
+      {
+        "phase": 4,
+        "feet": {
+          "near": {
+            "x": 47.0,
+            "sole": 441
+          },
+          "far": {
+            "x": 222.0,
+            "sole": 441
+          }
+        },
+        "soleDifferenceWorld": 0.0,
+        "leadWorld": -102.41901836264503
+      },
+      {
+        "phase": 5,
+        "feet": {
+          "near": {
+            "x": 30.0,
+            "sole": 420
+          },
+          "far": {
+            "x": 152.0,
+            "sole": 443
+          }
+        },
+        "soleDifferenceWorld": -13.460785270519061,
+        "leadWorld": -71.4006870871011
+      },
+      {
+        "phase": 6,
+        "feet": {
+          "near": {
+            "x": 185.0,
+            "sole": 417
+          },
+          "far": {
+            "x": 60.5,
+            "sole": 441
+          }
+        },
+        "soleDifferenceWorld": -14.04603680401989,
+        "leadWorld": 72.86381592085318
+      },
+      {
+        "phase": 7,
+        "feet": {
+          "near": {
+            "x": 223.5,
+            "sole": 445
+          },
+          "far": {
+            "x": 38.5,
+            "sole": 440
+          }
+        },
+        "soleDifferenceWorld": 2.9262576675041436,
+        "leadWorld": 108.27153369765331
+      }
+    ],
+    "run": [
+      {
+        "phase": 0,
+        "feet": {
+          "near": {
+            "x": 385.5,
+            "sole": 428
+          },
+          "far": {
+            "x": 46.5,
+            "sole": 416
+          }
+        },
+        "soleDifferenceWorld": 6.988118912214538,
+        "leadWorld": 197.4143592700607
+      },
+      {
+        "phase": 1,
+        "feet": {
+          "near": {
+            "x": 273.5,
+            "sole": 422
+          },
+          "far": {
+            "x": 95.0,
+            "sole": 320
+          }
+        },
+        "soleDifferenceWorld": 59.399010753823575,
+        "leadWorld": 103.94826881919126
+      },
+      {
+        "phase": 2,
+        "feet": {
+          "near": {
+            "x": 59.0,
+            "sole": 412
+          },
+          "far": {
+            "x": 288.0,
+            "sole": 360
+          }
+        },
+        "soleDifferenceWorld": 30.28184861959633,
+        "leadWorld": -133.35660257476076
+      },
+      {
+        "phase": 3,
+        "feet": {
+          "near": {
+            "x": 101.0,
+            "sole": 327
+          },
+          "far": {
+            "x": 395.0,
+            "sole": 428
+          }
+        },
+        "soleDifferenceWorld": -58.81666751113903,
+        "leadWorld": -171.2089133492562
+      },
+      {
+        "phase": 4,
+        "feet": {
+          "near": {
+            "x": 34.5,
+            "sole": 405
+          },
+          "far": {
+            "x": 391.5,
+            "sole": 434
+          }
+        },
+        "soleDifferenceWorld": -16.716659788781012,
+        "leadWorld": -205.78784636533865
+      },
+      {
+        "phase": 5,
+        "feet": {
+          "near": {
+            "x": 99.0,
+            "sole": 332
+          },
+          "far": {
+            "x": 288.0,
+            "sole": 440
+          }
+        },
+        "soleDifferenceWorld": -62.25514679959825,
+        "leadWorld": -108.94650689929693
+      },
+      {
+        "phase": 6,
+        "feet": {
+          "near": {
+            "x": 301.5,
+            "sole": 362
+          },
+          "far": {
+            "x": 74.0,
+            "sole": 439
+          }
+        },
+        "soleDifferenceWorld": -44.38561392193579,
+        "leadWorld": 131.13931386026482
+      },
+      {
+        "phase": 7,
+        "feet": {
+          "near": {
+            "x": 391.0,
+            "sole": 445
+          },
+          "far": {
+            "x": 114.0,
+            "sole": 369
+          }
+        },
+        "soleDifferenceWorld": 43.80917737749507,
+        "leadWorld": 159.6729228100807
+      }
+    ]
+  }
+}

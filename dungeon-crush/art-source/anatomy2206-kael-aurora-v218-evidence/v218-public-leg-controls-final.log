@@ -1,0 +1,2 @@
+PASS: actual walking/running repeated-leg failures and corrected opposite-leg contact controls, independent upright density, and stale/unreviewed/wrong-index/overlapping-limb rejection; leg identity only, no whole-gait or stride approval.
+PASS: all8 native walking/running limb identities, actual wrong loaded support legs, opposite-half swing misassignment, missing and reordered phase controls; no anatomy or whole-animation approval.

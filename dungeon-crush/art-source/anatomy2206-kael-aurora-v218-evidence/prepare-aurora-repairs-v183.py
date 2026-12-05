@@ -1,0 +1,18 @@
+from pathlib import Path
+from PIL import Image,ImageDraw
+import json,hashlib,os,importlib.util
+B=Path('/workspace/work/polish2206');R=Path('/workspace/work/CatHome/dungeon-crush');D=Path('/dev/shm/dungeon-crush-2206/v183-aurora-states');D.mkdir(exist_ok=True);sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest();spec=importlib.util.spec_from_file_location('packer',B/'prepare-art-v4.py');p=importlib.util.module_from_spec(spec);spec.loader.exec_module(p);rows=json.load(open(B/'v179-selected-models.json'))
+for name,oldv,newv,fn,why in [('run-opposite',178,181,'exec-36b323ec-2344-4bb4-913f-85faf73aa9a4.png','Native high-resolution head/body page shows broad pale-gray matte outside sunring/hair/metal/feathertips. Cleanup only requested; source geometry/phase must remain verified.'),('jump',174,182,'exec-dfb80791-f635-4901-8601-a60a416f78d2.png','Native fullfigure and shoulder/waist proposals show airborne1/2shortened chest/waist relative to own2uprightguards; requested native15to20percent chest/waist extension only, unchangedadulthead/limbs/weapons/guards. Wholebody scale fitting forbidden. Fresh native source torso/leg/head/physicalunit review pending.')]:
+ oldid=f'kael-aurora-{name}-native-v{oldv}';before=json.load(open(B/f'generation-{oldid}.json'));inp=Path(before['path']);raw=Path('/workspace/generated_images')/fn;dest=R/'art-source/anatomy2206/incomplete-action-sources'/fn
+ if not dest.exists():os.link(raw,dest)
+ assert sha(raw)==sha(dest)
+ q=dict(before,id=f'kael-aurora-{name}-native-v{newv}',path=str(raw),preferred=1000+newv,approved=False,rejected=False,notPacked=True,actualImageInputs=[dict(path=str(inp),sha256=sha(inp))],generationInputs='Exactly1actualimage input listedbySHA.',repairReason=why);q.pop('rejectionReason',None);(B/f'generation-{q["id"]}.json').write_text(json.dumps(q,indent=2)+'\n');pub=dict(q,path=str(dest.relative_to(R)),rawSha256=sha(raw),rawBytes=raw.stat().st_size,actualImageInputs=[dict(path='art-source/anatomy2206/incomplete-action-sources/'+inp.name,sha256=sha(inp))]);(R/f'art-source/anatomy2206-in-progress-v11/{q["id"]}.json').write_text(json.dumps(pub,indent=2)+'\n')
+ for f in[B/f'generation-{oldid}.json',R/f'art-source/anatomy2206-in-progress-v11/{oldid}.json']:
+  j=json.load(open(f));j.update(rejected=True,rejectionReason=why+' Original retained, no packaging/integration approval.');f.write_text(json.dumps(j,indent=2)+'\n')
+ job=dict(q,id=f'qa-aurora-{name}-v{newv}',kind='locomotion'if name.startswith('run')else'movement');job.pop('targetAsset');job.pop('offset');job.pop('includeIndices');m=p.pack(job,[]);assert not m['requiresReview'];replacement=dict(version=newv,name=name,id=job['id'],model=m,part=q);rows=[replacement if e['name']==name else e for e in rows];im=Image.open(m['source']).convert('RGBA');tw=max(f['rect'][2]for f in m['frames']);th=max(f['rect'][3]for f in m['frames']);cv=Image.new('RGB',(tw*3,(th+35)*2),'#203345');dr=ImageDraw.Draw(cv)
+ for i,f in enumerate(m['frames']):
+  x,y,w,h=f['rect'];z=im.crop((x,y,x+w,y+h));z.save(D/f'{name}-{i}.png');xx=i%3*tw;yy=i//3*(th+35);cv.paste(z,(xx,yy+30),z);dr.text((xx+5,yy+5),f'{name}/{i} native{w}x{h}',fill='white')
+ cv.save(D/f'{name}-native.png')
+(B/'v183-selected-models.json').write_text(json.dumps(rows,indent=2)+'\n');print('Retained2rawrepairs and rejected2priororiginals; isolatedQA only.')
+for source,dest in [('build-aurora-full-qa-v180.py','build-aurora-full-qa-v184.py'),('audit-aurora-full-v180.py','audit-aurora-full-v184.py')]:
+ s=(B/source).read_text().replace('v180','v184').replace('v179-selected-models','v183-selected-models');(B/dest).write_text(s)

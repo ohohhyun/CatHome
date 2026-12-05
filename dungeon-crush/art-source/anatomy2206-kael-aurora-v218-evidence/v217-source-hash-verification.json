@@ -1,0 +1,1195 @@
+{
+  "passed": true,
+  "records": 304,
+  "unique": 301,
+  "rejected": 73,
+  "actualInputs": 237,
+  "allPublicPNGsMatchGeneratedOriginals": true,
+  "actualImageInputs": [
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/aria-abyss-reaction-v38-matte.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-f7c48de0-d03d-4b92-b2ef-93e66cb5a66f.png",
+      "sha256": "a5205a7e3595bfc0189b2ec875294af925c908dbb1d40713304903eb074ed1f2"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/aria-aurora-reaction-v38-matte.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-ccbc58df-2afd-490b-aad2-023f3eb3b3ad.png",
+      "sha256": "5f69640bd97697b7e59015762e3fc7f87597e0833cc2811bac38446319194030"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/aria-ember-reaction-v37-matte.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-5a9328c2-35be-45da-be57-1fc3bd320a11.png",
+      "sha256": "c51f09bc4daeee1b4120f123c895484bbb87cb4f75360c6950257fe91a136b65"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/aria-locomotion-run-v24-gait-alpha.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-a3fd473d-a965-4b50-9858-2a691d67eb4f.png",
+      "sha256": "772bd7031e1f1a991a25a190dfa1ab1e0c12f0e1aea6a2515ef8e137e1c79272"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/aria-locomotion-run-v25-contact.json",
+      "path": "/workspace/generated_images/exec-a3fd473d-a965-4b50-9858-2a691d67eb4f.png",
+      "sha256": "772bd7031e1f1a991a25a190dfa1ab1e0c12f0e1aea6a2515ef8e137e1c79272"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/aria-locomotion-run-v26-contact.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-47ae8956-e375-4439-8716-0da1ba8c144e.png",
+      "sha256": "e9db675820aad85e9596ad49ef107912f195a4e874a17013991208e53eabe342"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/aria-locomotion-run-v26-contact.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/e9db675820aad85e9596ad49ef107912f195a4e874a17013991208e53eabe342-0.png",
+      "sha256": "670d30406418d51c8c117d66f38b581569a73a76d7a26606920f2980eedcb888"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/aria-lunar-reaction-v35-matte.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-53a35e3e-b78f-4ba1-84e8-fdc85ce97577.png",
+      "sha256": "80ff288a1463b17c63aae7baf0df1b317b19481df2908baf5e4e7f797670efd1"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/aria-noel-reaction-v37-matte.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-20641533-3d3c-49ea-afea-5400d24f5c18.png",
+      "sha256": "b0a69596314421fbe7b866fadd2badfc78b1d22169b53c524e90aaf97ab1f246"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-aurora-reaction-v20-head.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-e11da4a2-15ab-469d-8f93-8747d31f3042.png",
+      "sha256": "7694df57ab79265857f3056dee1741cbb099d9d1ea0b288ea9f7f0f9e6464d56"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-aurora-reaction-v20-head.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/bane-aurora.png",
+      "sha256": "fcfac04e18918477d2550498c84c14c2cbe4b67023c405b0bdfdad40469579d0"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-noel-combat-action2-v132.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/bane-noel.png",
+      "sha256": "99695a1f0a05115a311dc7afe622a6577722c2f22a2450132c7482b37c604074"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-noel-combat-action2-v133.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-58b91f20-ecb3-48c2-a5d5-1e9d4b083612.png",
+      "sha256": "ab176084ef73b86037e687378700fa660d4565e23af3560283a7f06a226dd9ad"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-noel-combat-action2-v134.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-dcea1aa5-1d54-4b98-b843-afaac77b0932.png",
+      "sha256": "2b68a6c3c587d890d46f5d2cd97c6b3fc463409f5b0b743edad4d888f9c33d54"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-noel-combat-action2-v134.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/bane-noel.png",
+      "sha256": "99695a1f0a05115a311dc7afe622a6577722c2f22a2450132c7482b37c604074"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-noel-combat-action2-v135.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-ec9eeb3e-d452-4b23-9959-e7315ce86a1f.png",
+      "sha256": "933c8ae29970bba4bad8561a3e6b808503194b0f55308cfe282dfe7952891b8d"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-noel-combat-action2-v135.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/bane-noel.png",
+      "sha256": "99695a1f0a05115a311dc7afe622a6577722c2f22a2450132c7482b37c604074"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-noel-combat-slam-repair-v136.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/bane-noel.png",
+      "sha256": "99695a1f0a05115a311dc7afe622a6577722c2f22a2450132c7482b37c604074"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-noel-combat-slam-repair-v136.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-ec9eeb3e-d452-4b23-9959-e7315ce86a1f.png",
+      "sha256": "933c8ae29970bba4bad8561a3e6b808503194b0f55308cfe282dfe7952891b8d"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-noel-combat-slam-repair-v137.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-aaff936c-c5fc-4f1d-b141-ea57d8b9b3ff.png",
+      "sha256": "d871d5872dbf524c4ea82c937ee1bbbf3483a3fe0d62c69768739990a815a258"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-noel-combat-slam-repair-v137.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/bane-noel.png",
+      "sha256": "99695a1f0a05115a311dc7afe622a6577722c2f22a2450132c7482b37c604074"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-noel-reaction-v36-head.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-fb9872ab-d039-49c4-ae96-3db98cc21aff.png",
+      "sha256": "2f906197d1178c6643ce2043a1d8ca2be4ec812b068c8756246eb0c04186d34e"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-run-first-v100.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-eb4d7eb8-1a62-451a-990c-2b2eb5ca76f1.png",
+      "sha256": "860fa996c5e94ec2c3ab255fe5683e4c58ff269be49334251965510168799c69"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-run-first-v102.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-0eb054e4-f135-42e1-a788-8e76a29f4eef.png",
+      "sha256": "898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-run-first-v102.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-3e2ee998-e12f-4183-bded-ae0936da0dad.png",
+      "sha256": "ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-run-first-v105.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-f8a7a1a5-553f-425a-8d15-307c884e11e6.png",
+      "sha256": "7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-run-first-v105.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/bane-neutral-reference-v11.png",
+      "sha256": "8d02e2f369e8b8303e7d7d826ee40a88d70b900a105ad547377cc92a7eb4815c"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-run-first-v99.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-d44f4004-1913-451f-ab4f-4744775ce531.png",
+      "sha256": "40b14dd7d525e3670dd5ad50fb7f1a05f5a0f8c6b653b6f53d7be0e97817b7f0"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-run-opposite-v101.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-0eb054e4-f135-42e1-a788-8e76a29f4eef.png",
+      "sha256": "898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-run-opposite-v103.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-f8a7a1a5-553f-425a-8d15-307c884e11e6.png",
+      "sha256": "7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-run-opposite-v106.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-b0d3b919-10b7-484d-aee0-42b05527f9ce.png",
+      "sha256": "fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/bane-run-opposite-v106.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/bane-neutral-reference-v11.png",
+      "sha256": "8d02e2f369e8b8303e7d7d826ee40a88d70b900a105ad547377cc92a7eb4815c"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-abyss-combat-action0-v49.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/elian-abyss.png",
+      "sha256": "0c61ea40b7b9572b035c9370a5d72c6b783d504973c5bd80660156b5392c04e8"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-abyss-combat-action0-v49.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/elian-combat-guide8-0-v11.png",
+      "sha256": "9f5a03823cc367f64a6011b47706e0a0340d9f9e6c0fc6f6cf5a101cb6d0a21d"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-abyss-combat-action0-v51-matte.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-e789e8a8-6fcd-4737-8397-54dbd9dff8a9.png",
+      "sha256": "bde2de1c23cbe99636dfd05c42eb17894013b0f0ee07e393dec0570043350efe"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-abyss-combat-action1-v49.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/elian-abyss.png",
+      "sha256": "0c61ea40b7b9572b035c9370a5d72c6b783d504973c5bd80660156b5392c04e8"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-abyss-combat-action1-v49.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/elian-combat-guide8-1-v11.png",
+      "sha256": "0d470d18134d7f2aee335d3e1a6f14a38b1de09d88bb99c95dad1f1193263bf0"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-abyss-combat-action1-v51-matte.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-70d51944-1797-4f6f-8cbb-9d639b03dec3.png",
+      "sha256": "18a059e28d5a93d45872ffc619093f07ff608167d4b7024adf2080ef82d2443a"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-abyss-combat-action2-v50.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/elian-abyss.png",
+      "sha256": "0c61ea40b7b9572b035c9370a5d72c6b783d504973c5bd80660156b5392c04e8"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-abyss-combat-action2-v50.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/elian-combat-guide8-2-v11.png",
+      "sha256": "b396ae5d7368e2ba25451401fbf430458845bc7d2ae27e11393425a44d0d3db1"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-abyss-combat-action3-v50.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/elian-abyss.png",
+      "sha256": "0c61ea40b7b9572b035c9370a5d72c6b783d504973c5bd80660156b5392c04e8"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-abyss-combat-action3-v50.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/elian-combat-guide8-3-v11.png",
+      "sha256": "923c55fc5b2f1e8a884a4bd87f375d3dc8c9c233685717edf6b658ba89cc5e38"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-aurora-run-first-v111.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/elian-aurora.png",
+      "sha256": "2dbba9ee6e4b0033ad1b008e8ccf784ac82f898b20fb9ec2b24ab9b1f2c0e20f"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-aurora-run-first-v111.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-3e2ee998-e12f-4183-bded-ae0936da0dad.png",
+      "sha256": "ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-aurora-run-first-v118.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-625fcb27-4487-43f9-a5c8-c11b05250ae6.png",
+      "sha256": "3a6da2e1ba9fdff7eca1eee0eaa7537f32f36c5fc431c760ee4cbb9bbb58c080"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-aurora-run-opposite-v112.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-625fcb27-4487-43f9-a5c8-c11b05250ae6.png",
+      "sha256": "3a6da2e1ba9fdff7eca1eee0eaa7537f32f36c5fc431c760ee4cbb9bbb58c080"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-aurora-run-opposite-v119.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-885103c7-a880-46b5-9af7-fc19a5d095d9.png",
+      "sha256": "3a5ee7e29ab60dd7fc8a57f16e7ac7c1588ed26b63416374adf572653df57366"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-locomotion-contact4-v30-pair.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-a8dc5850-10b4-415a-9edd-25b0b5305659.png",
+      "sha256": "24fbc5a17c8268740a859e53e312bb0d419de5fd6acd5f8b5539dd8e46b446af"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-locomotion-contact4-v31-head.json",
+      "path": "/workspace/generated_images/exec-a8dc5850-10b4-415a-9edd-25b0b5305659.png",
+      "sha256": "24fbc5a17c8268740a859e53e312bb0d419de5fd6acd5f8b5539dd8e46b446af"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-locomotion-contact4-v32-contact.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-c2edc6ce-863d-4c5f-b6b4-c17e08e38665.png",
+      "sha256": "afa2eb7ce23459abe88797f213fdcf4045586ca7fb5f5b918ffeacdfdd454481"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-locomotion-run-v24-gait-alpha.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-7b1e28b0-6cd7-4387-9527-5ed7f640681e.png",
+      "sha256": "48e87c0d978f92d7f29c312f73d44fb047e243636f4b863b89223e05d7876d2e"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-locomotion-run-v25-contact.json",
+      "path": "/workspace/generated_images/exec-7b1e28b0-6cd7-4387-9527-5ed7f640681e.png",
+      "sha256": "48e87c0d978f92d7f29c312f73d44fb047e243636f4b863b89223e05d7876d2e"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-locomotion-run-v26-contact.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-8ff1841e-204d-4de5-91d3-c784a508573b.png",
+      "sha256": "d25878430a253f4aaafb908c46396d346171aa6f45687cde1a894cf9418cd375"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-locomotion-run-v26-contact.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/d25878430a253f4aaafb908c46396d346171aa6f45687cde1a894cf9418cd375-0.png",
+      "sha256": "a53b11994d7758018b854572192380c5dea6eaf55d98a5af646d65d57759f8a4"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-lunar-reaction-v39-matte.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-551b5fb9-faa4-456e-8c06-2d617bc5b960.png",
+      "sha256": "66742e1572a2cbc9d9d15034fa674bc84120993ac07eedeb00596de37e0063cf"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-lunar-run-first-v111.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/elian-lunar.png",
+      "sha256": "b318f7ccd0aa75df50987ca2c1c15c89038617f463cb507910772aa7edad03c9"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-lunar-run-first-v111.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-3e2ee998-e12f-4183-bded-ae0936da0dad.png",
+      "sha256": "ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-lunar-run-opposite-v112.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-41c3c773-a015-41b7-8ca4-56d04c105f80.png",
+      "sha256": "a22f227eb2440858cd45a4fa5ea42957c49e614917f6f50ea231ae88a106bbe3"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-noel-combat-action0-half0-v55.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-5e5d40c7-cfb4-47a4-af27-89304e6e4b5d.png",
+      "sha256": "5dd9e56b0d717e3937787e8ba4a193fac68ca880e47adfe041fc77ac33f5a007"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-noel-combat-action0-half1-v55.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-5e5d40c7-cfb4-47a4-af27-89304e6e4b5d.png",
+      "sha256": "5dd9e56b0d717e3937787e8ba4a193fac68ca880e47adfe041fc77ac33f5a007"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-noel-combat-action0-v54.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/elian-noel.png",
+      "sha256": "40c152b46c41e9e5e0b588bbc1e31a21a73f2e2021bf8307cde547a0e7bbcda4"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-noel-combat-action0-v54.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/elian-combat-guide8-0-v11.png",
+      "sha256": "9f5a03823cc367f64a6011b47706e0a0340d9f9e6c0fc6f6cf5a101cb6d0a21d"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-noel-combat-action1-half0-v55-alias.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-5e5d40c7-cfb4-47a4-af27-89304e6e4b5d.png",
+      "sha256": "5dd9e56b0d717e3937787e8ba4a193fac68ca880e47adfe041fc77ac33f5a007"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-noel-combat-action1-half1-v55-alias.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-5e5d40c7-cfb4-47a4-af27-89304e6e4b5d.png",
+      "sha256": "5dd9e56b0d717e3937787e8ba4a193fac68ca880e47adfe041fc77ac33f5a007"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-noel-combat-action2-half0-v55.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-4ade77b2-45e9-4618-858b-12a1a6c82f53.png",
+      "sha256": "413850975cad69ae117e357ea674fc49a2ea306e5884c9723d0b00f5a40f63df"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-noel-combat-action2-half1-v55.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-4ade77b2-45e9-4618-858b-12a1a6c82f53.png",
+      "sha256": "413850975cad69ae117e357ea674fc49a2ea306e5884c9723d0b00f5a40f63df"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-noel-combat-action2-v54.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/elian-noel.png",
+      "sha256": "40c152b46c41e9e5e0b588bbc1e31a21a73f2e2021bf8307cde547a0e7bbcda4"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-noel-combat-action2-v54.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/elian-combat-guide8-2-v11.png",
+      "sha256": "b396ae5d7368e2ba25451401fbf430458845bc7d2ae27e11393425a44d0d3db1"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-noel-combat-action3-v54.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/elian-noel.png",
+      "sha256": "40c152b46c41e9e5e0b588bbc1e31a21a73f2e2021bf8307cde547a0e7bbcda4"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/elian-noel-combat-action3-v54.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/elian-combat-guide8-3-v11.png",
+      "sha256": "923c55fc5b2f1e8a884a4bd87f375d3dc8c9c233685717edf6b658ba89cc5e38"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-combat-action0-native-v158.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-aurora-neutral-v158.png",
+      "sha256": "d8bca2eeda083c475470fce50a27bd15c01d27c0642603f268c626122a50c5cb"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-combat-action0-native-v158.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-a3f46dab-b5ac-4fda-884d-0fbf63bb35ad.png",
+      "sha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-combat-action0-native-v159.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-ea899da5-e45e-4fcb-8280-6d7cf531b187.png",
+      "sha256": "3642e39eaab8b3377e617fe8ee636b45e158e3dfe114ffc963e35ba37a72c455"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-combat-action1-native-v160.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+      "sha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-combat-action1-native-v160.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-edd34274-4a84-4ec7-9878-c3eb06393825.png",
+      "sha256": "4f6e7c1df194fdb902acb8d9e807a21aecbe2d60f83da904391d54f30afcd18d"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-combat-action1-native-v165.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-be9e17e0-d6aa-4b6e-a6ec-ac2fce9e6e25.png",
+      "sha256": "81caa92d0c51613f46fe8160dbc93278fae086f022a02b05a957c698c755f864"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-combat-action1-native-v165.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+      "sha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-combat-action1-native-v168.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-e1c90852-47d7-4e35-9e04-8e7b3b955d01.png",
+      "sha256": "8de396bd4b090eebdb0d7a7fc9d80f3a04d74d7e47217d816ac799c2c6dbe8b1"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-combat-action2-native-v161.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+      "sha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-combat-action2-native-v162.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-ca630d29-fc10-47ff-8820-963fdea082d0.png",
+      "sha256": "634a13840884d1e5c6de09db5aabfad3ec761d33a100b7526f6b0b82a0ac56f5"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-combat-action2-native-v170.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-9e849e60-a9a8-451c-81f2-cc90cf076012.png",
+      "sha256": "eb03303121888da3d119b44529d593a6090d6041e1983417f1451eeee1f7acf3"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-combat-action2-native-v170.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+      "sha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-combat-action3-native-v164.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+      "sha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-combat-action3-native-v166.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-a43a1f08-00cd-4b1f-a98f-a1ae2d7f49f4.png",
+      "sha256": "775a927e2c46f3d02df7d99f360d18efeac1533ff803b51a14d21318f798d7e3"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-combat-action3-native-v166.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+      "sha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-dash-native-v173.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+      "sha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-jump-native-v174.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+      "sha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-jump-native-v182.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-921ad431-72d9-4176-87ec-b867190055db.png",
+      "sha256": "0f54056fb08151fd092f77c40ca948ad1859ffdc0c7baff26bb4bab09df256af"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-jump-native-v185.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-921ad431-72d9-4176-87ec-b867190055db.png",
+      "sha256": "0f54056fb08151fd092f77c40ca948ad1859ffdc0c7baff26bb4bab09df256af"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-jump-native-v187.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-10c18738-f26c-4f5a-a878-bc378a8bf51e.png",
+      "sha256": "ac0276558500534f887b68c59acf6b1541b548ede9c58513003caad619c18a3a"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-reaction-native-v172.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+      "sha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-first-native-v177.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-6f4634af-031b-4149-ac2e-292c3381fd5d.png",
+      "sha256": "427cf46024f168a16f1b9ac1996bd533e1e6fd7e87a45166a726a73874988142"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-first-native-v177.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+      "sha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-first-native-v200.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-579a8764-78aa-49dd-ba0d-d080c633ec30.png",
+      "sha256": "cf55ff4903ade71df9a74d4e6c120537b97649e3bf995b8369a89bda37a644e4"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-first-native-v200.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-ad953334-cb82-42e9-8aeb-3941af007b20.png",
+      "sha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-first-v109.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-aurora.png",
+      "sha256": "3e5b18048e5659fd35e97aebad9c43826d2924e225c67daa037b3afc20148630"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-first-v109.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-3e2ee998-e12f-4183-bded-ae0936da0dad.png",
+      "sha256": "ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-first-v113.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-f163eb69-1307-4421-ad2c-697839f330de.png",
+      "sha256": "12510a19dc44c36061deb5023ecd6047a9b97192a61d1f173d65f075a42ad071"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-first-v116.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-a1ee9c12-e1b9-4109-bbdb-3f8b8f42f669.png",
+      "sha256": "d022df49800c4770c67d0ed841ad95159b1cfe9b414f8558e494f6464b9e8f88"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-first-v116.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-aurora-neutral-reference.png",
+      "sha256": "d8bca2eeda083c475470fce50a27bd15c01d27c0642603f268c626122a50c5cb"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-first-v124.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-37e04dd4-f36e-43a8-b881-6357cdf94c8d.png",
+      "sha256": "69008758daeb1da3980ba423a699381445070df203ac7b3893aba95273a430ec"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-first-v124.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-aurora-neutral-reference.png",
+      "sha256": "d8bca2eeda083c475470fce50a27bd15c01d27c0642603f268c626122a50c5cb"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-native-v178.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-579a8764-78aa-49dd-ba0d-d080c633ec30.png",
+      "sha256": "cf55ff4903ade71df9a74d4e6c120537b97649e3bf995b8369a89bda37a644e4"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-native-v181.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-40014b67-2abf-44d7-a83d-b21eb6888c81.png",
+      "sha256": "ffa6acb9c7be3300969af8b9a265d56ccc727158dba439a4f1dfbec89a52ac4b"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-native-v197.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-36b323ec-2344-4bb4-913f-85faf73aa9a4.png",
+      "sha256": "3908c274cf42ff9878eb514e7aa4d249a64110f4dd352fbdb5cf133b4e4fc4c3"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-v110.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-0a27f083-bb35-48bd-be38-46d0771e59c8.png",
+      "sha256": "7dc97c238754fb6e4369af32884194f2f0f8a16da15f5744a0f4cdd27744899d"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-v111.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-3e169c40-43e4-4bf0-8bb6-99944377102d.png",
+      "sha256": "1eedcd71c9df06d774935fb80d7d5cdc4c01bb37f9d240a7940f96b043421991"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-v117.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-f163eb69-1307-4421-ad2c-697839f330de.png",
+      "sha256": "12510a19dc44c36061deb5023ecd6047a9b97192a61d1f173d65f075a42ad071"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-v117.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-aurora-neutral-reference.png",
+      "sha256": "d8bca2eeda083c475470fce50a27bd15c01d27c0642603f268c626122a50c5cb"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-v124.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-821eab9e-dc52-41a8-b93b-a9b46ba07376.png",
+      "sha256": "e71f5c803d87be7693083d9cb7cc0b7dfc83eac0e21c5979a3a5dfa7dc65a7ae"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-v124.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-aurora-neutral-reference.png",
+      "sha256": "d8bca2eeda083c475470fce50a27bd15c01d27c0642603f268c626122a50c5cb"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-v125.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-a3f46dab-b5ac-4fda-884d-0fbf63bb35ad.png",
+      "sha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-v125.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-821eab9e-dc52-41a8-b93b-a9b46ba07376.png",
+      "sha256": "e71f5c803d87be7693083d9cb7cc0b7dfc83eac0e21c5979a3a5dfa7dc65a7ae"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-v126.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-e44d2000-e2a8-401e-8478-296c88f65850.png",
+      "sha256": "6e0e601515f2eb6d261472ba09d536bfc2dd227386722b94e444551f4d55c296"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-v127.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-1406cd09-6059-47cc-a3ce-a0dd7324bf9c.png",
+      "sha256": "d632417247ff72c16cd1030baa2ce123d093ad50912fa4fb843cf6cbfed1a7dc"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-v128.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-a3f46dab-b5ac-4fda-884d-0fbf63bb35ad.png",
+      "sha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-walk-first-native-v175.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+      "sha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-walk-first-native-v208.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-6f4634af-031b-4149-ac2e-292c3381fd5d.png",
+      "sha256": "427cf46024f168a16f1b9ac1996bd533e1e6fd7e87a45166a726a73874988142"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-walk-first-native-v208.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-021feaad-956e-40c2-aa39-fbb0c05247cc.png",
+      "sha256": "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-walk-first-native-v210.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-82c9ca86-be53-4294-b320-574d01246f3d.png",
+      "sha256": "46220af0f599df785ba9d3bcc3f5fe28a752a3f319f64582502cf465641a5a34"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-walk-opposite-native-v176.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-6f4634af-031b-4149-ac2e-292c3381fd5d.png",
+      "sha256": "427cf46024f168a16f1b9ac1996bd533e1e6fd7e87a45166a726a73874988142"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-walk-opposite-native-v176.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+      "sha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-walk-opposite-native-v209.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-5c60ef35-6916-4b3f-a6b9-4211f7b1dd21.png",
+      "sha256": "f669e83f9f71506f1b6546fdd2404b2a5cc5853e6ad85928be0d88d2679e36d9"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-walk-opposite-native-v209.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-ad953334-cb82-42e9-8aeb-3941af007b20.png",
+      "sha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-combat-action1-matte-v149.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-83e691d1-c92e-4bae-9784-aac460153199.png",
+      "sha256": "81e552d46f02593740b3f4a98008d51186990cb0b0cf080b232d4418f3bbbbb2"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-locomotion-run-v24-gait-alpha.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-e5db9b63-0039-4d6a-927a-98b99faab7d1.png",
+      "sha256": "3049c16dcd8c8e2d48611e2d800ef3504377a142c724d7cae16830f863a59bb3"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-locomotion-walk-opposite-v63.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-bddc8b7b-2db5-4f10-a952-ba2f4859cc20.png",
+      "sha256": "fe010164e49560e2696d3c0eeaca3e7b9ed6ac292cc055f01449f46bd22ae539"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-locomotion-walk-opposite-v63.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+      "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-locomotion-walk-opposite-v63.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-walk-opposite-half-guide-v63.png",
+      "sha256": "5b9f8bfcfc104fbbba9c94075bca8cb3d113486147bac1dd0d0007a88ab18ba0"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-locomotion-walk-v59-phase.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-aa7e5721-29bc-471a-9a86-53063f0f755a.png",
+      "sha256": "7ebf1ee210fe68be66027ee305ad79e3e4aab6a6f2c66e584427d83814f922d8"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-locomotion-walk-v59-phase.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+      "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-locomotion-walk-v59-phase.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/locomotion-guide9-walk-v11.png",
+      "sha256": "7d59663ce7de25585dfa90d83f27ae919bf8f3c9bc65d2b8366d0df16ef12697"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-locomotion-walk-v60-phase.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+      "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-locomotion-walk-v60-phase.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/walk-leg-identity-guide-v60.png",
+      "sha256": "ba0eb27a5b826aa7ff8fc1e2dc52d53bd14a657fb7a7a130209e61815748324f"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-locomotion-walk-v64-rejected.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-312c8460-abf4-47a3-80e6-b9a43b0592fa.png",
+      "sha256": "f24b4e13b24f4fe139fd5010c7d4025570620a4037dc812782819e921cfd3944"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-locomotion-walk-v64-rejected.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+      "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-locomotion-walk-v64-rejected.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/walk-leg-identity-guide-v60.png",
+      "sha256": "ba0eb27a5b826aa7ff8fc1e2dc52d53bd14a657fb7a7a130209e61815748324f"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-lunar-reaction-v35-matte.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-1af38872-dca1-49f7-a72b-aed686fe44e4.png",
+      "sha256": "7cf0ed559d4d0fcfa042384393023dfedfb0d11e5c93dc1a7fe38dea68a764be"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-opposite-contact-v61-rejected.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+      "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-opposite-contact-v61-rejected.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-opposite-contact-guide-v61.png",
+      "sha256": "9647bb14c5c3d968b26f51b5e13ae491eaa5bc25cd183cb2930ac3f5a7a84a98"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-opposite-contact-v62-pilot.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-e3d831f1-4a63-4e70-9ce5-8de4e4d2aefe.png",
+      "sha256": "a5da2e34b05dee89399199ec2c6ae60eb6dbd7fc2f76495ff4415b2c2e0e0ff9"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-opposite-contact-v62-pilot.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-opposite-contact-guide-v61.png",
+      "sha256": "9647bb14c5c3d968b26f51b5e13ae491eaa5bc25cd183cb2930ac3f5a7a84a98"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-first-style-v146.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-3e2ee998-e12f-4183-bded-ae0936da0dad.png",
+      "sha256": "ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-first-style-v146.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-62d4c60d-ffc2-4c92-8e62-bb87790fdc6a.png",
+      "sha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-first-v88.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-1e39c584-d11f-4f47-84d4-c171c0c2324c.png",
+      "sha256": "bc4bb53238e34db4aee3b9744e434bbc70e54610046816680b7b355f1a14ede8"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-first-v88.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+      "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-opposite-style-v147.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-93953c30-c581-465c-b8c0-e6cc1fdb81fa.png",
+      "sha256": "d1f69abf19b7a8c21800336f73f6e6d39146d27a13e27ec5da90d36442b2b3da"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-opposite-style-v147.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-62d4c60d-ffc2-4c92-8e62-bb87790fdc6a.png",
+      "sha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-opposite-v77.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-70fd3944-778e-41a5-bf2f-ac9370a86bc3.png",
+      "sha256": "a823dedcd1e080dac639fcb6bc2bfcc21470d99c4bd0fb646a3743f361c7c951"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-opposite-v78.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-bddc8b7b-2db5-4f10-a952-ba2f4859cc20.png",
+      "sha256": "fe010164e49560e2696d3c0eeaca3e7b9ed6ac292cc055f01449f46bd22ae539"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-opposite-v78.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-70fd3944-778e-41a5-bf2f-ac9370a86bc3.png",
+      "sha256": "a823dedcd1e080dac639fcb6bc2bfcc21470d99c4bd0fb646a3743f361c7c951"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-opposite-v79.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-2b365762-bc3e-4aa7-9969-1b6895980031.png",
+      "sha256": "ee5190cee278ba2b5789ea3a3776e9f7559871dddfe0bad8e7a664eedc7254a7"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-opposite-v80-head.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-73b3ec9e-b60e-45e8-947b-bd9ac4ac6f35.png",
+      "sha256": "8edb21f609c00e106559244606b077d31ac71ffcb3f77fd1d6ae28d9e9a3abec"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-opposite-v80-head.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+      "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-opposite-v82-posture.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-cb6f18d2-e37a-4995-8b9b-6a040d88a54e.png",
+      "sha256": "e44fc7f3b79c824ed9e29fe3a1f8ef7dc2de4e1b0aa121021e5f609b5fb9635c"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-opposite-v84-matte-head-posture.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-7b9df423-1bcf-46c1-afab-a6715c8d825a.png",
+      "sha256": "e18fa515908834974783e60a7ef89e99eeeb38150aac5727bd27011f1141314b"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-opposite-v97.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-3e2ee998-e12f-4183-bded-ae0936da0dad.png",
+      "sha256": "ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-contact0-posture-v145.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-717ba88d-1996-4a6b-9739-9c6370add8d3.png",
+      "sha256": "614ba1d7251b19b24424833cd3b8926bbafcb9288e4a3244105de1e4074a8a8a"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-opposite-style-v142.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-0aa1478d-4ff1-48af-b8d1-b661cf925920.png",
+      "sha256": "421279c545e13650b9e6d4ca896d171ee7658959d8c34ff5b512fa4a908898a0"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-opposite-style-v142.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-717ba88d-1996-4a6b-9739-9c6370add8d3.png",
+      "sha256": "614ba1d7251b19b24424833cd3b8926bbafcb9288e4a3244105de1e4074a8a8a"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-opposite-style-v144.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-1be8b847-a18c-4614-9013-1f0dbebd9fcf.png",
+      "sha256": "12084e7fa744925e6216dacd829c7ccbfe91a741985daac9762b1e53d9bf88f7"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-opposite-v70-head.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-312c8460-abf4-47a3-80e6-b9a43b0592fa.png",
+      "sha256": "f24b4e13b24f4fe139fd5010c7d4025570620a4037dc812782819e921cfd3944"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-opposite-v70-head.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+      "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-opposite-v72-head.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-312c8460-abf4-47a3-80e6-b9a43b0592fa.png",
+      "sha256": "f24b4e13b24f4fe139fd5010c7d4025570620a4037dc812782819e921cfd3944"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-opposite-v72-head.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+      "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase0-v65.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-312c8460-abf4-47a3-80e6-b9a43b0592fa.png",
+      "sha256": "f24b4e13b24f4fe139fd5010c7d4025570620a4037dc812782819e921cfd3944"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase0-v65.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-walk-phase0-guide-v65.png",
+      "sha256": "fd5b154d63454088c70e18eab9d831fb899d53b82202072f067152ef4acdb9bf"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase0-v70-head.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-bda5a749-3f9d-47e5-9f8d-41986aec36b4.png",
+      "sha256": "77d4fecf92ccf3759b6314c1e1df0d8b49307563ba8c25f1396c922a163f23b4"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase0-v70-head.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+      "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase1-v65.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-312c8460-abf4-47a3-80e6-b9a43b0592fa.png",
+      "sha256": "f24b4e13b24f4fe139fd5010c7d4025570620a4037dc812782819e921cfd3944"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase1-v65.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-walk-phase1-guide-v65.png",
+      "sha256": "15b881d897af8cf18cc4bd822c3d950071b3d621a0a8a0e5e13bfa61dc257a66"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase1-v71-head.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-3750537f-27cd-432f-bde9-a8febd6d7e8d.png",
+      "sha256": "806fc7957451afc98d25fbd6391f4844b5511cfb0473d1b07b6e48eab4e63734"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase1-v71-head.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+      "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase2-v65.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-312c8460-abf4-47a3-80e6-b9a43b0592fa.png",
+      "sha256": "f24b4e13b24f4fe139fd5010c7d4025570620a4037dc812782819e921cfd3944"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase2-v65.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-walk-phase2-guide-v65.png",
+      "sha256": "9b5f2f3e130e9a2190c9c53a6fa84c9c5f7c9e303c4c3c63bb4c846a9a426def"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase2-v69.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-8fc69ad2-38ed-4070-b0ee-c922fd0f5974.png",
+      "sha256": "417f15666bf26fb1ed5c5aafd18b66099ed5cd9ba5737339e77ffe79ff0c72ca"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase2-v71-head.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-cabc5897-66aa-4c73-b880-029bdd1d533f.png",
+      "sha256": "21f32314cbccc48fb0e64902f8e93e6afe9fb0ee0a6c4689a0400c33d11c6e9d"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase2-v71-head.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+      "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase3-v65-rejected.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-312c8460-abf4-47a3-80e6-b9a43b0592fa.png",
+      "sha256": "f24b4e13b24f4fe139fd5010c7d4025570620a4037dc812782819e921cfd3944"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase3-v65-rejected.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-walk-phase3-guide-v65.png",
+      "sha256": "e396dcd8b0d26db58bc6aa4bba8b9d65cfbd18cda2ab5a10298c6217db78e4eb"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase3-v66.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-bddc8b7b-2db5-4f10-a952-ba2f4859cc20.png",
+      "sha256": "fe010164e49560e2696d3c0eeaca3e7b9ed6ac292cc055f01449f46bd22ae539"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase3-v74-posture.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-4959fbc1-96ac-4350-9e14-12be6a68155f.png",
+      "sha256": "e42355f160436686f706a86dc14c6a4767760edd5181662a28d334a5c7c98a4d"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase3-v75-matte.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-779cb2d9-d95f-4be3-8829-7641403d1eb4.png",
+      "sha256": "b7c1f71a15acac34697a60b4b1875734c7868f630ce0bbff4e34b08adf9b8d9d"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-soft-material-v155.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-7b346475-0f3a-422a-9eda-e99676df2786.png",
+      "sha256": "6e448e459e858e45cf72064fec28d6b04c9a83cd0043c574a1b12d898c7b43d8"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-soft-material-v155.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-349f1c1b-f067-4cc1-97e1-199012b99e83.png",
+      "sha256": "a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-soft-material-v156.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-d939dd34-b97b-4d49-b67e-897c398210c4.png",
+      "sha256": "61ca790c11520752bc505c911ad5c4674db18ae97279538f7d095fd7662c4afa"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-soft-material-v156.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-7b346475-0f3a-422a-9eda-e99676df2786.png",
+      "sha256": "6e448e459e858e45cf72064fec28d6b04c9a83cd0043c574a1b12d898c7b43d8"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-soft-material-v156.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-349f1c1b-f067-4cc1-97e1-199012b99e83.png",
+      "sha256": "a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-style-head-v152.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-4ed9ca93-7cb7-4205-8d50-5582d044358e.png",
+      "sha256": "d538b64df3b92e9b7df3505da224cb2da69bbad4d736341464d89dac69534abe"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-style-head-v152.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-62d4c60d-ffc2-4c92-8e62-bb87790fdc6a.png",
+      "sha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-style-v143.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-364c0d87-8860-449d-9224-fe933fbf18a8.png",
+      "sha256": "5a9d37ddc47bf5510a66ceb5af8dc5d184c2739e65d0d78cc4b32206e47f2e71"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-style-v143.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-717ba88d-1996-4a6b-9739-9c6370add8d3.png",
+      "sha256": "614ba1d7251b19b24424833cd3b8926bbafcb9288e4a3244105de1e4074a8a8a"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-v65-rejected.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-312c8460-abf4-47a3-80e6-b9a43b0592fa.png",
+      "sha256": "f24b4e13b24f4fe139fd5010c7d4025570620a4037dc812782819e921cfd3944"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-v65-rejected.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-walk-phase6-guide-v65.png",
+      "sha256": "c7d21b67700b85d8252ebf52fb4f5aee17b5b544b89ba8042f607114b00d5c9a"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-v66-rejected.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-8fc69ad2-38ed-4070-b0ee-c922fd0f5974.png",
+      "sha256": "417f15666bf26fb1ed5c5aafd18b66099ed5cd9ba5737339e77ffe79ff0c72ca"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-v67.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-a11ca089-df8b-45a3-a492-990efd7504f4.png",
+      "sha256": "4ecaa09945b3ff01957c076d01328291f69778d40ae0ede8bf12534014fbcbd9"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-v68.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-438d4b4a-5aef-4baf-8eea-ba3c4d59f5e5.png",
+      "sha256": "5282ffdf06bccc3e1093537499af4a274f449e320a8341d021909d09d79bfc07"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-v68.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-8fc69ad2-38ed-4070-b0ee-c922fd0f5974.png",
+      "sha256": "417f15666bf26fb1ed5c5aafd18b66099ed5cd9ba5737339e77ffe79ff0c72ca"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-v71-head.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-5eb1896f-ada5-4c0a-a4f4-ed27a4bb8b56.png",
+      "sha256": "aff31437b0ad661df8959a142031c4d83e93f2d22053a5c7b5ca6fb3b0c4c29f"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-v71-head.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-neutral-reference-v11.png",
+      "sha256": "744666b184a3cc12a63346863ae7b3c85f2eed0affcbc539d70c5bdc159d897b"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-style-first-head-v151.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-717ba88d-1996-4a6b-9739-9c6370add8d3.png",
+      "sha256": "614ba1d7251b19b24424833cd3b8926bbafcb9288e4a3244105de1e4074a8a8a"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-style-first-head-v151.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-62d4c60d-ffc2-4c92-8e62-bb87790fdc6a.png",
+      "sha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-style-first-v139.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-62d4c60d-ffc2-4c92-8e62-bb87790fdc6a.png",
+      "sha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-style-first-v139.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael.png",
+      "sha256": "fc6d933b80177450a792529989be6c8c30082457075a27b9e7b36539e41cb725"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-style-first-v139.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-walk-fullbody-v138.png",
+      "sha256": "4e6d114c6def8c48fbf8bcb1baf12520b77a33ab50bee62f31591babcd7f9216"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-style-first-v140.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-96655702-fc39-4925-b803-1373337cc4fa.png",
+      "sha256": "684ed808b1c140d50b4229a68d791bbaef18bc219edba63f466245eca9c3a7a8"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-style-opposite-v141.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-717ba88d-1996-4a6b-9739-9c6370add8d3.png",
+      "sha256": "614ba1d7251b19b24424833cd3b8926bbafcb9288e4a3244105de1e4074a8a8a"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-aurora-reaction-v20-head.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-09fdaefd-fb1b-4935-97d1-95eb71c03789.png",
+      "sha256": "370923264a182d3faf466be73018a62efbcd76c38ad0a79a1185dbaf07a71968"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-aurora-reaction-v20-head.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/rin-aurora.png",
+      "sha256": "fdd7f55c77784c6509ce401f05c3056b18d3acf53002bfcddd5a0650e7d7fd8d"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-reaction-v39-matte.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-b4f14871-9286-485b-9fcd-53c77bf2052b.png",
+      "sha256": "7889b293e1491866f33a6f149ce575687341eaed69347e665ca8b8fec65eea05"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-reaction-v41-head.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-7260b19e-9663-4885-9f62-019cf7c16879.png",
+      "sha256": "afee6f4e967a385d43b80ddc06b1989664dff93afe22846b6fef230fb4d344c6"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-reaction-v44-head.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-7b499e4b-eb3c-4f5d-8d49-f4b1801403a9.png",
+      "sha256": "5a59ebbd5a39b7702f34e75c2f9eea47200b798a03abbd432400f64c3d41d845"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-run-first-v109.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/rin-lunar.png",
+      "sha256": "63c98731f632eb1098d29f8c8cefedb88ceed1f287798e2be749b2ea1fe8a19a"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-run-first-v109.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-3e2ee998-e12f-4183-bded-ae0936da0dad.png",
+      "sha256": "ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-run-first-v113.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-53c59b23-b6ec-4a39-b172-93340c073b13.png",
+      "sha256": "152fa0473e384d70efbe36875f8639156f2fcdaf83d550ccd910da7713a50c83"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-run-first-v114.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-215f8712-9c81-4190-9a36-1634ed46b7bc.png",
+      "sha256": "e8770e25e7b371c18a3ae38e8f5bbd8711975fb961eda1a11feb422da989e739"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-run-first-v116.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-a1b074b5-ac8b-4c8f-bc8b-1abba6cbdd62.png",
+      "sha256": "fcffa1ae8ce6443cc9d9286d29dbf9914d258feb06a491ac175ab5c4b4e79844"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-run-first-v116.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/rin-lunar-neutral-reference.png",
+      "sha256": "bdc3f7d61574761da36dd117fe964832d3ab5238e1a5fc02900c6541ad2fff18"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-run-opposite-v110.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-55cea580-7b53-4c3c-9650-ee6e8dd0132e.png",
+      "sha256": "81aa832c5b032c84fbda6f009b4f833c8bdadf717b26dafdfba7cf9e4dc1566e"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-run-opposite-v117.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-53c59b23-b6ec-4a39-b172-93340c073b13.png",
+      "sha256": "152fa0473e384d70efbe36875f8639156f2fcdaf83d550ccd910da7713a50c83"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-lunar-run-opposite-v117.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/rin-lunar-neutral-reference.png",
+      "sha256": "bdc3f7d61574761da36dd117fe964832d3ab5238e1a5fc02900c6541ad2fff18"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-aurora-reaction-v36-head.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-384c6bb7-cff0-4852-a109-96f05a4d8f06.png",
+      "sha256": "f6a92dc4782871280aa76ba90922780147778dd78c66a33fb110e6675ee74ff0"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-movement-jump-v19-head.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-c0a5309a-f82c-48b4-88d6-465afd2d7ed6.png",
+      "sha256": "e48c136db09883e044c89483d3c85c1e6599a1069b8923faa174b6c49b7d3d2e"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-movement-jump-v19-head.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/sera-neutral-reference-v11.png",
+      "sha256": "bbd5abb57f642f0716c5ed464ea364171ca6443f6849e7fef8aaff6c30bb65a7"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-run-first-v90.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-c3aec0b3-debc-4dcc-b645-19e553662e4e.png",
+      "sha256": "f1ac6847cc5acc7b9a3097ce23bf2b82a2d78c92f0322b20c58105bd9372515d"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-run-first-v90.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/sera-neutral-reference-v11.png",
+      "sha256": "bbd5abb57f642f0716c5ed464ea364171ca6443f6849e7fef8aaff6c30bb65a7"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-run-first-v95.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-3370eb49-9285-41c4-820b-dd37de4bacd1.png",
+      "sha256": "9e913b0f4a56c6a3e535d6637ca9389a2ecde849c20c1a920f26cdc67e5f8173"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-run-opposite-v90.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-c3aec0b3-debc-4dcc-b645-19e553662e4e.png",
+      "sha256": "f1ac6847cc5acc7b9a3097ce23bf2b82a2d78c92f0322b20c58105bd9372515d"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-run-opposite-v90.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/sera-neutral-reference-v11.png",
+      "sha256": "bbd5abb57f642f0716c5ed464ea364171ca6443f6849e7fef8aaff6c30bb65a7"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-run-opposite-v91.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-d370089c-9d4e-4629-8877-fd7b88dbbed0.png",
+      "sha256": "a1f7de9e373fad3872e54cf4fc001b8c66c632d98c3b6d0705961029fb7d0ae5"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-run-opposite-v92-alpha.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-53af54b7-576a-41f7-9f99-0c285766c083.png",
+      "sha256": "8528d79b4d56d3eb65a26e2b264d6716cd0386e6bf794cb40826c32917e43fae"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-run-opposite-v94.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-e8927e11-762b-410c-8800-630a838ef343.png",
+      "sha256": "12f8e67e50f94368f6732283807516e1dcc56d56e5aa75e3b3213273cb391e33"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-run-opposite-v94.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-45e4b54b-f6d4-4037-8ec7-c27d6e792815.png",
+      "sha256": "fb19c81c79d0405323e22be43206f968a985b824e150da9de2fe10d5ed7648de"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-walk-first-v86.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-9b742320-7831-4df8-b854-09a090de4048.png",
+      "sha256": "4dee6fdf5bbb34b8c576cfd4f51549a69dadceaa29795bfeef42e23ad2cc8f2d"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-walk-first-v86.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/sera-neutral-reference-v11.png",
+      "sha256": "bbd5abb57f642f0716c5ed464ea364171ca6443f6849e7fef8aaff6c30bb65a7"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-walk-opposite-v86.json",
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-9b742320-7831-4df8-b854-09a090de4048.png",
+      "sha256": "4dee6fdf5bbb34b8c576cfd4f51549a69dadceaa29795bfeef42e23ad2cc8f2d"
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/sera-walk-opposite-v86.json",
+      "path": "art-source/anatomy2206-in-progress-v11/guides/sera-neutral-reference-v11.png",
+      "sha256": "bbd5abb57f642f0716c5ed464ea364171ca6443f6849e7fef8aaff6c30bb65a7"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "kael-aurora-jump-native-v187",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 1187,
+  "targetAsset": "kael-aurora-movement",
+  "offset": 16,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-9459ffd0-176e-4734-be34-8fd719f83836.png",
+  "approved": false,
+  "rejected": false,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-10c18738-f26c-4f5a-a878-bc378a8bf51e.png",
+      "sha256": "ac0276558500534f887b68c59acf6b1541b548ede9c58513003caad619c18a3a"
+    }
+  ],
+  "generationInputs": "Exactly1actualimage input listedbySHA.",
+  "repairReason": "Alpha-only repair of185whose opaqueRGBAbackground merged first/second andguards during strictseparation. Preserveall6posephysicaldimensions andsmallwaistcorrection. Actualforegroundgeometry/waist/edge/head/ground stillunapproved.",
+  "rawSha256": "eb6d121ee26cc526f719fb9fd60d50012fb146c90d5731d581b8a195731d710b",
+  "rawBytes": 2133309
+}

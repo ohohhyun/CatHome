@@ -1,0 +1,41 @@
+{
+  "id": "kael-aurora-walk-first-native-v208",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 1208,
+  "targetAsset": "kael-aurora-locomotion",
+  "offset": 0,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-82c9ca86-be53-4294-b320-574d01246f3d.png",
+  "approved": false,
+  "rejected": true,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-6f4634af-031b-4149-ac2e-292c3381fd5d.png",
+      "sha256": "427cf46024f168a16f1b9ac1996bd533e1e6fd7e87a45166a726a73874988142"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-021feaad-956e-40c2-aa39-fbb0c05247cc.png",
+      "sha256": "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989"
+    }
+  ],
+  "generationInputs": "Exactly 2 actual image inputs listed by SHA.",
+  "repairReason": "Lower-knee walking first attempt: everybackground pixel alpha nonzero (min2, median36), opaque haze and inconsistent far-forward-leg shadow. Rejected, never selected for runtime or currentQA; original preserved.",
+  "rejectionReason": "Lower-knee walking first attempt: everybackground pixel alpha nonzero (min2, median36), opaque haze and inconsistent far-forward-leg shadow. Rejected, never selected for runtime or currentQA; original preserved.",
+  "rawSha256": "46220af0f599df785ba9d3bcc3f5fe28a752a3f319f64582502cf465641a5a34",
+  "rawBytes": 2146447
+}

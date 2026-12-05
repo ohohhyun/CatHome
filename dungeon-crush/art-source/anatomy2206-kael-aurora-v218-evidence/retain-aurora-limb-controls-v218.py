@@ -1,0 +1,18 @@
+from pathlib import Path
+from PIL import Image
+import json,hashlib,os
+B=Path('/workspace/work/polish2206');R=Path('/workspace/work/CatHome/dungeon-crush');sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest();j=json.load(open(B/'v218-limb-identity-reviewed.json'));assert j['passed']and not j['sourceAnatomyApproved'];audit=json.load(open(B/'v212-full-source-audit.json'));selected=json.load(open(B/'v211-selected-models.json'));byraw={e['model']['models'][0]['rawSha256']:e for e in selected};samples=[];guards={}
+for row in j['samples']:
+ raw=row['rawSha256'];item=byraw[raw];m=item['model'];mod=audit['models'][raw]
+ if raw not in guards:
+  contact=next(c for c in audit['sourceContacts']if c['rows'][0]['rawSha256']==raw);g=contact['rows'][mod['guardSourceFrame']];f=m['frames'][g['sourceFrame']];x,y,w,h=f['rect'];im=Image.open(m['source']).convert('RGBA').crop((x,y,x+w,y+h));dest=R/f'art-source/anatomy2206-calibration-probes/kael-aurora-limb-v218-{raw[:12]}-{g["rawIndex"]}.png';dest.parent.mkdir(exist_ok=True);im.save(dest);assert hashlib.sha256(im.tobytes()).hexdigest()==g['proposedBootProof']['sourceCellPixelSha256'];guards[raw]=dict(file=str(dest.relative_to(R)),sha256=sha(dest),rawSha256=raw,rawIndex=g['rawIndex'],sourceCellPixelSha256=hashlib.sha256(im.tobytes()).hexdigest(),sole=g['sole'],eye=g['eye'],selection='Highest face-confidence own independent upright source guard chosen beforeheadmetrics. NativePNG exactly matches own packed guard cell; no actionpose/facefitting.',guardConfidence=mod['guardConfidence'])
+ src=Path(row['file']);dest=R/f'tests/fixtures/anatomy2206/gait-kael-aurora-{row["kind"]}-v218-{row["phase"]}.png'
+ if not dest.exists():os.link(src,dest)
+ assert sha(src)==sha(dest);rawfile=R/'art-source/anatomy2206/incomplete-action-sources'/Path(item['part']['path']).name;assert sha(rawfile)==raw
+ samples.append(dict(file=str(dest.relative_to(R)),sha256=sha(dest),rawFile=str(rawfile.relative_to(R)),rawSha256=raw,rawIndex=row['rawIndex'],phase=row['phase'],width=row['width'],height=row['height'],reference=row['reference'],densityEvidence=guards[raw],review=row['review'],scope='Leg identity only; not whole motion/anatomy or release approval.'))
+p=R/'tests/fixtures/anatomy2206/gait-leg-contact-controls.json';c=json.load(open(p));walk=[s for s in samples if s['file'].find('-walk-')>=0];run=[s for s in samples if s['file'].find('-run-')>=0];assert len(walk)==len(run)==8
+for bank,ss in [('walk',walk),('run',run)]:
+ name=f'kael-aurora-current-{bank}-contacts-v218';assert not any(q['id']==name for q in c['cases']);c['cases'].append(dict(id=name,expectedAccept=True,samples=[ss[0],ss[4]]))
+name='kael-aurora-current-run-eight-limbs-v218';assert not any(q['id']==name for q in c['runningCycles']);c['runningCycles'].append(dict(id=name,expectedAccept=True,samples=run))
+c.setdefault('walkingCycles',[]).append(dict(id='kael-aurora-low-knee-walk-eight-limbs-v218',expectedAccept=True,samples=walk,scope='Same eightphase limb-order/load predicate; this does not assert walking flight, stride or whole-anatomy acceptance.'))
+p.write_text(json.dumps(c,ensure_ascii=False,indent=2)+'\n');p=R/'tests/gait-leg-source-controls.cjs';s=p.read_text();assert 'for(const spec of controls.runningCycles)'in s;s=s.replace('for(const spec of controls.runningCycles)','for(const spec of [...controls.runningCycles,...(controls.walkingCycles||[])])').replace('PASS: all8 native running limb identities','PASS: all8 native walking/running limb identities');p.write_text(s);print('Retained16actualnative limb controls and4independent own source guards; existing invalid/stale/cycle controls preserved, no predicates relaxed.')

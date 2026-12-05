@@ -1,0 +1,40 @@
+{
+  "id": "kael-aurora-run-first-native-v177",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 1177,
+  "targetAsset": "kael-aurora-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-579a8764-78aa-49dd-ba0d-d080c633ec30.png",
+  "approved": false,
+  "rejected": false,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-6f4634af-031b-4149-ac2e-292c3381fd5d.png",
+      "sha256": "427cf46024f168a16f1b9ac1996bd533e1e6fd7e87a45166a726a73874988142"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+      "sha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07"
+    }
+  ],
+  "generationInputs": "Exactly2actualimage inputs listedbySHA.",
+  "repairReason": "Unify current new combat159/168/170/166 adult body/material/physicalheight with idle/hurt/landing/down/jump/dash/walk/run. Exact sourceparts only; leg-depth/boots/eyes/body/head/edges/actual continuous state/rendering review pending. No production approval.",
+  "rawSha256": "cf55ff4903ade71df9a74d4e6c120537b97649e3bf995b8369a89bda37a644e4",
+  "rawBytes": 2119102
+}

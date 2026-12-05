@@ -1,0 +1,36 @@
+{
+  "id": "kael-aurora-walk-first-native-v210",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 1210,
+  "targetAsset": "kael-aurora-locomotion",
+  "offset": 0,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-bafb783a-d4dd-4966-b0da-398c58677ae8.png",
+  "approved": false,
+  "rejected": false,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-82c9ca86-be53-4294-b320-574d01246f3d.png",
+      "sha256": "46220af0f599df785ba9d3bcc3f5fe28a752a3f319f64582502cf465641a5a34"
+    }
+  ],
+  "generationInputs": "Exactly 1 actual image inputs listed by SHA.",
+  "repairReason": "Alpha/matte cleanup and consistent dark farforward leg in208topright/bottomleft; keep low-knee walking geometry, upperbody adult smallhead, two uprightguards. Allsource/units/edges/realgait acceptance pending.",
+  "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+  "rawBytes": 2037633
+}

@@ -1,0 +1,40 @@
+{
+  "id": "kael-aurora-walk-opposite-native-v209",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 1209,
+  "targetAsset": "kael-aurora-locomotion",
+  "offset": 4,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-5aa85bdb-1922-452e-ac04-6652eaf9428a.png",
+  "approved": false,
+  "rejected": false,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-5c60ef35-6916-4b3f-a6b9-4211f7b1dd21.png",
+      "sha256": "f669e83f9f71506f1b6546fdd2404b2a5cc5853e6ad85928be0d88d2679e36d9"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-ad953334-cb82-42e9-8aeb-3941af007b20.png",
+      "sha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb"
+    }
+  ],
+  "generationInputs": "Exactly 2 actual image inputs listed by SHA.",
+  "repairReason": "Natural low-knee opposite walking half, farleft leg contact/support then nearbright recovery, coherent darkfar lighting. Target176 plus197 leglightingreference only. Allsource/units/alpha/realcontinuousgait acceptance pending.",
+  "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+  "rawBytes": 2013297
+}

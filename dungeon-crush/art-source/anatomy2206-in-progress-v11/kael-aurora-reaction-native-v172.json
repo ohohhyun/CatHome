@@ -1,0 +1,42 @@
+{
+  "id": "kael-aurora-reaction-native-v172",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 1172,
+  "targetAsset": "kael-aurora-movement",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-2ab65649-4a12-46e4-ac2a-523b66757f3d.png",
+  "approved": false,
+  "rejected": false,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+      "sha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07"
+    }
+  ],
+  "generationInputs": "Exactly1actualimage inputs listedbySHA.",
+  "repairReason": "Unify current new combat159/168/170/166 adult body/material/physicalheight with idle/hurt/landing/down/jump/dash/walk/run. Exact sourceparts only; leg-depth/boots/eyes/body/head/edges/actual continuous state/rendering review pending. No production approval.",
+  "rawSha256": "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73",
+  "rawBytes": 2215054
+}

@@ -1,0 +1,40 @@
+{
+  "id": "kael-aurora-run-first-native-v200",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 1200,
+  "targetAsset": "kael-aurora-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-021feaad-956e-40c2-aa39-fbb0c05247cc.png",
+  "approved": false,
+  "rejected": false,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-579a8764-78aa-49dd-ba0d-d080c633ec30.png",
+      "sha256": "cf55ff4903ade71df9a74d4e6c120537b97649e3bf995b8369a89bda37a644e4"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-ad953334-cb82-42e9-8aeb-3941af007b20.png",
+      "sha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb"
+    }
+  ],
+  "generationInputs": "Exactly 2 actual image inputs: original177 target and197 opposite-half shading reference, listed by SHA.",
+  "repairReason": "Following197 opposite-half correction, first177 half also needs explicit persistent near/far leg depth: bright near leg supports phases0/1 then trails2/3 while dark far leg recovers/extends forward. Exact two input images retained. New200 unapproved pending native depth/geometry/guards/alpha and continuous actual game review.",
+  "rawSha256": "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989",
+  "rawBytes": 2241006
+}

@@ -1,0 +1,36 @@
+{
+  "id": "kael-aurora-run-opposite-native-v197",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 1197,
+  "targetAsset": "kael-aurora-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-ad953334-cb82-42e9-8aeb-3941af007b20.png",
+  "approved": false,
+  "rejected": false,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-36b323ec-2344-4bb4-913f-85faf73aa9a4.png",
+      "sha256": "3908c274cf42ff9878eb514e7aa4d249a64110f4dd352fbdb5cf133b4e4fc4c3"
+    }
+  ],
+  "generationInputs": "Exactly 1 actual image input listed by SHA.",
+  "repairReason": "V193 actual full-cycle video and V196 native eight-leg sequence left near/far armoured leg identity visually ambiguous across halfcycles. Request explicit far-leg contact/stance then near-leg recovery; coherent occlusion at hip and natural cooler/darker far-leg shading. Existing181 not automatically rejected; new197 remains unapproved pending phase-depth, strict alpha, head/torso/guards, actual rendering.",
+  "rawSha256": "60928dbade489e8d66954a27a1010579ff02dca9489165a63f3a776859654dfb",
+  "rawBytes": 2138160
+}
