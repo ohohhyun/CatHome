@@ -1,0 +1,4 @@
+qa-aurora171-face-old-canonical manual 8 of 33
+qa-aurora171-face-new-source-continuity manual 2 of 33
+qa-aurora171-face-old-canonical [('reaction', 0, 1.0, 1.0), ('combo0', 0, 0.95, 0.6394), ('combo0', 7, 0.9, 0.6997), ('combo1', 0, 0.9, 0.6745), ('combo1', 7, 1.0, 0.6826), ('combo2', 0, 0.95, 0.6923), ('combo2', 7, 0.9, 0.6708), ('cast', 0, 0.9, 0.6872), ('cast', 7, 0.9, 0.6891)]
+qa-aurora171-face-new-source-continuity [('reaction', 0, 1.0, 1.0), ('combo0', 0, 1.0, 1.0), ('combo0', 7, 0.95, 0.7115), ('combo1', 0, 1.1, 0.7953), ('combo1', 7, 1.1, 0.7899), ('combo2', 0, 1.05, 0.7623), ('combo2', 7, 1.05, 0.8494), ('cast', 0, 1.05, 0.7669), ('cast', 7, 1.05, 0.7595)]

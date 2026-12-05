@@ -1,0 +1,34 @@
+{
+  "id": "kael-aurora-combat-action3-native-v166",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 1166,
+  "targetAsset": "kael-aurora-combat",
+  "offset": 24,
+  "standingProbeIndices": [
+    0,
+    7
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-caa67796-4936-4efa-86ba-08895dca2dc8.png",
+  "approved": false,
+  "rejected": false,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-a43a1f08-00cd-4b1f-a98f-a1ae2d7f49f4.png",
+      "sha256": "775a927e2c46f3d02df7d99f360d18efeac1533ff803b51a14d21318f798d7e3"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+      "sha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07"
+    }
+  ],
+  "generationInputs": "Exactly2image inputs listed bySHA in actualImageInputs.",
+  "repairReason": "Native/DPR2 actual source revealed fuzzy pale edge around halo/hair/feathers/body. Imagegen cleanup requested unchanged8action poses/anatomy and clean159alpha as second reference. Fresh source anatomy/contacts/edges/actualrenders pending.",
+  "rawSha256": "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7",
+  "rawBytes": 2361067
+}

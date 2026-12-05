@@ -1,0 +1,1341 @@
+{
+  "algorithmVersion": 5,
+  "signature": "f920adff37b130fa1017fd5755fe205314f79902cf72ab313bbca06d1e50b7f2",
+  "id": "qa-kael-aurora-combat-v171",
+  "kind": "combat",
+  "basic": false,
+  "columns": 4,
+  "rows": 8,
+  "rawPath": "/workspace/generated_images/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+  "models": [
+    {
+      "rawSha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07",
+      "rawPath": "/workspace/generated_images/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+      "kind": "combat-part",
+      "basic": false,
+      "columns": 4,
+      "rows": 2,
+      "uniformResolutionScale": 1,
+      "mattePolicy": "color-aware-v2",
+      "standingProbeIndices": [
+        0,
+        7
+      ],
+      "componentOwnership": "nearest-whole-figure",
+      "probes": [
+        {
+          "index": 0,
+          "path": "/workspace/work/polish2206/packed-v4/probes/f2a1e99220eb-0-matte-v2.png",
+          "bbox": [
+            65,
+            17,
+            247,
+            447
+          ],
+          "padding": 10
+        },
+        {
+          "index": 7,
+          "path": "/workspace/work/polish2206/packed-v4/probes/f2a1e99220eb-7-matte-v2.png",
+          "bbox": [
+            1228,
+            536,
+            243,
+            441
+          ],
+          "padding": 10
+        }
+      ]
+    },
+    {
+      "rawSha256": "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e",
+      "rawPath": "/workspace/generated_images/exec-bc7d94cf-f611-4b1a-857f-750deb8d1aaf.png",
+      "kind": "combat-part",
+      "basic": false,
+      "columns": 4,
+      "rows": 2,
+      "uniformResolutionScale": 1,
+      "mattePolicy": "color-aware-v2",
+      "standingProbeIndices": [
+        0,
+        7
+      ],
+      "componentOwnership": "nearest-whole-figure",
+      "probes": [
+        {
+          "index": 0,
+          "path": "/workspace/work/polish2206/packed-v4/probes/4018ad252231-0-matte-v2.png",
+          "bbox": [
+            62,
+            16,
+            253,
+            448
+          ],
+          "padding": 10
+        },
+        {
+          "index": 7,
+          "path": "/workspace/work/polish2206/packed-v4/probes/4018ad252231-7-matte-v2.png",
+          "bbox": [
+            1209,
+            535,
+            249,
+            442
+          ],
+          "padding": 10
+        }
+      ]
+    },
+    {
+      "rawSha256": "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9",
+      "rawPath": "/workspace/generated_images/exec-d4829c85-195f-48d7-8389-0c8ec21022ff.png",
+      "kind": "combat-part",
+      "basic": false,
+      "columns": 4,
+      "rows": 2,
+      "uniformResolutionScale": 1,
+      "mattePolicy": "color-aware-v2",
+      "standingProbeIndices": [
+        0,
+        7
+      ],
+      "componentOwnership": "nearest-whole-figure",
+      "probes": [
+        {
+          "index": 0,
+          "path": "/workspace/work/polish2206/packed-v4/probes/318e54647e7d-0-matte-v2.png",
+          "bbox": [
+            73,
+            36,
+            231,
+            434
+          ],
+          "padding": 10
+        },
+        {
+          "index": 7,
+          "path": "/workspace/work/polish2206/packed-v4/probes/318e54647e7d-7-matte-v2.png",
+          "bbox": [
+            1208,
+            533,
+            237,
+            427
+          ],
+          "padding": 10
+        }
+      ]
+    },
+    {
+      "rawSha256": "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7",
+      "rawPath": "/workspace/generated_images/exec-caa67796-4936-4efa-86ba-08895dca2dc8.png",
+      "kind": "combat-part",
+      "basic": false,
+      "columns": 4,
+      "rows": 2,
+      "uniformResolutionScale": 1,
+      "mattePolicy": "color-aware-v2",
+      "standingProbeIndices": [
+        0,
+        7
+      ],
+      "componentOwnership": "nearest-whole-figure",
+      "probes": [
+        {
+          "index": 0,
+          "path": "/workspace/work/polish2206/packed-v4/probes/fcebd9275484-0-matte-v2.png",
+          "bbox": [
+            63,
+            15,
+            245,
+            452
+          ],
+          "padding": 10
+        },
+        {
+          "index": 7,
+          "path": "/workspace/work/polish2206/packed-v4/probes/fcebd9275484-7-matte-v2.png",
+          "bbox": [
+            1182,
+            527,
+            245,
+            452
+          ],
+          "padding": 10
+        }
+      ]
+    }
+  ],
+  "reports": {
+    "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07": {
+      "missing": [],
+      "suspicious": [],
+      "backgroundExtracted": false,
+      "mainCount": 8,
+      "rawWidth": 1536,
+      "rawHeight": 1024,
+      "componentOwnership": "nearest-whole-figure",
+      "uniformResolutionScale": 1,
+      "mattePolicy": "color-aware-v2"
+    },
+    "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e": {
+      "missing": [],
+      "suspicious": [],
+      "backgroundExtracted": false,
+      "mainCount": 8,
+      "rawWidth": 1536,
+      "rawHeight": 1024,
+      "componentOwnership": "nearest-whole-figure",
+      "uniformResolutionScale": 1,
+      "mattePolicy": "color-aware-v2"
+    },
+    "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9": {
+      "missing": [],
+      "suspicious": [],
+      "backgroundExtracted": false,
+      "mainCount": 8,
+      "rawWidth": 1536,
+      "rawHeight": 1024,
+      "componentOwnership": "nearest-whole-figure",
+      "uniformResolutionScale": 1,
+      "mattePolicy": "color-aware-v2"
+    },
+    "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7": {
+      "missing": [],
+      "suspicious": [],
+      "backgroundExtracted": false,
+      "mainCount": 8,
+      "rawWidth": 1536,
+      "rawHeight": 1024,
+      "componentOwnership": "nearest-whole-figure",
+      "uniformResolutionScale": 1,
+      "mattePolicy": "color-aware-v2"
+    }
+  },
+  "source": "/workspace/work/polish2206/packed-v4/qa-kael-aurora-combat-v171.png",
+  "requiresReview": [],
+  "width": 1604,
+  "height": 3880,
+  "sha256": "49887363092c7ae506ba112cc5d6c47bcd6083ff65773a7c8d7a2ecf03fa5c08",
+  "frames": [
+    {
+      "index": 0,
+      "rect": [
+        0,
+        0,
+        267,
+        467
+      ],
+      "bounds": [
+        18,
+        18,
+        256,
+        457
+      ],
+      "translation": [
+        -55,
+        -7
+      ],
+      "rawSha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07",
+      "rawIndex": 0,
+      "sourceJob": "kael-aurora-combat-action0-native-v159",
+      "nativeBBox": [
+        65,
+        17,
+        247,
+        447
+      ],
+      "nominalOrigin": [
+        0,
+        0
+      ],
+      "bodyEdge": false,
+      "component": 7,
+      "componentArea": 41476
+    },
+    {
+      "index": 1,
+      "rect": [
+        401,
+        0,
+        299,
+        460
+      ],
+      "bounds": [
+        12,
+        15,
+        288,
+        450
+      ],
+      "translation": [
+        -33,
+        -13
+      ],
+      "rawSha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07",
+      "rawIndex": 1,
+      "sourceJob": "kael-aurora-combat-action0-native-v159",
+      "nativeBBox": [
+        444,
+        23,
+        279,
+        440
+      ],
+      "nominalOrigin": [
+        384,
+        0
+      ],
+      "bodyEdge": false,
+      "component": 4,
+      "componentArea": 42228
+    },
+    {
+      "index": 2,
+      "rect": [
+        802,
+        0,
+        294,
+        460
+      ],
+      "bounds": [
+        11,
+        15,
+        283,
+        449
+      ],
+      "translation": [
+        -3,
+        -14
+      ],
+      "rawSha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07",
+      "rawIndex": 2,
+      "sourceJob": "kael-aurora-combat-action0-native-v159",
+      "nativeBBox": [
+        815,
+        24,
+        274,
+        440
+      ],
+      "nominalOrigin": [
+        768,
+        0
+      ],
+      "bodyEdge": false,
+      "component": 5,
+      "componentArea": 44770
+    },
+    {
+      "index": 3,
+      "rect": [
+        1203,
+        0,
+        360,
+        460
+      ],
+      "bounds": [
+        13,
+        12,
+        349,
+        449
+      ],
+      "translation": [
+        33,
+        -13
+      ],
+      "rawSha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07",
+      "rawIndex": 3,
+      "sourceJob": "kael-aurora-combat-action0-native-v159",
+      "nativeBBox": [
+        1180,
+        23,
+        340,
+        440
+      ],
+      "nominalOrigin": [
+        1152,
+        0
+      ],
+      "bodyEdge": false,
+      "component": 24,
+      "componentArea": 44706
+    },
+    {
+      "index": 4,
+      "rect": [
+        0,
+        485,
+        401,
+        456
+      ],
+      "bounds": [
+        11,
+        11,
+        389,
+        446
+      ],
+      "translation": [
+        -32,
+        -39
+      ],
+      "rawSha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07",
+      "rawIndex": 4,
+      "sourceJob": "kael-aurora-combat-action0-native-v159",
+      "nativeBBox": [
+        42,
+        534,
+        381,
+        436
+      ],
+      "nominalOrigin": [
+        0,
+        512
+      ],
+      "bodyEdge": false,
+      "component": 25,
+      "componentArea": 46306
+    },
+    {
+      "index": 5,
+      "rect": [
+        401,
+        485,
+        381,
+        456
+      ],
+      "bounds": [
+        15,
+        15,
+        370,
+        445
+      ],
+      "translation": [
+        -25,
+        -41
+      ],
+      "rawSha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07",
+      "rawIndex": 5,
+      "sourceJob": "kael-aurora-combat-action0-native-v159",
+      "nativeBBox": [
+        436,
+        536,
+        361,
+        436
+      ],
+      "nominalOrigin": [
+        384,
+        512
+      ],
+      "bodyEdge": false,
+      "component": 26,
+      "componentArea": 46670
+    },
+    {
+      "index": 6,
+      "rect": [
+        802,
+        485,
+        291,
+        456
+      ],
+      "bounds": [
+        13,
+        21,
+        281,
+        446
+      ],
+      "translation": [
+        -14,
+        -45
+      ],
+      "rawSha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07",
+      "rawIndex": 6,
+      "sourceJob": "kael-aurora-combat-action0-native-v159",
+      "nativeBBox": [
+        826,
+        540,
+        271,
+        436
+      ],
+      "nominalOrigin": [
+        768,
+        512
+      ],
+      "bodyEdge": false,
+      "component": 31,
+      "componentArea": 44170
+    },
+    {
+      "index": 7,
+      "rect": [
+        1203,
+        485,
+        263,
+        461
+      ],
+      "bounds": [
+        13,
+        23,
+        252,
+        450
+      ],
+      "translation": [
+        -15,
+        -41
+      ],
+      "rawSha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07",
+      "rawIndex": 7,
+      "sourceJob": "kael-aurora-combat-action0-native-v159",
+      "nativeBBox": [
+        1228,
+        536,
+        243,
+        441
+      ],
+      "nominalOrigin": [
+        1152,
+        512
+      ],
+      "bodyEdge": false,
+      "component": 30,
+      "componentArea": 42067
+    },
+    {
+      "index": 8,
+      "rect": [
+        0,
+        970,
+        273,
+        468
+      ],
+      "bounds": [
+        11,
+        10,
+        262,
+        457
+      ],
+      "translation": [
+        -52,
+        964
+      ],
+      "rawSha256": "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e",
+      "rawIndex": 0,
+      "sourceJob": "kael-aurora-combat-action1-native-v168",
+      "nativeBBox": [
+        62,
+        16,
+        253,
+        448
+      ],
+      "nominalOrigin": [
+        0,
+        0
+      ],
+      "bodyEdge": false,
+      "component": 1,
+      "componentArea": 44063
+    },
+    {
+      "index": 9,
+      "rect": [
+        401,
+        970,
+        305,
+        434
+      ],
+      "bounds": [
+        11,
+        11,
+        294,
+        424
+      ],
+      "translation": [
+        -3,
+        931
+      ],
+      "rawSha256": "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e",
+      "rawIndex": 1,
+      "sourceJob": "kael-aurora-combat-action1-native-v168",
+      "nativeBBox": [
+        414,
+        49,
+        285,
+        414
+      ],
+      "nominalOrigin": [
+        384,
+        0
+      ],
+      "bodyEdge": false,
+      "component": 4,
+      "componentArea": 41562
+    },
+    {
+      "index": 10,
+      "rect": [
+        802,
+        970,
+        323,
+        399
+      ],
+      "bounds": [
+        15,
+        11,
+        312,
+        389
+      ],
+      "translation": [
+        25,
+        896
+      ],
+      "rawSha256": "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e",
+      "rawIndex": 2,
+      "sourceJob": "kael-aurora-combat-action1-native-v168",
+      "nativeBBox": [
+        787,
+        84,
+        303,
+        379
+      ],
+      "nominalOrigin": [
+        768,
+        0
+      ],
+      "bodyEdge": false,
+      "component": 12,
+      "componentArea": 41311
+    },
+    {
+      "index": 11,
+      "rect": [
+        1203,
+        970,
+        321,
+        423
+      ],
+      "bounds": [
+        11,
+        13,
+        311,
+        413
+      ],
+      "translation": [
+        30,
+        920
+      ],
+      "rawSha256": "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e",
+      "rawIndex": 3,
+      "sourceJob": "kael-aurora-combat-action1-native-v168",
+      "nativeBBox": [
+        1183,
+        60,
+        301,
+        403
+      ],
+      "nominalOrigin": [
+        1152,
+        0
+      ],
+      "bodyEdge": false,
+      "component": 5,
+      "componentArea": 39541
+    },
+    {
+      "index": 12,
+      "rect": [
+        0,
+        1455,
+        285,
+        485
+      ],
+      "bounds": [
+        12,
+        11,
+        275,
+        475
+      ],
+      "translation": [
+        -53,
+        951
+      ],
+      "rawSha256": "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e",
+      "rawIndex": 4,
+      "sourceJob": "kael-aurora-combat-action1-native-v168",
+      "nativeBBox": [
+        63,
+        514,
+        265,
+        465
+      ],
+      "nominalOrigin": [
+        0,
+        512
+      ],
+      "bodyEdge": false,
+      "component": 27,
+      "componentArea": 40835
+    },
+    {
+      "index": 13,
+      "rect": [
+        401,
+        1455,
+        299,
+        477
+      ],
+      "bounds": [
+        11,
+        11,
+        286,
+        467
+      ],
+      "translation": [
+        -41,
+        945
+      ],
+      "rawSha256": "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e",
+      "rawIndex": 5,
+      "sourceJob": "kael-aurora-combat-action1-native-v168",
+      "nativeBBox": [
+        452,
+        520,
+        279,
+        457
+      ],
+      "nominalOrigin": [
+        384,
+        512
+      ],
+      "bodyEdge": false,
+      "component": 28,
+      "componentArea": 42581
+    },
+    {
+      "index": 14,
+      "rect": [
+        802,
+        1455,
+        281,
+        462
+      ],
+      "bounds": [
+        10,
+        10,
+        270,
+        451
+      ],
+      "translation": [
+        -6,
+        928
+      ],
+      "rawSha256": "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e",
+      "rawIndex": 6,
+      "sourceJob": "kael-aurora-combat-action1-native-v168",
+      "nativeBBox": [
+        818,
+        537,
+        261,
+        442
+      ],
+      "nominalOrigin": [
+        768,
+        512
+      ],
+      "bodyEdge": false,
+      "component": 29,
+      "componentArea": 41931
+    },
+    {
+      "index": 15,
+      "rect": [
+        1203,
+        1455,
+        269,
+        462
+      ],
+      "bounds": [
+        11,
+        11,
+        258,
+        452
+      ],
+      "translation": [
+        4,
+        930
+      ],
+      "rawSha256": "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e",
+      "rawIndex": 7,
+      "sourceJob": "kael-aurora-combat-action1-native-v168",
+      "nativeBBox": [
+        1209,
+        535,
+        249,
+        442
+      ],
+      "nominalOrigin": [
+        1152,
+        512
+      ],
+      "bodyEdge": false,
+      "component": 30,
+      "componentArea": 42929
+    },
+    {
+      "index": 16,
+      "rect": [
+        0,
+        1940,
+        251,
+        454
+      ],
+      "bounds": [
+        15,
+        13,
+        241,
+        444
+      ],
+      "translation": [
+        -63,
+        1914
+      ],
+      "rawSha256": "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9",
+      "rawIndex": 0,
+      "sourceJob": "kael-aurora-combat-action2-native-v170",
+      "nativeBBox": [
+        73,
+        36,
+        231,
+        434
+      ],
+      "nominalOrigin": [
+        0,
+        0
+      ],
+      "bodyEdge": false,
+      "component": 2,
+      "componentArea": 39099
+    },
+    {
+      "index": 17,
+      "rect": [
+        401,
+        1940,
+        241,
+        471
+      ],
+      "bounds": [
+        11,
+        10,
+        230,
+        460
+      ],
+      "translation": [
+        -36,
+        1931
+      ],
+      "rawSha256": "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9",
+      "rawIndex": 1,
+      "sourceJob": "kael-aurora-combat-action2-native-v170",
+      "nativeBBox": [
+        447,
+        19,
+        221,
+        451
+      ],
+      "nominalOrigin": [
+        384,
+        0
+      ],
+      "bodyEdge": false,
+      "component": 1,
+      "componentArea": 38079
+    },
+    {
+      "index": 18,
+      "rect": [
+        802,
+        1940,
+        306,
+        451
+      ],
+      "bounds": [
+        11,
+        11,
+        296,
+        440
+      ],
+      "translation": [
+        32,
+        1912
+      ],
+      "rawSha256": "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9",
+      "rawIndex": 2,
+      "sourceJob": "kael-aurora-combat-action2-native-v170",
+      "nativeBBox": [
+        780,
+        38,
+        286,
+        431
+      ],
+      "nominalOrigin": [
+        768,
+        0
+      ],
+      "bodyEdge": false,
+      "component": 3,
+      "componentArea": 42214
+    },
+    {
+      "index": 19,
+      "rect": [
+        1203,
+        1940,
+        357,
+        431
+      ],
+      "bounds": [
+        13,
+        10,
+        347,
+        421
+      ],
+      "translation": [
+        49,
+        1898
+      ],
+      "rawSha256": "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9",
+      "rawIndex": 3,
+      "sourceJob": "kael-aurora-combat-action2-native-v170",
+      "nativeBBox": [
+        1164,
+        52,
+        337,
+        411
+      ],
+      "nominalOrigin": [
+        1152,
+        0
+      ],
+      "bodyEdge": false,
+      "component": 5,
+      "componentArea": 42418
+    },
+    {
+      "index": 20,
+      "rect": [
+        0,
+        2425,
+        336,
+        418
+      ],
+      "bounds": [
+        11,
+        13,
+        326,
+        407
+      ],
+      "translation": [
+        -23,
+        1879
+      ],
+      "rawSha256": "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9",
+      "rawIndex": 4,
+      "sourceJob": "kael-aurora-combat-action2-native-v170",
+      "nativeBBox": [
+        33,
+        556,
+        316,
+        398
+      ],
+      "nominalOrigin": [
+        0,
+        512
+      ],
+      "bodyEdge": false,
+      "component": 33,
+      "componentArea": 40397
+    },
+    {
+      "index": 21,
+      "rect": [
+        401,
+        2425,
+        340,
+        431
+      ],
+      "bounds": [
+        17,
+        11,
+        329,
+        420
+      ],
+      "translation": [
+        -12,
+        1890
+      ],
+      "rawSha256": "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9",
+      "rawIndex": 5,
+      "sourceJob": "kael-aurora-combat-action2-native-v170",
+      "nativeBBox": [
+        423,
+        545,
+        320,
+        411
+      ],
+      "nominalOrigin": [
+        384,
+        512
+      ],
+      "bodyEdge": false,
+      "component": 30,
+      "componentArea": 41065
+    },
+    {
+      "index": 22,
+      "rect": [
+        802,
+        2425,
+        287,
+        441
+      ],
+      "bounds": [
+        14,
+        13,
+        277,
+        431
+      ],
+      "translation": [
+        -8,
+        1897
+      ],
+      "rawSha256": "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9",
+      "rawIndex": 6,
+      "sourceJob": "kael-aurora-combat-action2-native-v170",
+      "nativeBBox": [
+        820,
+        538,
+        267,
+        421
+      ],
+      "nominalOrigin": [
+        768,
+        512
+      ],
+      "bodyEdge": false,
+      "component": 29,
+      "componentArea": 40468
+    },
+    {
+      "index": 23,
+      "rect": [
+        1203,
+        2425,
+        257,
+        447
+      ],
+      "bounds": [
+        17,
+        10,
+        247,
+        437
+      ],
+      "translation": [
+        5,
+        1902
+      ],
+      "rawSha256": "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9",
+      "rawIndex": 7,
+      "sourceJob": "kael-aurora-combat-action2-native-v170",
+      "nativeBBox": [
+        1208,
+        533,
+        237,
+        427
+      ],
+      "nominalOrigin": [
+        1152,
+        512
+      ],
+      "bodyEdge": false,
+      "component": 35,
+      "componentArea": 38408
+    },
+    {
+      "index": 24,
+      "rect": [
+        0,
+        2910,
+        265,
+        472
+      ],
+      "bounds": [
+        11,
+        13,
+        254,
+        462
+      ],
+      "translation": [
+        -53,
+        2905
+      ],
+      "rawSha256": "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7",
+      "rawIndex": 0,
+      "sourceJob": "kael-aurora-combat-action3-native-v166",
+      "nativeBBox": [
+        63,
+        15,
+        245,
+        452
+      ],
+      "nominalOrigin": [
+        0,
+        0
+      ],
+      "bodyEdge": false,
+      "component": 3,
+      "componentArea": 43687
+    },
+    {
+      "index": 25,
+      "rect": [
+        401,
+        2910,
+        242,
+        472
+      ],
+      "bounds": [
+        13,
+        10,
+        232,
+        462
+      ],
+      "translation": [
+        -32,
+        2905
+      ],
+      "rawSha256": "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7",
+      "rawIndex": 1,
+      "sourceJob": "kael-aurora-combat-action3-native-v166",
+      "nativeBBox": [
+        443,
+        15,
+        222,
+        452
+      ],
+      "nominalOrigin": [
+        384,
+        0
+      ],
+      "bodyEdge": false,
+      "component": 10,
+      "componentArea": 42494
+    },
+    {
+      "index": 26,
+      "rect": [
+        802,
+        2910,
+        244,
+        472
+      ],
+      "bounds": [
+        12,
+        12,
+        233,
+        462
+      ],
+      "translation": [
+        -2,
+        2905
+      ],
+      "rawSha256": "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7",
+      "rawIndex": 2,
+      "sourceJob": "kael-aurora-combat-action3-native-v166",
+      "nativeBBox": [
+        814,
+        15,
+        224,
+        452
+      ],
+      "nominalOrigin": [
+        768,
+        0
+      ],
+      "bodyEdge": false,
+      "component": 4,
+      "componentArea": 43428
+    },
+    {
+      "index": 27,
+      "rect": [
+        1203,
+        2910,
+        269,
+        472
+      ],
+      "bounds": [
+        13,
+        10,
+        259,
+        462
+      ],
+      "translation": [
+        31,
+        2905
+      ],
+      "rawSha256": "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7",
+      "rawIndex": 3,
+      "sourceJob": "kael-aurora-combat-action3-native-v166",
+      "nativeBBox": [
+        1182,
+        15,
+        249,
+        452
+      ],
+      "nominalOrigin": [
+        1152,
+        0
+      ],
+      "bodyEdge": false,
+      "component": 11,
+      "componentArea": 44322
+    },
+    {
+      "index": 28,
+      "rect": [
+        0,
+        3395,
+        304,
+        471
+      ],
+      "bounds": [
+        13,
+        14,
+        293,
+        461
+      ],
+      "translation": [
+        -42,
+        2877
+      ],
+      "rawSha256": "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7",
+      "rawIndex": 4,
+      "sourceJob": "kael-aurora-combat-action3-native-v166",
+      "nativeBBox": [
+        52,
+        528,
+        284,
+        451
+      ],
+      "nominalOrigin": [
+        0,
+        512
+      ],
+      "bodyEdge": false,
+      "component": 33,
+      "componentArea": 47436
+    },
+    {
+      "index": 29,
+      "rect": [
+        401,
+        3395,
+        306,
+        472
+      ],
+      "bounds": [
+        10,
+        12,
+        296,
+        462
+      ],
+      "translation": [
+        -23,
+        2878
+      ],
+      "rawSha256": "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7",
+      "rawIndex": 5,
+      "sourceJob": "kael-aurora-combat-action3-native-v166",
+      "nativeBBox": [
+        434,
+        527,
+        286,
+        452
+      ],
+      "nominalOrigin": [
+        384,
+        512
+      ],
+      "bodyEdge": false,
+      "component": 34,
+      "componentArea": 50349
+    },
+    {
+      "index": 30,
+      "rect": [
+        802,
+        3395,
+        283,
+        473
+      ],
+      "bounds": [
+        12,
+        13,
+        273,
+        462
+      ],
+      "translation": [
+        0,
+        2879
+      ],
+      "rawSha256": "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7",
+      "rawIndex": 6,
+      "sourceJob": "kael-aurora-combat-action3-native-v166",
+      "nativeBBox": [
+        812,
+        526,
+        263,
+        453
+      ],
+      "nominalOrigin": [
+        768,
+        512
+      ],
+      "bodyEdge": false,
+      "component": 31,
+      "componentArea": 44529
+    },
+    {
+      "index": 31,
+      "rect": [
+        1203,
+        3395,
+        265,
+        472
+      ],
+      "bounds": [
+        12,
+        11,
+        254,
+        462
+      ],
+      "translation": [
+        31,
+        2878
+      ],
+      "rawSha256": "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7",
+      "rawIndex": 7,
+      "sourceJob": "kael-aurora-combat-action3-native-v166",
+      "nativeBBox": [
+        1182,
+        527,
+        245,
+        452
+      ],
+      "nominalOrigin": [
+        1152,
+        512
+      ],
+      "bodyEdge": false,
+      "component": 32,
+      "componentArea": 43609
+    }
+  ]
+}

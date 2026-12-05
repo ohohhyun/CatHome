@@ -1,0 +1,30 @@
+{
+  "id": "kael-aurora-combat-action0-native-v158",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 1000,
+  "targetAsset": "kael-aurora-combat",
+  "offset": 0,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-ea899da5-e45e-4fcb-8280-6d7cf531b187.png",
+  "approved": false,
+  "rejected": true,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-aurora-neutral-v158.png",
+      "sha256": "d8bca2eeda083c475470fce50a27bd15c01d27c0642603f268c626122a50c5cb"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-a3f46dab-b5ac-4fda-884d-0fbf63bb35ad.png",
+      "sha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18"
+    }
+  ],
+  "generationInputs": "Exactly2images listed bySHA in actualImageInputs.",
+  "rejectionReason": "Native dark composite shows faint surrounding bloom; highest halo spike touches top edge and clear cell padding insufficient. Initial raw unpremultiplied RGB display exaggerated colored matte; dark composite used for actual visual finding. Not packed or integrated.",
+  "rawSha256": "3642e39eaab8b3377e617fe8ee636b45e158e3dfe114ffc963e35ba37a72c455",
+  "rawBytes": 2854053
+}

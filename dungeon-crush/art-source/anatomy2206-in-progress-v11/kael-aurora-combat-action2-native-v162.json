@@ -1,0 +1,30 @@
+{
+  "id": "kael-aurora-combat-action2-native-v162",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 1162,
+  "targetAsset": "kael-aurora-combat",
+  "offset": 16,
+  "standingProbeIndices": [
+    0,
+    7
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-9e849e60-a9a8-451c-81f2-cc90cf076012.png",
+  "approved": false,
+  "rejected": false,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-ca630d29-fc10-47ff-8820-963fdea082d0.png",
+      "sha256": "634a13840884d1e5c6de09db5aabfad3ec761d33a100b7526f6b0b82a0ac56f5"
+    }
+  ],
+  "generationInputs": "Exactly1actual image inputs listed bySHA.",
+  "repairReason": "Repair clipped overheadsword from161; physicalbody/guards must be independently measured. Same actual downwardslam poses.",
+  "rawSha256": "eb03303121888da3d119b44529d593a6090d6041e1983417f1451eeee1f7acf3",
+  "rawBytes": 2350468
+}

@@ -1,0 +1,390 @@
+{
+  "approved": false,
+  "productionIntegrated": false,
+  "releaseApproved": false,
+  "updatedAt": "2026-12-05T05:02:43.842204+00:00",
+  "scope": "KaelAurora32 new combat candidate source poses only. Explicit4sourceparts159/168/170/166; isolated actual paid renderer with4response-only substitutions. No source-size fitting, no production runtime/file mutation, no wholeoutfit/source/native/release approval.",
+  "sourceRecords": {
+    "total": 288,
+    "uniqueOriginals": 285,
+    "rejectedRecords": 68,
+    "actualImageInputsRehashed": 216,
+    "allPublicSourcesMatchOriginalGeneratorPNGs": true
+  },
+  "selectedSources": [
+    {
+      "bank": "combo0",
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-combat-action0-native-v159.json",
+      "rawSha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07"
+    },
+    {
+      "bank": "combo1",
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-combat-action1-native-v168.json",
+      "rawSha256": "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e"
+    },
+    {
+      "bank": "combo2",
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-combat-action2-native-v170.json",
+      "rawSha256": "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9"
+    },
+    {
+      "bank": "cast",
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-combat-action3-native-v166.json",
+      "rawSha256": "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7"
+    }
+  ],
+  "packedSha256": "49887363092c7ae506ba112cc5d6c47bcd6083ff65773a7c8d7a2ecf03fa5c08",
+  "sourceGeometry": {
+    "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9": {
+      "reference": 410.33999609587045,
+      "guardFrame": 16,
+      "guardRawIndex": 0,
+      "guardConfidence": 0.9169403314590454,
+      "guardEye": [
+        144.43994903564453,
+        100.95281219482422
+      ],
+      "guardSole": 443,
+      "selectionRule": "HighestYuNet confidence actual upright endpoint0/7 before diagnostic, one unit for all8 poses, no anatomical fitting."
+    },
+    "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7": {
+      "reference": 442.1119867901734,
+      "guardFrame": 24,
+      "guardRawIndex": 0,
+      "guardConfidence": 0.9282433986663818,
+      "guardEye": [
+        152.18302154541016,
+        92.4686279296875
+      ],
+      "guardSole": 461,
+      "selectionRule": "HighestYuNet confidence actual upright endpoint0/7 before diagnostic, one unit for all8 poses, no anatomical fitting."
+    },
+    "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07": {
+      "reference": 439.3946088098892,
+      "guardFrame": 7,
+      "guardRawIndex": 7,
+      "guardConfidence": 0.9193682670593262,
+      "guardEye": [
+        146.8567123413086,
+        82.7337532043457
+      ],
+      "guardSole": 449,
+      "selectionRule": "HighestYuNet confidence actual upright endpoint0/7 before diagnostic, one unit for all8 poses, no anatomical fitting."
+    },
+    "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e": {
+      "reference": 432.6066348688732,
+      "guardFrame": 15,
+      "guardRawIndex": 7,
+      "guardConfidence": 0.9182760715484619,
+      "guardEye": [
+        153.88504791259766,
+        90.39200592041016
+      ],
+      "guardSole": 451,
+      "selectionRule": "HighestYuNet confidence actual upright endpoint0/7 before diagnostic, one unit for all8 poses, no anatomical fitting."
+    }
+  },
+  "nativeReview": {
+    "all32FiguresViewed": true,
+    "all32BootContactsViewed": true,
+    "allFourCurrentFixedPhysicalHeadPagesViewed": true,
+    "uppercutAndCastFringeBeforeAfterViewed": true,
+    "swordTipAndHaloSourcePaddingViewed": true,
+    "scope": "Visual inspection and geometric contact proposals. Whole anatomy/style/identity and transitions remain unapproved."
+  },
+  "headDiagnostic": {
+    "originalCanonicalSkullFlagsRetained": 32,
+    "newSourceContinuityFlagsRetained": 17,
+    "independentFaceDiagnosticFile": "art-source/anatomy2206-kael-aurora-v171-evidence/v171-independent-face-audit.json",
+    "noHighConfidenceNewContinuitySizeFailures": true,
+    "oldCanonicalSkullGateWasNotReplaced": true,
+    "manualAcceptanceGranted": false,
+    "downwardGuard0StillAtUpperBoundary": {
+      "scale": 1.1,
+      "confidence": 0.7653
+    },
+    "note": "170requested8percent smaller heads; its old-canonical guard0changed1.05->.975, but new-reference guard0still1.1 and remains pending visual acceptance. Do not claim all heads identical or automaticallyapproved."
+  },
+  "actualRendering": {
+    "passed": true,
+    "renders": 256,
+    "profiles": 4,
+    "directions": 2,
+    "oneOpaqueBody": true,
+    "immutableActor": true,
+    "fixedSourceDensity": true,
+    "noSkewOrBodyStretch": true,
+    "currentFourDPR2BoardsViewed": true,
+    "scope": "Response-intercepted candidate4banks, unchanged production paid renderer. Does not exercise store equip/allstates/native or certify anatomy."
+  },
+  "productionRegression": {
+    "passed": false,
+    "sourceControlsPassed": true,
+    "rejectedSourceExclusionsPassed": 68,
+    "nextFailure": "kael-aurora/combo0/0 skull1.175 confidence0.7832",
+    "runtimeRemainsV157": true
+  },
+  "remaining": [
+    "Formal source-bound disposition of original32uncertain skull rows and additional17continuity flags; downward guard0upper-boundary consistency.",
+    "Reaction/walk/run/jump/dash current-old vs new-combat anatomy/material/head consistency; source-specific physical roots and coherent continuous real motion.",
+    "Store equip/selection/town/dungeon/allstate transitions and four-person rendering; full outfit source/runtime approval.",
+    "Other35looks, remaining24HDselection sources, global74/native54to55/fullAPK/download and physicaldevices."
+  ],
+  "evidence": [
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/v171-source-records.json",
+      "sha256": "ceacb0f3741f4ec8539e5fbc0ec9cab2778cf11543448640a6972150819300db",
+      "bytes": 98590
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/v171-aurora-source-audit.json",
+      "sha256": "ed4f129035a5c430229521e0057988f62869bcdc48bf53bc125fdac2fb7bf1ce",
+      "bytes": 90470
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/v171-independent-face-audit.json",
+      "sha256": "b5cebecc0372e1c77d543d190716f1c46e0e2d867fb91ac14df912e1f9a8b48f",
+      "bytes": 15000
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/v171-independent-face-audit.log",
+      "sha256": "d31e29c02ca9cd36957b9b9055530ab4e268ea99b3e35f3be6878d3ad329acd0",
+      "bytes": 674
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/v171-actual-render.json",
+      "sha256": "4c70cd6858580145efa03d79f404ac3d1a883a06dc9364dc9ca29450814d2426",
+      "bytes": 346054
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/v171-actual-render.log",
+      "sha256": "505a5b0dc421a2df963e727e3efee74cc81dde42a00303eb4c1ccfdd66762a02",
+      "bytes": 155
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/v171-production-pixels.log",
+      "sha256": "e5214e992a95778a5fc872de14d7e304961f5195f1ac6bf486dfe48824857cca",
+      "bytes": 2661
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/v171-exact-visual-reuse.json",
+      "sha256": "61018a66a3fc31daaa26ce7e4968a4d4b84874bf976372d84cf28af79b41856c",
+      "bytes": 1198
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/v171-prepare.log",
+      "sha256": "9d9d32ea86db37728fba2f75c2ba295fa0ee2dd5ac0adf0817228dd56ecf11b6",
+      "bytes": 180
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/v171-annotations.log",
+      "sha256": "0085abeef98ce60f2c19811fbfd43e65843b09258a2eee5c557172f3b2748399",
+      "bytes": 4501
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/v171-source-audit.log",
+      "sha256": "11b9cd75e825769c8982ec651c9be30bc842682135ec91f75b28114a39331b85",
+      "bytes": 2171
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/v171-private-banks.json",
+      "sha256": "6da4fb216faa5fb37c6371cc0e94be74b012b4c0dace7460e6d76d9dc9303533",
+      "bytes": 10890
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/v171-private-premium.js",
+      "sha256": "b0f007c333e147ca3ea4c7dfc002d8cbd87fc06e7d45a0cec6600385bd2d77ec",
+      "bytes": 218695
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/prepare-aurora-action-v159.py",
+      "sha256": "064692225081b8f5058939a7408c4008ebadce895cb11b9bc96f1bfea99b0a87",
+      "bytes": 3398
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/audit-aurora-action-v159.py",
+      "sha256": "5ead048e7e2030f519ef2d73870b5307da81bdfaf3fe0e940f6e644d0a12fb2c",
+      "bytes": 3737
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/retain-aurora-combat-v160.py",
+      "sha256": "4316b468b0618cd16db613e58cd4e322eebbdbf28b7582475900ad144fb15dad",
+      "bytes": 3012
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/prepare-aurora-combat-v164.py",
+      "sha256": "554a455d4ea82f06420e3a339005421f9646d65f36692c492a856daae07e6b98",
+      "bytes": 3315
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/prepare-aurora-combat-v167.py",
+      "sha256": "1f018d17d0923d89b806f75b0aae8e84bab85723717b1a8b0ef4b38cab45995f",
+      "bytes": 3893
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/prepare-aurora-combat-v169.py",
+      "sha256": "7b8203bfb54d60635d02c366795b82de2553234eb6e24d4bac7a1b3fc29002e6",
+      "bytes": 3310
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/prepare-aurora-combat-v171.py",
+      "sha256": "933aa644d96ce128abf43310be85d9e24d0853408bc7a4c996301ce260752e5f",
+      "bytes": 3354
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/audit-aurora-combat-v171.py",
+      "sha256": "0c9f27f51f469d1c96cc201e941539b7bf698020c45f96403ab449c3684a3bf8",
+      "bytes": 6115
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/audit-aurora-faces-v171.py",
+      "sha256": "eba8d1c486308e94c4db3b9553bc3812a1d48077ea0a6bf40b5529c5c8ed35b4",
+      "bytes": 1958
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/render-aurora-combat-v171.cjs",
+      "sha256": "0dffdf2a2996b0dad7d0725ae32a1cfe3160d1ad25f5711f850a7949f135ae15",
+      "bytes": 4512
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/v164-aurora-source-audit.json",
+      "sha256": "abd8af6ab505ef876da9737f183888fcb1e52e2506a821a26c3b04a9399b5cee",
+      "bytes": 90449
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/v164-actual-render.json",
+      "sha256": "ff3694fb3099d6b2090bbe2a25471155fc7da6299f69e93209f383a6b2023262",
+      "bytes": 345950
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/v164-actual-render.log",
+      "sha256": "505a5b0dc421a2df963e727e3efee74cc81dde42a00303eb4c1ccfdd66762a02",
+      "bytes": 155
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/v167-aurora-source-audit-final.log",
+      "sha256": "b3d510fb00cb4f14806211526fa99a1aad738476ae1c41393cd81ff3e94f2464",
+      "bytes": 2172
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/v167-actual-render.log",
+      "sha256": "505a5b0dc421a2df963e727e3efee74cc81dde42a00303eb4c1ccfdd66762a02",
+      "bytes": 155
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/candidate-packed-model.json",
+      "sha256": "eadf6458f0bfc10727061978a3674e2dfe6b618067bb430ac68a9ef34ae38904",
+      "bytes": 26089
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/candidate-annotations.json",
+      "sha256": "587f9075b03e947b15133ccf6d4a645b73e71174726bb3d4a3db69d76089b283",
+      "bytes": 79025
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/candidate-packed.png",
+      "sha256": "49887363092c7ae506ba112cc5d6c47bcd6083ff65773a7c8d7a2ecf03fa5c08",
+      "bytes": 7093543
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/action0-native.png",
+      "sha256": "575985740307bd8cbf575806bd705b9789866527bbb0ac84f4cd91559d3b9445",
+      "bytes": 977513
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/action1-native.png",
+      "sha256": "3c6e68c1db1e6aa1f7f8d68e0433163e2a0d238fc1eac475d0abe50bddb1afc8",
+      "bytes": 933984
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/action2-native.png",
+      "sha256": "fa92cf5f7069a06417ba01c809c43b5b07c1f397bc5f2887c46692add3e60cd2",
+      "bytes": 906907
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/action3-native.png",
+      "sha256": "4ee1c1e48909b4e53dca3aded05343710b1c68b40578bf329cb11d0209564f58",
+      "bytes": 994150
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/boots0-native.png",
+      "sha256": "9f685d5b8daacd37bc27a1cf181c74233ecb2def3c609bafec2ffdf18ecf32a5",
+      "bytes": 123132
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/boots1-native.png",
+      "sha256": "4bdce763c68acc3484f55a0865ba9d26bb2900386e6cefed671cfca012ab8961",
+      "bytes": 127869
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/boots2-native.png",
+      "sha256": "33be09c6c5f829291bf238382aaeaa39e24ecd715af692652e1c83320bf1b4f8",
+      "bytes": 131710
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/boots3-native.png",
+      "sha256": "3971f56929d0332b0787695cc6936db3dec56e56a29cb8136d43671bbee0fea5",
+      "bytes": 125930
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/head-pairs0.png",
+      "sha256": "4f6e6bd100069a01386c9aabc468d98d5203ec7dc70b919c1ab685d283f62f93",
+      "bytes": 433299
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/head-pairs1.png",
+      "sha256": "1064949dc824d1f31b5049f0415090dc36fcb22c7d000365ddce94e4e39acd96",
+      "bytes": 515474
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/head-pairs2.png",
+      "sha256": "d53e3b2cf5d815c9c41fdd8223de480646a4d3c9cf83d79118c3b3670cf3a56e",
+      "bytes": 480642
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/head-pairs3.png",
+      "sha256": "fecbac2ed6e00b1e485f4dd2ad9deda8cc2ced75872bb12966e9a7b7673d5ebd",
+      "bytes": 497335
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/combo0-desktop-dpr2.png",
+      "sha256": "9af73cd165a0a34c53f3289885bc6f5641d0bd2999c5708656421421e3c69764",
+      "bytes": 2570578
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/combo1-desktop-dpr2.png",
+      "sha256": "56bcf3d53222a65c92420d2c72d800b9ff365a7534def135c6e95ab11ef58797",
+      "bytes": 2563695
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/combo2-desktop-dpr2.png",
+      "sha256": "a27a7f79d1f6b6e8e193840bb4cbb37e5483c8278b1ab8f563a89f955224a75f",
+      "bytes": 2700369
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/cast-desktop-dpr2.png",
+      "sha256": "1ef81fa8f7f63aa69d4b72e002edd4f078ccf48eae45a9ac1238ce97d55d8e08",
+      "bytes": 2641145
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/old-canonical-head-pairs-0.png",
+      "sha256": "fb2e7a111cf42bd57ebcdc2e9fec27d766abc3cc57fcc7e343f856c387e986b7",
+      "bytes": 232519
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/old-canonical-head-pairs-1.png",
+      "sha256": "f909b5a40e90d329d5c7be2390d1f9c2d8c8ffa1f879606284c5a11376c52ecf",
+      "bytes": 229017
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/rejected-before-combo1-desktop-dpr2.png",
+      "sha256": "090485d78d196b8cd1cd6b2cabdc137641cb07e0f3cd2e1c30829982ac483f6e",
+      "bytes": 2540084
+    },
+    {
+      "file": "art-source/anatomy2206-kael-aurora-v171-evidence/rejected-before-cast-desktop-dpr2.png",
+      "sha256": "c855aa8a93059a8378d4b03f406fdece119b50fd2564a7bb50732a3a2b7d3883",
+      "bytes": 2819730
+    }
+  ]
+}

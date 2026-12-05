@@ -1,0 +1,39 @@
+{
+  "current4DPR2BoardsViewed": true,
+  "exactSourceCellsVersusV167": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "note": "Uppercut and downwardslash final native/boot/head/DPR2boards reviewed directly. No body source fitting; old original canonical uncertainflags retained.",
+  "visualReviewScope": "Final uppercut/downward/cast DPR2 boards inspected directly; combo0 exactly matches directly viewed164board. All current nativefigures/boots/fixedbodyheadpages viewed or exact same unchanged sourcecells. Rendering approval remains separate from anatomy/style/wholeoutfit approval.",
+  "exactEarlierCaptureComparisons": [
+    {
+      "bank": "combo0",
+      "sha256": "9af73cd165a0a34c53f3289885bc6f5641d0bd2999c5708656421421e3c69764",
+      "exactPNGBytes": true,
+      "earlierCaptureVersion": 164,
+      "earlierCaptureHadBeenViewedBeforeReuseProof": true
+    },
+    {
+      "bank": "cast",
+      "sha256": "1ef81fa8f7f63aa69d4b72e002edd4f078ccf48eae45a9ac1238ce97d55d8e08",
+      "exactPNGBytes": true,
+      "earlierCaptureVersion": 167,
+      "earlierCaptureHadBeenViewedBeforeReuseProof": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+from pathlib import Path
+from PIL import Image,ImageDraw
+import json,hashlib,shutil,importlib.util
+B=Path('/workspace/work/polish2206');R=Path('/workspace/work/CatHome/dungeon-crush');D=Path('/dev/shm/dungeon-crush-2206/v171-aurora-combat');D.mkdir(exist_ok=True);sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest();oldname='kael-aurora-combat-action2-native-v162';old=B/f'generation-{oldname}.json';before=json.load(open(old));raw=Path('/workspace/generated_images/exec-d4829c85-195f-48d7-8389-0c8ec21022ff.png');inp=Path(before['path']);q=dict(before,id='kael-aurora-combat-action2-native-v170',path=str(raw),preferred=1170,approved=False,rejected=False,notPacked=True,actualImageInputs=[dict(path=str(inp),sha256=sha(inp)),dict(path='/workspace/generated_images/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png',sha256=sha('/workspace/generated_images/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png'))],generationInputs='Exactly2actual image inputs listed bySHA.',repairReason='Actual fixedphysical source comparison shows162downwardslash head about10percent larger than159neutral. Imagegen requested8percent smaller skull/closehair/face centeredat eye, matureadultidentity, unchangedbody/limbs/weapon/halo/poses. Raw redraw only, no runtime anatomicalfitting. Fresh fixedphysical audit pending.');q.pop('rejectionReason',None);(B/f'generation-{q["id"]}.json').write_text(json.dumps(q,indent=2)+'\n');dest=R/'art-source/anatomy2206/incomplete-action-sources'/raw.name
+if not dest.exists():shutil.copyfile(raw,dest)
+assert sha(raw)==sha(dest);pub=dict(q,path=str(dest.relative_to(R)),rawSha256=sha(raw),rawBytes=raw.stat().st_size,actualImageInputs=[dict(path='art-source/anatomy2206/incomplete-action-sources/'+Path(i['path']).name,sha256=i['sha256'])for i in q['actualImageInputs']]);(R/f'art-source/anatomy2206-in-progress-v11/{q["id"]}.json').write_text(json.dumps(pub,indent=2)+'\n')
+#162remains unapproved historical candidate: no diagnostic threshold failed at high confidence;170is consistency polish.
+spec=importlib.util.spec_from_file_location('packer',B/'prepare-art-v4.py');p=importlib.util.module_from_spec(spec);spec.loader.exec_module(p);parts=[json.load(open(B/f'generation-kael-aurora-combat-action{action}-native-v{v}.json'))for action,v in[(0,159),(1,168),(2,170),(3,166)]];base=dict(id='qa-kael-aurora-combat-v171',path=parts[0]['path'],kind='combat',basic=False,columns=4,rows=8,assemblyOnly=True);m=p.pack(base,parts);assert not m['requiresReview'] and len(m['models'])==4;(D/'model.json').write_text(json.dumps(m,indent=2)+'\n');im=Image.open(m['source']).convert('RGBA')
+for bank in range(4):
+ ff=m['frames'][bank*8:bank*8+8];tw=max(f['rect'][2]for f in ff);th=max(f['rect'][3]for f in ff);cv=Image.new('RGB',(tw*4,(th+35)*2),'#203345');dr=ImageDraw.Draw(cv)
+ for i,f in enumerate(ff):
+  x,y,w,h=f['rect'];z=im.crop((x,y,x+w,y+h));z.save(D/f'pose-{bank*8+i}.png');xx=i%4*tw;yy=i//4*(th+35);cv.paste(z,(xx,yy+30),z);dr.text((xx+5,yy+5),f'{bank}/{i} native {w}x{h}',fill='white')
+ cv.save(D/f'action{bank}-native.png')
+for name in ['audit-aurora-combat-v169.py','render-aurora-combat-v169.cjs']:
+ (B/name.replace('v169','v171')).write_text((B/name).read_text().replace('v169','v171').replace('aurora169','aurora171'))
+print('Prepared32candidateposes after raw head-consistency polish170; production untouched.',m['sha256'])

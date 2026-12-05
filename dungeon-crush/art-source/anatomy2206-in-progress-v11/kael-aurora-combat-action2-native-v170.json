@@ -1,0 +1,34 @@
+{
+  "id": "kael-aurora-combat-action2-native-v170",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 1170,
+  "targetAsset": "kael-aurora-combat",
+  "offset": 16,
+  "standingProbeIndices": [
+    0,
+    7
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-d4829c85-195f-48d7-8389-0c8ec21022ff.png",
+  "approved": false,
+  "rejected": false,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-9e849e60-a9a8-451c-81f2-cc90cf076012.png",
+      "sha256": "eb03303121888da3d119b44529d593a6090d6041e1983417f1451eeee1f7acf3"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+      "sha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07"
+    }
+  ],
+  "generationInputs": "Exactly2actual image inputs listed bySHA.",
+  "repairReason": "Actual fixedphysical source comparison shows162downwardslash head about10percent larger than159neutral. Imagegen requested8percent smaller skull/closehair/face centeredat eye, matureadultidentity, unchangedbody/limbs/weapon/halo/poses. Raw redraw only, no runtime anatomicalfitting. Fresh fixedphysical audit pending.",
+  "rawSha256": "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9",
+  "rawBytes": 2330243
+}

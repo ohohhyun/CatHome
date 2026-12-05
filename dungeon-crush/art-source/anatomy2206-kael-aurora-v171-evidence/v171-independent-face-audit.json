@@ -1,0 +1,627 @@
+{
+  "approved": false,
+  "sourceSha256": "49887363092c7ae506ba112cc5d6c47bcd6083ff65773a7c8d7a2ecf03fa5c08",
+  "scope": "Additional sourceface diagnostic at fixed independentbody units; does not replace either oldcanonical skull gate or visual acceptance. Newneutral sourcecell0 has read-only virtualcell8alias because existing authoringhelper requires8; sourcepixels unmodified.",
+  "records": [
+    {
+      "id": "qa-aurora171-face-old-canonical",
+      "templateVersion": 2,
+      "faceInputSha256": "e8abc94481a35503ab45605dba0c4c17a6536c9eee8c378d37e49685a03cfe23",
+      "sourceSha256": {
+        "movement": "54667c681c19309454c425ad45041818203d143ff5b1c38927af4845df5fdd25",
+        "locomotion": "54667c681c19309454c425ad45041818203d143ff5b1c38927af4845df5fdd25",
+        "combat": "49887363092c7ae506ba112cc5d6c47bcd6083ff65773a7c8d7a2ecf03fa5c08"
+      },
+      "method": "Actual RGBA facial-anatomy template matching, excluding hats/hair/weapons, at one normalized body scale, seven rotations and 16 sizes; uncertain or excess-scale cases require visual inspection.",
+      "rows": [
+        {
+          "bank": "reaction",
+          "frame": 0,
+          "sourceFrame": 8,
+          "score": 1.0,
+          "scale": 1.0,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "sourceFrame": 0,
+          "score": 0.6394,
+          "scale": 0.95,
+          "angle": -15,
+          "manual": true
+        },
+        {
+          "bank": "combo0",
+          "frame": 1,
+          "sourceFrame": 1,
+          "score": 0.6806,
+          "scale": 0.9,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "combo0",
+          "frame": 2,
+          "sourceFrame": 2,
+          "score": 0.6646,
+          "scale": 0.95,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "combo0",
+          "frame": 3,
+          "sourceFrame": 3,
+          "score": 0.6418,
+          "scale": 0.95,
+          "angle": -15,
+          "manual": true
+        },
+        {
+          "bank": "combo0",
+          "frame": 4,
+          "sourceFrame": 4,
+          "score": 0.6646,
+          "scale": 0.95,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "combo0",
+          "frame": 5,
+          "sourceFrame": 5,
+          "score": 0.6615,
+          "scale": 0.95,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "combo0",
+          "frame": 6,
+          "sourceFrame": 6,
+          "score": 0.6499,
+          "scale": 0.95,
+          "angle": -15,
+          "manual": true
+        },
+        {
+          "bank": "combo0",
+          "frame": 7,
+          "sourceFrame": 7,
+          "score": 0.6997,
+          "scale": 0.9,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "sourceFrame": 8,
+          "score": 0.6745,
+          "scale": 0.9,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "combo1",
+          "frame": 1,
+          "sourceFrame": 9,
+          "score": 0.6944,
+          "scale": 1.05,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "combo1",
+          "frame": 2,
+          "sourceFrame": 10,
+          "score": 0.6671,
+          "scale": 1.0,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "combo1",
+          "frame": 3,
+          "sourceFrame": 11,
+          "score": 0.6704,
+          "scale": 1.0,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "combo1",
+          "frame": 4,
+          "sourceFrame": 12,
+          "score": 0.6603,
+          "scale": 0.9,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "combo1",
+          "frame": 5,
+          "sourceFrame": 13,
+          "score": 0.6312,
+          "scale": 0.9,
+          "angle": -15,
+          "manual": true
+        },
+        {
+          "bank": "combo1",
+          "frame": 6,
+          "sourceFrame": 14,
+          "score": 0.6953,
+          "scale": 1.0,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "combo1",
+          "frame": 7,
+          "sourceFrame": 15,
+          "score": 0.6826,
+          "scale": 1.0,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "combo2",
+          "frame": 0,
+          "sourceFrame": 16,
+          "score": 0.6923,
+          "scale": 0.95,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "combo2",
+          "frame": 1,
+          "sourceFrame": 17,
+          "score": 0.6146,
+          "scale": 0.9,
+          "angle": -15,
+          "manual": true
+        },
+        {
+          "bank": "combo2",
+          "frame": 2,
+          "sourceFrame": 18,
+          "score": 0.6918,
+          "scale": 0.9,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "combo2",
+          "frame": 3,
+          "sourceFrame": 19,
+          "score": 0.6483,
+          "scale": 1.0,
+          "angle": -15,
+          "manual": true
+        },
+        {
+          "bank": "combo2",
+          "frame": 4,
+          "sourceFrame": 20,
+          "score": 0.6564,
+          "scale": 1.05,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "combo2",
+          "frame": 5,
+          "sourceFrame": 21,
+          "score": 0.6748,
+          "scale": 0.95,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "combo2",
+          "frame": 6,
+          "sourceFrame": 22,
+          "score": 0.668,
+          "scale": 0.95,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "combo2",
+          "frame": 7,
+          "sourceFrame": 23,
+          "score": 0.6708,
+          "scale": 0.9,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "cast",
+          "frame": 0,
+          "sourceFrame": 24,
+          "score": 0.6872,
+          "scale": 0.9,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "cast",
+          "frame": 1,
+          "sourceFrame": 25,
+          "score": 0.6623,
+          "scale": 1.0,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "cast",
+          "frame": 2,
+          "sourceFrame": 26,
+          "score": 0.6479,
+          "scale": 1.0,
+          "angle": -15,
+          "manual": true
+        },
+        {
+          "bank": "cast",
+          "frame": 3,
+          "sourceFrame": 27,
+          "score": 0.6789,
+          "scale": 1.05,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "cast",
+          "frame": 4,
+          "sourceFrame": 28,
+          "score": 0.6572,
+          "scale": 1.05,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "cast",
+          "frame": 5,
+          "sourceFrame": 29,
+          "score": 0.6621,
+          "scale": 0.95,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "cast",
+          "frame": 6,
+          "sourceFrame": 30,
+          "score": 0.6393,
+          "scale": 1.05,
+          "angle": -15,
+          "manual": true
+        },
+        {
+          "bank": "cast",
+          "frame": 7,
+          "sourceFrame": 31,
+          "score": 0.6891,
+          "scale": 0.9,
+          "angle": -15,
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "qa-aurora171-face-new-source-continuity",
+      "templateVersion": 2,
+      "faceInputSha256": "499abf1939e83ee843eb51b36a282d3c501a20d4a9e22caae4475f970e1dd520",
+      "sourceSha256": {
+        "movement": "49887363092c7ae506ba112cc5d6c47bcd6083ff65773a7c8d7a2ecf03fa5c08",
+        "locomotion": "49887363092c7ae506ba112cc5d6c47bcd6083ff65773a7c8d7a2ecf03fa5c08",
+        "combat": "49887363092c7ae506ba112cc5d6c47bcd6083ff65773a7c8d7a2ecf03fa5c08"
+      },
+      "method": "Actual RGBA facial-anatomy template matching, excluding hats/hair/weapons, at one normalized body scale, seven rotations and 16 sizes; uncertain or excess-scale cases require visual inspection.",
+      "rows": [
+        {
+          "bank": "reaction",
+          "frame": 0,
+          "sourceFrame": 8,
+          "score": 1.0,
+          "scale": 1.0,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo0",
+          "frame": 0,
+          "sourceFrame": 0,
+          "score": 1.0,
+          "scale": 1.0,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo0",
+          "frame": 1,
+          "sourceFrame": 1,
+          "score": 0.7857,
+          "scale": 1.05,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo0",
+          "frame": 2,
+          "sourceFrame": 2,
+          "score": 0.7779,
+          "scale": 1.05,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo0",
+          "frame": 3,
+          "sourceFrame": 3,
+          "score": 0.6968,
+          "scale": 1.1,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo0",
+          "frame": 4,
+          "sourceFrame": 4,
+          "score": 0.7397,
+          "scale": 1.1,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo0",
+          "frame": 5,
+          "sourceFrame": 5,
+          "score": 0.7397,
+          "scale": 1.05,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo0",
+          "frame": 6,
+          "sourceFrame": 6,
+          "score": 0.769,
+          "scale": 1.05,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo0",
+          "frame": 7,
+          "sourceFrame": 7,
+          "score": 0.7115,
+          "scale": 0.95,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo1",
+          "frame": 0,
+          "sourceFrame": 8,
+          "score": 0.7953,
+          "scale": 1.1,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo1",
+          "frame": 1,
+          "sourceFrame": 9,
+          "score": 0.7269,
+          "scale": 1.1,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "combo1",
+          "frame": 2,
+          "sourceFrame": 10,
+          "score": 0.7829,
+          "scale": 1.1,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "combo1",
+          "frame": 3,
+          "sourceFrame": 11,
+          "score": 0.7302,
+          "scale": 1.1,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo1",
+          "frame": 4,
+          "sourceFrame": 12,
+          "score": 0.7335,
+          "scale": 0.95,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo1",
+          "frame": 5,
+          "sourceFrame": 13,
+          "score": 0.7112,
+          "scale": 1.05,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo1",
+          "frame": 6,
+          "sourceFrame": 14,
+          "score": 0.7754,
+          "scale": 1.1,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo1",
+          "frame": 7,
+          "sourceFrame": 15,
+          "score": 0.7899,
+          "scale": 1.1,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo2",
+          "frame": 0,
+          "sourceFrame": 16,
+          "score": 0.7623,
+          "scale": 1.05,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo2",
+          "frame": 1,
+          "sourceFrame": 17,
+          "score": 0.694,
+          "scale": 1.1,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo2",
+          "frame": 2,
+          "sourceFrame": 18,
+          "score": 0.7427,
+          "scale": 1.05,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo2",
+          "frame": 3,
+          "sourceFrame": 19,
+          "score": 0.7707,
+          "scale": 1.05,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "combo2",
+          "frame": 4,
+          "sourceFrame": 20,
+          "score": 0.7456,
+          "scale": 1.1,
+          "angle": -15,
+          "manual": false
+        },
+        {
+          "bank": "combo2",
+          "frame": 5,
+          "sourceFrame": 21,
+          "score": 0.7777,
+          "scale": 1.05,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo2",
+          "frame": 6,
+          "sourceFrame": 22,
+          "score": 0.7437,
+          "scale": 1.05,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "combo2",
+          "frame": 7,
+          "sourceFrame": 23,
+          "score": 0.8494,
+          "scale": 1.05,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "cast",
+          "frame": 0,
+          "sourceFrame": 24,
+          "score": 0.7669,
+          "scale": 1.05,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "cast",
+          "frame": 1,
+          "sourceFrame": 25,
+          "score": 0.7137,
+          "scale": 1.1,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "cast",
+          "frame": 2,
+          "sourceFrame": 26,
+          "score": 0.7228,
+          "scale": 1.1,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "cast",
+          "frame": 3,
+          "sourceFrame": 27,
+          "score": 0.7119,
+          "scale": 1.15,
+          "angle": 0,
+          "manual": true
+        },
+        {
+          "bank": "cast",
+          "frame": 4,
+          "sourceFrame": 28,
+          "score": 0.7301,
+          "scale": 1.15,
+          "angle": 0,
+          "manual": true
+        },
+        {
+          "bank": "cast",
+          "frame": 5,
+          "sourceFrame": 29,
+          "score": 0.7299,
+          "scale": 1.1,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "cast",
+          "frame": 6,
+          "sourceFrame": 30,
+          "score": 0.7522,
+          "scale": 1.1,
+          "angle": 0,
+          "manual": false
+        },
+        {
+          "bank": "cast",
+          "frame": 7,
+          "sourceFrame": 31,
+          "score": 0.7595,
+          "scale": 1.05,
+          "angle": 0,
+          "manual": false
+        }
+      ]
+    }
+  ]
+}

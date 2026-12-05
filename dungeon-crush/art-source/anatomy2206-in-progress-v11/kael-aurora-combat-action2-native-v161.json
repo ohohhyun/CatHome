@@ -1,0 +1,31 @@
+{
+  "id": "kael-aurora-combat-action2-native-v161",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 1161,
+  "targetAsset": "kael-aurora-combat",
+  "offset": 16,
+  "standingProbeIndices": [
+    0,
+    7
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-ca630d29-fc10-47ff-8820-963fdea082d0.png",
+  "approved": false,
+  "rejected": true,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+      "sha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07"
+    }
+  ],
+  "generationInputs": "Exactly1actual image inputs listed bySHA.",
+  "repairReason": "Second upperrow pose swordtip touches original top edge(y0) and is clipped. Do not pack/integrate any part until corrected; source retained.",
+  "rejectionReason": "Second upperrow pose swordtip touches original top edge(y0) and is clipped. Do not pack/integrate any part until corrected; source retained.",
+  "rawSha256": "634a13840884d1e5c6de09db5aabfad3ec761d33a100b7526f6b0b82a0ac56f5",
+  "rawBytes": 2505441
+}

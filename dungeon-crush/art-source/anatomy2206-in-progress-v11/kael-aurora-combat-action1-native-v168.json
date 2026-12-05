@@ -1,0 +1,30 @@
+{
+  "id": "kael-aurora-combat-action1-native-v168",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 1168,
+  "targetAsset": "kael-aurora-combat",
+  "offset": 8,
+  "standingProbeIndices": [
+    0,
+    7
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-bc7d94cf-f611-4b1a-857f-750deb8d1aaf.png",
+  "approved": false,
+  "rejected": false,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-e1c90852-47d7-4e35-9e04-8e7b3b955d01.png",
+      "sha256": "8de396bd4b090eebdb0d7a7fc9d80f3a04d74d7e47217d816ac799c2c6dbe8b1"
+    }
+  ],
+  "generationInputs": "Exactly1actual image input listed bySHA.",
+  "repairReason": "Second alpha cleanup because165stillshows faintgray sticker outline around sunring/feathers/boots in native/DPR2proof. Requested actualbackground removal only, unchanged8poses/anatomy. Recheck fullnative contact/head/edges/runtime before any acceptance.",
+  "rawSha256": "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e",
+  "rawBytes": 2362217
+}

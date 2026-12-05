@@ -1,0 +1,35 @@
+{
+  "id": "kael-aurora-combat-action1-native-v160",
+  "kind": "combat-part",
+  "basic": false,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 1160,
+  "targetAsset": "kael-aurora-combat",
+  "offset": 8,
+  "standingProbeIndices": [
+    0,
+    7
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-be9e17e0-d6aa-4b6e-a6ec-ac2fce9e6e25.png",
+  "approved": false,
+  "rejected": true,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+      "sha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-edd34274-4a84-4ec7-9878-c3eb06393825.png",
+      "sha256": "4f6e7c1df194fdb902acb8d9e807a21aecbe2d60f83da904391d54f30afcd18d"
+    }
+  ],
+  "generationInputs": "Exactly2actual image inputs listed bySHA.",
+  "repairReason": "New8actual rising sword uppercut poses, using159costume and basicV149actionONLY. Source/contacts/head/body/trajectory/native/browser checks pending.",
+  "rawSha256": "81caa92d0c51613f46fe8160dbc93278fae086f022a02b05a957c698c755f864",
+  "rawBytes": 2547689,
+  "rejectionReason": "Actual native and desktopDPR2 inspected: pale gray sticker fringe around halo/hair/shoulderfeathers/fullbody; not acceptable for integration. PrivateV164 rendering mechanics pass does not approve source pixels. Replaced by unapproved cleanup candidate, original retained."
+}
