@@ -1,0 +1,39 @@
+{
+  "id": "kael-walk-phase6-soft-material-v155",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 2,
+  "rows": 1,
+  "preferred": 970,
+  "targetAsset": "kael-locomotion",
+  "offset": 6,
+  "includeIndices": [
+    0
+  ],
+  "standingProbeIndices": [
+    1
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-d939dd34-b97b-4d49-b67e-897c398210c4.png",
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-7b346475-0f3a-422a-9eda-e99676df2786.png",
+  "approved": false,
+  "rejected": true,
+  "rawSha256": "61ca790c11520752bc505c911ad5c4674db18ae97279538f7d095fd7662c4afa",
+  "rawBytes": 2235197,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-7b346475-0f3a-422a-9eda-e99676df2786.png",
+      "sha256": "6e448e459e858e45cf72064fec28d6b04c9a83cd0043c574a1b12d898c7b43d8"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-349f1c1b-f067-4cc1-97e1-199012b99e83.png",
+      "sha256": "a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea"
+    }
+  ],
+  "generationInputs": "Exactly 2 image inputs listed by SHA256 in actualImageInputs: exec-7b346475-0f3a-422a-9eda-e99676df2786.png, exec-349f1c1b-f067-4cc1-97e1-199012b99e83.png.",
+  "repairReason": "V153 actual desktopDPR2walk6 shows coarse gritty material compared with other7poses. Requested texture/style cleanup only, preserving152head/pose/boot geometry; produced intact coat instead of canonical shredded ribbons and was rejected before packing.",
+  "notPacked": true,
+  "packedButUnreviewed": false,
+  "rejectionReason": "Native whole-sheet visual review: texture is cleaner but the model replaced the canonical torn multi-ribbon coat with broad intact cloth panels, changing costume silhouette. Never packed or approved. Original preserved."
+}

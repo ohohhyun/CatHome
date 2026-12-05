@@ -16048,6 +16048,498 @@
           "sole": 450
         }
       }
+    },
+    "4f6e7c1df194fdb902acb8d9e807a21aecbe2d60f83da904391d54f30afcd18d": {
+      "id": "kael",
+      "kind": "combat",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "rawIndex": 0,
+          "sourceCellPixelSha256": "0826ba672e830c0205a2606013970236a480f4ba8028bf6b0a48b90126810e91",
+          "width": 315,
+          "height": 464,
+          "bootRegions": [
+            [
+              88,
+              387,
+              153,
+              464
+            ]
+          ],
+          "sole": 453,
+          "contactReview": "art-source/anatomy2206-kael-uppercut-matte-review-v150.json",
+          "note": "All8 full native dark/white figures and boot board inspected. Frame6 old single-far-boot region missed the lower near boot; corrected by adding visible near-boot ROI[70,395,120,height]. Contact review only, full anatomy/motion separate.",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v150-boot-proposals.png",
+              "sha256": "1d7ea26f765d34428be80ccd72a7446fadabdaa4edb149df61d798930ef0d653"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose6-feet-coordinates.png",
+              "sha256": "7d0a0427e38c559a49da0365c62f017ec58d8b8a1f6d63c54bea729039301de4"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-0-view.png",
+              "sha256": "a66bd8ef8f87d3a89e98006ef3efb87571019c32f96e51ba04c2646c6fe9fc82"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-1-view.png",
+              "sha256": "e60b8f5e97eafb02f409b27357b16a44f5330f42dbe5e3498a47626c3b3cdc4c"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-2-view.png",
+              "sha256": "698c340f7daaa8b2bcb6f939cb665c77b495679c7df9eca1ffd2e636e4ea74b3"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-3-view.png",
+              "sha256": "e7cd3c26f33461de12ed86b03cd0cf97ac65df1dbab17e17710f38f6010d20ca"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-4-view.png",
+              "sha256": "6c1bcf9cc671e371081c79e9f678f354b87b7ff06d27e269fb690b6b03481c8c"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-5-view.png",
+              "sha256": "538b78f720fd17d29499008eab7d18275599b705756c506725926ae069c0027d"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-6-view.png",
+              "sha256": "ddb591f6a98cc688ea03d4d76fe64cdab34469d7d96c8ad9a294ebfb6ed67733"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-7-view.png",
+              "sha256": "31bde5223e8ddda012d88760c289fba75ed82b8ce9df454a1e2ccf8cab03348e"
+            }
+          ]
+        },
+        "1": {
+          "reviewed": true,
+          "rawIndex": 1,
+          "sourceCellPixelSha256": "38f9d5288e67cd7e470c5c517bfed0fc1095975cdb5ddee4374c08398d6805c2",
+          "width": 303,
+          "height": 452,
+          "bootRegions": [
+            [
+              69,
+              375,
+              138,
+              452
+            ]
+          ],
+          "sole": 440,
+          "contactReview": "art-source/anatomy2206-kael-uppercut-matte-review-v150.json",
+          "note": "All8 full native dark/white figures and boot board inspected. Frame6 old single-far-boot region missed the lower near boot; corrected by adding visible near-boot ROI[70,395,120,height]. Contact review only, full anatomy/motion separate.",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v150-boot-proposals.png",
+              "sha256": "1d7ea26f765d34428be80ccd72a7446fadabdaa4edb149df61d798930ef0d653"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose6-feet-coordinates.png",
+              "sha256": "7d0a0427e38c559a49da0365c62f017ec58d8b8a1f6d63c54bea729039301de4"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-0-view.png",
+              "sha256": "a66bd8ef8f87d3a89e98006ef3efb87571019c32f96e51ba04c2646c6fe9fc82"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-1-view.png",
+              "sha256": "e60b8f5e97eafb02f409b27357b16a44f5330f42dbe5e3498a47626c3b3cdc4c"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-2-view.png",
+              "sha256": "698c340f7daaa8b2bcb6f939cb665c77b495679c7df9eca1ffd2e636e4ea74b3"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-3-view.png",
+              "sha256": "e7cd3c26f33461de12ed86b03cd0cf97ac65df1dbab17e17710f38f6010d20ca"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-4-view.png",
+              "sha256": "6c1bcf9cc671e371081c79e9f678f354b87b7ff06d27e269fb690b6b03481c8c"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-5-view.png",
+              "sha256": "538b78f720fd17d29499008eab7d18275599b705756c506725926ae069c0027d"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-6-view.png",
+              "sha256": "ddb591f6a98cc688ea03d4d76fe64cdab34469d7d96c8ad9a294ebfb6ed67733"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-7-view.png",
+              "sha256": "31bde5223e8ddda012d88760c289fba75ed82b8ce9df454a1e2ccf8cab03348e"
+            }
+          ]
+        },
+        "2": {
+          "reviewed": true,
+          "rawIndex": 2,
+          "sourceCellPixelSha256": "09c58843f5489bbfa880ee191c720568e538187420556eee6ff4c74513f947e6",
+          "width": 323,
+          "height": 449,
+          "bootRegions": [
+            [
+              86,
+              373,
+              147,
+              449
+            ]
+          ],
+          "sole": 438,
+          "contactReview": "art-source/anatomy2206-kael-uppercut-matte-review-v150.json",
+          "note": "All8 full native dark/white figures and boot board inspected. Frame6 old single-far-boot region missed the lower near boot; corrected by adding visible near-boot ROI[70,395,120,height]. Contact review only, full anatomy/motion separate.",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v150-boot-proposals.png",
+              "sha256": "1d7ea26f765d34428be80ccd72a7446fadabdaa4edb149df61d798930ef0d653"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose6-feet-coordinates.png",
+              "sha256": "7d0a0427e38c559a49da0365c62f017ec58d8b8a1f6d63c54bea729039301de4"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-0-view.png",
+              "sha256": "a66bd8ef8f87d3a89e98006ef3efb87571019c32f96e51ba04c2646c6fe9fc82"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-1-view.png",
+              "sha256": "e60b8f5e97eafb02f409b27357b16a44f5330f42dbe5e3498a47626c3b3cdc4c"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-2-view.png",
+              "sha256": "698c340f7daaa8b2bcb6f939cb665c77b495679c7df9eca1ffd2e636e4ea74b3"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-3-view.png",
+              "sha256": "e7cd3c26f33461de12ed86b03cd0cf97ac65df1dbab17e17710f38f6010d20ca"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-4-view.png",
+              "sha256": "6c1bcf9cc671e371081c79e9f678f354b87b7ff06d27e269fb690b6b03481c8c"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-5-view.png",
+              "sha256": "538b78f720fd17d29499008eab7d18275599b705756c506725926ae069c0027d"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-6-view.png",
+              "sha256": "ddb591f6a98cc688ea03d4d76fe64cdab34469d7d96c8ad9a294ebfb6ed67733"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-7-view.png",
+              "sha256": "31bde5223e8ddda012d88760c289fba75ed82b8ce9df454a1e2ccf8cab03348e"
+            }
+          ]
+        },
+        "3": {
+          "reviewed": true,
+          "rawIndex": 3,
+          "sourceCellPixelSha256": "a501fbfb3f2db11a45c000613b96c54f43cb3a003132fb08ac37a4fbfd4ca10b",
+          "width": 333,
+          "height": 483,
+          "bootRegions": [
+            [
+              84,
+              407,
+              141,
+              483
+            ]
+          ],
+          "sole": 471,
+          "contactReview": "art-source/anatomy2206-kael-uppercut-matte-review-v150.json",
+          "note": "All8 full native dark/white figures and boot board inspected. Frame6 old single-far-boot region missed the lower near boot; corrected by adding visible near-boot ROI[70,395,120,height]. Contact review only, full anatomy/motion separate.",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v150-boot-proposals.png",
+              "sha256": "1d7ea26f765d34428be80ccd72a7446fadabdaa4edb149df61d798930ef0d653"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose6-feet-coordinates.png",
+              "sha256": "7d0a0427e38c559a49da0365c62f017ec58d8b8a1f6d63c54bea729039301de4"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-0-view.png",
+              "sha256": "a66bd8ef8f87d3a89e98006ef3efb87571019c32f96e51ba04c2646c6fe9fc82"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-1-view.png",
+              "sha256": "e60b8f5e97eafb02f409b27357b16a44f5330f42dbe5e3498a47626c3b3cdc4c"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-2-view.png",
+              "sha256": "698c340f7daaa8b2bcb6f939cb665c77b495679c7df9eca1ffd2e636e4ea74b3"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-3-view.png",
+              "sha256": "e7cd3c26f33461de12ed86b03cd0cf97ac65df1dbab17e17710f38f6010d20ca"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-4-view.png",
+              "sha256": "6c1bcf9cc671e371081c79e9f678f354b87b7ff06d27e269fb690b6b03481c8c"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-5-view.png",
+              "sha256": "538b78f720fd17d29499008eab7d18275599b705756c506725926ae069c0027d"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-6-view.png",
+              "sha256": "ddb591f6a98cc688ea03d4d76fe64cdab34469d7d96c8ad9a294ebfb6ed67733"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-7-view.png",
+              "sha256": "31bde5223e8ddda012d88760c289fba75ed82b8ce9df454a1e2ccf8cab03348e"
+            }
+          ]
+        },
+        "4": {
+          "reviewed": true,
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "3bdc4691fb27d4c3030a84e5ed80d51ac84c34d69b7bfafc94c1ddcdf87e43c8",
+          "width": 317,
+          "height": 487,
+          "bootRegions": [
+            [
+              62,
+              410,
+              129,
+              487
+            ]
+          ],
+          "sole": 475,
+          "contactReview": "art-source/anatomy2206-kael-uppercut-matte-review-v150.json",
+          "note": "All8 full native dark/white figures and boot board inspected. Frame6 old single-far-boot region missed the lower near boot; corrected by adding visible near-boot ROI[70,395,120,height]. Contact review only, full anatomy/motion separate.",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v150-boot-proposals.png",
+              "sha256": "1d7ea26f765d34428be80ccd72a7446fadabdaa4edb149df61d798930ef0d653"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose6-feet-coordinates.png",
+              "sha256": "7d0a0427e38c559a49da0365c62f017ec58d8b8a1f6d63c54bea729039301de4"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-0-view.png",
+              "sha256": "a66bd8ef8f87d3a89e98006ef3efb87571019c32f96e51ba04c2646c6fe9fc82"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-1-view.png",
+              "sha256": "e60b8f5e97eafb02f409b27357b16a44f5330f42dbe5e3498a47626c3b3cdc4c"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-2-view.png",
+              "sha256": "698c340f7daaa8b2bcb6f939cb665c77b495679c7df9eca1ffd2e636e4ea74b3"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-3-view.png",
+              "sha256": "e7cd3c26f33461de12ed86b03cd0cf97ac65df1dbab17e17710f38f6010d20ca"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-4-view.png",
+              "sha256": "6c1bcf9cc671e371081c79e9f678f354b87b7ff06d27e269fb690b6b03481c8c"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-5-view.png",
+              "sha256": "538b78f720fd17d29499008eab7d18275599b705756c506725926ae069c0027d"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-6-view.png",
+              "sha256": "ddb591f6a98cc688ea03d4d76fe64cdab34469d7d96c8ad9a294ebfb6ed67733"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-7-view.png",
+              "sha256": "31bde5223e8ddda012d88760c289fba75ed82b8ce9df454a1e2ccf8cab03348e"
+            }
+          ]
+        },
+        "5": {
+          "reviewed": true,
+          "rawIndex": 5,
+          "sourceCellPixelSha256": "8c5cceb6513dda8365e708443b43518e8457e55b6c7dc7ce01d509bf0c4935c3",
+          "width": 352,
+          "height": 454,
+          "bootRegions": [
+            [
+              48,
+              377,
+              118,
+              454
+            ]
+          ],
+          "sole": 442,
+          "contactReview": "art-source/anatomy2206-kael-uppercut-matte-review-v150.json",
+          "note": "All8 full native dark/white figures and boot board inspected. Frame6 old single-far-boot region missed the lower near boot; corrected by adding visible near-boot ROI[70,395,120,height]. Contact review only, full anatomy/motion separate.",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v150-boot-proposals.png",
+              "sha256": "1d7ea26f765d34428be80ccd72a7446fadabdaa4edb149df61d798930ef0d653"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose6-feet-coordinates.png",
+              "sha256": "7d0a0427e38c559a49da0365c62f017ec58d8b8a1f6d63c54bea729039301de4"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-0-view.png",
+              "sha256": "a66bd8ef8f87d3a89e98006ef3efb87571019c32f96e51ba04c2646c6fe9fc82"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-1-view.png",
+              "sha256": "e60b8f5e97eafb02f409b27357b16a44f5330f42dbe5e3498a47626c3b3cdc4c"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-2-view.png",
+              "sha256": "698c340f7daaa8b2bcb6f939cb665c77b495679c7df9eca1ffd2e636e4ea74b3"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-3-view.png",
+              "sha256": "e7cd3c26f33461de12ed86b03cd0cf97ac65df1dbab17e17710f38f6010d20ca"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-4-view.png",
+              "sha256": "6c1bcf9cc671e371081c79e9f678f354b87b7ff06d27e269fb690b6b03481c8c"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-5-view.png",
+              "sha256": "538b78f720fd17d29499008eab7d18275599b705756c506725926ae069c0027d"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-6-view.png",
+              "sha256": "ddb591f6a98cc688ea03d4d76fe64cdab34469d7d96c8ad9a294ebfb6ed67733"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-7-view.png",
+              "sha256": "31bde5223e8ddda012d88760c289fba75ed82b8ce9df454a1e2ccf8cab03348e"
+            }
+          ]
+        },
+        "6": {
+          "reviewed": true,
+          "rawIndex": 6,
+          "sourceCellPixelSha256": "9e3e4d4d2affac1102af981aafe0e7ac68e9a47cdb81ad3351923f5b995ecafb",
+          "width": 335,
+          "height": 463,
+          "bootRegions": [
+            [
+              217,
+              367,
+              276,
+              445
+            ],
+            [
+              70,
+              395,
+              120,
+              463
+            ]
+          ],
+          "sole": 451,
+          "contactReview": "art-source/anatomy2206-kael-uppercut-matte-review-v150.json",
+          "note": "All8 full native dark/white figures and boot board inspected. Frame6 old single-far-boot region missed the lower near boot; corrected by adding visible near-boot ROI[70,395,120,height]. Contact review only, full anatomy/motion separate.",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v150-boot-proposals.png",
+              "sha256": "1d7ea26f765d34428be80ccd72a7446fadabdaa4edb149df61d798930ef0d653"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose6-feet-coordinates.png",
+              "sha256": "7d0a0427e38c559a49da0365c62f017ec58d8b8a1f6d63c54bea729039301de4"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-0-view.png",
+              "sha256": "a66bd8ef8f87d3a89e98006ef3efb87571019c32f96e51ba04c2646c6fe9fc82"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-1-view.png",
+              "sha256": "e60b8f5e97eafb02f409b27357b16a44f5330f42dbe5e3498a47626c3b3cdc4c"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-2-view.png",
+              "sha256": "698c340f7daaa8b2bcb6f939cb665c77b495679c7df9eca1ffd2e636e4ea74b3"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-3-view.png",
+              "sha256": "e7cd3c26f33461de12ed86b03cd0cf97ac65df1dbab17e17710f38f6010d20ca"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-4-view.png",
+              "sha256": "6c1bcf9cc671e371081c79e9f678f354b87b7ff06d27e269fb690b6b03481c8c"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-5-view.png",
+              "sha256": "538b78f720fd17d29499008eab7d18275599b705756c506725926ae069c0027d"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-6-view.png",
+              "sha256": "ddb591f6a98cc688ea03d4d76fe64cdab34469d7d96c8ad9a294ebfb6ed67733"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-7-view.png",
+              "sha256": "31bde5223e8ddda012d88760c289fba75ed82b8ce9df454a1e2ccf8cab03348e"
+            }
+          ]
+        },
+        "7": {
+          "reviewed": true,
+          "rawIndex": 7,
+          "sourceCellPixelSha256": "33a6279b2e9fba0dd7ccd22a473b7dce826ab018a0cc321a6c36c39560427430",
+          "width": 317,
+          "height": 466,
+          "bootRegions": [
+            [
+              85,
+              389,
+              154,
+              466
+            ]
+          ],
+          "sole": 454,
+          "contactReview": "art-source/anatomy2206-kael-uppercut-matte-review-v150.json",
+          "note": "All8 full native dark/white figures and boot board inspected. Frame6 old single-far-boot region missed the lower near boot; corrected by adding visible near-boot ROI[70,395,120,height]. Contact review only, full anatomy/motion separate.",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v150-boot-proposals.png",
+              "sha256": "1d7ea26f765d34428be80ccd72a7446fadabdaa4edb149df61d798930ef0d653"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose6-feet-coordinates.png",
+              "sha256": "7d0a0427e38c559a49da0365c62f017ec58d8b8a1f6d63c54bea729039301de4"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-0-view.png",
+              "sha256": "a66bd8ef8f87d3a89e98006ef3efb87571019c32f96e51ba04c2646c6fe9fc82"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-1-view.png",
+              "sha256": "e60b8f5e97eafb02f409b27357b16a44f5330f42dbe5e3498a47626c3b3cdc4c"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-2-view.png",
+              "sha256": "698c340f7daaa8b2bcb6f939cb665c77b495679c7df9eca1ffd2e636e4ea74b3"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-3-view.png",
+              "sha256": "e7cd3c26f33461de12ed86b03cd0cf97ac65df1dbab17e17710f38f6010d20ca"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-4-view.png",
+              "sha256": "6c1bcf9cc671e371081c79e9f678f354b87b7ff06d27e269fb690b6b03481c8c"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-5-view.png",
+              "sha256": "538b78f720fd17d29499008eab7d18275599b705756c506725926ae069c0027d"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-6-view.png",
+              "sha256": "ddb591f6a98cc688ea03d4d76fe64cdab34469d7d96c8ad9a294ebfb6ed67733"
+            },
+            {
+              "file": "art-source/anatomy2206-v150-pose-7-view.png",
+              "sha256": "31bde5223e8ddda012d88760c289fba75ed82b8ce9df454a1e2ccf8cab03348e"
+            }
+          ]
+        }
+      }
     }
   },
   "reviewNote": "All198 actual selected contact points were visually rechecked with green source-pixel markers after correcting the Aria11 robe false positive. Source and cell hashes remain binding.",

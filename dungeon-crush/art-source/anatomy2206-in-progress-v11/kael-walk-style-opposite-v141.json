@@ -1,0 +1,37 @@
+{
+  "id": "kael-walk-style-opposite-v141",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 2,
+  "rows": 3,
+  "preferred": 850,
+  "targetAsset": "kael-locomotion",
+  "offset": 4,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-e5f4a354-f0d9-4e4a-8f98-915c36c37ded.png",
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-62d4c60d-ffc2-4c92-8e62-bb87790fdc6a.png",
+  "approved": false,
+  "rejected": true,
+  "rawSha256": "6c815e19ee4e71c2df1990fde014e52411c82eb99fb22afb2f4eb30588b4fffa",
+  "rawBytes": 2134390,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-717ba88d-1996-4a6b-9739-9c6370add8d3.png",
+      "sha256": "614ba1d7251b19b24424833cd3b8926bbafcb9288e4a3244105de1e4074a8a8a"
+    }
+  ],
+  "generationInputs": "Exactly 1 image inputs listed by SHA256 in actualImageInputs: exec-717ba88d-1996-4a6b-9739-9c6370add8d3.png.",
+  "repairReason": "RawIndex3 near strapped leg back/toeoff and far unstrapped leg forward; retain allotherposes/style. Freshmatte/nativeleg/boot/ownreference/head/actual8posegait checks required.",
+  "rejectionReason": "Requested opposite anatomical leg sequence but actualtop4 repeat first-half near-strapped leg forward in contact0 and near leg planted in passing2. Bothhalves would repeat same leg; do not package. Actual6figure output visually reviewed."
+}

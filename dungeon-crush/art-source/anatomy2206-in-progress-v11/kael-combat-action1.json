@@ -15,5 +15,7 @@
   "neutralSourceSha256": "80430569a3e7dc34644c5d043f6f818ede3381af73b9fc5c4dd99c74012dba03",
   "approved": false,
   "rawSha256": "81e552d46f02593740b3f4a98008d51186990cb0b0cf080b232d4418f3bbbbb2",
-  "rawBytes": 2643238
+  "rawBytes": 2643238,
+  "rejected": true,
+  "rejectionReason": "V148 native dark/white inspection confirmed pale matte halo across8uppercut figures, desaturated bright-boundary fraction21.7..39.4percent. Replaced privately by alpha-cleaned sourceV149 after native review; original pixels retained, not approved for packaging."
 }

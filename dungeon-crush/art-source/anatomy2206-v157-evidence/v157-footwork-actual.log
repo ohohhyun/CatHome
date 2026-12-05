@@ -1,0 +1,13 @@
+AssertionError [ERR_ASSERTION]: Composed gait continuity failures: [{"id":"kael-aurora","row":2,"message":"kael-aurora/2 actual composed gait opposite-foot head heights differ: 7.073 physical world pixels"},{"id":"kael-aurora","row":3,"message":"kael-aurora/3 actual composed gait opposite-foot head heights differ: 7.073 physical world pixels"},{"id":"rin-lunar","row":0,"message":"rin-lunar/0 actual composed gait opposite-foot head heights differ: 6.330 physical world pixels"},{"id":"rin-lunar","row":1,"message":"rin-lunar/1 actual composed gait opposite-foot head heights differ: 6.330 physical world pixels"},{"id":"rin-lunar","row":2,"message":"rin-lunar/2 actual composed gait opposite-foot head heights differ: 6.303 physical world pixels"},{"id":"rin-lunar","row":3,"message":"rin-lunar/3 actual composed gait opposite-foot head heights differ: 6.303 physical world pixels"},{"id":"base-4","row":2,"message":"base-4/2 actual composed gait head jumps between gait cels: 10.296 physical world pixels"},{"id":"base-4","row":3,"message":"base-4/3 actual composed gait head jumps between gait cels: 10.296 physical world pixels"},{"id":"elian-aurora","row":2,"message":"elian-aurora/2 actual composed gait head jumps between gait cels: 8.283 physical world pixels"},{"id":"elian-aurora","row":3,"message":"elian-aurora/3 actual composed gait head jumps between gait cels: 8.283 physical world pixels"}]
+
+10 !== 0
+
+    at module.exports (/workspace/work/CatHome/dungeon-crush/tests/footwork-presentation.cjs:38:433)
+    at async /workspace/work/polish2206/footwork-head-v157.cjs:1:323 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 10,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

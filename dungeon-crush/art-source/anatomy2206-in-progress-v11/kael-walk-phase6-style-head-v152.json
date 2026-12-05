@@ -1,0 +1,38 @@
+{
+  "id": "kael-walk-phase6-style-head-v152",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 2,
+  "rows": 1,
+  "preferred": 960,
+  "targetAsset": "kael-locomotion",
+  "offset": 6,
+  "includeIndices": [
+    0
+  ],
+  "standingProbeIndices": [
+    1
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-7b346475-0f3a-422a-9eda-e99676df2786.png",
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-4ed9ca93-7cb7-4205-8d50-5582d044358e.png",
+  "approved": false,
+  "rejected": false,
+  "rawSha256": "6e448e459e858e45cf72064fec28d6b04c9a83cd0043c574a1b12d898c7b43d8",
+  "rawBytes": 2144339,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-4ed9ca93-7cb7-4205-8d50-5582d044358e.png",
+      "sha256": "d538b64df3b92e9b7df3505da224cb2da69bbad4d736341464d89dac69534abe"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-62d4c60d-ffc2-4c92-8e62-bb87790fdc6a.png",
+      "sha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2"
+    }
+  ],
+  "generationInputs": "Exactly 2 image inputs listed by SHA256 in actualImageInputs: exec-4ed9ca93-7cb7-4205-8d50-5582d044358e.png, exec-62d4c60d-ffc2-4c92-8e62-bb87790fdc6a.png.",
+  "repairReason": "V150 final independent face-pixel gate fails first4walk frames:1.1/.8525..8628 at fixed physical density despite masked skull gate within10percent. Requested complete anatomical skull/face/hair92percent about unchanged eyes, not body rescaling. Phase6 also corrected for cross-step consistency. Needs fresh strict extraction/native/boot/guard/head/gait/actual QA.",
+  "notPacked": false,
+  "packedButUnreviewed": true
+}

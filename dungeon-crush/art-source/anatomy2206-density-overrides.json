@@ -727,6 +727,165 @@
           ]
         },
         "scope": "Unused native upright physical eye-to-boot density. No head fitting. Anatomy/loop approval separate."
+      },
+      "2429b23c5ce82c37046c907d9b4ae9a89a22478f145128da1476f03a687ce4d3": {
+        "reviewed": true,
+        "reference": 548.42032,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/2429b23c5ce82c37046c907d9b4ae9a89a22478f145128da1476f03a687ce4d3-standing5.png",
+          "sha256": "0c7dd9552ffd2c42b4c725922c6702d95d889c67801280ac467967fc67f81051",
+          "rawSha256": "2429b23c5ce82c37046c907d9b4ae9a89a22478f145128da1476f03a687ce4d3",
+          "rawIndex": 5,
+          "sourceCellPixelSha256": "0d0548e210b4ef3d53be7854f9e12ba1df85b150d7a5c6087498f4b6e0c6d680",
+          "sole": 494,
+          "eye": [
+            200.50907135009766,
+            36.85317039489746
+          ]
+        },
+        "independentGuardSelection": {
+          "reference": 548.4203202461144,
+          "selectedRawIndex": 5,
+          "selection": "Highest detector face confidence among independently reviewed unused upright candidates, same scalar for all active poses of this raw. No action-pose fitting.",
+          "faceConfidence": 0.9172024130821228,
+          "allGuardReferences": [
+            547.1806297211195,
+            548.4203202461144
+          ]
+        },
+        "scope": "Unused upright actual eye-to-boot density only. Highest face confidence among all unused upright guards by same rule for five sources; each alternative retained and within0.41percent. One scalar per raw, never per action. Full source art and actual motion are unapproved."
+      },
+      "614ba1d7251b19b24424833cd3b8926bbafcb9288e4a3244105de1e4074a8a8a": {
+        "reviewed": true,
+        "reference": 550.95464,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/614ba1d7251b19b24424833cd3b8926bbafcb9288e4a3244105de1e4074a8a8a-standing5.png",
+          "sha256": "5634e09339f3470f5e44fad8b3e5b12104c0b6412f9302abfd9e0753c59bfe05",
+          "rawSha256": "614ba1d7251b19b24424833cd3b8926bbafcb9288e4a3244105de1e4074a8a8a",
+          "rawIndex": 5,
+          "sourceCellPixelSha256": "1d41609ec41bd8d84bbe139ac884e895802818cc8ce3e363e3b61887a30e1dcb",
+          "sole": 498,
+          "eye": [
+            209.00843048095703,
+            38.74063682556152
+          ]
+        },
+        "independentGuardSelection": {
+          "reference": 550.9546402098483,
+          "selectedRawIndex": 5,
+          "selection": "Highest detector face confidence among independently reviewed unused upright candidates, same scalar for all active poses of this raw. No action-pose fitting.",
+          "faceConfidence": 0.9321467280387878,
+          "allGuardReferences": [
+            553.1945484611817,
+            550.9546402098483
+          ]
+        },
+        "scope": "Unused upright actual eye-to-boot density only. Highest face confidence among all unused upright guards by same rule for five sources; each alternative retained and within0.41percent. One scalar per raw, never per action. Full source art and actual motion are unapproved."
+      },
+      "d538b64df3b92e9b7df3505da224cb2da69bbad4d736341464d89dac69534abe": {
+        "reviewed": true,
+        "reference": 1054.135344,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/d538b64df3b92e9b7df3505da224cb2da69bbad4d736341464d89dac69534abe-standing1.png",
+          "sha256": "c1dd5ab8622d490389d4e1f84bc02485a3b6997d890c2c738a2d40d25b593f44",
+          "rawSha256": "d538b64df3b92e9b7df3505da224cb2da69bbad4d736341464d89dac69534abe",
+          "rawIndex": 1,
+          "sourceCellPixelSha256": "54aaf004da98f3490a9d8924dc5d4ec80d1e58b745e1fa3654bb3fc4aac20f27",
+          "sole": 949,
+          "eye": [
+            362.93487548828125,
+            70.30420303344727
+          ]
+        },
+        "independentGuardSelection": {
+          "reference": 1054.1353437528746,
+          "selectedRawIndex": 1,
+          "selection": "Highest detector face confidence among independently reviewed unused upright candidates, same scalar for all active poses of this raw. No action-pose fitting.",
+          "faceConfidence": 0.9244326949119568,
+          "allGuardReferences": [
+            1054.1353437528746
+          ]
+        },
+        "scope": "Unused upright actual eye-to-boot density only. Highest face confidence among all unused upright guards by same rule for five sources; each alternative retained and within0.41percent. One scalar per raw, never per action. Full source art and actual motion are unapproved."
+      },
+      "6e448e459e858e45cf72064fec28d6b04c9a83cd0043c574a1b12d898c7b43d8": {
+        "reviewed": true,
+        "reference": 1050.141649,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/6e448e459e858e45cf72064fec28d6b04c9a83cd0043c574a1b12d898c7b43d8-standing1.png",
+          "sha256": "e742e099f2a3083aeaa4edeea47fbd2352a091dbb52b9e291bf81f024f04fe34",
+          "rawSha256": "6e448e459e858e45cf72064fec28d6b04c9a83cd0043c574a1b12d898c7b43d8",
+          "rawIndex": 1,
+          "sourceCellPixelSha256": "ef0e367e95675c5f955c7cfec4ac6a4ee93efc3d763099e44fa9bc2020263cda",
+          "sole": 937,
+          "eye": [
+            362.5398712158203,
+            61.63322830200195
+          ]
+        },
+        "independentGuardSelection": {
+          "reference": 1050.1416485423767,
+          "selectedRawIndex": 1,
+          "selection": "Highest detector face confidence among independently reviewed unused upright candidates, same scalar for all active poses of this raw. No action-pose fitting.",
+          "faceConfidence": 0.9221762418746948,
+          "allGuardReferences": [
+            1050.1416485423767
+          ]
+        },
+        "scope": "Unused upright actual eye-to-boot density only. Highest face confidence among all unused upright guards by same rule for five sources; each alternative retained and within0.41percent. One scalar per raw, never per action. Full source art and actual motion are unapproved."
+      },
+      "a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea": {
+        "reviewed": true,
+        "reference": 540.171701,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea-standing5.png",
+          "sha256": "162c96a55bb52d79c6e736f0a83cb72ac2332ca679a09c8b29c0fd7214fd1c69",
+          "rawSha256": "a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea",
+          "rawIndex": 5,
+          "sourceCellPixelSha256": "89433172b70720771e99d927d4c888e9fe23c7a4206fe3438af0c1f17e6ab6f2",
+          "sole": 484,
+          "eye": [
+            208.8876495361328,
+            33.728973388671875
+          ]
+        },
+        "independentGuardSelection": {
+          "reference": 540.171701125093,
+          "selectedRawIndex": 5,
+          "selection": "Highest detector face confidence among independently reviewed unused upright candidates, same scalar for all active poses of this raw. No action-pose fitting.",
+          "faceConfidence": 0.9150076508522034,
+          "allGuardReferences": [
+            540.9929429265981,
+            540.171701125093
+          ]
+        },
+        "scope": "Unused upright actual eye-to-boot density only. Highest face confidence among all unused upright guards by same rule for five sources; each alternative retained and within0.41percent. One scalar per raw, never per action. Full source art and actual motion are unapproved."
+      },
+      "b410e5a9606e6e79b2df7da552b0739c5e0ffbae0e19d56c7c911bbd3f0f339c": {
+        "reviewed": true,
+        "reference": 1054.507844,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/b410e5a9606e6e79b2df7da552b0739c5e0ffbae0e19d56c7c911bbd3f0f339c-standing1.png",
+          "sha256": "ad04f6472f0d0eef601d9c5803c458e34cd07348e426549c28d6d6b2cd951105",
+          "rawSha256": "b410e5a9606e6e79b2df7da552b0739c5e0ffbae0e19d56c7c911bbd3f0f339c",
+          "rawIndex": 1,
+          "sourceCellPixelSha256": "cab234e1bedacfeebceea56298e2da5fdbbd2256d2097daf8aa71152cfa8bb48",
+          "sole": 945,
+          "eye": [
+            370.55628967285156,
+            65.99369812011719
+          ]
+        },
+        "independentGuardSelection": {
+          "reference": 1054.5078437747027,
+          "selectedRawIndex": 1,
+          "selection": "Highest detector face confidence among independently reviewed unused upright candidates, same scalar for all active poses of this raw. No action-pose fitting.",
+          "faceConfidence": 0.9232203364372253,
+          "allGuardReferences": [
+            1054.5078437747027
+          ]
+        },
+        "scope": "Unused upright actual eye-to-boot density only. Highest face confidence among all unused upright guards by same rule for five sources; each alternative retained and within0.41percent. One scalar per raw, never per action. Full source art and actual motion are unapproved."
       }
     },
     "run": {
@@ -882,6 +1041,60 @@
           ]
         },
         "scope": "Independent unused upright4 eye-to-actual-boot density; upright5 within1percent. No head fitting or per-frame body rescaling. Full motion approval separate."
+      },
+      "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482": {
+        "reviewed": true,
+        "reference": 567.989156,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482-standing4.png",
+          "sha256": "6917a0b57aaac74e0b55b60bb3a73b25234d5158c2c3174e71c6dc7b1b142872",
+          "rawSha256": "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "afc3aaa3e071bebf048969ec970a8738237701224f4ee61bc2c3b8b22710e7ca",
+          "sole": 515,
+          "eye": [
+            289.2709655761719,
+            41.54117202758789
+          ]
+        },
+        "independentGuardSelection": {
+          "reference": 567.9891563160959,
+          "selectedRawIndex": 4,
+          "selection": "Highest detector face confidence among independently reviewed unused upright candidates, same scalar for all active poses of this raw. No action-pose fitting.",
+          "faceConfidence": 0.911824643611908,
+          "allGuardReferences": [
+            567.9891563160959,
+            568.9093659600528
+          ]
+        },
+        "scope": "Unused upright actual eye-to-boot density only. Highest face confidence among all unused upright guards by same rule for five sources; each alternative retained and within0.41percent. One scalar per raw, never per action. Full source art and actual motion are unapproved."
+      },
+      "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4": {
+        "reviewed": true,
+        "reference": 569.439342,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4-standing4.png",
+          "sha256": "5d754f01af206f8bbc114e2b5c32576ba9acdf0f1e79c50754fa68c39dd66766",
+          "rawSha256": "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "def7bc1c1271d71bd7453219ec1f9d4afe82c21f6c233807e26d3aa256df8883",
+          "sole": 514,
+          "eye": [
+            288.1538391113281,
+            39.332340240478516
+          ]
+        },
+        "independentGuardSelection": {
+          "reference": 569.4393422801611,
+          "selectedRawIndex": 4,
+          "selection": "Highest detector face confidence among independently reviewed unused upright candidates, same scalar for all active poses of this raw. No action-pose fitting.",
+          "faceConfidence": 0.90899258852005,
+          "allGuardReferences": [
+            569.4393422801611,
+            568.4272306565446
+          ]
+        },
+        "scope": "Unused upright actual eye-to-boot density only. Highest face confidence among all unused upright guards by same rule for five sources; each alternative retained and within0.41percent. One scalar per raw, never per action. Full source art and actual motion are unapproved."
       }
     },
     "jump": {

@@ -1,0 +1,3288 @@
+{
+  "approvedSelectedBasicKaelSourceParts": true,
+  "releaseApproved": false,
+  "productionIntegrated": true,
+  "updatedAt": "2026-12-05T04:32:00.544398+00:00",
+  "scope": "BasicKael68 active poses only: adult proportions/weapon/matte/nativeboot semantics/actual gaits and DPR profiles. All other35looks keep prior runtime data. Fullgame/native/hardware/release still incomplete.",
+  "assets": {
+    "kael-movement": {
+      "approvedNewParts": true,
+      "packedSha256": "e81b56b669f0b4d57e13b0fdb321ae7afa0a8b79ca695f67c0f9afcd9008dedb",
+      "annotationsSha256": "2a5c0eff1677697852c39fcf13d0d856e766bd998e7c03cb8421a9fcee2c9366",
+      "probeAnnotationsSha256": {
+        "7db5fd3e5237-8": "dddced7a32bfafdc3f0892575b83dcda1a770be42c29a252f318613e7401aa46",
+        "7db5fd3e5237-9": "f808b95022b9a728b3d9af7e29c555fcbac9601c5d7b389112b79ee3a4758203",
+        "7db5fd3e5237-10": "724c7b48195211b7cd9facb7bdcf3a922807310346639a8c379c62375e212045",
+        "7db5fd3e5237-11": "75f4deb9b2458e6ee90c2e84e1faf0fea08cc811d88387ebb4cec53d2f8ef523",
+        "67b800601c27-0-matte-v2": "9515aa9c7fa6f3f4d9afffd00926e395f548815b97de7bd52b79d62b5753e605",
+        "67b800601c27-1-matte-v2": "6a713421493be4dd4841ce391e3bc0d40a1ab674474163bf7586bdcb28b6d3db",
+        "67b800601c27-2-matte-v2": "b278d3c21c289a1414c3de947fcd60e956b6c16eba2589e162191a1f059e030c",
+        "67b800601c27-3-matte-v2": "c7dac38af287fdd4a963e1b05caca59a5f3fbbb6b2b6652ed397dc5e711acaac",
+        "0548048207ec-8-matte-v2": "92157bd3e72a688a72714498096c05d1f84cee42aee8a394a37109e50f3972d2",
+        "8f1a94d3e9da-8-matte-v2": "2e12c22e0bb1e1536b7bd9087e4cf076633b4992084a28c50512e9b082818fcd"
+      },
+      "reviewedNewRawSha256": [
+        "0548048207ec7c34c996927f15f21e236d36b625bc683c162e4b3256ba1624ef",
+        "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2",
+        "8f1a94d3e9dab88dd1beb4ef689023569dcd141ca68d94629edcf27172374d0b"
+      ],
+      "anatomyReview": true,
+      "weaponIdentityReview": true,
+      "matteEdgeReview": true,
+      "reviewedAllFramesOfNewSources": true,
+      "scope": "Only selected current basicKael source cells/actual upright guards. All raw cells inspected; known unselected wrong-phase144cell2 remains excluded, not approved. Other35looks and release are unapproved.",
+      "evidence": [
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v157-source-records.json",
+          "sha256": "fafbbcc9c965ca2fe5475d2b4e7bb791d016c86de79a330f8804fba918d9ca61"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v156-kael-all-head-audit.json",
+          "sha256": "54c47c51b8667081361f9d4c3cae778135c97d5d09b1436f342d128b20403d7c"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v156-native-head-pixels.json",
+          "sha256": "7999b5cd8f22ad537b727bbc5732fbd8d0fcfab46ea19685a87e8964ca83be93"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v150-kael-all-native-proposals.json",
+          "sha256": "da25e923f939c5b94f48361bf09df503625791e996647ab25da8250ed58f2790"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v156-kael-walk-native-proposals.json",
+          "sha256": "601dfa7d2bb8b7ec8ed32bf2ab43e44c2666659700aaadef750393f306ebeefc"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v156-kael-ground-proposals.json",
+          "sha256": "a0ddd0986236dac26edb29caf18ee832c5431f861109b9c7ed9c00d30c079381"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v156-dpr2-reviewed-exact-reuse.json",
+          "sha256": "0fa6ccdef4407532b83d9d9bc8e263f6a1bb47a78422a2287218079e16b3a5d4"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v150-run-skill.log",
+          "sha256": "f5f5cbb2042a5f277c0074e26f3767f03474e618fafe6f2577155da5b8384f4a"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v150-candidate-pixels-final.log",
+          "sha256": "816833dc18aef398b319aee347e41846bf080c0a8f128998c3bdb4d17f53b530"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v153-candidate-pixels.log",
+          "sha256": "120b3240f9636f48ecffe74cf82c1d60718d0bc02f5ab248911bccbddbfc01f1"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v157-candidate-pixels.log",
+          "sha256": "f99c2966b7092bec1a1bd65efcc8aa94a4905e5bebe58dfc07a9564796f94d10"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v157-footwork-actual.log",
+          "sha256": "cd8c2e17c966804f99e621cce86caa5aa680a42c9a3defa736be1b7cce9e054c"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v154-current-leg-controls-final.log",
+          "sha256": "ebf7010824cf25c3da03449a26afc3559b5271e1362c9d8c12a9b14596f7d396"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v156-live-walk-final.log",
+          "sha256": "fe3d177f2c7bb538ddd9675e43e4e9861e44575c3c1c484d084c94f6c148b5c4"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v156-allstates-render.log",
+          "sha256": "f29aaab0b67deee48c6c9836e21ba4672c121705bbb3db78d2c0fe45a9b25e57"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/verify-kael-allstates-v156.cjs",
+          "sha256": "b114ecd0c4beeb982c5790001e53369d1c63c5bde23f95b93f3cb081b60da728"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/live-walk-v156.cjs",
+          "sha256": "a6e9895676a696cf45ddbc39c390ba8ee079c10589239e11aa08891035bc9f1c"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/restore-kael-only-scope-v157.py",
+          "sha256": "ca75861ae8aeeb1acf7613d256d26c9cba474866f16784a58ba89d8c955e7fcd"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/integrate-reviewed-subset.py",
+          "sha256": "9e673516cd0085a9b3a200e596bd0b8918746ef9ac5bd230d83e8fcb6b4d8b1b"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/review-kael-all-native-v150.py",
+          "sha256": "ea3fe85c55603f5c1c5e8e3db56e60e092f28a892d2da634b1dbe57cd09b004c"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/footwork-audit.json",
+          "sha256": "772bec3422d26e372dd45896221f98488ca003f122b60c19b639577f0a4f9f2c"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/gait-head-continuity-raw.json",
+          "sha256": "195dfbebb6a825ec86a2c56ab8334e1d9c6078dd42f816faa6cc1bbc320e0dec"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/head-pairs-0.png",
+          "sha256": "e9d5c778d1a0432550df399c23698c7d553599215e8d06d3acb6755fdc5b0468"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/head-pairs-1.png",
+          "sha256": "1ca3503b0615ee59dc844e9b9d09af2b50ee7db26c537f8cc80844f96b6ae9d7"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/head-pairs-2.png",
+          "sha256": "f44e6626877493f282c72c41550fd479e0e4901b65438d3bcea46afef090b07b"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-audit.json",
+          "sha256": "9d314cedfc35d37dba4f5da1866374ee0af5f66563ad350e381de5d67e7bb51f"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-kael-live-walk.webm",
+          "sha256": "eac312f8da050724f7cea9c36ebfe63f9052938c9e20e773bd4a75f8ecbcf3f7"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-walking-left.png",
+          "sha256": "29db163e5a3966fc5f8f9b685fddc6936025fcc3f9193a74faa318e5010a9c85"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-walking-right.png",
+          "sha256": "4f79ae563609f0a415649ab40a1705ee43fd658bd57030c4a880509d939e8473"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-video-native-review.json",
+          "sha256": "64b10ac5c7a3fda2979851114779ef061a1a7d719c8c62b8ed94c9d0984c266e"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-native-sequence-0.jpg",
+          "sha256": "1de5968832c0fdefde2808e961f504ee3c5c9e3782274ae529b241aab2d563f7"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-native-sequence-1.jpg",
+          "sha256": "0899aee5ba707700c80f25af8757dd5650b195d9058bbbbb36dd13cf1f5b63bc"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-native-sequence-2.jpg",
+          "sha256": "910291d33799c78b098632bb08c0f7fcd739c22681e7dea444e409523205cb10"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/run-reused148-audit.json",
+          "sha256": "6b3829b292f1e244e4fb4a222b723ad232e70db795992970c1bff3ef22b4fcfe"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/run-reused148-kael-live-run.webm",
+          "sha256": "3a2de3e7578d53bd835aba2d95c8548e8975762d62e563569dd0f4bf395e3583"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/run-reused148-running-left.png",
+          "sha256": "ae038f5616a41effd0e58e5627ab4660dcaf6c2265bd9629ac5e39cc52fc7ae0"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/run-reused148-video-native-review.json",
+          "sha256": "f74fee6be50c5da712c32a0485bfe2f04154faeaf91d87b440e556739ea3342f"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/run-reused148-native-sequence-0.jpg",
+          "sha256": "9a76caae806806159861d11631dbb66483147cd595d263b1bdfca4fc755bfa50"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/run-reused148-native-sequence-1.jpg",
+          "sha256": "01ffa66aa6e55d99d85940ad6527e20d1632c5a2d8ffde0322e36ba53585d551"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/run-reused148-native-sequence-2.jpg",
+          "sha256": "2d7e41e7c21deb08fe10c11ce509ac593179f762bca123c06e0fe97b76562956"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-audit.json",
+          "sha256": "7173f5472c1112b5fd7cf3bd7281ac50a27b7628cf0d4c7caa749e07d982d9ba"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-reaction-desktop-dpr2.png",
+          "sha256": "5491ba493b18b6c61c2196c4462daa85babb2013a7ae83ce472cb2e0d0714f50"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-walk-desktop-dpr2.png",
+          "sha256": "fee99aa55e8b547049bf0edbb1a1216ac1ee61aa377cf0a8188cf2d374365f52"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-run-desktop-dpr2.png",
+          "sha256": "4f1a40139e28e06918bce38f4f891170668a3158b0dc33f839606f56c85af8b4"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-jump-desktop-dpr2.png",
+          "sha256": "076f4e49dad723ef6853851dcc59aa4998eb197c4807f8cf69722a4f463c8858"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-dash-desktop-dpr2.png",
+          "sha256": "8b77e4c177d498f6e5f4d168fdec9173a7039517e5b74f28623c244a195ad86e"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-combo0-desktop-dpr2.png",
+          "sha256": "1bb79d5242601912911e5812dd000b70e9f30f7a4176244594c171cf269409ed"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-combo1-desktop-dpr2.png",
+          "sha256": "72203a08da1ec353027b4f834b59056cefbc80ed68b02fa21bba0ac3ced60b4f"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-combo2-desktop-dpr2.png",
+          "sha256": "040ff64a86782baa9fe17f79a27f9f955f1489b8f34a9d3bc3aeab2244d82f16"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-cast-desktop-dpr2.png",
+          "sha256": "49ef067e7376556c97b1ba1e970482e9583c86211a05c38a314fae66f7a9d4a2"
+        }
+      ]
+    },
+    "kael-locomotion": {
+      "approvedNewParts": true,
+      "packedSha256": "32d44f3461fd4e2a6fdc01eb81eee375a591adcaec9a4561958bc4fd6f4f3d32",
+      "annotationsSha256": "5eb97cfa655d8715b8282c7fdee8cb60bad95dffb9969dd74c6d5e7735089623",
+      "probeAnnotationsSha256": {
+        "a6cc07126d81-4-matte-v2": "011a920e2f9b018c5db835cb7479396d8ea76ce67a7067193182d7cc7229bfb2",
+        "a6cc07126d81-5-matte-v2": "69558b5d4a5510306503cb4086e6e5186fb408d00eb3d2bd1a7776479c875bc2",
+        "2429b23c5ce8-4-matte-v2": "6c7e148a43147646bd705cb4b3591652031a247a51baa3398f3efb8b3934d074",
+        "2429b23c5ce8-5-matte-v2": "012b98d0fa9f6ddb8c4df46e12e8d87057ba788a206a1f8ce5410970a59b80d0",
+        "b410e5a9606e-1-matte-v2": "4d6a76378524500c48cd81ba1151666ecf849a96c2d0ac683339b875e23bd2c1",
+        "1d3425533724-4-matte-v2": "e78988819fd4098ce278342290413a8f59d98cc240959ac085bdc0ea1d227877",
+        "1d3425533724-5-matte-v2": "89c177692934f9b1e0b527ff014d98c75814bf662d0b7d76f35c373e0eb3c640",
+        "227044f5a0ac-4-matte-v2": "5d4bf4e49edee53d2e2b9328d38b0873085d60ba0af6927a0ed0cc4998c35975",
+        "227044f5a0ac-5-matte-v2": "04d582fc5b4d54df587077417c1b6fcf6d0a74b3eab3fa573e035c26c0aec565"
+      },
+      "reviewedNewRawSha256": [
+        "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482",
+        "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+        "2429b23c5ce82c37046c907d9b4ae9a89a22478f145128da1476f03a687ce4d3",
+        "a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea",
+        "b410e5a9606e6e79b2df7da552b0739c5e0ffbae0e19d56c7c911bbd3f0f339c"
+      ],
+      "anatomyReview": true,
+      "weaponIdentityReview": true,
+      "matteEdgeReview": true,
+      "reviewedAllFramesOfNewSources": true,
+      "scope": "Only selected current basicKael source cells/actual upright guards. All raw cells inspected; known unselected wrong-phase144cell2 remains excluded, not approved. Other35looks and release are unapproved.",
+      "evidence": [
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v157-source-records.json",
+          "sha256": "fafbbcc9c965ca2fe5475d2b4e7bb791d016c86de79a330f8804fba918d9ca61"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v156-kael-all-head-audit.json",
+          "sha256": "54c47c51b8667081361f9d4c3cae778135c97d5d09b1436f342d128b20403d7c"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v156-native-head-pixels.json",
+          "sha256": "7999b5cd8f22ad537b727bbc5732fbd8d0fcfab46ea19685a87e8964ca83be93"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v150-kael-all-native-proposals.json",
+          "sha256": "da25e923f939c5b94f48361bf09df503625791e996647ab25da8250ed58f2790"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v156-kael-walk-native-proposals.json",
+          "sha256": "601dfa7d2bb8b7ec8ed32bf2ab43e44c2666659700aaadef750393f306ebeefc"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v156-kael-ground-proposals.json",
+          "sha256": "a0ddd0986236dac26edb29caf18ee832c5431f861109b9c7ed9c00d30c079381"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v156-dpr2-reviewed-exact-reuse.json",
+          "sha256": "0fa6ccdef4407532b83d9d9bc8e263f6a1bb47a78422a2287218079e16b3a5d4"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v150-run-skill.log",
+          "sha256": "f5f5cbb2042a5f277c0074e26f3767f03474e618fafe6f2577155da5b8384f4a"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v150-candidate-pixels-final.log",
+          "sha256": "816833dc18aef398b319aee347e41846bf080c0a8f128998c3bdb4d17f53b530"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v153-candidate-pixels.log",
+          "sha256": "120b3240f9636f48ecffe74cf82c1d60718d0bc02f5ab248911bccbddbfc01f1"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v157-candidate-pixels.log",
+          "sha256": "f99c2966b7092bec1a1bd65efcc8aa94a4905e5bebe58dfc07a9564796f94d10"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v157-footwork-actual.log",
+          "sha256": "cd8c2e17c966804f99e621cce86caa5aa680a42c9a3defa736be1b7cce9e054c"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v154-current-leg-controls-final.log",
+          "sha256": "ebf7010824cf25c3da03449a26afc3559b5271e1362c9d8c12a9b14596f7d396"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v156-live-walk-final.log",
+          "sha256": "fe3d177f2c7bb538ddd9675e43e4e9861e44575c3c1c484d084c94f6c148b5c4"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v156-allstates-render.log",
+          "sha256": "f29aaab0b67deee48c6c9836e21ba4672c121705bbb3db78d2c0fe45a9b25e57"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/verify-kael-allstates-v156.cjs",
+          "sha256": "b114ecd0c4beeb982c5790001e53369d1c63c5bde23f95b93f3cb081b60da728"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/live-walk-v156.cjs",
+          "sha256": "a6e9895676a696cf45ddbc39c390ba8ee079c10589239e11aa08891035bc9f1c"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/restore-kael-only-scope-v157.py",
+          "sha256": "ca75861ae8aeeb1acf7613d256d26c9cba474866f16784a58ba89d8c955e7fcd"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/integrate-reviewed-subset.py",
+          "sha256": "9e673516cd0085a9b3a200e596bd0b8918746ef9ac5bd230d83e8fcb6b4d8b1b"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/review-kael-all-native-v150.py",
+          "sha256": "ea3fe85c55603f5c1c5e8e3db56e60e092f28a892d2da634b1dbe57cd09b004c"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/footwork-audit.json",
+          "sha256": "772bec3422d26e372dd45896221f98488ca003f122b60c19b639577f0a4f9f2c"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/gait-head-continuity-raw.json",
+          "sha256": "195dfbebb6a825ec86a2c56ab8334e1d9c6078dd42f816faa6cc1bbc320e0dec"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/head-pairs-0.png",
+          "sha256": "e9d5c778d1a0432550df399c23698c7d553599215e8d06d3acb6755fdc5b0468"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/head-pairs-1.png",
+          "sha256": "1ca3503b0615ee59dc844e9b9d09af2b50ee7db26c537f8cc80844f96b6ae9d7"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/head-pairs-2.png",
+          "sha256": "f44e6626877493f282c72c41550fd479e0e4901b65438d3bcea46afef090b07b"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-audit.json",
+          "sha256": "9d314cedfc35d37dba4f5da1866374ee0af5f66563ad350e381de5d67e7bb51f"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-kael-live-walk.webm",
+          "sha256": "eac312f8da050724f7cea9c36ebfe63f9052938c9e20e773bd4a75f8ecbcf3f7"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-walking-left.png",
+          "sha256": "29db163e5a3966fc5f8f9b685fddc6936025fcc3f9193a74faa318e5010a9c85"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-walking-right.png",
+          "sha256": "4f79ae563609f0a415649ab40a1705ee43fd658bd57030c4a880509d939e8473"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-video-native-review.json",
+          "sha256": "64b10ac5c7a3fda2979851114779ef061a1a7d719c8c62b8ed94c9d0984c266e"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-native-sequence-0.jpg",
+          "sha256": "1de5968832c0fdefde2808e961f504ee3c5c9e3782274ae529b241aab2d563f7"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-native-sequence-1.jpg",
+          "sha256": "0899aee5ba707700c80f25af8757dd5650b195d9058bbbbb36dd13cf1f5b63bc"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-native-sequence-2.jpg",
+          "sha256": "910291d33799c78b098632bb08c0f7fcd739c22681e7dea444e409523205cb10"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/run-reused148-audit.json",
+          "sha256": "6b3829b292f1e244e4fb4a222b723ad232e70db795992970c1bff3ef22b4fcfe"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/run-reused148-kael-live-run.webm",
+          "sha256": "3a2de3e7578d53bd835aba2d95c8548e8975762d62e563569dd0f4bf395e3583"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/run-reused148-running-left.png",
+          "sha256": "ae038f5616a41effd0e58e5627ab4660dcaf6c2265bd9629ac5e39cc52fc7ae0"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/run-reused148-video-native-review.json",
+          "sha256": "f74fee6be50c5da712c32a0485bfe2f04154faeaf91d87b440e556739ea3342f"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/run-reused148-native-sequence-0.jpg",
+          "sha256": "9a76caae806806159861d11631dbb66483147cd595d263b1bdfca4fc755bfa50"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/run-reused148-native-sequence-1.jpg",
+          "sha256": "01ffa66aa6e55d99d85940ad6527e20d1632c5a2d8ffde0322e36ba53585d551"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/run-reused148-native-sequence-2.jpg",
+          "sha256": "2d7e41e7c21deb08fe10c11ce509ac593179f762bca123c06e0fe97b76562956"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-audit.json",
+          "sha256": "7173f5472c1112b5fd7cf3bd7281ac50a27b7628cf0d4c7caa749e07d982d9ba"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-reaction-desktop-dpr2.png",
+          "sha256": "5491ba493b18b6c61c2196c4462daa85babb2013a7ae83ce472cb2e0d0714f50"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-walk-desktop-dpr2.png",
+          "sha256": "fee99aa55e8b547049bf0edbb1a1216ac1ee61aa377cf0a8188cf2d374365f52"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-run-desktop-dpr2.png",
+          "sha256": "4f1a40139e28e06918bce38f4f891170668a3158b0dc33f839606f56c85af8b4"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-jump-desktop-dpr2.png",
+          "sha256": "076f4e49dad723ef6853851dcc59aa4998eb197c4807f8cf69722a4f463c8858"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-dash-desktop-dpr2.png",
+          "sha256": "8b77e4c177d498f6e5f4d168fdec9173a7039517e5b74f28623c244a195ad86e"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-combo0-desktop-dpr2.png",
+          "sha256": "1bb79d5242601912911e5812dd000b70e9f30f7a4176244594c171cf269409ed"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-combo1-desktop-dpr2.png",
+          "sha256": "72203a08da1ec353027b4f834b59056cefbc80ed68b02fa21bba0ac3ced60b4f"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-combo2-desktop-dpr2.png",
+          "sha256": "040ff64a86782baa9fe17f79a27f9f955f1489b8f34a9d3bc3aeab2244d82f16"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-cast-desktop-dpr2.png",
+          "sha256": "49ef067e7376556c97b1ba1e970482e9583c86211a05c38a314fae66f7a9d4a2"
+        }
+      ]
+    },
+    "kael-combat": {
+      "approvedNewParts": true,
+      "packedSha256": "462631295730faadad7f33605c45373d5b4f81a468c486c91b372c5e55a71107",
+      "annotationsSha256": "ddab88daa4bd32d22bc9c5752173a9744bd2c22ebc8f9d4b22192ab420c3264c",
+      "probeAnnotationsSha256": {
+        "ab56907c2e70-0-matte-v2": "4714f869594ff909653117b691118218bc1d4dae8470abd72790af0b7391b38e",
+        "ab56907c2e70-7-matte-v2": "51abd44952404223197c7515181ce9e71545b0ab138072a32a35e4a5e54aed85",
+        "4f6e7c1df194-0-matte-v2": "92e8a96291332a07ed68d6c4b2e24873ca71b9a7bc934016f6bac495253d22a7",
+        "4f6e7c1df194-7-matte-v2": "a80364391413bd4a4ffca163a041798c6955f26ae4ec0c9f5e493594f7cea50a",
+        "95e8c465c010-0-matte-v2": "bef2b4dca9a7a60f88a2b9f7078ae2ea8cc3b50ef3330d221ae86a751850b2eb",
+        "95e8c465c010-7-matte-v2": "c874d3ca29e3f771b6575ed128252c4ee7f609c0baf440fb640044970c572e5d",
+        "f09fd522d151-0-matte-v2": "2d6254ab8b4688e0ab208b2a209d23b762ba2e5f462eb3ccc57fff2cd4b3e0e0",
+        "f09fd522d151-7-matte-v2": "961dc2f69c63bd93963b43680317444dbb20ca2211eb761c1ed63b59121c2a83"
+      },
+      "reviewedNewRawSha256": [
+        "4f6e7c1df194fdb902acb8d9e807a21aecbe2d60f83da904391d54f30afcd18d",
+        "95e8c465c010cf2cdfa4f2f3c51ceab0141a3ef4aa8d6a14fef4f3468da655b7",
+        "ab56907c2e703937d4c51a6a53071a2a1411b774dd51b1bc8d116a7e92c347c1",
+        "f09fd522d15189e5d425b1943181842ae791b8783695910b0f8f1842926a5de9"
+      ],
+      "anatomyReview": true,
+      "weaponIdentityReview": true,
+      "matteEdgeReview": true,
+      "reviewedAllFramesOfNewSources": true,
+      "scope": "Only selected current basicKael source cells/actual upright guards. All raw cells inspected; known unselected wrong-phase144cell2 remains excluded, not approved. Other35looks and release are unapproved.",
+      "evidence": [
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v157-source-records.json",
+          "sha256": "fafbbcc9c965ca2fe5475d2b4e7bb791d016c86de79a330f8804fba918d9ca61"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v156-kael-all-head-audit.json",
+          "sha256": "54c47c51b8667081361f9d4c3cae778135c97d5d09b1436f342d128b20403d7c"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v156-native-head-pixels.json",
+          "sha256": "7999b5cd8f22ad537b727bbc5732fbd8d0fcfab46ea19685a87e8964ca83be93"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v150-kael-all-native-proposals.json",
+          "sha256": "da25e923f939c5b94f48361bf09df503625791e996647ab25da8250ed58f2790"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v156-kael-walk-native-proposals.json",
+          "sha256": "601dfa7d2bb8b7ec8ed32bf2ab43e44c2666659700aaadef750393f306ebeefc"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v156-kael-ground-proposals.json",
+          "sha256": "a0ddd0986236dac26edb29caf18ee832c5431f861109b9c7ed9c00d30c079381"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v156-dpr2-reviewed-exact-reuse.json",
+          "sha256": "0fa6ccdef4407532b83d9d9bc8e263f6a1bb47a78422a2287218079e16b3a5d4"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v150-run-skill.log",
+          "sha256": "f5f5cbb2042a5f277c0074e26f3767f03474e618fafe6f2577155da5b8384f4a"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v150-candidate-pixels-final.log",
+          "sha256": "816833dc18aef398b319aee347e41846bf080c0a8f128998c3bdb4d17f53b530"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v153-candidate-pixels.log",
+          "sha256": "120b3240f9636f48ecffe74cf82c1d60718d0bc02f5ab248911bccbddbfc01f1"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v157-candidate-pixels.log",
+          "sha256": "f99c2966b7092bec1a1bd65efcc8aa94a4905e5bebe58dfc07a9564796f94d10"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v157-footwork-actual.log",
+          "sha256": "cd8c2e17c966804f99e621cce86caa5aa680a42c9a3defa736be1b7cce9e054c"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v154-current-leg-controls-final.log",
+          "sha256": "ebf7010824cf25c3da03449a26afc3559b5271e1362c9d8c12a9b14596f7d396"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v156-live-walk-final.log",
+          "sha256": "fe3d177f2c7bb538ddd9675e43e4e9861e44575c3c1c484d084c94f6c148b5c4"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/v156-allstates-render.log",
+          "sha256": "f29aaab0b67deee48c6c9836e21ba4672c121705bbb3db78d2c0fe45a9b25e57"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/verify-kael-allstates-v156.cjs",
+          "sha256": "b114ecd0c4beeb982c5790001e53369d1c63c5bde23f95b93f3cb081b60da728"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/live-walk-v156.cjs",
+          "sha256": "a6e9895676a696cf45ddbc39c390ba8ee079c10589239e11aa08891035bc9f1c"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/restore-kael-only-scope-v157.py",
+          "sha256": "ca75861ae8aeeb1acf7613d256d26c9cba474866f16784a58ba89d8c955e7fcd"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/integrate-reviewed-subset.py",
+          "sha256": "9e673516cd0085a9b3a200e596bd0b8918746ef9ac5bd230d83e8fcb6b4d8b1b"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/review-kael-all-native-v150.py",
+          "sha256": "ea3fe85c55603f5c1c5e8e3db56e60e092f28a892d2da634b1dbe57cd09b004c"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/footwork-audit.json",
+          "sha256": "772bec3422d26e372dd45896221f98488ca003f122b60c19b639577f0a4f9f2c"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/gait-head-continuity-raw.json",
+          "sha256": "195dfbebb6a825ec86a2c56ab8334e1d9c6078dd42f816faa6cc1bbc320e0dec"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/head-pairs-0.png",
+          "sha256": "e9d5c778d1a0432550df399c23698c7d553599215e8d06d3acb6755fdc5b0468"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/head-pairs-1.png",
+          "sha256": "1ca3503b0615ee59dc844e9b9d09af2b50ee7db26c537f8cc80844f96b6ae9d7"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/head-pairs-2.png",
+          "sha256": "f44e6626877493f282c72c41550fd479e0e4901b65438d3bcea46afef090b07b"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-audit.json",
+          "sha256": "9d314cedfc35d37dba4f5da1866374ee0af5f66563ad350e381de5d67e7bb51f"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-kael-live-walk.webm",
+          "sha256": "eac312f8da050724f7cea9c36ebfe63f9052938c9e20e773bd4a75f8ecbcf3f7"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-walking-left.png",
+          "sha256": "29db163e5a3966fc5f8f9b685fddc6936025fcc3f9193a74faa318e5010a9c85"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-walking-right.png",
+          "sha256": "4f79ae563609f0a415649ab40a1705ee43fd658bd57030c4a880509d939e8473"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-video-native-review.json",
+          "sha256": "64b10ac5c7a3fda2979851114779ef061a1a7d719c8c62b8ed94c9d0984c266e"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-native-sequence-0.jpg",
+          "sha256": "1de5968832c0fdefde2808e961f504ee3c5c9e3782274ae529b241aab2d563f7"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-native-sequence-1.jpg",
+          "sha256": "0899aee5ba707700c80f25af8757dd5650b195d9058bbbbb36dd13cf1f5b63bc"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/walk-native-sequence-2.jpg",
+          "sha256": "910291d33799c78b098632bb08c0f7fcd739c22681e7dea444e409523205cb10"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/run-reused148-audit.json",
+          "sha256": "6b3829b292f1e244e4fb4a222b723ad232e70db795992970c1bff3ef22b4fcfe"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/run-reused148-kael-live-run.webm",
+          "sha256": "3a2de3e7578d53bd835aba2d95c8548e8975762d62e563569dd0f4bf395e3583"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/run-reused148-running-left.png",
+          "sha256": "ae038f5616a41effd0e58e5627ab4660dcaf6c2265bd9629ac5e39cc52fc7ae0"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/run-reused148-video-native-review.json",
+          "sha256": "f74fee6be50c5da712c32a0485bfe2f04154faeaf91d87b440e556739ea3342f"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/run-reused148-native-sequence-0.jpg",
+          "sha256": "9a76caae806806159861d11631dbb66483147cd595d263b1bdfca4fc755bfa50"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/run-reused148-native-sequence-1.jpg",
+          "sha256": "01ffa66aa6e55d99d85940ad6527e20d1632c5a2d8ffde0322e36ba53585d551"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/run-reused148-native-sequence-2.jpg",
+          "sha256": "2d7e41e7c21deb08fe10c11ce509ac593179f762bca123c06e0fe97b76562956"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-audit.json",
+          "sha256": "7173f5472c1112b5fd7cf3bd7281ac50a27b7628cf0d4c7caa749e07d982d9ba"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-reaction-desktop-dpr2.png",
+          "sha256": "5491ba493b18b6c61c2196c4462daa85babb2013a7ae83ce472cb2e0d0714f50"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-walk-desktop-dpr2.png",
+          "sha256": "fee99aa55e8b547049bf0edbb1a1216ac1ee61aa377cf0a8188cf2d374365f52"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-run-desktop-dpr2.png",
+          "sha256": "4f1a40139e28e06918bce38f4f891170668a3158b0dc33f839606f56c85af8b4"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-jump-desktop-dpr2.png",
+          "sha256": "076f4e49dad723ef6853851dcc59aa4998eb197c4807f8cf69722a4f463c8858"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-dash-desktop-dpr2.png",
+          "sha256": "8b77e4c177d498f6e5f4d168fdec9173a7039517e5b74f28623c244a195ad86e"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-combo0-desktop-dpr2.png",
+          "sha256": "1bb79d5242601912911e5812dd000b70e9f30f7a4176244594c171cf269409ed"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-combo1-desktop-dpr2.png",
+          "sha256": "72203a08da1ec353027b4f834b59056cefbc80ed68b02fa21bba0ac3ced60b4f"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-combo2-desktop-dpr2.png",
+          "sha256": "040ff64a86782baa9fe17f79a27f9f955f1489b8f34a9d3bc3aeab2244d82f16"
+        },
+        {
+          "file": "art-source/anatomy2206-v157-evidence/allstates-cast-desktop-dpr2.png",
+          "sha256": "49ef067e7376556c97b1ba1e970482e9583c86211a05c38a314fae66f7a9d4a2"
+        }
+      ]
+    }
+  },
+  "sourceBindings": [
+    {
+      "id": "kael-movement",
+      "packedSha256": "e81b56b669f0b4d57e13b0fdb321ae7afa0a8b79ca695f67c0f9afcd9008dedb",
+      "annotationsSha256": "2a5c0eff1677697852c39fcf13d0d856e766bd998e7c03cb8421a9fcee2c9366",
+      "selectedFrames": [
+        {
+          "index": 0,
+          "rawSha256": "7db5fd3e523788eb7137218289ecba5511e3e6f269ce17f96de66922fd5082d0",
+          "rawIndex": 0,
+          "rect": [
+            0,
+            0,
+            201,
+            203
+          ]
+        },
+        {
+          "index": 1,
+          "rawSha256": "7db5fd3e523788eb7137218289ecba5511e3e6f269ce17f96de66922fd5082d0",
+          "rawIndex": 1,
+          "rect": [
+            386,
+            0,
+            202,
+            205
+          ]
+        },
+        {
+          "index": 2,
+          "rawSha256": "7db5fd3e523788eb7137218289ecba5511e3e6f269ce17f96de66922fd5082d0",
+          "rawIndex": 2,
+          "rect": [
+            772,
+            0,
+            206,
+            210
+          ]
+        },
+        {
+          "index": 3,
+          "rawSha256": "7db5fd3e523788eb7137218289ecba5511e3e6f269ce17f96de66922fd5082d0",
+          "rawIndex": 3,
+          "rect": [
+            1158,
+            0,
+            196,
+            209
+          ]
+        },
+        {
+          "index": 4,
+          "rawSha256": "7db5fd3e523788eb7137218289ecba5511e3e6f269ce17f96de66922fd5082d0",
+          "rawIndex": 4,
+          "rect": [
+            0,
+            490,
+            189,
+            207
+          ]
+        },
+        {
+          "index": 5,
+          "rawSha256": "7db5fd3e523788eb7137218289ecba5511e3e6f269ce17f96de66922fd5082d0",
+          "rawIndex": 5,
+          "rect": [
+            386,
+            490,
+            204,
+            205
+          ]
+        },
+        {
+          "index": 6,
+          "rawSha256": "7db5fd3e523788eb7137218289ecba5511e3e6f269ce17f96de66922fd5082d0",
+          "rawIndex": 6,
+          "rect": [
+            772,
+            490,
+            188,
+            208
+          ]
+        },
+        {
+          "index": 7,
+          "rawSha256": "7db5fd3e523788eb7137218289ecba5511e3e6f269ce17f96de66922fd5082d0",
+          "rawIndex": 7,
+          "rect": [
+            1158,
+            490,
+            193,
+            208
+          ]
+        },
+        {
+          "index": 8,
+          "rawSha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2",
+          "rawIndex": 0,
+          "rect": [
+            0,
+            980,
+            342,
+            490
+          ]
+        },
+        {
+          "index": 9,
+          "rawSha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2",
+          "rawIndex": 1,
+          "rect": [
+            386,
+            980,
+            335,
+            490
+          ]
+        },
+        {
+          "index": 10,
+          "rawSha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2",
+          "rawIndex": 2,
+          "rect": [
+            772,
+            980,
+            339,
+            490
+          ]
+        },
+        {
+          "index": 11,
+          "rawSha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2",
+          "rawIndex": 3,
+          "rect": [
+            1158,
+            980,
+            349,
+            490
+          ]
+        },
+        {
+          "index": 12,
+          "rawSha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2",
+          "rawIndex": 4,
+          "rect": [
+            0,
+            1470,
+            332,
+            485
+          ]
+        },
+        {
+          "index": 13,
+          "rawSha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2",
+          "rawIndex": 5,
+          "rect": [
+            386,
+            1470,
+            386,
+            472
+          ]
+        },
+        {
+          "index": 14,
+          "rawSha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2",
+          "rawIndex": 6,
+          "rect": [
+            772,
+            1470,
+            366,
+            435
+          ]
+        },
+        {
+          "index": 15,
+          "rawSha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2",
+          "rawIndex": 7,
+          "rect": [
+            1158,
+            1470,
+            383,
+            313
+          ]
+        },
+        {
+          "index": 16,
+          "rawSha256": "0548048207ec7c34c996927f15f21e236d36b625bc683c162e4b3256ba1624ef",
+          "rawIndex": 0,
+          "rect": [
+            0,
+            1960,
+            318,
+            336
+          ]
+        },
+        {
+          "index": 17,
+          "rawSha256": "0548048207ec7c34c996927f15f21e236d36b625bc683c162e4b3256ba1624ef",
+          "rawIndex": 1,
+          "rect": [
+            386,
+            1960,
+            315,
+            390
+          ]
+        },
+        {
+          "index": 18,
+          "rawSha256": "0548048207ec7c34c996927f15f21e236d36b625bc683c162e4b3256ba1624ef",
+          "rawIndex": 2,
+          "rect": [
+            772,
+            1960,
+            331,
+            383
+          ]
+        },
+        {
+          "index": 19,
+          "rawSha256": "0548048207ec7c34c996927f15f21e236d36b625bc683c162e4b3256ba1624ef",
+          "rawIndex": 3,
+          "rect": [
+            1158,
+            1960,
+            301,
+            329
+          ]
+        },
+        {
+          "index": 20,
+          "rawSha256": "0548048207ec7c34c996927f15f21e236d36b625bc683c162e4b3256ba1624ef",
+          "rawIndex": 4,
+          "rect": [
+            0,
+            2450,
+            322,
+            372
+          ]
+        },
+        {
+          "index": 21,
+          "rawSha256": "0548048207ec7c34c996927f15f21e236d36b625bc683c162e4b3256ba1624ef",
+          "rawIndex": 5,
+          "rect": [
+            386,
+            2450,
+            343,
+            395
+          ]
+        },
+        {
+          "index": 22,
+          "rawSha256": "0548048207ec7c34c996927f15f21e236d36b625bc683c162e4b3256ba1624ef",
+          "rawIndex": 6,
+          "rect": [
+            772,
+            2450,
+            327,
+            355
+          ]
+        },
+        {
+          "index": 23,
+          "rawSha256": "0548048207ec7c34c996927f15f21e236d36b625bc683c162e4b3256ba1624ef",
+          "rawIndex": 7,
+          "rect": [
+            1158,
+            2450,
+            317,
+            400
+          ]
+        },
+        {
+          "index": 24,
+          "rawSha256": "8f1a94d3e9dab88dd1beb4ef689023569dcd141ca68d94629edcf27172374d0b",
+          "rawIndex": 0,
+          "rect": [
+            0,
+            2940,
+            301,
+            317
+          ]
+        },
+        {
+          "index": 25,
+          "rawSha256": "7db5fd3e523788eb7137218289ecba5511e3e6f269ce17f96de66922fd5082d0",
+          "rawIndex": 25,
+          "rect": [
+            386,
+            2940,
+            213,
+            175
+          ]
+        },
+        {
+          "index": 26,
+          "rawSha256": "8f1a94d3e9dab88dd1beb4ef689023569dcd141ca68d94629edcf27172374d0b",
+          "rawIndex": 2,
+          "rect": [
+            772,
+            2940,
+            340,
+            350
+          ]
+        },
+        {
+          "index": 27,
+          "rawSha256": "7db5fd3e523788eb7137218289ecba5511e3e6f269ce17f96de66922fd5082d0",
+          "rawIndex": 27,
+          "rect": [
+            1158,
+            2940,
+            207,
+            182
+          ]
+        },
+        {
+          "index": 28,
+          "rawSha256": "7db5fd3e523788eb7137218289ecba5511e3e6f269ce17f96de66922fd5082d0",
+          "rawIndex": 28,
+          "rect": [
+            0,
+            3430,
+            228,
+            192
+          ]
+        },
+        {
+          "index": 29,
+          "rawSha256": "8f1a94d3e9dab88dd1beb4ef689023569dcd141ca68d94629edcf27172374d0b",
+          "rawIndex": 5,
+          "rect": [
+            386,
+            3430,
+            347,
+            337
+          ]
+        },
+        {
+          "index": 30,
+          "rawSha256": "7db5fd3e523788eb7137218289ecba5511e3e6f269ce17f96de66922fd5082d0",
+          "rawIndex": 30,
+          "rect": [
+            772,
+            3430,
+            219,
+            242
+          ]
+        },
+        {
+          "index": 31,
+          "rawSha256": "8f1a94d3e9dab88dd1beb4ef689023569dcd141ca68d94629edcf27172374d0b",
+          "rawIndex": 7,
+          "rect": [
+            1158,
+            3430,
+            292,
+            460
+          ]
+        }
+      ],
+      "rawModels": [
+        {
+          "rawSha256": "7db5fd3e523788eb7137218289ecba5511e3e6f269ce17f96de66922fd5082d0",
+          "rawPath": "/workspace/generated_images/exec-21f87cda-ef84-4e7e-9350-deccaddf4070.png",
+          "kind": "movement",
+          "basic": true,
+          "columns": 4,
+          "rows": 8,
+          "uniformResolutionScale": 1,
+          "mattePolicy": "legacy-alpha-85-230",
+          "standingProbeIndices": null,
+          "componentOwnership": "nearest-whole-figure",
+          "probes": [
+            {
+              "index": 8,
+              "path": "/workspace/work/polish2206/packed-v4/probes/7db5fd3e5237-8.png",
+              "bbox": [
+                28,
+                454,
+                160,
+                226
+              ],
+              "padding": 10
+            },
+            {
+              "index": 9,
+              "path": "/workspace/work/polish2206/packed-v4/probes/7db5fd3e5237-9.png",
+              "bbox": [
+                252,
+                455,
+                153,
+                225
+              ],
+              "padding": 10
+            },
+            {
+              "index": 10,
+              "path": "/workspace/work/polish2206/packed-v4/probes/7db5fd3e5237-10.png",
+              "bbox": [
+                470,
+                454,
+                156,
+                226
+              ],
+              "padding": 10
+            },
+            {
+              "index": 11,
+              "path": "/workspace/work/polish2206/packed-v4/probes/7db5fd3e5237-11.png",
+              "bbox": [
+                692,
+                454,
+                155,
+                226
+              ],
+              "padding": 10
+            }
+          ]
+        },
+        {
+          "rawSha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2",
+          "rawPath": "/workspace/generated_images/exec-62d4c60d-ffc2-4c92-8e62-bb87790fdc6a.png",
+          "kind": "movement-part",
+          "basic": true,
+          "columns": 4,
+          "rows": 2,
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2",
+          "standingProbeIndices": null,
+          "componentOwnership": "nearest-whole-figure",
+          "probes": [
+            {
+              "index": 0,
+              "path": "/workspace/work/polish2206/packed-v4/probes/67b800601c27-0-matte-v2.png",
+              "bbox": [
+                29,
+                13,
+                322,
+                470
+              ],
+              "padding": 10
+            },
+            {
+              "index": 1,
+              "path": "/workspace/work/polish2206/packed-v4/probes/67b800601c27-1-matte-v2.png",
+              "bbox": [
+                410,
+                13,
+                315,
+                470
+              ],
+              "padding": 10
+            },
+            {
+              "index": 2,
+              "path": "/workspace/work/polish2206/packed-v4/probes/67b800601c27-2-matte-v2.png",
+              "bbox": [
+                799,
+                13,
+                319,
+                470
+              ],
+              "padding": 10
+            },
+            {
+              "index": 3,
+              "path": "/workspace/work/polish2206/packed-v4/probes/67b800601c27-3-matte-v2.png",
+              "bbox": [
+                1175,
+                13,
+                329,
+                470
+              ],
+              "padding": 10
+            }
+          ]
+        },
+        {
+          "rawSha256": "0548048207ec7c34c996927f15f21e236d36b625bc683c162e4b3256ba1624ef",
+          "rawPath": "/workspace/generated_images/exec-fad6f0fc-3eaa-401e-92ff-736e24c28f7b.png",
+          "kind": "movement-part",
+          "basic": true,
+          "columns": 3,
+          "rows": 3,
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2",
+          "standingProbeIndices": [
+            8
+          ],
+          "componentOwnership": "nearest-whole-figure",
+          "probes": [
+            {
+              "index": 8,
+              "path": "/workspace/work/polish2206/packed-v4/probes/0548048207ec-8-matte-v2.png",
+              "bbox": [
+                736,
+                969,
+                310,
+                458
+              ],
+              "padding": 10
+            }
+          ]
+        },
+        {
+          "rawSha256": "8f1a94d3e9dab88dd1beb4ef689023569dcd141ca68d94629edcf27172374d0b",
+          "rawPath": "/workspace/generated_images/exec-2060fd8e-1def-48e0-8554-11126433b1b8.png",
+          "kind": "movement-part",
+          "basic": true,
+          "columns": 3,
+          "rows": 3,
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2",
+          "standingProbeIndices": [
+            8
+          ],
+          "componentOwnership": "nearest-whole-figure",
+          "probes": [
+            {
+              "index": 8,
+              "path": "/workspace/work/polish2206/packed-v4/probes/8f1a94d3e9da-8-matte-v2.png",
+              "bbox": [
+                686,
+                1015,
+                316,
+                472
+              ],
+              "padding": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kael-locomotion",
+      "packedSha256": "32d44f3461fd4e2a6fdc01eb81eee375a591adcaec9a4561958bc4fd6f4f3d32",
+      "annotationsSha256": "5eb97cfa655d8715b8282c7fdee8cb60bad95dffb9969dd74c6d5e7735089623",
+      "selectedFrames": [
+        {
+          "index": 0,
+          "rawSha256": "a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea",
+          "rawIndex": 0,
+          "rect": [
+            0,
+            0,
+            388,
+            499
+          ]
+        },
+        {
+          "index": 1,
+          "rawSha256": "a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea",
+          "rawIndex": 1,
+          "rect": [
+            669,
+            0,
+            330,
+            498
+          ]
+        },
+        {
+          "index": 2,
+          "rawSha256": "a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea",
+          "rawIndex": 2,
+          "rect": [
+            1338,
+            0,
+            340,
+            499
+          ]
+        },
+        {
+          "index": 3,
+          "rawSha256": "a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea",
+          "rawIndex": 3,
+          "rect": [
+            2007,
+            0,
+            402,
+            499
+          ]
+        },
+        {
+          "index": 4,
+          "rawSha256": "2429b23c5ce82c37046c907d9b4ae9a89a22478f145128da1476f03a687ce4d3",
+          "rawIndex": 0,
+          "rect": [
+            0,
+            969,
+            364,
+            506
+          ]
+        },
+        {
+          "index": 5,
+          "rawSha256": "2429b23c5ce82c37046c907d9b4ae9a89a22478f145128da1476f03a687ce4d3",
+          "rawIndex": 1,
+          "rect": [
+            669,
+            969,
+            338,
+            506
+          ]
+        },
+        {
+          "index": 6,
+          "rawSha256": "b410e5a9606e6e79b2df7da552b0739c5e0ffbae0e19d56c7c911bbd3f0f339c",
+          "rawIndex": 0,
+          "rect": [
+            1338,
+            969,
+            669,
+            969
+          ]
+        },
+        {
+          "index": 7,
+          "rawSha256": "2429b23c5ce82c37046c907d9b4ae9a89a22478f145128da1476f03a687ce4d3",
+          "rawIndex": 3,
+          "rect": [
+            2007,
+            969,
+            390,
+            507
+          ]
+        },
+        {
+          "index": 8,
+          "rawSha256": "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482",
+          "rawIndex": 0,
+          "rect": [
+            0,
+            1938,
+            476,
+            444
+          ]
+        },
+        {
+          "index": 9,
+          "rawSha256": "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482",
+          "rawIndex": 1,
+          "rect": [
+            669,
+            1938,
+            401,
+            432
+          ]
+        },
+        {
+          "index": 10,
+          "rawSha256": "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482",
+          "rawIndex": 2,
+          "rect": [
+            1338,
+            1938,
+            421,
+            448
+          ]
+        },
+        {
+          "index": 11,
+          "rawSha256": "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482",
+          "rawIndex": 3,
+          "rect": [
+            2007,
+            1938,
+            478,
+            453
+          ]
+        },
+        {
+          "index": 12,
+          "rawSha256": "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+          "rawIndex": 0,
+          "rect": [
+            0,
+            2907,
+            471,
+            441
+          ]
+        },
+        {
+          "index": 13,
+          "rawSha256": "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+          "rawIndex": 1,
+          "rect": [
+            669,
+            2907,
+            406,
+            436
+          ]
+        },
+        {
+          "index": 14,
+          "rawSha256": "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+          "rawIndex": 2,
+          "rect": [
+            1338,
+            2907,
+            424,
+            455
+          ]
+        },
+        {
+          "index": 15,
+          "rawSha256": "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+          "rawIndex": 3,
+          "rect": [
+            2007,
+            2907,
+            472,
+            457
+          ]
+        }
+      ],
+      "rawModels": [
+        {
+          "rawSha256": "a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea",
+          "rawPath": "/workspace/generated_images/exec-349f1c1b-f067-4cc1-97e1-199012b99e83.png",
+          "kind": "locomotion-part",
+          "basic": true,
+          "columns": 2,
+          "rows": 3,
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2",
+          "standingProbeIndices": [
+            4,
+            5
+          ],
+          "componentOwnership": "nearest-whole-figure",
+          "probes": [
+            {
+              "index": 4,
+              "path": "/workspace/work/polish2206/packed-v4/probes/a6cc07126d81-4-matte-v2.png",
+              "bbox": [
+                58,
+                1048,
+                334,
+                481
+              ],
+              "padding": 10
+            },
+            {
+              "index": 5,
+              "path": "/workspace/work/polish2206/packed-v4/probes/a6cc07126d81-5-matte-v2.png",
+              "bbox": [
+                567,
+                1048,
+                337,
+                480
+              ],
+              "padding": 10
+            }
+          ]
+        },
+        {
+          "rawSha256": "2429b23c5ce82c37046c907d9b4ae9a89a22478f145128da1476f03a687ce4d3",
+          "rawPath": "/workspace/work/CatHome/dungeon-crush/art-source/anatomy2206/incomplete-action-sources/exec-ca8269d4-0425-4f21-93ff-fb7257520553.png",
+          "kind": "locomotion-part",
+          "basic": true,
+          "columns": 3,
+          "rows": 2,
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2",
+          "standingProbeIndices": [
+            4,
+            5
+          ],
+          "componentOwnership": "nearest-whole-figure",
+          "probes": [
+            {
+              "index": 4,
+              "path": "/workspace/work/polish2206/packed-v4/probes/2429b23c5ce8-4-matte-v2.png",
+              "bbox": [
+                599,
+                527,
+                313,
+                488
+              ],
+              "padding": 10
+            },
+            {
+              "index": 5,
+              "path": "/workspace/work/polish2206/packed-v4/probes/2429b23c5ce8-5-matte-v2.png",
+              "bbox": [
+                1111,
+                528,
+                317,
+                486
+              ],
+              "padding": 10
+            }
+          ]
+        },
+        {
+          "rawSha256": "b410e5a9606e6e79b2df7da552b0739c5e0ffbae0e19d56c7c911bbd3f0f339c",
+          "rawPath": "/workspace/generated_images/exec-8151bad7-4e68-4902-8cde-ce16de3801fb.png",
+          "kind": "locomotion-part",
+          "basic": true,
+          "columns": 2,
+          "rows": 1,
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2",
+          "standingProbeIndices": [
+            1
+          ],
+          "componentOwnership": "nearest-whole-figure",
+          "probes": [
+            {
+              "index": 1,
+              "path": "/workspace/work/polish2206/packed-v4/probes/b410e5a9606e-1-matte-v2.png",
+              "bbox": [
+                767,
+                34,
+                659,
+                948
+              ],
+              "padding": 10
+            }
+          ]
+        },
+        {
+          "rawSha256": "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482",
+          "rawPath": "/workspace/work/CatHome/dungeon-crush/art-source/anatomy2206/incomplete-action-sources/exec-f558b4d1-b828-42b9-ac0f-51222c9ba51c.png",
+          "kind": "locomotion-part",
+          "basic": true,
+          "columns": 3,
+          "rows": 2,
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2",
+          "standingProbeIndices": [
+            4,
+            5
+          ],
+          "componentOwnership": "nearest-whole-figure",
+          "probes": [
+            {
+              "index": 4,
+              "path": "/workspace/work/polish2206/packed-v4/probes/1d3425533724-4-matte-v2.png",
+              "bbox": [
+                538,
+                498,
+                344,
+                507
+              ],
+              "padding": 10
+            },
+            {
+              "index": 5,
+              "path": "/workspace/work/polish2206/packed-v4/probes/1d3425533724-5-matte-v2.png",
+              "bbox": [
+                1049,
+                497,
+                367,
+                509
+              ],
+              "padding": 10
+            }
+          ]
+        },
+        {
+          "rawSha256": "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+          "rawPath": "/workspace/work/CatHome/dungeon-crush/art-source/anatomy2206/incomplete-action-sources/exec-8ddb0e54-4b34-465f-b6b3-e51bddc80c36.png",
+          "kind": "locomotion-part",
+          "basic": true,
+          "columns": 3,
+          "rows": 2,
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2",
+          "standingProbeIndices": [
+            4,
+            5
+          ],
+          "componentOwnership": "nearest-whole-figure",
+          "probes": [
+            {
+              "index": 4,
+              "path": "/workspace/work/polish2206/packed-v4/probes/227044f5a0ac-4-matte-v2.png",
+              "bbox": [
+                536,
+                499,
+                349,
+                505
+              ],
+              "padding": 10
+            },
+            {
+              "index": 5,
+              "path": "/workspace/work/polish2206/packed-v4/probes/227044f5a0ac-5-matte-v2.png",
+              "bbox": [
+                1051,
+                499,
+                366,
+                507
+              ],
+              "padding": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kael-combat",
+      "packedSha256": "462631295730faadad7f33605c45373d5b4f81a468c486c91b372c5e55a71107",
+      "annotationsSha256": "ddab88daa4bd32d22bc9c5752173a9744bd2c22ebc8f9d4b22192ab420c3264c",
+      "selectedFrames": [
+        {
+          "index": 0,
+          "rawSha256": "ab56907c2e703937d4c51a6a53071a2a1411b774dd51b1bc8d116a7e92c347c1",
+          "rawIndex": 0,
+          "rect": [
+            0,
+            0,
+            313,
+            489
+          ]
+        },
+        {
+          "index": 1,
+          "rawSha256": "ab56907c2e703937d4c51a6a53071a2a1411b774dd51b1bc8d116a7e92c347c1",
+          "rawIndex": 1,
+          "rect": [
+            487,
+            0,
+            315,
+            483
+          ]
+        },
+        {
+          "index": 2,
+          "rawSha256": "ab56907c2e703937d4c51a6a53071a2a1411b774dd51b1bc8d116a7e92c347c1",
+          "rawIndex": 2,
+          "rect": [
+            974,
+            0,
+            327,
+            477
+          ]
+        },
+        {
+          "index": 3,
+          "rawSha256": "ab56907c2e703937d4c51a6a53071a2a1411b774dd51b1bc8d116a7e92c347c1",
+          "rawIndex": 3,
+          "rect": [
+            1461,
+            0,
+            370,
+            462
+          ]
+        },
+        {
+          "index": 4,
+          "rawSha256": "ab56907c2e703937d4c51a6a53071a2a1411b774dd51b1bc8d116a7e92c347c1",
+          "rawIndex": 4,
+          "rect": [
+            0,
+            507,
+            413,
+            462
+          ]
+        },
+        {
+          "index": 5,
+          "rawSha256": "ab56907c2e703937d4c51a6a53071a2a1411b774dd51b1bc8d116a7e92c347c1",
+          "rawIndex": 5,
+          "rect": [
+            487,
+            507,
+            428,
+            463
+          ]
+        },
+        {
+          "index": 6,
+          "rawSha256": "ab56907c2e703937d4c51a6a53071a2a1411b774dd51b1bc8d116a7e92c347c1",
+          "rawIndex": 6,
+          "rect": [
+            974,
+            507,
+            367,
+            479
+          ]
+        },
+        {
+          "index": 7,
+          "rawSha256": "ab56907c2e703937d4c51a6a53071a2a1411b774dd51b1bc8d116a7e92c347c1",
+          "rawIndex": 7,
+          "rect": [
+            1461,
+            507,
+            322,
+            491
+          ]
+        },
+        {
+          "index": 8,
+          "rawSha256": "4f6e7c1df194fdb902acb8d9e807a21aecbe2d60f83da904391d54f30afcd18d",
+          "rawIndex": 0,
+          "rect": [
+            0,
+            1014,
+            315,
+            464
+          ]
+        },
+        {
+          "index": 9,
+          "rawSha256": "4f6e7c1df194fdb902acb8d9e807a21aecbe2d60f83da904391d54f30afcd18d",
+          "rawIndex": 1,
+          "rect": [
+            487,
+            1014,
+            303,
+            452
+          ]
+        },
+        {
+          "index": 10,
+          "rawSha256": "4f6e7c1df194fdb902acb8d9e807a21aecbe2d60f83da904391d54f30afcd18d",
+          "rawIndex": 2,
+          "rect": [
+            974,
+            1014,
+            323,
+            449
+          ]
+        },
+        {
+          "index": 11,
+          "rawSha256": "4f6e7c1df194fdb902acb8d9e807a21aecbe2d60f83da904391d54f30afcd18d",
+          "rawIndex": 3,
+          "rect": [
+            1461,
+            1014,
+            333,
+            483
+          ]
+        },
+        {
+          "index": 12,
+          "rawSha256": "4f6e7c1df194fdb902acb8d9e807a21aecbe2d60f83da904391d54f30afcd18d",
+          "rawIndex": 4,
+          "rect": [
+            0,
+            1521,
+            317,
+            487
+          ]
+        },
+        {
+          "index": 13,
+          "rawSha256": "4f6e7c1df194fdb902acb8d9e807a21aecbe2d60f83da904391d54f30afcd18d",
+          "rawIndex": 5,
+          "rect": [
+            487,
+            1521,
+            352,
+            454
+          ]
+        },
+        {
+          "index": 14,
+          "rawSha256": "4f6e7c1df194fdb902acb8d9e807a21aecbe2d60f83da904391d54f30afcd18d",
+          "rawIndex": 6,
+          "rect": [
+            974,
+            1521,
+            335,
+            463
+          ]
+        },
+        {
+          "index": 15,
+          "rawSha256": "4f6e7c1df194fdb902acb8d9e807a21aecbe2d60f83da904391d54f30afcd18d",
+          "rawIndex": 7,
+          "rect": [
+            1461,
+            1521,
+            317,
+            466
+          ]
+        },
+        {
+          "index": 16,
+          "rawSha256": "95e8c465c010cf2cdfa4f2f3c51ceab0141a3ef4aa8d6a14fef4f3468da655b7",
+          "rawIndex": 0,
+          "rect": [
+            0,
+            2028,
+            293,
+            462
+          ]
+        },
+        {
+          "index": 17,
+          "rawSha256": "95e8c465c010cf2cdfa4f2f3c51ceab0141a3ef4aa8d6a14fef4f3468da655b7",
+          "rawIndex": 1,
+          "rect": [
+            487,
+            2028,
+            355,
+            448
+          ]
+        },
+        {
+          "index": 18,
+          "rawSha256": "95e8c465c010cf2cdfa4f2f3c51ceab0141a3ef4aa8d6a14fef4f3468da655b7",
+          "rawIndex": 2,
+          "rect": [
+            974,
+            2028,
+            375,
+            440
+          ]
+        },
+        {
+          "index": 19,
+          "rawSha256": "95e8c465c010cf2cdfa4f2f3c51ceab0141a3ef4aa8d6a14fef4f3468da655b7",
+          "rawIndex": 3,
+          "rect": [
+            1461,
+            2028,
+            409,
+            496
+          ]
+        },
+        {
+          "index": 20,
+          "rawSha256": "95e8c465c010cf2cdfa4f2f3c51ceab0141a3ef4aa8d6a14fef4f3468da655b7",
+          "rawIndex": 4,
+          "rect": [
+            0,
+            2535,
+            431,
+            438
+          ]
+        },
+        {
+          "index": 21,
+          "rawSha256": "95e8c465c010cf2cdfa4f2f3c51ceab0141a3ef4aa8d6a14fef4f3468da655b7",
+          "rawIndex": 5,
+          "rect": [
+            487,
+            2535,
+            487,
+            427
+          ]
+        },
+        {
+          "index": 22,
+          "rawSha256": "95e8c465c010cf2cdfa4f2f3c51ceab0141a3ef4aa8d6a14fef4f3468da655b7",
+          "rawIndex": 6,
+          "rect": [
+            974,
+            2535,
+            388,
+            451
+          ]
+        },
+        {
+          "index": 23,
+          "rawSha256": "95e8c465c010cf2cdfa4f2f3c51ceab0141a3ef4aa8d6a14fef4f3468da655b7",
+          "rawIndex": 7,
+          "rect": [
+            1461,
+            2535,
+            302,
+            468
+          ]
+        },
+        {
+          "index": 24,
+          "rawSha256": "f09fd522d15189e5d425b1943181842ae791b8783695910b0f8f1842926a5de9",
+          "rawIndex": 0,
+          "rect": [
+            0,
+            3042,
+            331,
+            495
+          ]
+        },
+        {
+          "index": 25,
+          "rawSha256": "f09fd522d15189e5d425b1943181842ae791b8783695910b0f8f1842926a5de9",
+          "rawIndex": 1,
+          "rect": [
+            487,
+            3042,
+            374,
+            478
+          ]
+        },
+        {
+          "index": 26,
+          "rawSha256": "f09fd522d15189e5d425b1943181842ae791b8783695910b0f8f1842926a5de9",
+          "rawIndex": 2,
+          "rect": [
+            974,
+            3042,
+            357,
+            507
+          ]
+        },
+        {
+          "index": 27,
+          "rawSha256": "f09fd522d15189e5d425b1943181842ae791b8783695910b0f8f1842926a5de9",
+          "rawIndex": 3,
+          "rect": [
+            1461,
+            3042,
+            416,
+            480
+          ]
+        },
+        {
+          "index": 28,
+          "rawSha256": "f09fd522d15189e5d425b1943181842ae791b8783695910b0f8f1842926a5de9",
+          "rawIndex": 4,
+          "rect": [
+            0,
+            3549,
+            419,
+            466
+          ]
+        },
+        {
+          "index": 29,
+          "rawSha256": "f09fd522d15189e5d425b1943181842ae791b8783695910b0f8f1842926a5de9",
+          "rawIndex": 5,
+          "rect": [
+            487,
+            3549,
+            381,
+            484
+          ]
+        },
+        {
+          "index": 30,
+          "rawSha256": "f09fd522d15189e5d425b1943181842ae791b8783695910b0f8f1842926a5de9",
+          "rawIndex": 6,
+          "rect": [
+            974,
+            3549,
+            350,
+            491
+          ]
+        },
+        {
+          "index": 31,
+          "rawSha256": "f09fd522d15189e5d425b1943181842ae791b8783695910b0f8f1842926a5de9",
+          "rawIndex": 7,
+          "rect": [
+            1461,
+            3549,
+            319,
+            496
+          ]
+        }
+      ],
+      "rawModels": [
+        {
+          "rawSha256": "ab56907c2e703937d4c51a6a53071a2a1411b774dd51b1bc8d116a7e92c347c1",
+          "rawPath": "/workspace/generated_images/exec-fe6ff651-bcdb-4a18-99d9-2070cc2357c1.png",
+          "kind": "combat-part",
+          "basic": true,
+          "columns": 4,
+          "rows": 2,
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2",
+          "standingProbeIndices": null,
+          "componentOwnership": "nearest-whole-figure",
+          "probes": [
+            {
+              "index": 0,
+              "path": "/workspace/work/polish2206/packed-v4/probes/ab56907c2e70-0-matte-v2.png",
+              "bbox": [
+                32,
+                10,
+                293,
+                469
+              ],
+              "padding": 10
+            },
+            {
+              "index": 7,
+              "path": "/workspace/work/polish2206/packed-v4/probes/ab56907c2e70-7-matte-v2.png",
+              "bbox": [
+                1184,
+                521,
+                302,
+                471
+              ],
+              "padding": 10
+            }
+          ]
+        },
+        {
+          "rawSha256": "4f6e7c1df194fdb902acb8d9e807a21aecbe2d60f83da904391d54f30afcd18d",
+          "rawPath": "/workspace/generated_images/exec-edd34274-4a84-4ec7-9878-c3eb06393825.png",
+          "kind": "combat-part",
+          "basic": true,
+          "columns": 4,
+          "rows": 2,
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2",
+          "standingProbeIndices": null,
+          "componentOwnership": "nearest-whole-figure",
+          "probes": [
+            {
+              "index": 0,
+              "path": "/workspace/work/polish2206/packed-v4/probes/4f6e7c1df194-0-matte-v2.png",
+              "bbox": [
+                44,
+                18,
+                295,
+                444
+              ],
+              "padding": 10
+            },
+            {
+              "index": 7,
+              "path": "/workspace/work/polish2206/packed-v4/probes/4f6e7c1df194-7-matte-v2.png",
+              "bbox": [
+                1197,
+                530,
+                297,
+                446
+              ],
+              "padding": 10
+            }
+          ]
+        },
+        {
+          "rawSha256": "95e8c465c010cf2cdfa4f2f3c51ceab0141a3ef4aa8d6a14fef4f3468da655b7",
+          "rawPath": "/workspace/generated_images/exec-fb60bcb8-d137-4f33-b697-e594a1ff918e.png",
+          "kind": "combat-part",
+          "basic": true,
+          "columns": 4,
+          "rows": 2,
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2",
+          "standingProbeIndices": null,
+          "componentOwnership": "nearest-whole-figure",
+          "probes": [
+            {
+              "index": 0,
+              "path": "/workspace/work/polish2206/packed-v4/probes/95e8c465c010-0-matte-v2.png",
+              "bbox": [
+                44,
+                46,
+                273,
+                442
+              ],
+              "padding": 10
+            },
+            {
+              "index": 7,
+              "path": "/workspace/work/polish2206/packed-v4/probes/95e8c465c010-7-matte-v2.png",
+              "bbox": [
+                1203,
+                555,
+                282,
+                448
+              ],
+              "padding": 10
+            }
+          ]
+        },
+        {
+          "rawSha256": "f09fd522d15189e5d425b1943181842ae791b8783695910b0f8f1842926a5de9",
+          "rawPath": "/workspace/generated_images/exec-a259de93-1e29-4a47-9a76-66847e9a6643.png",
+          "kind": "combat-part",
+          "basic": true,
+          "columns": 4,
+          "rows": 2,
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2",
+          "standingProbeIndices": null,
+          "componentOwnership": "nearest-whole-figure",
+          "probes": [
+            {
+              "index": 0,
+              "path": "/workspace/work/polish2206/packed-v4/probes/f09fd522d151-0-matte-v2.png",
+              "bbox": [
+                25,
+                21,
+                311,
+                475
+              ],
+              "padding": 10
+            },
+            {
+              "index": 7,
+              "path": "/workspace/work/polish2206/packed-v4/probes/f09fd522d151-7-matte-v2.png",
+              "bbox": [
+                1164,
+                533,
+                299,
+                476
+              ],
+              "padding": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sourceRecords": {
+    "total": 278,
+    "uniqueOriginals": 275,
+    "rejected": 63,
+    "allOriginalsAndActualInputsRehashed": true
+  },
+  "sourceReview": {
+    "activePoses": 68,
+    "uprightGuards": 11,
+    "highConfidenceHeadMismatches": 0,
+    "automaticFlagsRetained": [
+      {
+        "id": "basic156-kael",
+        "bank": "reaction",
+        "frame": 5,
+        "score": 0.6914,
+        "scale": 1.025,
+        "angle": 30,
+        "estimatedAnchor": false,
+        "reference": 532.135495,
+        "match": [
+          155,
+          56,
+          50,
+          46
+        ],
+        "anchorErrorWorld": 3.8123,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "reaction",
+        "frame": 6,
+        "score": 0.7444,
+        "scale": 1.05,
+        "angle": -30,
+        "estimatedAnchor": false,
+        "reference": 532.135495,
+        "match": [
+          196,
+          62,
+          47,
+          51
+        ],
+        "anchorErrorWorld": 0.6179,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "reaction",
+        "frame": 7,
+        "score": 0.532,
+        "scale": 0.875,
+        "angle": -45,
+        "estimatedAnchor": true,
+        "reference": 532.135495,
+        "match": [
+          248,
+          71,
+          39,
+          43
+        ],
+        "anchorErrorWorld": 8.7819,
+        "maxAnchorErrorWorld": 12,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "walk",
+        "frame": 1,
+        "score": 0.7439,
+        "scale": 0.975,
+        "angle": 15,
+        "estimatedAnchor": false,
+        "reference": 540.171701,
+        "match": [
+          163,
+          56,
+          45,
+          45
+        ],
+        "anchorErrorWorld": 0.9888,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "walk",
+        "frame": 2,
+        "score": 0.7406,
+        "scale": 0.95,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 540.171701,
+        "match": [
+          171,
+          56,
+          41,
+          44
+        ],
+        "anchorErrorWorld": 0.7056,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "walk",
+        "frame": 6,
+        "score": 0.7142,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 1054.507844,
+        "match": [
+          156,
+          56,
+          44,
+          47
+        ],
+        "anchorErrorWorld": 0.9898,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "run",
+        "frame": 0,
+        "score": 0.7219,
+        "scale": 1.05,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 567.989156,
+        "match": [
+          258,
+          57,
+          44,
+          51
+        ],
+        "anchorErrorWorld": 0.4116,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "run",
+        "frame": 1,
+        "score": 0.7286,
+        "scale": 1.075,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 567.989156,
+        "match": [
+          246,
+          56,
+          45,
+          53
+        ],
+        "anchorErrorWorld": 1.3498,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "run",
+        "frame": 2,
+        "score": 0.6976,
+        "scale": 1.075,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 567.989156,
+        "match": [
+          259,
+          57,
+          45,
+          53
+        ],
+        "anchorErrorWorld": 0.6934,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "run",
+        "frame": 3,
+        "score": 0.7003,
+        "scale": 1.1,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 567.989156,
+        "match": [
+          265,
+          56,
+          46,
+          54
+        ],
+        "anchorErrorWorld": 0.697,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "run",
+        "frame": 4,
+        "score": 0.74,
+        "scale": 1.025,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 569.439342,
+        "match": [
+          255,
+          57,
+          43,
+          50
+        ],
+        "anchorErrorWorld": 0.853,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "run",
+        "frame": 5,
+        "score": 0.7239,
+        "scale": 1.05,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 569.439342,
+        "match": [
+          247,
+          57,
+          44,
+          51
+        ],
+        "anchorErrorWorld": 1.0513,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "run",
+        "frame": 6,
+        "score": 0.7238,
+        "scale": 1.05,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 569.439342,
+        "match": [
+          259,
+          59,
+          44,
+          51
+        ],
+        "anchorErrorWorld": 0.4471,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "run",
+        "frame": 7,
+        "score": 0.7092,
+        "scale": 1.025,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 569.439342,
+        "match": [
+          261,
+          58,
+          43,
+          50
+        ],
+        "anchorErrorWorld": 1.1879,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "jump",
+        "frame": 0,
+        "score": 0.7342,
+        "scale": 1.025,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 517.126229,
+        "match": [
+          227,
+          57,
+          43,
+          50
+        ],
+        "anchorErrorWorld": 0.7026,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "jump",
+        "frame": 1,
+        "score": 0.7228,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 517.126229,
+        "match": [
+          217,
+          57,
+          44,
+          47
+        ],
+        "anchorErrorWorld": 0.6116,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "jump",
+        "frame": 2,
+        "score": 0.7274,
+        "scale": 0.975,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 517.126229,
+        "match": [
+          227,
+          56,
+          41,
+          48
+        ],
+        "anchorErrorWorld": 1.0208,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "jump",
+        "frame": 3,
+        "score": 0.7397,
+        "scale": 1.025,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 517.126229,
+        "match": [
+          219,
+          56,
+          43,
+          50
+        ],
+        "anchorErrorWorld": 0.331,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "jump",
+        "frame": 4,
+        "score": 0.7486,
+        "scale": 1.025,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 517.126229,
+        "match": [
+          231,
+          56,
+          43,
+          50
+        ],
+        "anchorErrorWorld": 0.8099,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "jump",
+        "frame": 5,
+        "score": 0.7254,
+        "scale": 1.025,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 517.126229,
+        "match": [
+          246,
+          56,
+          43,
+          50
+        ],
+        "anchorErrorWorld": 0.729,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "jump",
+        "frame": 6,
+        "score": 0.7366,
+        "scale": 0.975,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 517.126229,
+        "match": [
+          232,
+          59,
+          41,
+          48
+        ],
+        "anchorErrorWorld": 0.6257,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "dash",
+        "frame": 0,
+        "score": 0.7276,
+        "scale": 1.025,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 532.512853,
+        "match": [
+          212,
+          58,
+          43,
+          50
+        ],
+        "anchorErrorWorld": 0.2254,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "dash",
+        "frame": 1,
+        "score": 0.6609,
+        "scale": 0.975,
+        "angle": -30,
+        "estimatedAnchor": false,
+        "reference": 532.512853,
+        "match": [
+          254,
+          60,
+          44,
+          48
+        ],
+        "anchorErrorWorld": 1.7028,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "dash",
+        "frame": 2,
+        "score": 0.7141,
+        "scale": 1.05,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 532.512853,
+        "match": [
+          226,
+          56,
+          44,
+          51
+        ],
+        "anchorErrorWorld": 0.6009,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "combo0",
+        "frame": 5,
+        "score": 0.6594,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 531.334978,
+        "match": [
+          167,
+          57,
+          44,
+          47
+        ],
+        "anchorErrorWorld": 1.1994,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "combo1",
+        "frame": 3,
+        "score": 0.6973,
+        "scale": 1.025,
+        "angle": 15,
+        "estimatedAnchor": false,
+        "reference": 504.8002,
+        "match": [
+          147,
+          82,
+          47,
+          47
+        ],
+        "anchorErrorWorld": 1.3436,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "combo1",
+        "frame": 4,
+        "score": 0.6086,
+        "scale": 0.95,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 504.8002,
+        "match": [
+          146,
+          90,
+          41,
+          44
+        ],
+        "anchorErrorWorld": 0.6711,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "combo1",
+        "frame": 5,
+        "score": 0.6168,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 504.8002,
+        "match": [
+          146,
+          56,
+          44,
+          47
+        ],
+        "anchorErrorWorld": 0.9347,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "combo2",
+        "frame": 3,
+        "score": 0.6925,
+        "scale": 0.95,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 503.610958,
+        "match": [
+          223,
+          106,
+          41,
+          44
+        ],
+        "anchorErrorWorld": 0.3865,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "combo2",
+        "frame": 4,
+        "score": 0.6501,
+        "scale": 1.05,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 503.610958,
+        "match": [
+          189,
+          58,
+          45,
+          48
+        ],
+        "anchorErrorWorld": 1.0221,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "basic156-kael",
+        "bank": "combo2",
+        "frame": 5,
+        "score": 0.5944,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 503.610958,
+        "match": [
+          198,
+          57,
+          44,
+          47
+        ],
+        "anchorErrorWorld": 1.1827,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "guard156-kael-walk-a6cc0712",
+        "bank": "combo0",
+        "frame": 0,
+        "score": 0.7285,
+        "scale": 1.025,
+        "angle": 15,
+        "estimatedAnchor": false,
+        "reference": 540.171701,
+        "match": [
+          167,
+          56,
+          47,
+          47
+        ],
+        "anchorErrorWorld": 1.1716,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "guard156-kael-walk-b410e5a9",
+        "bank": "combo0",
+        "frame": 0,
+        "score": 0.7142,
+        "scale": 1.025,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 1054.507844,
+        "match": [
+          155,
+          55,
+          44,
+          47
+        ],
+        "anchorErrorWorld": 0.9903,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "guard156-kael-run-1d342553",
+        "bank": "combo0",
+        "frame": 0,
+        "score": 0.7214,
+        "scale": 1.075,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 567.989156,
+        "match": [
+          219,
+          56,
+          45,
+          53
+        ],
+        "anchorErrorWorld": 2.0234,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "guard156-kael-run-1d342553-alt5",
+        "bank": "combo0",
+        "frame": 0,
+        "score": 0.7045,
+        "scale": 1.15,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 567.989156,
+        "match": [
+          224,
+          55,
+          48,
+          56
+        ],
+        "anchorErrorWorld": 1.7096,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "guard156-kael-run-227044f5-alt5",
+        "bank": "combo0",
+        "frame": 0,
+        "score": 0.7171,
+        "scale": 1.05,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 569.439342,
+        "match": [
+          219,
+          57,
+          45,
+          48
+        ],
+        "anchorErrorWorld": 0.9684,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      },
+      {
+        "id": "guard156-kael-walk-a6cc0712-alt4",
+        "bank": "combo0",
+        "frame": 0,
+        "score": 0.7243,
+        "scale": 1.025,
+        "angle": 15,
+        "estimatedAnchor": false,
+        "reference": 540.171701,
+        "match": [
+          165,
+          56,
+          47,
+          47
+        ],
+        "anchorErrorWorld": 0.6715,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Viewed full native adult figures and fixed physical head comparisons: adult core size retained; pose/angle/close-hair/style differs and reaction7eyes remain unknown. Selected-source visual acceptance only. Automatic flag kept; no head/body fitting.",
+        "automaticFlagRetained": true
+      }
+    ],
+    "all52NonLocomotionNativeFiguresViewed": true,
+    "current16LocomotionFiguresAnd9GuardsViewed": true,
+    "threeCurrentFixedPhysicalHeadPagesViewed": true,
+    "unusedSourceCellsReviewedButNotPackaged": {
+      "2429b23c5ce82c37046c907d9b4ae9a89a22478f145128da1476f03a687ce4d3": [
+        2
+      ]
+    },
+    "noRuntimeAnatomicalFitting": true
+  },
+  "actualDraws": {
+    "passed": true,
+    "renders": 544,
+    "profiles": [
+      {
+        "width": 1280,
+        "height": 591,
+        "dpr": 2
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "dpr": 2
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 2
+      }
+    ],
+    "exactOneSourceBody": true,
+    "uniformPhysicalDensity": true,
+    "nineDPR2BoardsViewedOrExactlyMatchEarlierViewed": true,
+    "scope": "Numeric/body source/rendering and scoped visual checks, not otherlooks approval."
+  },
+  "gait": {
+    "basicKaelPassed": true,
+    "rows": [
+      {
+        "row": 0,
+        "maximumAdjacent": 4.104856058404124,
+        "maximumOpposite": 2.578805500879099,
+        "passed": true
+      },
+      {
+        "row": 1,
+        "maximumAdjacent": 4.1048560584041525,
+        "maximumOpposite": 2.5788055008790707,
+        "passed": true
+      },
+      {
+        "row": 2,
+        "maximumAdjacent": 6.8417461771089165,
+        "maximumOpposite": 2.3253187689647348,
+        "passed": true
+      },
+      {
+        "row": 3,
+        "maximumAdjacent": 6.8417461771089165,
+        "maximumOpposite": 2.3253187689647348,
+        "passed": true
+      }
+    ],
+    "full36Passed": false,
+    "full36Failures": [
+      {
+        "id": "kael-aurora",
+        "row": 2,
+        "message": "kael-aurora/2 actual composed gait opposite-foot head heights differ: 7.073 physical world pixels"
+      },
+      {
+        "id": "kael-aurora",
+        "row": 3,
+        "message": "kael-aurora/3 actual composed gait opposite-foot head heights differ: 7.073 physical world pixels"
+      },
+      {
+        "id": "rin-lunar",
+        "row": 0,
+        "message": "rin-lunar/0 actual composed gait opposite-foot head heights differ: 6.330 physical world pixels"
+      },
+      {
+        "id": "rin-lunar",
+        "row": 1,
+        "message": "rin-lunar/1 actual composed gait opposite-foot head heights differ: 6.330 physical world pixels"
+      },
+      {
+        "id": "rin-lunar",
+        "row": 2,
+        "message": "rin-lunar/2 actual composed gait opposite-foot head heights differ: 6.303 physical world pixels"
+      },
+      {
+        "id": "rin-lunar",
+        "row": 3,
+        "message": "rin-lunar/3 actual composed gait opposite-foot head heights differ: 6.303 physical world pixels"
+      },
+      {
+        "id": "base-4",
+        "row": 2,
+        "message": "base-4/2 actual composed gait head jumps between gait cels: 10.296 physical world pixels"
+      },
+      {
+        "id": "base-4",
+        "row": 3,
+        "message": "base-4/3 actual composed gait head jumps between gait cels: 10.296 physical world pixels"
+      },
+      {
+        "id": "elian-aurora",
+        "row": 2,
+        "message": "elian-aurora/2 actual composed gait head jumps between gait cels: 8.283 physical world pixels"
+      },
+      {
+        "id": "elian-aurora",
+        "row": 3,
+        "message": "elian-aurora/3 actual composed gait head jumps between gait cels: 8.283 physical world pixels"
+      }
+    ]
+  },
+  "joystickWalk": {
+    "passed": true,
+    "samples": 268,
+    "means": [
+      144.8920254148989,
+      144.59457594691523
+    ],
+    "eightPosesEachDirection": true,
+    "oneOpaqueBody": true,
+    "continuousTurn": true,
+    "wholeScreenshotAnd70NativeVideoFramesViewed": true
+  },
+  "joystickRun": {
+    "reusedExactSourcePixelsAndDensityFromV148": true,
+    "scope": "Eight current run cells146/147 are exact RGBA and density matches to viewedV148actual365sample run/video; locomotion atlas layout changed, source cells did not."
+  },
+  "remaining": [
+    "Other35look source anatomy/skill-specific animation, gait defects (P15710rows), remaining24HDselectionpaintings.",
+    "Whole-state/roster/native54to55/final74/signature/fullpublicdownload verification and physicaldevice WiFi2to4/longFPS/heat/touch/audio."
+  ],
+  "evidence": [
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v157-source-records.json",
+      "sha256": "fafbbcc9c965ca2fe5475d2b4e7bb791d016c86de79a330f8804fba918d9ca61"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v156-kael-all-head-audit.json",
+      "sha256": "54c47c51b8667081361f9d4c3cae778135c97d5d09b1436f342d128b20403d7c"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v156-native-head-pixels.json",
+      "sha256": "7999b5cd8f22ad537b727bbc5732fbd8d0fcfab46ea19685a87e8964ca83be93"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v150-kael-all-native-proposals.json",
+      "sha256": "da25e923f939c5b94f48361bf09df503625791e996647ab25da8250ed58f2790"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v156-kael-walk-native-proposals.json",
+      "sha256": "601dfa7d2bb8b7ec8ed32bf2ab43e44c2666659700aaadef750393f306ebeefc"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v156-kael-ground-proposals.json",
+      "sha256": "a0ddd0986236dac26edb29caf18ee832c5431f861109b9c7ed9c00d30c079381"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v156-dpr2-reviewed-exact-reuse.json",
+      "sha256": "0fa6ccdef4407532b83d9d9bc8e263f6a1bb47a78422a2287218079e16b3a5d4"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v150-run-skill.log",
+      "sha256": "f5f5cbb2042a5f277c0074e26f3767f03474e618fafe6f2577155da5b8384f4a"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v150-candidate-pixels-final.log",
+      "sha256": "816833dc18aef398b319aee347e41846bf080c0a8f128998c3bdb4d17f53b530"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v153-candidate-pixels.log",
+      "sha256": "120b3240f9636f48ecffe74cf82c1d60718d0bc02f5ab248911bccbddbfc01f1"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v157-candidate-pixels.log",
+      "sha256": "f99c2966b7092bec1a1bd65efcc8aa94a4905e5bebe58dfc07a9564796f94d10"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v157-footwork-actual.log",
+      "sha256": "cd8c2e17c966804f99e621cce86caa5aa680a42c9a3defa736be1b7cce9e054c"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v154-current-leg-controls-final.log",
+      "sha256": "ebf7010824cf25c3da03449a26afc3559b5271e1362c9d8c12a9b14596f7d396"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v156-live-walk-final.log",
+      "sha256": "fe3d177f2c7bb538ddd9675e43e4e9861e44575c3c1c484d084c94f6c148b5c4"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v156-allstates-render.log",
+      "sha256": "f29aaab0b67deee48c6c9836e21ba4672c121705bbb3db78d2c0fe45a9b25e57"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/verify-kael-allstates-v156.cjs",
+      "sha256": "b114ecd0c4beeb982c5790001e53369d1c63c5bde23f95b93f3cb081b60da728"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/live-walk-v156.cjs",
+      "sha256": "a6e9895676a696cf45ddbc39c390ba8ee079c10589239e11aa08891035bc9f1c"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/restore-kael-only-scope-v157.py",
+      "sha256": "ca75861ae8aeeb1acf7613d256d26c9cba474866f16784a58ba89d8c955e7fcd"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/integrate-reviewed-subset.py",
+      "sha256": "9e673516cd0085a9b3a200e596bd0b8918746ef9ac5bd230d83e8fcb6b4d8b1b"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/review-kael-all-native-v150.py",
+      "sha256": "ea3fe85c55603f5c1c5e8e3db56e60e092f28a892d2da634b1dbe57cd09b004c"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/footwork-audit.json",
+      "sha256": "772bec3422d26e372dd45896221f98488ca003f122b60c19b639577f0a4f9f2c"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/gait-head-continuity-raw.json",
+      "sha256": "195dfbebb6a825ec86a2c56ab8334e1d9c6078dd42f816faa6cc1bbc320e0dec"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/head-pairs-0.png",
+      "sha256": "e9d5c778d1a0432550df399c23698c7d553599215e8d06d3acb6755fdc5b0468"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/head-pairs-1.png",
+      "sha256": "1ca3503b0615ee59dc844e9b9d09af2b50ee7db26c537f8cc80844f96b6ae9d7"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/head-pairs-2.png",
+      "sha256": "f44e6626877493f282c72c41550fd479e0e4901b65438d3bcea46afef090b07b"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/walk-audit.json",
+      "sha256": "9d314cedfc35d37dba4f5da1866374ee0af5f66563ad350e381de5d67e7bb51f"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/walk-kael-live-walk.webm",
+      "sha256": "eac312f8da050724f7cea9c36ebfe63f9052938c9e20e773bd4a75f8ecbcf3f7"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/walk-walking-left.png",
+      "sha256": "29db163e5a3966fc5f8f9b685fddc6936025fcc3f9193a74faa318e5010a9c85"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/walk-walking-right.png",
+      "sha256": "4f79ae563609f0a415649ab40a1705ee43fd658bd57030c4a880509d939e8473"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/walk-video-native-review.json",
+      "sha256": "64b10ac5c7a3fda2979851114779ef061a1a7d719c8c62b8ed94c9d0984c266e"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/walk-native-sequence-0.jpg",
+      "sha256": "1de5968832c0fdefde2808e961f504ee3c5c9e3782274ae529b241aab2d563f7"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/walk-native-sequence-1.jpg",
+      "sha256": "0899aee5ba707700c80f25af8757dd5650b195d9058bbbbb36dd13cf1f5b63bc"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/walk-native-sequence-2.jpg",
+      "sha256": "910291d33799c78b098632bb08c0f7fcd739c22681e7dea444e409523205cb10"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/run-reused148-audit.json",
+      "sha256": "6b3829b292f1e244e4fb4a222b723ad232e70db795992970c1bff3ef22b4fcfe"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/run-reused148-kael-live-run.webm",
+      "sha256": "3a2de3e7578d53bd835aba2d95c8548e8975762d62e563569dd0f4bf395e3583"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/run-reused148-running-left.png",
+      "sha256": "ae038f5616a41effd0e58e5627ab4660dcaf6c2265bd9629ac5e39cc52fc7ae0"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/run-reused148-video-native-review.json",
+      "sha256": "f74fee6be50c5da712c32a0485bfe2f04154faeaf91d87b440e556739ea3342f"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/run-reused148-native-sequence-0.jpg",
+      "sha256": "9a76caae806806159861d11631dbb66483147cd595d263b1bdfca4fc755bfa50"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/run-reused148-native-sequence-1.jpg",
+      "sha256": "01ffa66aa6e55d99d85940ad6527e20d1632c5a2d8ffde0322e36ba53585d551"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/run-reused148-native-sequence-2.jpg",
+      "sha256": "2d7e41e7c21deb08fe10c11ce509ac593179f762bca123c06e0fe97b76562956"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/allstates-audit.json",
+      "sha256": "7173f5472c1112b5fd7cf3bd7281ac50a27b7628cf0d4c7caa749e07d982d9ba"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/allstates-reaction-desktop-dpr2.png",
+      "sha256": "5491ba493b18b6c61c2196c4462daa85babb2013a7ae83ce472cb2e0d0714f50"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/allstates-walk-desktop-dpr2.png",
+      "sha256": "fee99aa55e8b547049bf0edbb1a1216ac1ee61aa377cf0a8188cf2d374365f52"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/allstates-run-desktop-dpr2.png",
+      "sha256": "4f1a40139e28e06918bce38f4f891170668a3158b0dc33f839606f56c85af8b4"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/allstates-jump-desktop-dpr2.png",
+      "sha256": "076f4e49dad723ef6853851dcc59aa4998eb197c4807f8cf69722a4f463c8858"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/allstates-dash-desktop-dpr2.png",
+      "sha256": "8b77e4c177d498f6e5f4d168fdec9173a7039517e5b74f28623c244a195ad86e"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/allstates-combo0-desktop-dpr2.png",
+      "sha256": "1bb79d5242601912911e5812dd000b70e9f30f7a4176244594c171cf269409ed"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/allstates-combo1-desktop-dpr2.png",
+      "sha256": "72203a08da1ec353027b4f834b59056cefbc80ed68b02fa21bba0ac3ced60b4f"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/allstates-combo2-desktop-dpr2.png",
+      "sha256": "040ff64a86782baa9fe17f79a27f9f955f1489b8f34a9d3bc3aeab2244d82f16"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/allstates-cast-desktop-dpr2.png",
+      "sha256": "49ef067e7376556c97b1ba1e970482e9583c86211a05c38a314fae66f7a9d4a2"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v157-production-run-skill.log",
+      "sha256": "f5f5cbb2042a5f277c0074e26f3767f03474e618fafe6f2577155da5b8384f4a"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v157-production-pixels.log",
+      "sha256": "f6c0d0e975dae6aa098a5f9ba94b6c2ae44a1177673c1602fac174571494bc2a"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v157-generated-art.log",
+      "sha256": "92ffc41e4a9df32854c245adccf462f130913df25f2a462a7f08bbe875754124"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v157-generated-art-final.log",
+      "sha256": "90e515000edecee1339743e475ce5b7a202ed0c430a4262295400557cf4c2507"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v157-hero-height.log",
+      "sha256": "c0e3cb571ee340881fc866b8a247cc7e34b78cdee1abb6cb261472f6b334364e"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v157-physical-density.log",
+      "sha256": "e19e8e6898c9d1a7901e46af2eb8f652797557e6dcd514f67415ad46927bcc02"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v157-promote-kael.log",
+      "sha256": "a098facf5f02253b31830a66a4b596d6fc5374db4fe7703701ef14bea520d4de"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/v157-promote-scope-final.log",
+      "sha256": "a2e7ac89fb9d8a250a07ddbb9400205e702986225679f3f3c8b70f68e334f2d7"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/promote-kael-v157.py",
+      "sha256": "5a338f1a21b88ce5a19edbf570dda4d97c67364d629e7671b5806cd7e877df6f"
+    },
+    {
+      "file": "art-source/anatomy2206-v157-evidence/finish-kael-promotion-v157.py",
+      "sha256": "a672cac4937be56ffb08e8f1f2b687874a9fb390eb4bb064e37005fe9d68f59b"
+    }
+  ],
+  "other35RuntimeAndReviewRecordsUnchanged": true,
+  "runtimeChangeScope": "Only basicKael3sourceatlases andhero0banks. All30paid banks,filebytes andother5base banks preserved. Wholegame/release remains unapproved.",
+  "productionPostChecks": {
+    "realSkillBrowserPassed": true,
+    "skillRenders": 1056,
+    "monsterRenders": 368,
+    "generatedAssetChecksumsPassed": true,
+    "heroHeightPassed": true,
+    "physicalDensityTestsPassed": 8,
+    "globalAnatomyPassed": false,
+    "nextFailure": "kael-aurora/combo0/0 skull1.175 confidence0.7832",
+    "manifestCountRepair": "Existing selection cutouts count5 corrected to actual11; no new images or weakened assertions. Initial failed log retained."
+  }
+}

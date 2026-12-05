@@ -1,0 +1,38 @@
+{
+  "id": "kael-walk-contact0-posture-v145",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 2,
+  "rows": 3,
+  "preferred": 890,
+  "targetAsset": "kael-locomotion",
+  "offset": 7,
+  "includeIndices": [
+    0
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-4d193289-92e3-42c4-9ebc-4613b04451f2.png",
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-62d4c60d-ffc2-4c92-8e62-bb87790fdc6a.png",
+  "approved": false,
+  "rejected": true,
+  "rawSha256": "d154e439b94771cb3c7a6838fbce2045dea0e1e699f91bfc3ff0b6f75444354d",
+  "rawBytes": 2097534,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-717ba88d-1996-4a6b-9739-9c6370add8d3.png",
+      "sha256": "614ba1d7251b19b24424833cd3b8926bbafcb9288e4a3244105de1e4074a8a8a"
+    }
+  ],
+  "generationInputs": "Exactly 1 image inputs listed by SHA256 in actualImageInputs: exec-717ba88d-1996-4a6b-9739-9c6370add8d3.png.",
+  "repairReason": "V144sourceprojection antipodalcontact head delta6.176889 exceeds existing6world bound; not actualrendererpass. Requestslightleadingknee extension/pelvisrise~5nativepx, fixedbootpositions/anatomical lengths, no image/body resizing. Use ONLYraw0; ownunusedguards4/5 mustbe freshlymeasured. Otherposesignored. Do notchangetestthresholds.",
+  "targetIndices": [
+    0
+  ],
+  "selectionOrderReason": "Explicit targetIndices0..3; applyafterexistingper-phaseoffset1/2/3 patches. Existing packer appliesoffset order, so offset0 alone onlyreplacedframe0 despite four intended targets. Validateactualselectedsourceforeachframe.",
+  "rejectionReason": "Requested knee/pelvis lift was not materially applied; samecontact sole487/eyearound39.65 and median-guardprojection still6.1001>6opposite. Do not use or claimposeimprovement. Keep originalV140geometry, independentlyreviewunusedguardquality and freezeonephysicalunit before actualrenderchecks. Thresholdsunchanged."
+}

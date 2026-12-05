@@ -1,0 +1,44 @@
+{
+  "id": "kael-walk-opposite-style-v142",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 860,
+  "targetAsset": "kael-locomotion",
+  "offset": 4,
+  "includeIndices": [
+    0,
+    1,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-1be8b847-a18c-4614-9013-1f0dbebd9fcf.png",
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-62d4c60d-ffc2-4c92-8e62-bb87790fdc6a.png",
+  "approved": false,
+  "rejected": true,
+  "rawSha256": "12084e7fa744925e6216dacd829c7ccbfe91a741985daac9762b1e53d9bf88f7",
+  "rawBytes": 2388957,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-0aa1478d-4ff1-48af-b8d1-b661cf925920.png",
+      "sha256": "421279c545e13650b9e6d4ca896d171ee7658959d8c34ff5b512fa4a908898a0"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-717ba88d-1996-4a6b-9739-9c6370add8d3.png",
+      "sha256": "614ba1d7251b19b24424833cd3b8926bbafcb9288e4a3244105de1e4074a8a8a"
+    }
+  ],
+  "generationInputs": "Exactly 2 image inputs listed by SHA256 in actualImageInputs: exec-0aa1478d-4ff1-48af-b8d1-b661cf925920.png, exec-717ba88d-1996-4a6b-9739-9c6370add8d3.png.",
+  "repairReason": "Unify matte burgundy/bronze/hair rendering acrosswalking without leg swap. Freshmatte/footregions/independentown-guarddensity/head/8phase/raw-index/actualgait+transition checks required.",
+  "notPacked": [
+    2
+  ],
+  "selectionReason": "Originalopposite rawIndex2haswrongpassingphase; deliberatelyexclude it. Cyclephase6 comes from separate reviewedcorrect-limb source.",
+  "rejectionReason": "Actualalpha176..252, zero clearpixels; strict unchanged component isolation foundonecomponent and missing0/2/3/4/5, blockingselectedcycle4/5/7. No thresholdbypass; request alphaonly correction."
+}

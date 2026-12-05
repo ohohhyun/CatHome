@@ -1,0 +1,26 @@
+[
+  {
+    "bank": "run",
+    "currentSha256": "4f1a40139e28e06918bce38f4f891170668a3158b0dc33f839606f56c85af8b4",
+    "priorViewedFile": "/dev/shm/dungeon-crush-2206/v153-allstates-render/run-desktop-dpr2.png",
+    "exactlySame": true
+  },
+  {
+    "bank": "combo1",
+    "currentSha256": "72203a08da1ec353027b4f834b59056cefbc80ed68b02fa21bba0ac3ced60b4f",
+    "priorViewedFile": "/dev/shm/dungeon-crush-2206/v150-allstates-render/combo1-desktop-dpr2.png",
+    "exactlySame": true
+  },
+  {
+    "bank": "jump",
+    "currentSha256": "076f4e49dad723ef6853851dcc59aa4998eb197c4807f8cf69722a4f463c8858",
+    "priorViewedFile": "/dev/shm/dungeon-crush-2206/v150-allstates-render/jump-desktop-dpr2.png",
+    "exactlySame": true
+  },
+  {
+    "bank": "dash",
+    "currentSha256": "8b77e4c177d498f6e5f4d168fdec9173a7039517e5b74f28623c244a195ad86e",
+    "priorViewedFile": "/dev/shm/dungeon-crush-2206/v150-allstates-render/dash-desktop-dpr2.png",
+    "exactlySame": true
+  }
+]

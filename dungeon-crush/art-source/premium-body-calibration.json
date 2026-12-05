@@ -1,135 +1,135 @@
 {
   "version": 2,
-  "method": "Whole-body image_gen poses; uniform resolution reduction for high-resolution action sources, source-pixel face/33-joint boot landmarks, constant clip scale; no anatomical deformation or per-frame resizing.",
+  "method": "Reviewed native source parts and physical registration applied only to basic Kael; all other35 runtime look banks and prior look records preserved.",
   "base": {
     "kael": {
       "cls": 0,
       "banks": {
         "walk": {
           "src": "art/locomotion2203/kael.webp",
-          "sha256": "6a38ddf3807357d17ecda01c55211301ec61d980bde4a91b7f7a819c0757c576",
+          "sha256": "e41362b90ca26df22aa7d114b74417b61f1662182d283a47054aab47f1dc6bbc",
           "frame": 0,
           "rect": [
             0,
             0,
-            325,
-            403
+            388,
+            499
           ],
-          "eyeY": 37.90229415893555,
-          "soleY": 391,
-          "reference": 419.636325
+          "eyeY": 32.95125389099121,
+          "soleY": 478,
+          "reference": 540.171701
         },
         "run": {
           "src": "art/locomotion2203/kael.webp",
-          "sha256": "6a38ddf3807357d17ecda01c55211301ec61d980bde4a91b7f7a819c0757c576",
+          "sha256": "e41362b90ca26df22aa7d114b74417b61f1662182d283a47054aab47f1dc6bbc",
           "frame": 0,
           "rect": [
             0,
-            808,
-            260,
-            327
+            1938,
+            476,
+            444
           ],
-          "eyeY": 36.26081085205078,
-          "soleY": 315,
-          "reference": 402.449432
+          "eyeY": 44.30539512634277,
+          "soleY": 433,
+          "reference": 567.989156
         },
         "reaction": {
           "src": "art/anatomy2206/kael-movement.webp",
-          "sha256": "1719133b06a3339cee77cbabf253ad60f3a46f9587c0a9b1fcf10455961ca991",
+          "sha256": "2dbcb223c5806ababeab3bfc7f186f355ef3d97c5fc48f21dfc81bc4c2a29874",
           "frame": 0,
           "rect": [
             0,
-            492,
-            180,
-            246
+            980,
+            342,
+            490
           ],
-          "eyeY": 23.67810948689779,
-          "soleY": 234,
-          "reference": 252.314554
+          "eyeY": 35.42771530151367,
+          "soleY": 479,
+          "reference": 532.135495
         },
         "jump": {
           "src": "art/anatomy2206/kael-movement.webp",
-          "sha256": "1719133b06a3339cee77cbabf253ad60f3a46f9587c0a9b1fcf10455961ca991",
+          "sha256": "2dbcb223c5806ababeab3bfc7f186f355ef3d97c5fc48f21dfc81bc4c2a29874",
           "frame": 0,
           "rect": [
             0,
-            984,
-            178,
-            163
+            1960,
+            318,
+            336
           ],
-          "eyeY": 28.013312021891274,
-          "soleY": 151,
-          "reference": 264.930282
+          "eyeY": 38.49111684163411,
+          "soleY": 320,
+          "reference": 517.126229
         },
         "dash": {
           "src": "art/anatomy2206/kael-movement.webp",
-          "sha256": "1719133b06a3339cee77cbabf253ad60f3a46f9587c0a9b1fcf10455961ca991",
+          "sha256": "2dbcb223c5806ababeab3bfc7f186f355ef3d97c5fc48f21dfc81bc4c2a29874",
           "frame": 0,
           "rect": [
             0,
-            1476,
-            174,
-            171
+            2940,
+            301,
+            317
           ],
-          "eyeY": 28.510172526041668,
-          "soleY": 160,
-          "reference": 246.00669
+          "eyeY": 42.32979075113932,
+          "soleY": 288,
+          "reference": 532.512853
         },
         "combo0": {
           "src": "art/anatomy2206/kael-combat.webp",
-          "sha256": "47b4c5a799cff742a892a9754a8c989702509d8a6f5143575e26fd25d0f54da2",
+          "sha256": "1b18de7dc70601a6e9d8052a96e76294932daef1ea5823b735e4f45cf0d9fecc",
           "frame": 7,
           "rect": [
-            741,
-            235,
-            162,
-            229
+            1461,
+            507,
+            322,
+            491
           ],
-          "eyeY": 23.451048533121746,
-          "soleY": 217,
-          "reference": 231.799508
+          "eyeY": 35.944427490234375,
+          "soleY": 480,
+          "reference": 531.334978
         },
         "combo1": {
           "src": "art/anatomy2206/kael-combat.webp",
-          "sha256": "47b4c5a799cff742a892a9754a8c989702509d8a6f5143575e26fd25d0f54da2",
+          "sha256": "1b18de7dc70601a6e9d8052a96e76294932daef1ea5823b735e4f45cf0d9fecc",
           "frame": 7,
           "rect": [
-            741,
-            705,
-            162,
-            228
+            1461,
+            1521,
+            317,
+            466
           ],
-          "eyeY": 23.916169484456383,
-          "soleY": 216,
-          "reference": 230.561604
+          "eyeY": 32.3314094543457,
+          "soleY": 454,
+          "reference": 504.8002
         },
         "combo2": {
           "src": "art/anatomy2206/kael-combat.webp",
-          "sha256": "47b4c5a799cff742a892a9754a8c989702509d8a6f5143575e26fd25d0f54da2",
+          "sha256": "1b18de7dc70601a6e9d8052a96e76294932daef1ea5823b735e4f45cf0d9fecc",
           "frame": 7,
           "rect": [
-            741,
-            1175,
-            162,
-            228
+            1461,
+            2535,
+            302,
+            468
           ],
-          "eyeY": 25.482756296793617,
-          "soleY": 216,
-          "reference": 228.210003
+          "eyeY": 34.882131576538086,
+          "soleY": 457,
+          "reference": 503.610958
         },
         "cast": {
           "src": "art/anatomy2206/kael-combat.webp",
-          "sha256": "47b4c5a799cff742a892a9754a8c989702509d8a6f5143575e26fd25d0f54da2",
+          "sha256": "1b18de7dc70601a6e9d8052a96e76294932daef1ea5823b735e4f45cf0d9fecc",
           "frame": 7,
           "rect": [
-            741,
-            1645,
-            162,
-            228
+            1461,
+            3549,
+            319,
+            496
           ],
-          "eyeY": 23.20563507080078,
-          "soleY": 216,
-          "reference": 231.08147
+          "eyeY": 34.54194450378418,
+          "soleY": 485,
+          "reference": 538.755621
         }
       }
     },

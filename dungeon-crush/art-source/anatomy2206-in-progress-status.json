@@ -3,7 +3,7 @@
   "releaseApproved": false,
   "runtimeAssetsUpdatedByThisCheckpoint": true,
   "sourceSnapshot": "f9eb54715b4f968decb6693a6d82d40ae9b04484",
-  "purpose": "Unapproved source candidates and measured remaining issues; generation or a diagnostic pass is not final anatomy/identity approval.",
+  "purpose": "Source candidates plus explicitly scoped basicKael68-pose acceptance; complete game anatomy/release remains unapproved.",
   "sourceRecords": [
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/aria-abyss-reaction-v38-matte.json",
@@ -12,7 +12,7 @@
       "rawSha256": "3c172de1405f5da7422d078d5f5d2295b15f0b55ddde4f0cff9ae59422e0238d",
       "rawBytes": 2910563,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -22,7 +22,7 @@
       "rawSha256": "a5205a7e3595bfc0189b2ec875294af925c908dbb1d40713304903eb074ed1f2",
       "rawBytes": 2914505,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -32,7 +32,7 @@
       "rawSha256": "5f69640bd97697b7e59015762e3fc7f87597e0833cc2811bac38446319194030",
       "rawBytes": 2839544,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 140
     },
     {
@@ -42,7 +42,7 @@
       "rawSha256": "f71a38e691d9f0440e46792ed7e3490ea2d29ce0a19c4e70c89756a6eea55151",
       "rawBytes": 2734348,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -52,7 +52,7 @@
       "rawSha256": "5d982d5749e78f86d8a918ee60caa55edb22f0fdbee21248965935bf186544b0",
       "rawBytes": 2784235,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -62,7 +62,7 @@
       "rawSha256": "52c85d3436417e94c550eac2f4fd2b7e42797012ad5b3e6de765504768b9c876",
       "rawBytes": 2402202,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 170
     },
     {
@@ -82,7 +82,7 @@
       "rawSha256": "1fb2539cdefe22fcf7dac0a9c50a31d624489228bb75ec5488ae682dcfd3d462",
       "rawBytes": 2295264,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 170
     },
     {
@@ -102,7 +102,7 @@
       "rawSha256": "6695299ea1961aadffc91bf7834897bf9807f3c0ed75c5588e57b63f6965971e",
       "rawBytes": 2428265,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 170
     },
     {
@@ -112,7 +112,7 @@
       "rawSha256": "c7058fa25d04fe68cc616617a294e669ebd72f51525eb38606c3f4a5932eb1ad",
       "rawBytes": 2704866,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -132,7 +132,7 @@
       "rawSha256": "2e4beffb7e9d57b1bd88b5b403d5a30af71b5a7712f5a083d352fb935424dd8a",
       "rawBytes": 2413959,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -142,7 +142,7 @@
       "rawSha256": "1de5a0665d62b758a79ac59e5a3e197a792a8d0d9e825dd89becfc8fcb90ea46",
       "rawBytes": 2369130,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 150
     },
     {
@@ -152,7 +152,7 @@
       "rawSha256": "9c5e0dcd243c982756d0ae26e4db8939a40856ee45a3f1094cd7faf02787b84d",
       "rawBytes": 2752351,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -162,7 +162,7 @@
       "rawSha256": "c51f09bc4daeee1b4120f123c895484bbb87cb4f75360c6950257fe91a136b65",
       "rawBytes": 2895427,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -172,7 +172,7 @@
       "rawSha256": "89feb40424a130d6497daa5b9717cea48a790b5dce16e3cff3c73897c6ae796e",
       "rawBytes": 1615667,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 300
     },
     {
@@ -192,7 +192,7 @@
       "rawSha256": "3d1b53c8fdd804431f79080a32079fec4e133ad100b6810d6edba57229dc5ea3",
       "rawBytes": 2473491,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 210
     },
     {
@@ -202,7 +202,7 @@
       "rawSha256": "e9db675820aad85e9596ad49ef107912f195a4e874a17013991208e53eabe342",
       "rawBytes": 2477455,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 220
     },
     {
@@ -212,7 +212,7 @@
       "rawSha256": "b0d8f0fd72bc1b31118b00910c0ed58d713a3b46ab29649a6e4984e65a94d2ce",
       "rawBytes": 2515648,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 230
     },
     {
@@ -222,7 +222,7 @@
       "rawSha256": "9af9fa0ba6f246eb95a1818c8e02d949496417711e53edfe9987bbc3869bb672",
       "rawBytes": 2747613,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 160
     },
     {
@@ -232,7 +232,7 @@
       "rawSha256": "40fde4fc3e2aefdf14def839d45536109a0916de67fe6ca2d0262c206e61e899",
       "rawBytes": 2415530,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -242,7 +242,7 @@
       "rawSha256": "e978159905126bc9a3f8b02b20328d874382b541575d34144e9fd9f0e1c9f397",
       "rawBytes": 2688190,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -252,7 +252,7 @@
       "rawSha256": "80ff288a1463b17c63aae7baf0df1b317b19481df2908baf5e4e7f797670efd1",
       "rawBytes": 2713898,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -262,7 +262,7 @@
       "rawSha256": "bc2e36f947c905c2561c99b3194a53db412aed84ca3ab4c42df5bb4f33ae5338",
       "rawBytes": 2459085,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 250
     },
     {
@@ -272,7 +272,7 @@
       "rawSha256": "151c39944d52cb64fcbb056065fa9274fa64d94a132780be5c16ce4a1bf9d979",
       "rawBytes": 2012698,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 250
     },
     {
@@ -282,7 +282,7 @@
       "rawSha256": "8fa834b48bcb1b14b3cdb37fff37f11b43c301620fa9c1861ed3859af906e085",
       "rawBytes": 3035961,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -292,7 +292,7 @@
       "rawSha256": "b0a69596314421fbe7b866fadd2badfc78b1d22169b53c524e90aaf97ab1f246",
       "rawBytes": 2868600,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -302,7 +302,7 @@
       "rawSha256": "ad3df3646e517a081093692c5db61b5bece49b90a7b8533e37b9ad688bdf3b32",
       "rawBytes": 2686572,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -312,7 +312,7 @@
       "rawSha256": "f7666e82c86bef669cbddab8d8ccae73dd62fa85b169b250f1162aa61b71e43c",
       "rawBytes": 2498520,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -322,7 +322,7 @@
       "rawSha256": "fcd95eeb26c90df4690d498dc223dff57c256a6bbd3e566a0b260c951d6fa117",
       "rawBytes": 2299839,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 140
     },
     {
@@ -332,7 +332,7 @@
       "rawSha256": "7694df57ab79265857f3056dee1741cbb099d9d1ea0b288ea9f7f0f9e6464d56",
       "rawBytes": 2326369,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -342,7 +342,7 @@
       "rawSha256": "3fb3533cc9fcef1f6c85a4473d8a0f70af5e09d46ff1e85f513aa96cd1928c4e",
       "rawBytes": 2388638,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 210
     },
     {
@@ -352,7 +352,7 @@
       "rawSha256": "18eb1c6f112a29eeabbb1d82fb5267d0e32e7ce13af454ef0232c9187c4a79b8",
       "rawBytes": 2506757,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 220
     },
     {
@@ -362,7 +362,7 @@
       "rawSha256": "8f7390980bcb92741d96b6b031526b4ce039fe707d62b7bf46109cfcd0759c9c",
       "rawBytes": 2261010,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -372,7 +372,7 @@
       "rawSha256": "6b17a983b181c2a0918a862dad998c2664099dbb4cd61936731c897871634c6a",
       "rawBytes": 2380285,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 150
     },
     {
@@ -382,7 +382,7 @@
       "rawSha256": "7d3f75eae49bea9a6a478bf3be8bb9919e63bb5c0ca89271015527e7fe2c2a33",
       "rawBytes": 2228756,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 170
     },
     {
@@ -402,7 +402,7 @@
       "rawSha256": "92545df1d6a1ba3978409107d7ef5ae5abce631529e26c0571eeb91e74997aee",
       "rawBytes": 2279251,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 150
     },
     {
@@ -412,7 +412,7 @@
       "rawSha256": "61e43393a083528c17ac70d5434e1e244a008b5e4e31f024a27a6960b9e4325b",
       "rawBytes": 2165426,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 150
     },
     {
@@ -422,7 +422,7 @@
       "rawSha256": "74aa0af8fdbe397787ef03859e36b0fc80f816b31e4eaa306a5b46a1e41fe2be",
       "rawBytes": 2776785,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 140
     },
     {
@@ -432,7 +432,7 @@
       "rawSha256": "7f81b383ae0927c646d69b559a4ac6df1da2854763f9db6b224879c2d40d6250",
       "rawBytes": 2693608,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -442,7 +442,7 @@
       "rawSha256": "40b14dd7d525e3670dd5ad50fb7f1a05f5a0f8c6b653b6f53d7be0e97817b7f0",
       "rawBytes": 2225292,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 160
     },
     {
@@ -452,7 +452,7 @@
       "rawSha256": "5f647412d2617855428952cbc228675d741c6d0fda7af154d9a60fa0f2ef6e02",
       "rawBytes": 2379181,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -462,7 +462,7 @@
       "rawSha256": "6aeda2ecc9dd8970295c86ba0fa2edf159fc6ed6f65b973e4af3259e5702227d",
       "rawBytes": 2790665,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -472,7 +472,7 @@
       "rawSha256": "d63c12f511a3cdefc700675fd29a68919c93136d313792f5b8a0fecda134c338",
       "rawBytes": 2317774,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 250
     },
     {
@@ -482,7 +482,7 @@
       "rawSha256": "c30d6bebd3a3998a8c01f82ea4f1981401e571622e6146ef7cf6df784f3453d8",
       "rawBytes": 2300743,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 250
     },
     {
@@ -552,7 +552,7 @@
       "rawSha256": "2f906197d1178c6643ce2043a1d8ca2be4ec812b068c8756246eb0c04186d34e",
       "rawBytes": 2916411,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 140
     },
     {
@@ -562,7 +562,7 @@
       "rawSha256": "b6a756fa3886ff5f95208a095d9a4ce9bd3eceefcf69bd4037c9e85beaf5398c",
       "rawBytes": 2930847,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -572,7 +572,7 @@
       "rawSha256": "531e4a2911c977e1aa7ab84984f253bf90c263ef56edadef78ff3db86678df13",
       "rawBytes": 2746919,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -582,7 +582,7 @@
       "rawSha256": "0b3f972fde39448165d9ccfc59a393984c79e5c8d097c801770827aed18fc7ca",
       "rawBytes": 2327951,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -672,7 +672,7 @@
       "rawSha256": "2a210f927579935017e1c38f140e153c9ee17d5369e2989ac8ccb2b825130e4a",
       "rawBytes": 2505642,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 210
     },
     {
@@ -692,7 +692,7 @@
       "rawSha256": "42004259a2d5d4c084fda2b9e5d50240c6490bbfa59d433fd620b37ff2013a0c",
       "rawBytes": 2447481,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 210
     },
     {
@@ -702,7 +702,7 @@
       "rawSha256": "fb1addb207d995ae0998decb8a13821552ca0a7820f29ee7be15870268817b9e",
       "rawBytes": 2866509,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -712,7 +712,7 @@
       "rawSha256": "5f4aad56b7b62a1c4045512ad5172638481e9f089bec7a6c6cd725c7d0f7620d",
       "rawBytes": 2891818,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -722,7 +722,7 @@
       "rawSha256": "c3e266d02d255c4721b63986c27a2c4a2463ee16f52647f51efb64b8f82d5011",
       "rawBytes": 2561001,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 140
     },
     {
@@ -732,7 +732,7 @@
       "rawSha256": "599588215aa694c7865b22b4003bf70d96d442e10b337f1297c408c7fe709d2e",
       "rawBytes": 2579737,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -742,7 +742,7 @@
       "rawSha256": "ee8de80882190abff955d7eddba11077bbd13a337a5d3a164bf8ca3c60ce22c7",
       "rawBytes": 2717071,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -792,7 +792,7 @@
       "rawSha256": "277fc9b9bc6d812cca50f776d20ec33af7a6f071e278b28fbba49f41cbce79aa",
       "rawBytes": 2448757,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 150
     },
     {
@@ -802,7 +802,7 @@
       "rawSha256": "645279a73ab4e7894e12bb52b5dfd612d8e8e2bb5caa7fc769abde70e9b597f6",
       "rawBytes": 2650016,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 150
     },
     {
@@ -812,7 +812,7 @@
       "rawSha256": "6d85e41370835bc3d33b4a7fc2d40365fac450778537984cab877005989ac9b4",
       "rawBytes": 2472045,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 150
     },
     {
@@ -822,7 +822,7 @@
       "rawSha256": "d6a167714c7d40e940c05a6d9d750989d653e3c6ca6f58a3af9654d2e23a2d75",
       "rawBytes": 2418061,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 150
     },
     {
@@ -832,7 +832,7 @@
       "rawSha256": "e39d33cc4ba9bef23a6926cae992d4f80ec5cf727f757d21f15b902192b79b24",
       "rawBytes": 2525288,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -842,7 +842,7 @@
       "rawSha256": "24fbc5a17c8268740a859e53e312bb0d419de5fd6acd5f8b5539dd8e46b446af",
       "rawBytes": 1484120,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 300
     },
     {
@@ -852,7 +852,7 @@
       "rawSha256": "338deca33ac5d31c1bfd478d6f6f29b0ad3a4094a0a84e9bc61cd7784a1333e0",
       "rawBytes": 1526659,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 310
     },
     {
@@ -862,7 +862,7 @@
       "rawSha256": "afa2eb7ce23459abe88797f213fdcf4045586ca7fb5f5b918ffeacdfdd454481",
       "rawBytes": 1501812,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 320
     },
     {
@@ -872,7 +872,7 @@
       "rawSha256": "c8e955e36858dac23d1b71a2cca36d6283c8775ba7f9563d371792a38bf344fb",
       "rawBytes": 1476491,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 330
     },
     {
@@ -882,7 +882,7 @@
       "rawSha256": "48e87c0d978f92d7f29c312f73d44fb047e243636f4b863b89223e05d7876d2e",
       "rawBytes": 2330924,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -902,7 +902,7 @@
       "rawSha256": "c68f705af16485eb1724333b6d2596634fc978049321ef24f6a9ae39d553fb84",
       "rawBytes": 2282059,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 220
     },
     {
@@ -912,7 +912,7 @@
       "rawSha256": "d25878430a253f4aaafb908c46396d346171aa6f45687cde1a894cf9418cd375",
       "rawBytes": 2331633,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 230
     },
     {
@@ -922,7 +922,7 @@
       "rawSha256": "5f1f8c866aee7e5aff70c0276f569d7a31e3f146c3578284a4196d5f2c2035e2",
       "rawBytes": 2342342,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 240
     },
     {
@@ -932,7 +932,7 @@
       "rawSha256": "cbba1ae301909ffe342316e77d3e35707143dd42e23241044cdd1c764a49f0df",
       "rawBytes": 2352088,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 160
     },
     {
@@ -942,7 +942,7 @@
       "rawSha256": "118fb1b50e8c2a7ae5b6187324ff852897c46f021dcbcf4a5946a1f180565059",
       "rawBytes": 2501119,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 160
     },
     {
@@ -952,7 +952,7 @@
       "rawSha256": "0cec9c48a5e59088baced0069aa154ebaa4afe387e81daeb84819fc632b221aa",
       "rawBytes": 2627696,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -962,7 +962,7 @@
       "rawSha256": "66742e1572a2cbc9d9d15034fa674bc84120993ac07eedeb00596de37e0063cf",
       "rawBytes": 2858095,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -992,7 +992,7 @@
       "rawSha256": "38255c42add3561a911ed139b2c9e08e74345e57dc26b5680a5b81d3af10441a",
       "rawBytes": 2334160,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 250
     },
     {
@@ -1002,7 +1002,7 @@
       "rawSha256": "035b0533e2c966d51f2dcf7d94a5bb2ced25e7d9942e1990f054bc453d130569",
       "rawBytes": 2346252,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 260
     },
     {
@@ -1012,7 +1012,7 @@
       "rawSha256": "37dd2e8ec9941845373e070502b5bf0ad940d44dfc4a5ddaf413d4341b310097",
       "rawBytes": 1776616,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 250
     },
     {
@@ -1022,7 +1022,7 @@
       "rawSha256": "4d582c3e210430f7cb117add113224d8dfc83434ff7d8542093e96d1bfc4a1e1",
       "rawBytes": 1903662,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 260
     },
     {
@@ -1032,7 +1032,7 @@
       "rawSha256": "69dfbdb420bf29ae084439c3f64770b6a43da132069ebe8ac226b96dc874d4aa",
       "rawBytes": 1610160,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 270
     },
     {
@@ -1042,7 +1042,7 @@
       "rawSha256": "6e8b6532fc733f35d9c24d471aa009e5319ab614b98690e6385c2498e6ef6ef9",
       "rawBytes": 2287222,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 220
     },
     {
@@ -1052,7 +1052,7 @@
       "rawSha256": "22fecb91b7c7f7b9cc350c48ef30d4a572e411a96a5ae7902371bea2f6ed38ca",
       "rawBytes": 2393316,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 220
     },
     {
@@ -1062,7 +1062,7 @@
       "rawSha256": "5dd9e56b0d717e3937787e8ba4a193fac68ca880e47adfe041fc77ac33f5a007",
       "rawBytes": 2309449,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -1072,7 +1072,7 @@
       "rawSha256": "6e8b6532fc733f35d9c24d471aa009e5319ab614b98690e6385c2498e6ef6ef9",
       "rawBytes": 2287222,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 220
     },
     {
@@ -1082,7 +1082,7 @@
       "rawSha256": "22fecb91b7c7f7b9cc350c48ef30d4a572e411a96a5ae7902371bea2f6ed38ca",
       "rawBytes": 2393316,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 220
     },
     {
@@ -1092,7 +1092,7 @@
       "rawSha256": "b0f29ca3439784b33c3d29229a7b8ba96480bb2000bdf6d2733bdf24298c05c0",
       "rawBytes": 2395420,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 220
     },
     {
@@ -1102,7 +1102,7 @@
       "rawSha256": "0cda8e684065c057869e7a751135e3da66e0670f11a69381f917b92ba3309c4c",
       "rawBytes": 2429659,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 220
     },
     {
@@ -1112,7 +1112,7 @@
       "rawSha256": "413850975cad69ae117e357ea674fc49a2ea306e5884c9723d0b00f5a40f63df",
       "rawBytes": 1823347,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -1122,7 +1122,7 @@
       "rawSha256": "cd3a93b88b6bc7a8e8691fa050988471d27154be85caf143c0b17c5c7d645cb7",
       "rawBytes": 3020954,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -1132,7 +1132,7 @@
       "rawSha256": "4d83257f8fce91c5e75b6d4f36859dfe8d29c46d409654ad0374cdff3b68980e",
       "rawBytes": 2923597,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 140
     },
     {
@@ -1142,7 +1142,7 @@
       "rawSha256": "993ae199909aa3ca35a5e582fe09da8010d60a09982fb4ccea4be0237f7f864d",
       "rawBytes": 3116733,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -1152,7 +1152,7 @@
       "rawSha256": "f63e4868f23d14bb9e522f708420acbb4f8de80bfe5630050e3272cde75544db",
       "rawBytes": 2676395,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -1162,7 +1162,7 @@
       "rawSha256": "3cdc9f51206d6c0d238c7305125973553c35df2328c3b3f53afaa5a444a1724c",
       "rawBytes": 2639320,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 140
     },
     {
@@ -1172,7 +1172,7 @@
       "rawSha256": "c163ad3377896bf39f00f53a8ec1c6f6a96b81721eb9a27bbd0fe86c128071ec",
       "rawBytes": 2728883,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -1182,7 +1182,7 @@
       "rawSha256": "f9c627ffe98d43b3ec5bc4a729dfa3968d8fad96fcaa89747e786f2882aef9eb",
       "rawBytes": 2406909,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 140
     },
     {
@@ -1192,7 +1192,7 @@
       "rawSha256": "f8c4ee0344b226def200e21d573a91c2472c549b52726a45b155582a1c5d79a5",
       "rawBytes": 2544446,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -1322,8 +1322,18 @@
       "rawSha256": "ab56907c2e703937d4c51a6a53071a2a1411b774dd51b1bc8d116a7e92c347c1",
       "rawBytes": 2406806,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 150
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-combat-action1-matte-v149.json",
+      "id": "kael-combat-action1-matte-v149",
+      "kind": "combat-part",
+      "rawSha256": "4f6e7c1df194fdb902acb8d9e807a21aecbe2d60f83da904391d54f30afcd18d",
+      "rawBytes": 2316213,
+      "approved": false,
+      "rejected": false,
+      "preferred": 930
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-combat-action1.json",
@@ -1332,7 +1342,7 @@
       "rawSha256": "81e552d46f02593740b3f4a98008d51186990cb0b0cf080b232d4418f3bbbbb2",
       "rawBytes": 2643238,
       "approved": false,
-      "rejected": false,
+      "rejected": true,
       "preferred": 150
     },
     {
@@ -1342,7 +1352,7 @@
       "rawSha256": "6b79e1b09a4a08bddb3cab894ddf6e443044927651f4f1d90622ef3445c65b77",
       "rawBytes": 2419683,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 170
     },
     {
@@ -1352,7 +1362,7 @@
       "rawSha256": "95e8c465c010cf2cdfa4f2f3c51ceab0141a3ef4aa8d6a14fef4f3468da655b7",
       "rawBytes": 2303274,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -1372,7 +1382,7 @@
       "rawSha256": "f09fd522d15189e5d425b1943181842ae791b8783695910b0f8f1842926a5de9",
       "rawBytes": 2403789,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 170
     },
     {
@@ -1392,7 +1402,7 @@
       "rawSha256": "3f071cd8957dce05702c7e70ca6034eea1e7437a8b8ffa83500e76d2cbbe6825",
       "rawBytes": 2295494,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -1402,7 +1412,7 @@
       "rawSha256": "d0e93a9336e814185eddfc2b2eb01d0583cf17ce6706f55dd06215f6b86bb6d8",
       "rawBytes": 2295783,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -1412,7 +1422,7 @@
       "rawSha256": "83758aabc0a2ea6cd72f1bf087a6ec681709e8633915b469c71694e058a03a42",
       "rawBytes": 2247526,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 210
     },
     {
@@ -1432,7 +1442,7 @@
       "rawSha256": "a823dedcd1e080dac639fcb6bc2bfcc21470d99c4bd0fb646a3743f361c7c951",
       "rawBytes": 2290644,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 230
     },
     {
@@ -1442,7 +1452,7 @@
       "rawSha256": "f24b4e13b24f4fe139fd5010c7d4025570620a4037dc812782819e921cfd3944",
       "rawBytes": 2316735,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 240
     },
     {
@@ -1452,7 +1462,7 @@
       "rawSha256": "73c27941f28c6970e4d6750fb621d97ccd0f3c674e8bf872ecc2d2e587888db2",
       "rawBytes": 1282112,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -1462,7 +1472,7 @@
       "rawSha256": "37b9294c2f31bfb002ea8c7c3cece7763ee3ee1c279060cf3f7257d7353f0afe",
       "rawBytes": 1239138,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 210
     },
     {
@@ -1472,7 +1482,7 @@
       "rawSha256": "7ebf1ee210fe68be66027ee305ad79e3e4aab6a6f2c66e584427d83814f922d8",
       "rawBytes": 1294669,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 220
     },
     {
@@ -1503,7 +1513,7 @@
       "rawBytes": 2779864,
       "approved": false,
       "rejected": true,
-      "preferred": 0
+      "preferred": null
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-lunar-reaction-v35-matte.json",
@@ -1512,7 +1522,7 @@
       "rawSha256": "de6de2e5a6efb92b87beeebfd1f9bf756a1db62d9f21d10d42ff899ef5549e44",
       "rawBytes": 2837117,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -1522,7 +1532,7 @@
       "rawSha256": "7cf0ed559d4d0fcfa042384393023dfedfb0d11e5c93dc1a7fe38dea68a764be",
       "rawBytes": 2607403,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -1532,7 +1542,7 @@
       "rawSha256": "8f1a94d3e9dab88dd1beb4ef689023569dcd141ca68d94629edcf27172374d0b",
       "rawBytes": 2365265,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 250
     },
     {
@@ -1542,7 +1552,7 @@
       "rawSha256": "0548048207ec7c34c996927f15f21e236d36b625bc683c162e4b3256ba1624ef",
       "rawBytes": 1846487,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 250
     },
     {
@@ -1552,7 +1562,7 @@
       "rawSha256": "a6da8fe94207c8cc414588dc65e6e7500ab5da414bc5c78f51357fe4bfdb3b62",
       "rawBytes": 2716149,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -1563,7 +1573,7 @@
       "rawBytes": 2283268,
       "approved": false,
       "rejected": true,
-      "preferred": 0
+      "preferred": null
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-opposite-contact-v62-pilot.json",
@@ -1573,7 +1583,7 @@
       "rawBytes": 2321995,
       "approved": false,
       "rejected": false,
-      "preferred": 0
+      "preferred": null
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-reaction.json",
@@ -1582,8 +1592,18 @@
       "rawSha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2",
       "rawBytes": 2481389,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-first-style-v146.json",
+      "id": "kael-run-first-style-v146",
+      "kind": "locomotion-part",
+      "rawSha256": "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482",
+      "rawBytes": 2256256,
+      "approved": false,
+      "rejected": false,
+      "preferred": 900
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-first-v88.json",
@@ -1594,6 +1614,16 @@
       "approved": false,
       "rejected": false,
       "preferred": 410
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-opposite-style-v147.json",
+      "id": "kael-run-opposite-style-v147",
+      "kind": "locomotion-part",
+      "rawSha256": "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+      "rawBytes": 2268022,
+      "approved": false,
+      "rejected": false,
+      "preferred": 910
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-run-opposite-v77.json",
@@ -1666,6 +1696,36 @@
       "preferred": 450
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-contact0-posture-v145.json",
+      "id": "kael-walk-contact0-posture-v145",
+      "kind": "locomotion-part",
+      "rawSha256": "d154e439b94771cb3c7a6838fbce2045dea0e1e699f91bfc3ff0b6f75444354d",
+      "rawBytes": 2097534,
+      "approved": false,
+      "rejected": true,
+      "preferred": 890
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-opposite-style-v142.json",
+      "id": "kael-walk-opposite-style-v142",
+      "kind": "locomotion-part",
+      "rawSha256": "12084e7fa744925e6216dacd829c7ccbfe91a741985daac9762b1e53d9bf88f7",
+      "rawBytes": 2388957,
+      "approved": false,
+      "rejected": true,
+      "preferred": 860
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-opposite-style-v144.json",
+      "id": "kael-walk-opposite-style-v144",
+      "kind": "locomotion-part",
+      "rawSha256": "2429b23c5ce82c37046c907d9b4ae9a89a22478f145128da1476f03a687ce4d3",
+      "rawBytes": 2225508,
+      "approved": false,
+      "rejected": false,
+      "preferred": 880
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-opposite-v70-head.json",
       "id": "kael-locomotion-walk-opposite",
       "kind": "locomotion-part",
@@ -1682,7 +1742,7 @@
       "rawSha256": "421279c545e13650b9e6d4ca896d171ee7658959d8c34ff5b512fa4a908898a0",
       "rawBytes": 2322435,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 320
     },
     {
@@ -1796,6 +1856,46 @@
       "preferred": 350
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-soft-material-v155.json",
+      "id": "kael-walk-phase6-soft-material-v155",
+      "kind": "locomotion-part",
+      "rawSha256": "61ca790c11520752bc505c911ad5c4674db18ae97279538f7d095fd7662c4afa",
+      "rawBytes": 2235197,
+      "approved": false,
+      "rejected": true,
+      "preferred": 970
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-soft-material-v156.json",
+      "id": "kael-walk-phase6-soft-material-v156",
+      "kind": "locomotion-part",
+      "rawSha256": "b410e5a9606e6e79b2df7da552b0739c5e0ffbae0e19d56c7c911bbd3f0f339c",
+      "rawBytes": 2071388,
+      "approved": false,
+      "rejected": false,
+      "preferred": 980
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-style-head-v152.json",
+      "id": "kael-walk-phase6-style-head-v152",
+      "kind": "locomotion-part",
+      "rawSha256": "6e448e459e858e45cf72064fec28d6b04c9a83cd0043c574a1b12d898c7b43d8",
+      "rawBytes": 2144339,
+      "approved": false,
+      "rejected": false,
+      "preferred": 960
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-style-v143.json",
+      "id": "kael-walk-phase6-style-v143",
+      "kind": "locomotion-part",
+      "rawSha256": "d538b64df3b92e9b7df3505da224cb2da69bbad4d736341464d89dac69534abe",
+      "rawBytes": 2112764,
+      "approved": false,
+      "rejected": false,
+      "preferred": 870
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-phase6-v65-rejected.json",
       "id": "kael-locomotion-walk-phase6",
       "kind": "locomotion-part",
@@ -1846,13 +1946,53 @@
       "preferred": 310
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-style-first-head-v151.json",
+      "id": "kael-walk-style-first-head-v151",
+      "kind": "locomotion-part",
+      "rawSha256": "a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea",
+      "rawBytes": 2213228,
+      "approved": false,
+      "rejected": false,
+      "preferred": 950
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-style-first-v139.json",
+      "id": "kael-walk-style-first-v139",
+      "kind": "locomotion-part",
+      "rawSha256": "684ed808b1c140d50b4229a68d791bbaef18bc219edba63f466245eca9c3a7a8",
+      "rawBytes": 2213430,
+      "approved": false,
+      "rejected": true,
+      "preferred": 830
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-style-first-v140.json",
+      "id": "kael-walk-style-first-v140",
+      "kind": "locomotion-part",
+      "rawSha256": "614ba1d7251b19b24424833cd3b8926bbafcb9288e4a3244105de1e4074a8a8a",
+      "rawBytes": 2260250,
+      "approved": false,
+      "rejected": true,
+      "preferred": 840
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-walk-style-opposite-v141.json",
+      "id": "kael-walk-style-opposite-v141",
+      "kind": "locomotion-part",
+      "rawSha256": "6c815e19ee4e71c2df1990fde014e52411c82eb99fb22afb2f4eb30588b4fffa",
+      "rawBytes": 2134390,
+      "approved": false,
+      "rejected": true,
+      "preferred": 850
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/rin-abyss-reaction.json",
       "id": "rin-abyss-reaction",
       "kind": "movement-part",
       "rawSha256": "485f26a22f3bdb8890fe7005293a9a79d709b1fdfc92b0c90cc82156204bee56",
       "rawBytes": 2939898,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -1862,7 +2002,7 @@
       "rawSha256": "8cfcdcc55d82d018579dade6baefdb41cc011b8a713f67a85b1d126928693650",
       "rawBytes": 2598902,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 260
     },
     {
@@ -1872,7 +2012,7 @@
       "rawSha256": "8a1839749cdbdad982d16be4c769dbbf43afa15ff6ebf6dab1a9a68726a31b20",
       "rawBytes": 1988145,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 260
     },
     {
@@ -1882,7 +2022,7 @@
       "rawSha256": "370923264a182d3faf466be73018a62efbcd76c38ad0a79a1185dbaf07a71968",
       "rawBytes": 2440328,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -1892,7 +2032,7 @@
       "rawSha256": "eb735fddb5e4c102a0427a9c84d2deb89705fcb23df86f15fb9b943878a6d21e",
       "rawBytes": 2429506,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 210
     },
     {
@@ -1902,7 +2042,7 @@
       "rawSha256": "7a5ded586a6f4a5bd674f4833afaa2cf1f952fb5ea98b790dcccfad7ef76c6d7",
       "rawBytes": 2503501,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -1912,7 +2052,7 @@
       "rawSha256": "3f55d5f7f65577bb851cc91bbf5b0752a449e638fdd9d331ff6be791614470ab",
       "rawBytes": 2647678,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -1922,7 +2062,7 @@
       "rawSha256": "b893a3a978571860ec88cc7d611a3f5eac8d813e2eafd6a5293d5fa223876c4c",
       "rawBytes": 2570722,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 150
     },
     {
@@ -1932,7 +2072,7 @@
       "rawSha256": "cddb0a2923f502495a42721d49e3474cd13ccb450ddadf72eab99f5b6a3ae678",
       "rawBytes": 2689017,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 170
     },
     {
@@ -1942,7 +2082,7 @@
       "rawSha256": "0fde57a18f07ef248808bc6adbc79e7e8fe91bea19e82f20dbd4f3358917f2b2",
       "rawBytes": 2692560,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -1962,7 +2102,7 @@
       "rawSha256": "a8ad22bc2bc754b5bf3a8cef584a477d60d98008ea08fbb18928c226e4af246e",
       "rawBytes": 2602789,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -1972,7 +2112,7 @@
       "rawSha256": "888272b97bcbea627cecaf1a54a4760bee0aeb04d08eff56e720945587f6e2d1",
       "rawBytes": 2806664,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 150
     },
     {
@@ -1982,7 +2122,7 @@
       "rawSha256": "d1650ac73efdd71a2a99b1cf993a9582112f2bc5921b67c10978e9d854fcb051",
       "rawBytes": 2952423,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -1992,7 +2132,7 @@
       "rawSha256": "035baf78a1cf5d3c16803fbb4cf49c20708e752936648b5a114095f968027075",
       "rawBytes": 2833705,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 150
     },
     {
@@ -2002,7 +2142,7 @@
       "rawSha256": "7fd56bf202c03da514f5082d2c4c7a0765bd0c7cc78aefd79aca02df1a5622b7",
       "rawBytes": 2486089,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -2012,7 +2152,7 @@
       "rawSha256": "198b5f301ee3cdae82963b3e1aa0c4c0a3876e5dbc066527100621dc68690c85",
       "rawBytes": 2504998,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -2022,7 +2162,7 @@
       "rawSha256": "c17c4cd94aef2879886ebdeb603663803b7176b394bd2d335f9040bf0292fa0e",
       "rawBytes": 3521580,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -2032,7 +2172,7 @@
       "rawSha256": "f8e664e6345ba74900aad096a870366ec6af7fc93ba2b4cd338b087d0867ec6f",
       "rawBytes": 1847800,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 210
     },
     {
@@ -2042,7 +2182,7 @@
       "rawSha256": "178c9f7ebc665e4f98a17f17fb4a51f8e510bb3dd0595cc1264254358df5bb42",
       "rawBytes": 2857360,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -2052,7 +2192,7 @@
       "rawSha256": "ab4b697c66a67718d2ebca6afe8ab7bcc401409a591c1a1b9cb519f8436af8e2",
       "rawBytes": 2787045,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 210
     },
     {
@@ -2062,7 +2202,7 @@
       "rawSha256": "afee6f4e967a385d43b80ddc06b1989664dff93afe22846b6fef230fb4d344c6",
       "rawBytes": 3158653,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -2072,7 +2212,7 @@
       "rawSha256": "5a59ebbd5a39b7702f34e75c2f9eea47200b798a03abbd432400f64c3d41d845",
       "rawBytes": 2612569,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 210
     },
     {
@@ -2092,7 +2232,7 @@
       "rawSha256": "7889b293e1491866f33a6f149ce575687341eaed69347e665ca8b8fec65eea05",
       "rawBytes": 2705535,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -2162,7 +2302,7 @@
       "rawSha256": "c3ed9ac751a567af0b1b3eca23cb5e1bffe9fc77396c9926e01681a22957d4ee",
       "rawBytes": 2018996,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 250
     },
     {
@@ -2172,7 +2312,7 @@
       "rawSha256": "527bb70ce3e6aee6f1a534075de547efd71c78b3ab5f78900cc9d042fa27cb8b",
       "rawBytes": 2425686,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 260
     },
     {
@@ -2182,7 +2322,7 @@
       "rawSha256": "9b8d776dea3af8e25694ded481299c6081e75c5b6a87f15d406139d35464f453",
       "rawBytes": 2193527,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 250
     },
     {
@@ -2192,7 +2332,7 @@
       "rawSha256": "4e6ec2fb690a17c3ea4280ceffa4ac7223ae3724602235625db0182c480708f0",
       "rawBytes": 3057292,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -2202,7 +2342,7 @@
       "rawSha256": "d9a8baeea3a6ab046c6fee55a97606028e9b7879f7da080b7a99c8c2d291a2bd",
       "rawBytes": 3003826,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -2212,7 +2352,7 @@
       "rawSha256": "8d2e4c8f8db7115eac3aef79cb53bad2638133b21e72456105cb0eec384bb3e5",
       "rawBytes": 2841518,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -2222,7 +2362,7 @@
       "rawSha256": "768f91c891e39a742c13310b85d374bd86e05fc24bf98c360dcf621ac172815c",
       "rawBytes": 2238523,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 180
     },
     {
@@ -2232,7 +2372,7 @@
       "rawSha256": "229b3e3fe8f46eca46dc7cdc857d824aea123133acfe50dcdf6a600a1fd7e247",
       "rawBytes": 2571015,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 180
     },
     {
@@ -2242,7 +2382,7 @@
       "rawSha256": "811569ae1f146e2305b741d15d3b8835337274f118bfa36d16557b14f5a988f1",
       "rawBytes": 2333525,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 180
     },
     {
@@ -2252,7 +2392,7 @@
       "rawSha256": "b285062953106a2a779488007bee5f531a705067719dfe6c6ca90fd5a56be730",
       "rawBytes": 2139230,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 180
     },
     {
@@ -2262,7 +2402,7 @@
       "rawSha256": "2139b2d0c0bc2f02271fd7be29d7f8eef8b162b2d92c08236723f05ad723d4e0",
       "rawBytes": 2353941,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -2272,7 +2412,7 @@
       "rawSha256": "5732739ba682a05f40698e37529a6eb46889f1cac1fc426f506c56dc9b43a795",
       "rawBytes": 2061158,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 180
     },
     {
@@ -2282,7 +2422,7 @@
       "rawSha256": "d8af4d49d55d3b03efec148e63d08ba7f084db9bbe9d114abbc16db6e8be9c79",
       "rawBytes": 2465180,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 180
     },
     {
@@ -2292,7 +2432,7 @@
       "rawSha256": "4cbe1b56c93f87b2d69b665e9b0838cfb23980d877082b4b7d1f4c71c47366e8",
       "rawBytes": 2494655,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 180
     },
     {
@@ -2302,7 +2442,7 @@
       "rawSha256": "efd127f09db9a57ae5b3d7f3c3014340db14fdbe9dd1134e59576c1df2c384cb",
       "rawBytes": 2521654,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -2312,7 +2452,7 @@
       "rawSha256": "7ff2b054ebf06416010fbd8fedf383c140875933c99c2bb07df6732ce9f62be0",
       "rawBytes": 2640074,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 150
     },
     {
@@ -2322,7 +2462,7 @@
       "rawSha256": "cc54fed865f61ae613a622d4198f817a9abe9f17b6232cd169469dd28526b643",
       "rawBytes": 2364956,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 150
     },
     {
@@ -2332,7 +2472,7 @@
       "rawSha256": "9fa92209c1ef2db20b1a137a247ad134e9cecc9ad48c0e16b2a23887f08e06de",
       "rawBytes": 2406425,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 150
     },
     {
@@ -2342,7 +2482,7 @@
       "rawSha256": "cb461c6e80798cee63009b5f7d82ae8f2cb9e0b45119b84bfde9e17454db7f12",
       "rawBytes": 2399107,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 150
     },
     {
@@ -2352,7 +2492,7 @@
       "rawSha256": "456638d535d742b963dab700e842650263e3f8e5e1919ee882d016cfaea77ae5",
       "rawBytes": 2231859,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 180
     },
     {
@@ -2362,7 +2502,7 @@
       "rawSha256": "813aa34cea46f97b2ba3c2f91d275af80b1b10e12a2288ca896a75fa9b016585",
       "rawBytes": 2097420,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 180
     },
     {
@@ -2372,7 +2512,7 @@
       "rawSha256": "46a86b409a9cda903f588739f7249b43698fdb7b4e511e6ad909e1bb841cc0f1",
       "rawBytes": 2240047,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 180
     },
     {
@@ -2382,7 +2522,7 @@
       "rawSha256": "0224334581932c7c2e5c2a507b064a145d1f59edd6f74a82218da926028faa6a",
       "rawBytes": 2256958,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 180
     },
     {
@@ -2392,7 +2532,7 @@
       "rawSha256": "9307c44019202409cb01f17351a345912ab97ce13b18bf415791455fffa91f3f",
       "rawBytes": 2355785,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -2402,7 +2542,7 @@
       "rawSha256": "f1ac6847cc5acc7b9a3097ce23bf2b82a2d78c92f0322b20c58105bd9372515d",
       "rawBytes": 2234957,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -2412,7 +2552,7 @@
       "rawSha256": "4dee6fdf5bbb34b8c576cfd4f51549a69dadceaa29795bfeef42e23ad2cc8f2d",
       "rawBytes": 2583823,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 200
     },
     {
@@ -2422,7 +2562,7 @@
       "rawSha256": "bc58c91bd205ea951f0ff6b1ee8fc073c0d939442e896f79be60e6b0606131f7",
       "rawBytes": 2271364,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 180
     },
     {
@@ -2432,7 +2572,7 @@
       "rawSha256": "fa6dc9497fafc636189e928ef252202685ff3c8d0adc13b0ee1fd8e92c38192a",
       "rawBytes": 2292432,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 180
     },
     {
@@ -2442,7 +2582,7 @@
       "rawSha256": "bb2a7d9b8e91d4148273693f7ca0a5092e977cfba1896657392726535bcca781",
       "rawBytes": 2421866,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 180
     },
     {
@@ -2452,7 +2592,7 @@
       "rawSha256": "28bbedfb15e329da17538e86bda4ae46daa3431aab89da285628c70ce3b88f43",
       "rawBytes": 2242510,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 180
     },
     {
@@ -2462,7 +2602,7 @@
       "rawSha256": "d08c95fc9e2959e9c6082b2975f428f455f34e6f465120f1cb64f3162ca8f1c3",
       "rawBytes": 2275582,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -2472,7 +2612,7 @@
       "rawSha256": "99cb3a55097ddf436483f9797bed765a24553b366ee514c93925f39d8b35e330",
       "rawBytes": 2256868,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 250
     },
     {
@@ -2482,7 +2622,7 @@
       "rawSha256": "756d13753e60438fc11c01a8f782627f8d49f5dc30dd8a3d67b14a0f223a13ed",
       "rawBytes": 2295473,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 250
     },
     {
@@ -2492,7 +2632,7 @@
       "rawSha256": "e48c136db09883e044c89483d3c85c1e6599a1069b8923faa174b6c49b7d3d2e",
       "rawBytes": 2547344,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 260
     },
     {
@@ -2502,7 +2642,7 @@
       "rawSha256": "cb4745b914ff1caa21dd7ab89f2df3a475ca6433a02ea4921dc2ce2affc96712",
       "rawBytes": 2331239,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 270
     },
     {
@@ -2512,7 +2652,7 @@
       "rawSha256": "48dc6a0d151b352eed1bd788f1f0f16abc22caf80f45c61c049958e81afb38e7",
       "rawBytes": 2802553,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 180
     },
     {
@@ -2522,7 +2662,7 @@
       "rawSha256": "c9f7013a778562a185ef8cbec8370b96d3bd0fa66b81a59ebef358e282db9e19",
       "rawBytes": 2804006,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 180
     },
     {
@@ -2532,7 +2672,7 @@
       "rawSha256": "a8fec62e31bba9c68afa5cbde8ed6a8a661f0e3414c4fe186b00881b67800ce5",
       "rawBytes": 2542814,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 180
     },
     {
@@ -2542,7 +2682,7 @@
       "rawSha256": "c387eaca94d44061f836ba2f7abfc006c085d091c7f7e6d3e82b8595089a0fa7",
       "rawBytes": 2771581,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 180
     },
     {
@@ -2552,7 +2692,7 @@
       "rawSha256": "676ea6efedaab8c7ebf30b5a5b429abef0d51e182f4062d9bebc8362ebc22ffd",
       "rawBytes": 2530494,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -2562,7 +2702,7 @@
       "rawSha256": "feaac45d33bae124130f60718c1e11c48f8a4d39496cbc47ccddec3869c42df2",
       "rawBytes": 2581649,
       "approved": false,
-      "rejected": false,
+      "rejected": null,
       "preferred": 130
     },
     {
@@ -9942,7 +10082,7 @@
     "realHeadControls": 5,
     "realHeadControlsPassed": true,
     "currentRuntimeHeadGatePassed": false,
-    "currentRuntimeFailure": "Actual F9 Kael combo0 guard skull1.125 remains; no approved new hero integration yet.",
+    "currentRuntimeFailure": "kael-aurora/combo0/0 skull1.175 confidence0.7832",
     "actualHeelControls": 2,
     "actualRobeFalsePositiveControlPassed": true,
     "correctedWeaponSourcesAllEightPosesReviewed": 7,
@@ -10176,9 +10316,11 @@
     },
     "anatomyPixelsCurrentProduction": {
       "passed": false,
-      "unchangedF9Failure": "kael/combo0/0 head1.125/confidence0.8503",
+      "basicKaelCleared": true,
+      "nextFailure": "kael-aurora/combo0/0 skull1.175 confidence0.7832",
       "sourceControlSubsetPassed": true,
-      "rejectedPngExclusions": 46
+      "rejectedPngExclusions": 63,
+      "logFile": "art-source/anatomy2206-v157-evidence/v157-production-pixels.log"
     },
     "newBaneRunning": {
       "runtimePoses": 8,
@@ -10704,30 +10846,43 @@
       "actualGroundContactPositiveAndOldPunchNegativePassed": true,
       "actualRenderer16Pass": true,
       "currentF9AnatomyGatePassed": false
+    },
+    "latestKaelNativeV157": {
+      "reportFile": "art-source/anatomy2206-kael-source-approval-v157.json",
+      "productionIntegrated": true,
+      "approvedSelectedBasicKaelSourceParts": true,
+      "releaseApproved": false,
+      "activePoses": 68,
+      "draws544Passed": true,
+      "realSkillBrowserPassed": true,
+      "automaticFlagsRetained": 37,
+      "other35RuntimeAndReviewRecordsUnchanged": true,
+      "whole36GaitPassed": false,
+      "whole36FailureRows": 10
     }
   },
   "pending": [
-    "V137 selectedBaneNoel8slamposes have scoped head-size/contact/16privateactual-render checks. V136 rejectedownhead1.15; V137 ownhead1.05PASS. No productionartpromotion; allotherbanks/style/allstate transitions remain. V131actualPvEflight passed; airborne-hit art/Rinfallingattack/independentultimates/RinNoelsweep stillpending.",
-    "V129candidate36/1152gaitheightPASS andnewKAu341sample live runPASS; newK12lowNCC rows have scoped manualsize dispositions, not wholeart approval. Remainingotherpaidhead/manual/style/allstates continue. No productionheroart update or APK.",
+    "BasicKael68 active poses integrated only after scoped native/body/head/weapon/boot/DPR/joystick approval. Other35 source anatomy and all-state transitions remain. Current production next fails KaelAurora combo0 skull1.175; no APK.",
+    "Current P157 exact unchanged other35 roster gait audit has10 failed rows: KaelAurora run2, RinLunar walk2+run2, basicAria run2, ElianAurora run2. Earlier V129 wholecandidate pass is historical and does not describe current runtime.",
+    "V137 selected BaneNoel slam8 is only private candidate/source-scope approved; whole outfit/otherbanks/style/all-state rendering pending. V131 flight remains; airborne hit art/Rin falling attack/RinNoel sweep pending.",
     "Fullroster anatomy/style/allstates remainunapproved. Kael/Sera/Bane correctedbasic run leglayouts, Bane12headchecks, candidateheadheight andrealstick pass only scopedgates. R/A/E symmetriclimbidentities mustnot be declaredfailed fromraisedfrontknee/rearboot silhouette alone; source-specific tracing remains.",
     "Remaining24paid HD selection cutouts; six total source/pixel/browser-reviewed cutouts are integrated.",
     "Paid sources: read-only1920pose baseline exposed actual oversized heads in old attacks despite correct body units; remaining costume sources and all gait/jump/dash transitions need repair. New ElianAbyss32 source poses are still unapproved pending semantic roots/manual head dispositions/continuous motion.",
-    "Previously failed4paid running head-height continuity now passes in V119candidate; manual head anatomy/style remains pending.",
     "Formal source-bound manual review of low-confidence heads, source guard pose and original canonical boot/eye markers; no blind resizing from weak NCC.",
     "RinNoel isolation variant requires new cell-variant contact/edge proofs.",
     "Only exact hash-bound fully reviewed motion sources may be integrated. Full74exact-source checks/native54to55/signing/public complete download remain pending.",
     "Physical Wi-Fi2to4, system keyboard/touch/audio and sustained FPS/heat remain outside automated evidence."
   ],
   "runtimeCharacterArtUpdatedByThisCheckpoint": true,
-  "runtimeChangeScope": "Six HD selection cutouts total (previous RinNoel/RinLunar/SeraAurora/ElianLunar, plus KaelNoel/KaelEmber), exact native lossless RGBA/actual eye+boot calibration. Gameplay hero PNG/WebP/banks remain F9; no APK/tag/release. V131 adds actual PvE launch physics, body/HP/shadow/aim presentation and LAN13; gameplay artwork still F9.",
-  "updatedAt": "2026-12-04T11:19:11.475235+00:00",
+  "runtimeChangeScope": "Six prior HD selection cutouts and current basicKael3 runtime atlases/hero0 only. Other35 runtime banks and all30 paid file bytes exactly preserved. Existing V131 PvE launch physics/LAN13 remains. No APK/tag/release.",
+  "updatedAt": "2026-12-05T04:32:00.544398+00:00",
   "latestSourceCandidates": {
-    "records": 264,
-    "uniqueOriginals": 261,
-    "rejectedRecords": 56,
+    "records": 278,
+    "uniqueOriginals": 275,
+    "rejectedRecords": 63,
     "allApproved": false,
     "originalsAndActualInputsRehashed": true,
-    "scope": "Includes rejected trials/aliases, not readyassetcount."
+    "scope": "All generator records including rejected/superseded trials. Only source parts explicitly listed in V157 basicKael approval are accepted."
   },
   "knownRejectedPackingSources": [
     {
@@ -10746,5 +10901,6 @@
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-locomotion-run-v23-gait.json"
     }
   ],
-  "runtimeGameplayArtUpdatedByThisCheckpoint": false
+  "runtimeGameplayArtUpdatedByThisCheckpoint": true,
+  "remainingPlanSummaryScope": "Historical candidate diagnostic counts; not a fresh whole-roster current runtime pass."
 }

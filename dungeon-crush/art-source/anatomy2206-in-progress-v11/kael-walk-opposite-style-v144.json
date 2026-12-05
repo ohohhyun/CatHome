@@ -1,0 +1,39 @@
+{
+  "id": "kael-walk-opposite-style-v144",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 880,
+  "targetAsset": "kael-locomotion",
+  "offset": 4,
+  "includeIndices": [
+    0,
+    1,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-ca8269d4-0425-4f21-93ff-fb7257520553.png",
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-62d4c60d-ffc2-4c92-8e62-bb87790fdc6a.png",
+  "approved": false,
+  "rejected": false,
+  "rawSha256": "2429b23c5ce82c37046c907d9b4ae9a89a22478f145128da1476f03a687ce4d3",
+  "rawBytes": 2225508,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-1be8b847-a18c-4614-9013-1f0dbebd9fcf.png",
+      "sha256": "12084e7fa744925e6216dacd829c7ccbfe91a741985daac9762b1e53d9bf88f7"
+    }
+  ],
+  "generationInputs": "Exactly 1 image inputs listed by SHA256 in actualImageInputs: exec-1be8b847-a18c-4614-9013-1f0dbebd9fcf.png.",
+  "repairReason": "Preservealllegposes/style; remove invalidopaquegradient viaimageedit. Fresh strictisolation/leg/boot/guard/head QA beforeanyuse.",
+  "notPacked": [
+    2
+  ],
+  "selectionReason": "Originalopposite rawIndex2haswrongpassingphase; deliberatelyexclude it. Cyclephase6 comes from separate reviewedcorrect-limb source."
+}

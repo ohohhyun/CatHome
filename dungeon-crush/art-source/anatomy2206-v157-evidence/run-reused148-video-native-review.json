@@ -1,0 +1,17 @@
+{
+  "approved": false,
+  "videoSha256": "3a2de3e7578d53bd835aba2d95c8548e8975762d62e563569dd0f4bf395e3583",
+  "sampleStart": 4.8,
+  "duration": 7,
+  "fps": 10,
+  "crop": [
+    450,
+    180,
+    380,
+    300
+  ],
+  "frames": 70,
+  "allThreePagesViewed": true,
+  "scope": "Native physical viewport crop no resampling. Actual live joystick including foreground occlusion; full native source gait boards separately reviewed.",
+  "wholeLeftScreenshotViewed": true
+}

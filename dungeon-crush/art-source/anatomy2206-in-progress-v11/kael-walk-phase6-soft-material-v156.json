@@ -1,0 +1,42 @@
+{
+  "id": "kael-walk-phase6-soft-material-v156",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 2,
+  "rows": 1,
+  "preferred": 980,
+  "targetAsset": "kael-locomotion",
+  "offset": 6,
+  "includeIndices": [
+    0
+  ],
+  "standingProbeIndices": [
+    1
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-8151bad7-4e68-4902-8cde-ce16de3801fb.png",
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-d939dd34-b97b-4d49-b67e-897c398210c4.png",
+  "approved": false,
+  "rejected": false,
+  "rawSha256": "b410e5a9606e6e79b2df7da552b0739c5e0ffbae0e19d56c7c911bbd3f0f339c",
+  "rawBytes": 2071388,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-d939dd34-b97b-4d49-b67e-897c398210c4.png",
+      "sha256": "61ca790c11520752bc505c911ad5c4674db18ae97279538f7d095fd7662c4afa"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-7b346475-0f3a-422a-9eda-e99676df2786.png",
+      "sha256": "6e448e459e858e45cf72064fec28d6b04c9a83cd0043c574a1b12d898c7b43d8"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-349f1c1b-f067-4cc1-97e1-199012b99e83.png",
+      "sha256": "a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea"
+    }
+  ],
+  "generationInputs": "Exactly 3 image inputs listed by SHA256 in actualImageInputs: exec-d939dd34-b97b-4d49-b67e-897c398210c4.png, exec-7b346475-0f3a-422a-9eda-e99676df2786.png, exec-349f1c1b-f067-4cc1-97e1-199012b99e83.png.",
+  "repairReason": "Actual desktopDPR2walk6 retains coarse gritty material and flashes against other7cells despite face/gait/matrix passes. First cleanup155 changed to intact coat and was rejected. Requested restore shredded coat on155 using152shape and151style; new156native costume silhouette, matte/boots/head/actualloop require review.",
+  "notPacked": false,
+  "packedButUnreviewed": true
+}

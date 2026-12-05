@@ -6418,8 +6418,8 @@
     {
       "id": "kael-movement",
       "file": "art/anatomy2206/kael-movement.webp",
-      "width": 936,
-      "height": 1968,
+      "width": 1544,
+      "height": 3920,
       "columns": 4,
       "rows": 8,
       "frames": 32,
@@ -6431,196 +6431,196 @@
           203
         ],
         [
-          234,
+          386,
           0,
           202,
           205
         ],
         [
-          468,
+          772,
           0,
           206,
           210
         ],
         [
-          702,
+          1158,
           0,
           196,
           209
         ],
         [
           0,
-          246,
+          490,
           189,
           207
         ],
         [
-          234,
-          246,
+          386,
+          490,
           204,
           205
         ],
         [
-          468,
-          246,
+          772,
+          490,
           188,
           208
         ],
         [
-          702,
-          246,
+          1158,
+          490,
           193,
           208
         ],
         [
           0,
-          492,
-          180,
-          246
+          980,
+          342,
+          490
         ],
         [
-          234,
-          492,
-          173,
-          245
+          386,
+          980,
+          335,
+          490
         ],
         [
-          468,
-          492,
-          176,
-          246
+          772,
+          980,
+          339,
+          490
         ],
         [
-          702,
-          492,
-          175,
-          246
-        ],
-        [
-          0,
-          738,
-          182,
-          216
-        ],
-        [
-          234,
-          738,
-          182,
-          212
-        ],
-        [
-          468,
-          738,
-          205,
-          164
-        ],
-        [
-          702,
-          738,
-          234,
-          91
+          1158,
+          980,
+          349,
+          490
         ],
         [
           0,
-          984,
-          178,
-          163
+          1470,
+          332,
+          485
         ],
         [
-          234,
-          984,
-          185,
-          183
+          386,
+          1470,
+          386,
+          472
         ],
         [
-          468,
-          984,
-          177,
-          171
+          772,
+          1470,
+          366,
+          435
         ],
         [
-          702,
-          984,
-          173,
-          174
-        ],
-        [
-          0,
-          1230,
-          181,
-          169
-        ],
-        [
-          234,
-          1230,
-          181,
-          212
-        ],
-        [
-          468,
-          1230,
-          187,
-          197
-        ],
-        [
-          702,
-          1230,
-          190,
-          172
+          1158,
+          1470,
+          383,
+          313
         ],
         [
           0,
-          1476,
-          174,
-          171
+          1960,
+          318,
+          336
         ],
         [
-          234,
-          1476,
+          386,
+          1960,
+          315,
+          390
+        ],
+        [
+          772,
+          1960,
+          331,
+          383
+        ],
+        [
+          1158,
+          1960,
+          301,
+          329
+        ],
+        [
+          0,
+          2450,
+          322,
+          372
+        ],
+        [
+          386,
+          2450,
+          343,
+          395
+        ],
+        [
+          772,
+          2450,
+          327,
+          355
+        ],
+        [
+          1158,
+          2450,
+          317,
+          400
+        ],
+        [
+          0,
+          2940,
+          301,
+          317
+        ],
+        [
+          386,
+          2940,
           213,
           175
         ],
         [
-          468,
-          1476,
-          215,
-          181
+          772,
+          2940,
+          340,
+          350
         ],
         [
-          702,
-          1476,
+          1158,
+          2940,
           207,
           182
         ],
         [
           0,
-          1722,
+          3430,
           228,
           192
         ],
         [
-          234,
-          1722,
-          219,
-          232
+          386,
+          3430,
+          347,
+          337
         ],
         [
-          468,
-          1722,
+          772,
+          3430,
           219,
           242
         ],
         [
-          702,
-          1722,
-          224,
-          233
+          1158,
+          3430,
+          292,
+          460
         ]
       ],
-      "sha256": "1719133b06a3339cee77cbabf253ad60f3a46f9587c0a9b1fcf10455961ca991",
+      "sha256": "2dbcb223c5806ababeab3bfc7f186f355ef3d97c5fc48f21dfc81bc4c2a29874",
       "originalFile": "art-source/anatomy2206/kael-movement.png",
       "originalOutput": "kael-movement.png",
-      "originalSha256": "153462a8fd48da6c66d0eab9a720193f73ece3e721993114a3f19ed5b2454b35",
+      "originalSha256": "e81b56b669f0b4d57e13b0fdb321ae7afa0a8b79ca695f67c0f9afcd9008dedb",
       "tool": "OpenAI image_gen",
       "opaqueRgbPSNR": 99,
       "encoding": "lossless WebP; exact approved authoring RGBA",
@@ -6629,7 +6629,26 @@
         {
           "file": "exec-21f87cda-ef84-4e7e-9350-deccaddf4070.png",
           "sha256": "7db5fd3e523788eb7137218289ecba5511e3e6f269ce17f96de66922fd5082d0",
-          "uniformResolutionScale": 1
+          "uniformResolutionScale": 1,
+          "mattePolicy": "legacy-alpha-85-230"
+        },
+        {
+          "file": "exec-62d4c60d-ffc2-4c92-8e62-bb87790fdc6a.png",
+          "sha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-fad6f0fc-3eaa-401e-92ff-736e24c28f7b.png",
+          "sha256": "0548048207ec7c34c996927f15f21e236d36b625bc683c162e4b3256ba1624ef",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-2060fd8e-1def-48e0-8554-11126433b1b8.png",
+          "sha256": "8f1a94d3e9dab88dd1beb4ef689023569dcd141ca68d94629edcf27172374d0b",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
         }
       ]
     },
@@ -7300,8 +7319,8 @@
     {
       "id": "kael-combat",
       "file": "art/anatomy2206/kael-combat.webp",
-      "width": 988,
-      "height": 1880,
+      "width": 1948,
+      "height": 4056,
       "columns": 4,
       "rows": 8,
       "frames": 32,
@@ -7309,209 +7328,228 @@
         [
           0,
           0,
-          161,
-          229
+          313,
+          489
         ],
         [
-          247,
+          487,
           0,
-          175,
-          217
+          315,
+          483
         ],
         [
-          494,
+          974,
           0,
-          192,
-          215
+          327,
+          477
         ],
         [
-          741,
+          1461,
           0,
-          216,
-          210
-        ],
-        [
-          0,
-          235,
-          231,
-          216
-        ],
-        [
-          247,
-          235,
-          216,
-          212
-        ],
-        [
-          494,
-          235,
-          198,
-          219
-        ],
-        [
-          741,
-          235,
-          162,
-          229
+          370,
+          462
         ],
         [
           0,
-          470,
-          161,
-          228
+          507,
+          413,
+          462
         ],
         [
-          247,
-          470,
-          162,
-          206
+          487,
+          507,
+          428,
+          463
         ],
         [
-          494,
-          470,
-          219,
-          212
+          974,
+          507,
+          367,
+          479
         ],
         [
-          741,
-          470,
-          170,
-          235
-        ],
-        [
-          0,
-          705,
-          168,
-          234
-        ],
-        [
-          247,
-          705,
-          176,
-          229
-        ],
-        [
-          494,
-          705,
-          170,
-          216
-        ],
-        [
-          741,
-          705,
-          162,
-          228
+          1461,
+          507,
+          322,
+          491
         ],
         [
           0,
-          940,
-          160,
-          229
+          1014,
+          315,
+          464
         ],
         [
-          247,
-          940,
-          158,
-          227
+          487,
+          1014,
+          303,
+          452
         ],
         [
-          494,
-          940,
-          161,
-          227
+          974,
+          1014,
+          323,
+          449
         ],
         [
-          741,
-          940,
-          186,
-          230
-        ],
-        [
-          0,
-          1175,
-          247,
-          215
-        ],
-        [
-          247,
-          1175,
-          242,
-          204
-        ],
-        [
-          494,
-          1175,
-          214,
-          222
-        ],
-        [
-          741,
-          1175,
-          162,
-          228
+          1461,
+          1014,
+          333,
+          483
         ],
         [
           0,
-          1410,
-          160,
-          229
+          1521,
+          317,
+          487
         ],
         [
-          247,
-          1410,
-          167,
-          224
+          487,
+          1521,
+          352,
+          454
         ],
         [
-          494,
-          1410,
-          213,
-          225
+          974,
+          1521,
+          335,
+          463
         ],
         [
-          741,
-          1410,
-          209,
-          222
+          1461,
+          1521,
+          317,
+          466
         ],
         [
           0,
-          1645,
-          216,
-          221
+          2028,
+          293,
+          462
         ],
         [
-          247,
-          1645,
-          219,
-          220
+          487,
+          2028,
+          355,
+          448
         ],
         [
-          494,
-          1645,
-          175,
-          223
+          974,
+          2028,
+          375,
+          440
         ],
         [
-          741,
-          1645,
-          162,
-          228
+          1461,
+          2028,
+          409,
+          496
+        ],
+        [
+          0,
+          2535,
+          431,
+          438
+        ],
+        [
+          487,
+          2535,
+          487,
+          427
+        ],
+        [
+          974,
+          2535,
+          388,
+          451
+        ],
+        [
+          1461,
+          2535,
+          302,
+          468
+        ],
+        [
+          0,
+          3042,
+          331,
+          495
+        ],
+        [
+          487,
+          3042,
+          374,
+          478
+        ],
+        [
+          974,
+          3042,
+          357,
+          507
+        ],
+        [
+          1461,
+          3042,
+          416,
+          480
+        ],
+        [
+          0,
+          3549,
+          419,
+          466
+        ],
+        [
+          487,
+          3549,
+          381,
+          484
+        ],
+        [
+          974,
+          3549,
+          350,
+          491
+        ],
+        [
+          1461,
+          3549,
+          319,
+          496
         ]
       ],
-      "sha256": "47b4c5a799cff742a892a9754a8c989702509d8a6f5143575e26fd25d0f54da2",
+      "sha256": "1b18de7dc70601a6e9d8052a96e76294932daef1ea5823b735e4f45cf0d9fecc",
       "originalFile": "art-source/anatomy2206/kael-combat.png",
       "originalOutput": "kael-combat.png",
-      "originalSha256": "acae7da8cb215cd7b997ab59ab0cb775926f6db75ce1b16d8896633d5027462e",
+      "originalSha256": "462631295730faadad7f33605c45373d5b4f81a468c486c91b372c5e55a71107",
       "tool": "OpenAI image_gen",
       "opaqueRgbPSNR": 99,
       "encoding": "lossless WebP; exact approved authoring RGBA",
       "packaged": true,
       "rawGeneratorSources": [
         {
-          "file": "exec-d9bd8cfb-46ae-4027-b045-e5c10e028a60.png",
-          "sha256": "3aa11e57c7e59dc8df730c34459cc032729e1e3f86e96aebc4230b23415328e2",
-          "uniformResolutionScale": 1
+          "file": "exec-fe6ff651-bcdb-4a18-99d9-2070cc2357c1.png",
+          "sha256": "ab56907c2e703937d4c51a6a53071a2a1411b774dd51b1bc8d116a7e92c347c1",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-edd34274-4a84-4ec7-9878-c3eb06393825.png",
+          "sha256": "4f6e7c1df194fdb902acb8d9e807a21aecbe2d60f83da904391d54f30afcd18d",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-fb60bcb8-d137-4f33-b697-e594a1ff918e.png",
+          "sha256": "95e8c465c010cf2cdfa4f2f3c51ceab0141a3ef4aa8d6a14fef4f3468da655b7",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-a259de93-1e29-4a47-9a76-66847e9a6643.png",
+          "sha256": "f09fd522d15189e5d425b1943181842ae791b8783695910b0f8f1842926a5de9",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
         }
       ]
     },
@@ -11889,8 +11927,8 @@
     {
       "id": "kael-locomotion",
       "file": "art/locomotion2203/kael.webp",
-      "width": 1312,
-      "height": 1616,
+      "width": 2676,
+      "height": 3876,
       "columns": 4,
       "rows": 4,
       "frames": 16,
@@ -11898,118 +11936,138 @@
         [
           0,
           0,
-          325,
-          403
+          388,
+          499
         ],
         [
-          328,
+          669,
           0,
-          263,
-          402
+          330,
+          498
         ],
         [
-          656,
+          1338,
           0,
-          233,
-          403
+          340,
+          499
         ],
         [
-          984,
+          2007,
           0,
-          304,
-          402
-        ],
-        [
-          0,
-          404,
-          313,
-          404
-        ],
-        [
-          328,
-          404,
-          255,
-          404
-        ],
-        [
-          656,
-          404,
-          239,
-          404
-        ],
-        [
-          984,
-          404,
-          328,
-          402
+          402,
+          499
         ],
         [
           0,
-          808,
-          260,
-          327
+          969,
+          364,
+          506
         ],
         [
-          328,
-          808,
-          233,
-          328
+          669,
+          969,
+          338,
+          506
         ],
         [
-          656,
-          808,
-          239,
-          311
+          1338,
+          969,
+          669,
+          969
         ],
         [
-          984,
-          808,
-          278,
-          300
+          2007,
+          969,
+          390,
+          507
         ],
         [
           0,
-          1212,
-          254,
-          326
+          1938,
+          476,
+          444
         ],
         [
-          328,
-          1212,
-          236,
-          325
+          669,
+          1938,
+          401,
+          432
         ],
         [
-          656,
-          1212,
-          246,
-          297
+          1338,
+          1938,
+          421,
+          448
         ],
         [
-          984,
-          1212,
-          270,
-          324
+          2007,
+          1938,
+          478,
+          453
+        ],
+        [
+          0,
+          2907,
+          471,
+          441
+        ],
+        [
+          669,
+          2907,
+          406,
+          436
+        ],
+        [
+          1338,
+          2907,
+          424,
+          455
+        ],
+        [
+          2007,
+          2907,
+          472,
+          457
         ]
       ],
-      "sha256": "6a38ddf3807357d17ecda01c55211301ec61d980bde4a91b7f7a819c0757c576",
+      "sha256": "e41362b90ca26df22aa7d114b74417b61f1662182d283a47054aab47f1dc6bbc",
       "originalFile": "art-source/anatomy2206/kael-locomotion.png",
       "originalOutput": "kael-locomotion.png",
-      "originalSha256": "cefd75995c66926d6b29e4522196637ec41a7a77362d5006acc94f5b001a2e14",
+      "originalSha256": "32d44f3461fd4e2a6fdc01eb81eee375a591adcaec9a4561958bc4fd6f4f3d32",
       "tool": "OpenAI image_gen",
       "opaqueRgbPSNR": 99,
       "encoding": "lossless WebP; exact approved authoring RGBA",
       "packaged": true,
       "rawGeneratorSources": [
         {
-          "file": "exec-2d93c139-2187-4f04-9eb8-42d102fbccc9.png",
-          "sha256": "fe8a622d77d8e1ea1c2d7f0fade8723066889011b07e25af0f52804016b4f884",
-          "uniformResolutionScale": 1
+          "file": "exec-349f1c1b-f067-4cc1-97e1-199012b99e83.png",
+          "sha256": "a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
         },
         {
-          "file": "exec-b9d468b6-bb47-4d31-a196-9187a42c25f1.png",
-          "sha256": "6b861ed67c91ed39bb4a12e2397d2b9dda798417f394279ca385562449a85ddc",
-          "uniformResolutionScale": 1
+          "file": "exec-ca8269d4-0425-4f21-93ff-fb7257520553.png",
+          "sha256": "2429b23c5ce82c37046c907d9b4ae9a89a22478f145128da1476f03a687ce4d3",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-8151bad7-4e68-4902-8cde-ce16de3801fb.png",
+          "sha256": "b410e5a9606e6e79b2df7da552b0739c5e0ffbae0e19d56c7c911bbd3f0f339c",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-f558b4d1-b828-42b9-ac0f-51222c9ba51c.png",
+          "sha256": "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-8ddb0e54-4b34-465f-b6b3-e51bddc80c36.png",
+          "sha256": "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
         }
       ]
     },

@@ -1,0 +1,40 @@
+{
+  "id": "kael-run-opposite-style-v147",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 910,
+  "targetAsset": "kael-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-8ddb0e54-4b34-465f-b6b3-e51bddc80c36.png",
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-62d4c60d-ffc2-4c92-8e62-bb87790fdc6a.png",
+  "approved": false,
+  "rejected": false,
+  "rawSha256": "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+  "rawBytes": 2268022,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-93953c30-c581-465c-b8c0-e6cc1fdb81fa.png",
+      "sha256": "d1f69abf19b7a8c21800336f73f6e6d39146d27a13e27ec5da90d36442b2b3da"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-62d4c60d-ffc2-4c92-8e62-bb87790fdc6a.png",
+      "sha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2"
+    }
+  ],
+  "generationInputs": "Exactly 2 image inputs listed by SHA256 in actualImageInputs: exec-93953c30-c581-465c-b8c0-e6cc1fdb81fa.png, exec-62d4c60d-ffc2-4c92-8e62-bb87790fdc6a.png.",
+  "repairReason": "Repaintmattepalette/hairto matchneutral; requestall6headclosehair92percentaboutsameeyes, no bodypose/boots/leg identity/physicalscale changes. Freshstrictalpha/nativefoot/head/independentguarddensity/actualgaitchecksrequired. Requestedheadchangeisnotmeasuredapproval."
+}

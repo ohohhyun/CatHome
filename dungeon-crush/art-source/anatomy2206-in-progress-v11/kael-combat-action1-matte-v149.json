@@ -1,0 +1,28 @@
+{
+  "id": "kael-combat-action1-matte-v149",
+  "kind": "combat-part",
+  "basic": true,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 930,
+  "targetAsset": "kael-combat",
+  "offset": 8,
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-edd34274-4a84-4ec7-9878-c3eb06393825.png",
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-83e691d1-c92e-4bae-9784-aac460153199.png",
+  "approved": false,
+  "rejected": false,
+  "notPacked": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-83e691d1-c92e-4bae-9784-aac460153199.png",
+      "sha256": "81e552d46f02593740b3f4a98008d51186990cb0b0cf080b232d4418f3bbbbb2"
+    }
+  ],
+  "repairReason": "Native dark/white source inspection showed pale sticker fringe around prior combo1 figures, bright/desaturated boundary0.217..0.394. Requested alpha/fringe cleanup only, preserve all8poses. New native geometry/head/contact/matte needs independent inspection.",
+  "rawSha256": "4f6e7c1df194fdb902acb8d9e807a21aecbe2d60f83da904391d54f30afcd18d",
+  "rawBytes": 2316213,
+  "packedButUnreviewed": true,
+  "generationInputs": "Exactly 1 image inputs listed by SHA256 in actualImageInputs: exec-83e691d1-c92e-4bae-9784-aac460153199.png."
+}

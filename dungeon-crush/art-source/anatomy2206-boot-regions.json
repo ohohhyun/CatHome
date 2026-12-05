@@ -23470,6 +23470,1731 @@
           "note": "Native full bodies and visible toe/heel regions inspected. Kael run2 visible toe395 excludes blade443; K opposite6 visible toe389 excludes blade444; slit robe and polearm pixels excluded where lower than boots. Ground pixel/physical-source density proof only; near/far identity, head/style and whole-motion approval separate."
         }
       }
+    },
+    "614ba1d7251b19b24424833cd3b8926bbafcb9288e4a3244105de1e4074a8a8a": {
+      "id": "kael",
+      "bank": "walk",
+      "frames": {
+        "4": {
+          "reviewed": true,
+          "width": 343,
+          "height": 513,
+          "sourceCellPixelSha256": "4f52023f0975c170ac37140a8c8f50ebbc8b23c4f7e8ef67890d97a5e491da3a",
+          "bootRegions": [
+            [
+              115,
+              420,
+              180,
+              513
+            ],
+            [
+              230,
+              420,
+              300,
+              513
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "sole": 497,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v148.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-0.png",
+              "sha256": "839022801134cef70695da900903fa3483c45900065a12bc752ac9fd9d4400f1"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-1.png",
+              "sha256": "9aad182e4046348a069e8b83bd645d892ca3dfd4945616ea643d2c82a6b140e9"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-2.png",
+              "sha256": "430ecfc32ab00f4483814b53428852f95a3af1e920ee9b75876438a5bca80499"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-0.png",
+              "sha256": "150e6ccec76ad5643b0750e2ee772fde625a5902b149d58a637a73663be2fba3"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-1.png",
+              "sha256": "a1622ccc402e391e00744e19a771469bdbdd8e937563a908c4a52963c21cd7de"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-2.png",
+              "sha256": "50c92ddcee130af1e97f3b78929543850a74a086ce2888fc1dfa228c56115c14"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-3.png",
+              "sha256": "0dc9ee652a07c9ec7085de8d449151c73e985d6bf4a705413f6ef566df90093a"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-4.png",
+              "sha256": "92f62dd1f542eb8e808b89a57d2c96b72c02ddbae1375e328b3ec09fb74b934b"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-5.png",
+              "sha256": "a53a8c175fd72f3265b475eb490089ef4d2404e8a722dbdf42f0e199c31ce9e6"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-6.png",
+              "sha256": "79e8762244c5fd8f1a49b53d5f8fb09371fa2b886fceac9dea8a240e3726a3c7"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-7.png",
+              "sha256": "cbbd9fb64b6f674f5abd8697eaf0bcad7e84ef36497daa4f2c0ed6ce1846e709"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-8.png",
+              "sha256": "e8fb352d0a0a5d559c2c21beb464659aa1fd3a2e77ae1c9a3a6f04349af9caa6"
+            }
+          ],
+          "note": "Native full-body pages0..8 and boot pages0..2 visually reviewed. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 342,
+          "height": 514,
+          "sourceCellPixelSha256": "1d41609ec41bd8d84bbe139ac884e895802818cc8ce3e363e3b61887a30e1dcb",
+          "bootRegions": [
+            [
+              115,
+              420,
+              180,
+              514
+            ],
+            [
+              225,
+              420,
+              295,
+              514
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "sole": 498,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v148.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-0.png",
+              "sha256": "839022801134cef70695da900903fa3483c45900065a12bc752ac9fd9d4400f1"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-1.png",
+              "sha256": "9aad182e4046348a069e8b83bd645d892ca3dfd4945616ea643d2c82a6b140e9"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-2.png",
+              "sha256": "430ecfc32ab00f4483814b53428852f95a3af1e920ee9b75876438a5bca80499"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-0.png",
+              "sha256": "150e6ccec76ad5643b0750e2ee772fde625a5902b149d58a637a73663be2fba3"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-1.png",
+              "sha256": "a1622ccc402e391e00744e19a771469bdbdd8e937563a908c4a52963c21cd7de"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-2.png",
+              "sha256": "50c92ddcee130af1e97f3b78929543850a74a086ce2888fc1dfa228c56115c14"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-3.png",
+              "sha256": "0dc9ee652a07c9ec7085de8d449151c73e985d6bf4a705413f6ef566df90093a"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-4.png",
+              "sha256": "92f62dd1f542eb8e808b89a57d2c96b72c02ddbae1375e328b3ec09fb74b934b"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-5.png",
+              "sha256": "a53a8c175fd72f3265b475eb490089ef4d2404e8a722dbdf42f0e199c31ce9e6"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-6.png",
+              "sha256": "79e8762244c5fd8f1a49b53d5f8fb09371fa2b886fceac9dea8a240e3726a3c7"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-7.png",
+              "sha256": "cbbd9fb64b6f674f5abd8697eaf0bcad7e84ef36497daa4f2c0ed6ce1846e709"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-8.png",
+              "sha256": "e8fb352d0a0a5d559c2c21beb464659aa1fd3a2e77ae1c9a3a6f04349af9caa6"
+            }
+          ],
+          "note": "Native full-body pages0..8 and boot pages0..2 visually reviewed. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "0": {
+          "reviewed": true,
+          "width": 379,
+          "height": 509,
+          "sourceCellPixelSha256": "445160947c9889eac24ac2949efe40c23b1d190de6f9ba8cb1a851b316052786",
+          "bootRegions": [
+            [
+              80,
+              400,
+              150,
+              509
+            ],
+            [
+              285,
+              400,
+              378,
+              509
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "sole": 487,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v148.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-0.png",
+              "sha256": "839022801134cef70695da900903fa3483c45900065a12bc752ac9fd9d4400f1"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-1.png",
+              "sha256": "9aad182e4046348a069e8b83bd645d892ca3dfd4945616ea643d2c82a6b140e9"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-2.png",
+              "sha256": "430ecfc32ab00f4483814b53428852f95a3af1e920ee9b75876438a5bca80499"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-0.png",
+              "sha256": "150e6ccec76ad5643b0750e2ee772fde625a5902b149d58a637a73663be2fba3"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-1.png",
+              "sha256": "a1622ccc402e391e00744e19a771469bdbdd8e937563a908c4a52963c21cd7de"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-2.png",
+              "sha256": "50c92ddcee130af1e97f3b78929543850a74a086ce2888fc1dfa228c56115c14"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-3.png",
+              "sha256": "0dc9ee652a07c9ec7085de8d449151c73e985d6bf4a705413f6ef566df90093a"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-4.png",
+              "sha256": "92f62dd1f542eb8e808b89a57d2c96b72c02ddbae1375e328b3ec09fb74b934b"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-5.png",
+              "sha256": "a53a8c175fd72f3265b475eb490089ef4d2404e8a722dbdf42f0e199c31ce9e6"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-6.png",
+              "sha256": "79e8762244c5fd8f1a49b53d5f8fb09371fa2b886fceac9dea8a240e3726a3c7"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-7.png",
+              "sha256": "cbbd9fb64b6f674f5abd8697eaf0bcad7e84ef36497daa4f2c0ed6ce1846e709"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-8.png",
+              "sha256": "e8fb352d0a0a5d559c2c21beb464659aa1fd3a2e77ae1c9a3a6f04349af9caa6"
+            }
+          ],
+          "note": "Native full-body pages0..8 and boot pages0..2 visually reviewed. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 311,
+          "height": 507,
+          "sourceCellPixelSha256": "698ebaba0482a98c3e3a8d8d53d25a660ffd9c2e9daf9e894ff6a248d7e36448",
+          "bootRegions": [
+            [
+              115,
+              400,
+              180,
+              507
+            ],
+            [
+              215,
+              400,
+              285,
+              507
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "sole": 492,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v148.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-0.png",
+              "sha256": "839022801134cef70695da900903fa3483c45900065a12bc752ac9fd9d4400f1"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-1.png",
+              "sha256": "9aad182e4046348a069e8b83bd645d892ca3dfd4945616ea643d2c82a6b140e9"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-2.png",
+              "sha256": "430ecfc32ab00f4483814b53428852f95a3af1e920ee9b75876438a5bca80499"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-0.png",
+              "sha256": "150e6ccec76ad5643b0750e2ee772fde625a5902b149d58a637a73663be2fba3"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-1.png",
+              "sha256": "a1622ccc402e391e00744e19a771469bdbdd8e937563a908c4a52963c21cd7de"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-2.png",
+              "sha256": "50c92ddcee130af1e97f3b78929543850a74a086ce2888fc1dfa228c56115c14"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-3.png",
+              "sha256": "0dc9ee652a07c9ec7085de8d449151c73e985d6bf4a705413f6ef566df90093a"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-4.png",
+              "sha256": "92f62dd1f542eb8e808b89a57d2c96b72c02ddbae1375e328b3ec09fb74b934b"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-5.png",
+              "sha256": "a53a8c175fd72f3265b475eb490089ef4d2404e8a722dbdf42f0e199c31ce9e6"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-6.png",
+              "sha256": "79e8762244c5fd8f1a49b53d5f8fb09371fa2b886fceac9dea8a240e3726a3c7"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-7.png",
+              "sha256": "cbbd9fb64b6f674f5abd8697eaf0bcad7e84ef36497daa4f2c0ed6ce1846e709"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-8.png",
+              "sha256": "e8fb352d0a0a5d559c2c21beb464659aa1fd3a2e77ae1c9a3a6f04349af9caa6"
+            }
+          ],
+          "note": "Native full-body pages0..8 and boot pages0..2 visually reviewed. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 327,
+          "height": 510,
+          "sourceCellPixelSha256": "455b7af3b848d6f3491ab5dce1ea373814cf243d0c55589ba82c0419ebb9d4b1",
+          "bootRegions": [
+            [
+              140,
+              400,
+              210,
+              510
+            ],
+            [
+              220,
+              365,
+              280,
+              480
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "sole": 489,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v148.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-0.png",
+              "sha256": "839022801134cef70695da900903fa3483c45900065a12bc752ac9fd9d4400f1"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-1.png",
+              "sha256": "9aad182e4046348a069e8b83bd645d892ca3dfd4945616ea643d2c82a6b140e9"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-2.png",
+              "sha256": "430ecfc32ab00f4483814b53428852f95a3af1e920ee9b75876438a5bca80499"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-0.png",
+              "sha256": "150e6ccec76ad5643b0750e2ee772fde625a5902b149d58a637a73663be2fba3"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-1.png",
+              "sha256": "a1622ccc402e391e00744e19a771469bdbdd8e937563a908c4a52963c21cd7de"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-2.png",
+              "sha256": "50c92ddcee130af1e97f3b78929543850a74a086ce2888fc1dfa228c56115c14"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-3.png",
+              "sha256": "0dc9ee652a07c9ec7085de8d449151c73e985d6bf4a705413f6ef566df90093a"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-4.png",
+              "sha256": "92f62dd1f542eb8e808b89a57d2c96b72c02ddbae1375e328b3ec09fb74b934b"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-5.png",
+              "sha256": "a53a8c175fd72f3265b475eb490089ef4d2404e8a722dbdf42f0e199c31ce9e6"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-6.png",
+              "sha256": "79e8762244c5fd8f1a49b53d5f8fb09371fa2b886fceac9dea8a240e3726a3c7"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-7.png",
+              "sha256": "cbbd9fb64b6f674f5abd8697eaf0bcad7e84ef36497daa4f2c0ed6ce1846e709"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-8.png",
+              "sha256": "e8fb352d0a0a5d559c2c21beb464659aa1fd3a2e77ae1c9a3a6f04349af9caa6"
+            }
+          ],
+          "note": "Native full-body pages0..8 and boot pages0..2 visually reviewed. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 396,
+          "height": 508,
+          "sourceCellPixelSha256": "efa8c9545ffee9567371f16a1bc005f35fcd7cd13be5d533c9eb3d441a2c4d5b",
+          "bootRegions": [
+            [
+              80,
+              420,
+              130,
+              490
+            ],
+            [
+              285,
+              400,
+              395,
+              508
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "sole": 484,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v148.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-0.png",
+              "sha256": "839022801134cef70695da900903fa3483c45900065a12bc752ac9fd9d4400f1"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-1.png",
+              "sha256": "9aad182e4046348a069e8b83bd645d892ca3dfd4945616ea643d2c82a6b140e9"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-2.png",
+              "sha256": "430ecfc32ab00f4483814b53428852f95a3af1e920ee9b75876438a5bca80499"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-0.png",
+              "sha256": "150e6ccec76ad5643b0750e2ee772fde625a5902b149d58a637a73663be2fba3"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-1.png",
+              "sha256": "a1622ccc402e391e00744e19a771469bdbdd8e937563a908c4a52963c21cd7de"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-2.png",
+              "sha256": "50c92ddcee130af1e97f3b78929543850a74a086ce2888fc1dfa228c56115c14"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-3.png",
+              "sha256": "0dc9ee652a07c9ec7085de8d449151c73e985d6bf4a705413f6ef566df90093a"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-4.png",
+              "sha256": "92f62dd1f542eb8e808b89a57d2c96b72c02ddbae1375e328b3ec09fb74b934b"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-5.png",
+              "sha256": "a53a8c175fd72f3265b475eb490089ef4d2404e8a722dbdf42f0e199c31ce9e6"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-6.png",
+              "sha256": "79e8762244c5fd8f1a49b53d5f8fb09371fa2b886fceac9dea8a240e3726a3c7"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-7.png",
+              "sha256": "cbbd9fb64b6f674f5abd8697eaf0bcad7e84ef36497daa4f2c0ed6ce1846e709"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-8.png",
+              "sha256": "e8fb352d0a0a5d559c2c21beb464659aa1fd3a2e77ae1c9a3a6f04349af9caa6"
+            }
+          ],
+          "note": "Native full-body pages0..8 and boot pages0..2 visually reviewed. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        }
+      }
+    },
+    "2429b23c5ce82c37046c907d9b4ae9a89a22478f145128da1476f03a687ce4d3": {
+      "id": "kael",
+      "bank": "walk",
+      "frames": {
+        "4": {
+          "reviewed": true,
+          "width": 333,
+          "height": 508,
+          "sourceCellPixelSha256": "c7f98db8f9afccdd7afe005f0928b4472ba72b3a5459f5c342ac864bb566feef",
+          "bootRegions": [
+            [
+              105,
+              410,
+              165,
+              508
+            ],
+            [
+              220,
+              410,
+              290,
+              508
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "sole": 495,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 337,
+          "height": 506,
+          "sourceCellPixelSha256": "0d0548e210b4ef3d53be7854f9e12ba1df85b150d7a5c6087498f4b6e0c6d680",
+          "bootRegions": [
+            [
+              105,
+              410,
+              165,
+              506
+            ],
+            [
+              220,
+              410,
+              290,
+              506
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "sole": 494,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "0": {
+          "reviewed": true,
+          "width": 364,
+          "height": 506,
+          "sourceCellPixelSha256": "5701d50f708ebe1183d90b882032c3e2d0c8027698288a8a7fd19e5eb7ca5a2f",
+          "bootRegions": [
+            [
+              75,
+              405,
+              135,
+              506
+            ],
+            [
+              280,
+              400,
+              364,
+              506
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "sole": 494,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 338,
+          "height": 506,
+          "sourceCellPixelSha256": "30b28ae2ce9e2533647273a2adb68c5f92c828aa046f2eb7af945aa32d55036a",
+          "bootRegions": [
+            [
+              100,
+              400,
+              155,
+              506
+            ],
+            [
+              205,
+              400,
+              275,
+              506
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "sole": 494,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 390,
+          "height": 507,
+          "sourceCellPixelSha256": "e3e842a8beaf0271a0d8dd47245a868f6e5a7ddf0648c5b3bc6d519422d98980",
+          "bootRegions": [
+            [
+              85,
+              400,
+              145,
+              507
+            ],
+            [
+              280,
+              405,
+              389,
+              507
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "sole": 491,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        }
+      }
+    },
+    "d538b64df3b92e9b7df3505da224cb2da69bbad4d736341464d89dac69534abe": {
+      "id": "kael",
+      "bank": "walk",
+      "frames": {
+        "1": {
+          "reviewed": true,
+          "width": 637,
+          "height": 969,
+          "sourceCellPixelSha256": "54aaf004da98f3490a9d8924dc5d4ec80d1e58b745e1fa3654bb3fc4aac20f27",
+          "bootRegions": [
+            [
+              270,
+              800,
+              370,
+              969
+            ],
+            [
+              430,
+              800,
+              550,
+              969
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "sole": 949,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v148.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-0.png",
+              "sha256": "839022801134cef70695da900903fa3483c45900065a12bc752ac9fd9d4400f1"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-1.png",
+              "sha256": "9aad182e4046348a069e8b83bd645d892ca3dfd4945616ea643d2c82a6b140e9"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-2.png",
+              "sha256": "430ecfc32ab00f4483814b53428852f95a3af1e920ee9b75876438a5bca80499"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-0.png",
+              "sha256": "150e6ccec76ad5643b0750e2ee772fde625a5902b149d58a637a73663be2fba3"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-1.png",
+              "sha256": "a1622ccc402e391e00744e19a771469bdbdd8e937563a908c4a52963c21cd7de"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-2.png",
+              "sha256": "50c92ddcee130af1e97f3b78929543850a74a086ce2888fc1dfa228c56115c14"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-3.png",
+              "sha256": "0dc9ee652a07c9ec7085de8d449151c73e985d6bf4a705413f6ef566df90093a"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-4.png",
+              "sha256": "92f62dd1f542eb8e808b89a57d2c96b72c02ddbae1375e328b3ec09fb74b934b"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-5.png",
+              "sha256": "a53a8c175fd72f3265b475eb490089ef4d2404e8a722dbdf42f0e199c31ce9e6"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-6.png",
+              "sha256": "79e8762244c5fd8f1a49b53d5f8fb09371fa2b886fceac9dea8a240e3726a3c7"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-7.png",
+              "sha256": "cbbd9fb64b6f674f5abd8697eaf0bcad7e84ef36497daa4f2c0ed6ce1846e709"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-8.png",
+              "sha256": "e8fb352d0a0a5d559c2c21beb464659aa1fd3a2e77ae1c9a3a6f04349af9caa6"
+            }
+          ],
+          "note": "Native full-body pages0..8 and boot pages0..2 visually reviewed. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "0": {
+          "reviewed": true,
+          "width": 637,
+          "height": 970,
+          "sourceCellPixelSha256": "249a29a9531f799783192e4a8ae5e39522a11dbd5386661ac472cae576bf9736",
+          "bootRegions": [
+            [
+              275,
+              760,
+              340,
+              900
+            ],
+            [
+              380,
+              800,
+              480,
+              970
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "sole": 947,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v148.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-0.png",
+              "sha256": "839022801134cef70695da900903fa3483c45900065a12bc752ac9fd9d4400f1"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-1.png",
+              "sha256": "9aad182e4046348a069e8b83bd645d892ca3dfd4945616ea643d2c82a6b140e9"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-boot-proposals-2.png",
+              "sha256": "430ecfc32ab00f4483814b53428852f95a3af1e920ee9b75876438a5bca80499"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-0.png",
+              "sha256": "150e6ccec76ad5643b0750e2ee772fde625a5902b149d58a637a73663be2fba3"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-1.png",
+              "sha256": "a1622ccc402e391e00744e19a771469bdbdd8e937563a908c4a52963c21cd7de"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-2.png",
+              "sha256": "50c92ddcee130af1e97f3b78929543850a74a086ce2888fc1dfa228c56115c14"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-3.png",
+              "sha256": "0dc9ee652a07c9ec7085de8d449151c73e985d6bf4a705413f6ef566df90093a"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-4.png",
+              "sha256": "92f62dd1f542eb8e808b89a57d2c96b72c02ddbae1375e328b3ec09fb74b934b"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-5.png",
+              "sha256": "a53a8c175fd72f3265b475eb490089ef4d2404e8a722dbdf42f0e199c31ce9e6"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-6.png",
+              "sha256": "79e8762244c5fd8f1a49b53d5f8fb09371fa2b886fceac9dea8a240e3726a3c7"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-7.png",
+              "sha256": "cbbd9fb64b6f674f5abd8697eaf0bcad7e84ef36497daa4f2c0ed6ce1846e709"
+            },
+            {
+              "file": "art-source/anatomy2206-v148-kael-native-body-page-8.png",
+              "sha256": "e8fb352d0a0a5d559c2c21beb464659aa1fd3a2e77ae1c9a3a6f04349af9caa6"
+            }
+          ],
+          "note": "Native full-body pages0..8 and boot pages0..2 visually reviewed. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        }
+      }
+    },
+    "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482": {
+      "id": "kael",
+      "bank": "run",
+      "frames": {
+        "4": {
+          "reviewed": true,
+          "width": 364,
+          "height": 527,
+          "sourceCellPixelSha256": "afc3aaa3e071bebf048969ec970a8738237701224f4ee61bc2c3b8b22710e7ca",
+          "bootRegions": [
+            [
+              176,
+              428,
+              241,
+              523
+            ],
+            [
+              256,
+              428,
+              361,
+              523
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "sole": 515,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 387,
+          "height": 529,
+          "sourceCellPixelSha256": "780d2f83570fbce1cc40b86d204bb1fc126e323f061a59f6b12cc51c9c43705a",
+          "bootRegions": [
+            [
+              184,
+              429,
+              269,
+              524
+            ],
+            [
+              274,
+              429,
+              379,
+              524
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "sole": 517,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "0": {
+          "reviewed": true,
+          "width": 476,
+          "height": 444,
+          "sourceCellPixelSha256": "39a63df199c99883f64407e27a964e281c14d69b2686f2c6c78e25d00001f9af",
+          "bootRegions": [
+            [
+              349,
+              348,
+              474,
+              438
+            ],
+            [
+              24,
+              323,
+              74,
+              405
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "sole": 433,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 401,
+          "height": 432,
+          "sourceCellPixelSha256": "7bc54a95877ff1273396efd31de3902844af9e76b673fa49de87355278fce943",
+          "bootRegions": [
+            [
+              235,
+              339,
+              345,
+              427
+            ],
+            [
+              145,
+              274,
+              190,
+              344
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "sole": 421,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 421,
+          "height": 448,
+          "sourceCellPixelSha256": "0a16b8ac6cf6e194c7741c4c640e0319ddaa4c607da9ba19479ddf6587b965ed",
+          "bootRegions": [
+            [
+              261,
+              293,
+              351,
+              368
+            ],
+            [
+              31,
+              328,
+              76,
+              398
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "sole": 392,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 478,
+          "height": 453,
+          "sourceCellPixelSha256": "f8c134bed8974a00dcaf7fdf6f91a671ad28a4175cc639bb42e3970521ea09af",
+          "bootRegions": [
+            [
+              351,
+              349,
+              476,
+              449
+            ],
+            [
+              41,
+              259,
+              81,
+              334
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "sole": 442,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        }
+      }
+    },
+    "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4": {
+      "id": "kael",
+      "bank": "run",
+      "frames": {
+        "4": {
+          "reviewed": true,
+          "width": 369,
+          "height": 525,
+          "sourceCellPixelSha256": "def7bc1c1271d71bd7453219ec1f9d4afe82c21f6c233807e26d3aa256df8883",
+          "bootRegions": [
+            [
+              177,
+              426,
+              247,
+              524
+            ],
+            [
+              257,
+              426,
+              365,
+              524
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "sole": 514,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 386,
+          "height": 527,
+          "sourceCellPixelSha256": "f3bfbfd81700002763fad72bc5e21218713f495fee5424f18b7c7d5be4d00812",
+          "bootRegions": [
+            [
+              181,
+              426,
+              268,
+              526
+            ],
+            [
+              271,
+              426,
+              381,
+              526
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "sole": 515,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "0": {
+          "reviewed": true,
+          "width": 471,
+          "height": 441,
+          "sourceCellPixelSha256": "1e5e362bff5eafa3a04a3cf6badd2d60631ada1017cd36e8d3822915f248714e",
+          "bootRegions": [
+            [
+              343,
+              345,
+              468,
+              435
+            ],
+            [
+              18,
+              320,
+              68,
+              402
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "sole": 429,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 406,
+          "height": 436,
+          "sourceCellPixelSha256": "0961c1e1b57c9b96fb1d05a10a636c466fd02f1741992cd53ccb8cd9dadb32f7",
+          "bootRegions": [
+            [
+              237,
+              337,
+              347,
+              427
+            ],
+            [
+              147,
+              272,
+              192,
+              342
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "sole": 419,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 424,
+          "height": 455,
+          "sourceCellPixelSha256": "598db7d5556e71e4c4f590420ead0f047ed2b8214738cbde4f8d4dc99ba58a73",
+          "bootRegions": [
+            [
+              262,
+              294,
+              352,
+              374
+            ],
+            [
+              32,
+              329,
+              77,
+              402
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "sole": 393,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 472,
+          "height": 457,
+          "sourceCellPixelSha256": "970845ef1fe4f8bfb2498354176828b03b0fd075a7fae7afe4d7002d77904371",
+          "bootRegions": [
+            [
+              345,
+              348,
+              470,
+              451
+            ],
+            [
+              35,
+              258,
+              75,
+              338
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "sole": 442,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        }
+      }
+    },
+    "a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea": {
+      "id": "kael",
+      "bank": "walk",
+      "frames": {
+        "4": {
+          "reviewed": true,
+          "width": 354,
+          "height": 501,
+          "sourceCellPixelSha256": "12a6826924a4043589d8596c1a10fd8b17fa7e20aa0d62c5763b0221a29ab397",
+          "bootRegions": [
+            [
+              134,
+              408,
+              199,
+              501
+            ],
+            [
+              249,
+              408,
+              319,
+              501
+            ]
+          ],
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "sole": 484,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 357,
+          "height": 500,
+          "sourceCellPixelSha256": "89433172b70720771e99d927d4c888e9fe23c7a4206fe3438af0c1f17e6ab6f2",
+          "bootRegions": [
+            [
+              139,
+              407,
+              204,
+              500
+            ],
+            [
+              249,
+              407,
+              319,
+              500
+            ]
+          ],
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "sole": 484,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "0": {
+          "reviewed": true,
+          "width": 388,
+          "height": 499,
+          "sourceCellPixelSha256": "927649b4e6ba2e6f041a4f1c8d7e259b3b19cd614eb52f5b7bcca643ffa1fbc5",
+          "bootRegions": [
+            [
+              92,
+              389,
+              162,
+              498
+            ],
+            [
+              297,
+              389,
+              388,
+              498
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "sole": 478,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 330,
+          "height": 498,
+          "sourceCellPixelSha256": "b197d170a39c1f93386b18a45874396e3a75801169e0bea1b6afc44ab8a15cc6",
+          "bootRegions": [
+            [
+              134,
+              388,
+              199,
+              495
+            ],
+            [
+              234,
+              388,
+              304,
+              495
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "sole": 481,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 340,
+          "height": 499,
+          "sourceCellPixelSha256": "aa4a5befeff90e78f8e81b729084b0b0872413c50b1fc95642470f4f99253f4c",
+          "bootRegions": [
+            [
+              152,
+              388,
+              222,
+              498
+            ],
+            [
+              232,
+              353,
+              292,
+              468
+            ]
+          ],
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "sole": 478,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 402,
+          "height": 499,
+          "sourceCellPixelSha256": "68598a536904e0fb5406a25cacc748ee0175222272240d8bce9720a35dd97a37",
+          "bootRegions": [
+            [
+              92,
+              409,
+              142,
+              479
+            ],
+            [
+              297,
+              389,
+              402,
+              497
+            ]
+          ],
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "sole": 475,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        }
+      }
+    },
+    "6e448e459e858e45cf72064fec28d6b04c9a83cd0043c574a1b12d898c7b43d8": {
+      "id": "kael",
+      "bank": "walk",
+      "frames": {
+        "1": {
+          "reviewed": true,
+          "width": 643,
+          "height": 957,
+          "sourceCellPixelSha256": "ef0e367e95675c5f955c7cfec4ac6a4ee93efc3d763099e44fa9bc2020263cda",
+          "bootRegions": [
+            [
+              272,
+              787,
+              372,
+              956
+            ],
+            [
+              432,
+              787,
+              552,
+              956
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "sole": 937,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v153.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v153-kael-boot-proposals-0.png",
+              "sha256": "e857c9fe5ce5824ad00c5663ce5baf46185dc3cbd766935fec4efad83f05c765"
+            },
+            {
+              "file": "art-source/anatomy2206-v153-kael-boot-proposals-1.png",
+              "sha256": "36732773f753ab15559c535229262084ef33d046fc94a03c26bb41221b739bae"
+            },
+            {
+              "file": "art-source/anatomy2206-v153-kael-boot-proposals-2.png",
+              "sha256": "430ecfc32ab00f4483814b53428852f95a3af1e920ee9b75876438a5bca80499"
+            },
+            {
+              "file": "art-source/anatomy2206-v153-kael-new-native-body-page-0.png",
+              "sha256": "c0c38d1781f8bbc748fb1e7f69d65dbb48e882d1287c8ccbc0be40ec8e634ea1"
+            },
+            {
+              "file": "art-source/anatomy2206-v153-kael-new-native-body-page-1.png",
+              "sha256": "86888916ffce30745c68fdc35399eeee70b959e9648e4d1466a77d610cba3f55"
+            },
+            {
+              "file": "art-source/anatomy2206-v153-kael-new-native-body-page-2.png",
+              "sha256": "a24aabf78b612e1cc55c59ec7fd290cf3c84dbd19518500be54f0a31a8a18343"
+            }
+          ],
+          "note": "Eight changed figures on3nativebodypages and all3boot pages visually reviewed; remaining17figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "0": {
+          "reviewed": true,
+          "width": 643,
+          "height": 957,
+          "sourceCellPixelSha256": "591cb9dac0334150a31f10d0502af57260ffcd1eee2e7905577ec07850c3c72d",
+          "bootRegions": [
+            [
+              277,
+              747,
+              342,
+              887
+            ],
+            [
+              382,
+              787,
+              482,
+              957
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "sole": 935,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v153.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v153-kael-boot-proposals-0.png",
+              "sha256": "e857c9fe5ce5824ad00c5663ce5baf46185dc3cbd766935fec4efad83f05c765"
+            },
+            {
+              "file": "art-source/anatomy2206-v153-kael-boot-proposals-1.png",
+              "sha256": "36732773f753ab15559c535229262084ef33d046fc94a03c26bb41221b739bae"
+            },
+            {
+              "file": "art-source/anatomy2206-v153-kael-boot-proposals-2.png",
+              "sha256": "430ecfc32ab00f4483814b53428852f95a3af1e920ee9b75876438a5bca80499"
+            },
+            {
+              "file": "art-source/anatomy2206-v153-kael-new-native-body-page-0.png",
+              "sha256": "c0c38d1781f8bbc748fb1e7f69d65dbb48e882d1287c8ccbc0be40ec8e634ea1"
+            },
+            {
+              "file": "art-source/anatomy2206-v153-kael-new-native-body-page-1.png",
+              "sha256": "86888916ffce30745c68fdc35399eeee70b959e9648e4d1466a77d610cba3f55"
+            },
+            {
+              "file": "art-source/anatomy2206-v153-kael-new-native-body-page-2.png",
+              "sha256": "a24aabf78b612e1cc55c59ec7fd290cf3c84dbd19518500be54f0a31a8a18343"
+            }
+          ],
+          "note": "Eight changed figures on3nativebodypages and all3boot pages visually reviewed; remaining17figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        }
+      }
+    },
+    "b410e5a9606e6e79b2df7da552b0739c5e0ffbae0e19d56c7c911bbd3f0f339c": {
+      "id": "kael",
+      "bank": "walk",
+      "frames": {
+        "1": {
+          "reviewed": true,
+          "width": 679,
+          "height": 968,
+          "sourceCellPixelSha256": "cab234e1bedacfeebceea56298e2da5fdbbd2256d2097daf8aa71152cfa8bb48",
+          "bootRegions": [
+            [
+              309,
+              795,
+              409,
+              964
+            ],
+            [
+              469,
+              795,
+              589,
+              964
+            ]
+          ],
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "sole": 945,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        },
+        "0": {
+          "reviewed": true,
+          "width": 669,
+          "height": 969,
+          "sourceCellPixelSha256": "0e8cf466ec80126001450bf058122047781f3fbfe86b5a5af23829fb6db34611",
+          "bootRegions": [
+            [
+              286,
+              756,
+              351,
+              896
+            ],
+            [
+              391,
+              796,
+              491,
+              966
+            ]
+          ],
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "sole": 944,
+          "contactReview": "art-source/anatomy2206-kael-locomotion-contact-review-v156.json",
+          "evidence": [
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+              "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+              "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+            },
+            {
+              "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+              "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
+            }
+          ],
+          "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
+        }
+      }
     }
   },
   "reviewNote": "All108 marked contacts viewed,20 narrow toe/heel corrections additionally checked at2x. Both new Rin gait edge corrections were rechecked in complete18-pose and boot matrices.",
@@ -23805,6 +25530,90 @@
     {
       "file": "art-source/anatomy2206-v128-kael-aurora-boot-proposals.png",
       "sha256": "595caaff852889b61b5d8fb397c01bebeaf5d0aa45f3116b868ccff3344dd33e"
+    },
+    {
+      "file": "art-source/anatomy2206-v148-kael-boot-proposals-0.png",
+      "sha256": "839022801134cef70695da900903fa3483c45900065a12bc752ac9fd9d4400f1"
+    },
+    {
+      "file": "art-source/anatomy2206-v148-kael-boot-proposals-1.png",
+      "sha256": "9aad182e4046348a069e8b83bd645d892ca3dfd4945616ea643d2c82a6b140e9"
+    },
+    {
+      "file": "art-source/anatomy2206-v148-kael-boot-proposals-2.png",
+      "sha256": "430ecfc32ab00f4483814b53428852f95a3af1e920ee9b75876438a5bca80499"
+    },
+    {
+      "file": "art-source/anatomy2206-v148-kael-native-body-page-0.png",
+      "sha256": "150e6ccec76ad5643b0750e2ee772fde625a5902b149d58a637a73663be2fba3"
+    },
+    {
+      "file": "art-source/anatomy2206-v148-kael-native-body-page-1.png",
+      "sha256": "a1622ccc402e391e00744e19a771469bdbdd8e937563a908c4a52963c21cd7de"
+    },
+    {
+      "file": "art-source/anatomy2206-v148-kael-native-body-page-2.png",
+      "sha256": "50c92ddcee130af1e97f3b78929543850a74a086ce2888fc1dfa228c56115c14"
+    },
+    {
+      "file": "art-source/anatomy2206-v148-kael-native-body-page-3.png",
+      "sha256": "0dc9ee652a07c9ec7085de8d449151c73e985d6bf4a705413f6ef566df90093a"
+    },
+    {
+      "file": "art-source/anatomy2206-v148-kael-native-body-page-4.png",
+      "sha256": "92f62dd1f542eb8e808b89a57d2c96b72c02ddbae1375e328b3ec09fb74b934b"
+    },
+    {
+      "file": "art-source/anatomy2206-v148-kael-native-body-page-5.png",
+      "sha256": "a53a8c175fd72f3265b475eb490089ef4d2404e8a722dbdf42f0e199c31ce9e6"
+    },
+    {
+      "file": "art-source/anatomy2206-v148-kael-native-body-page-6.png",
+      "sha256": "79e8762244c5fd8f1a49b53d5f8fb09371fa2b886fceac9dea8a240e3726a3c7"
+    },
+    {
+      "file": "art-source/anatomy2206-v148-kael-native-body-page-7.png",
+      "sha256": "cbbd9fb64b6f674f5abd8697eaf0bcad7e84ef36497daa4f2c0ed6ce1846e709"
+    },
+    {
+      "file": "art-source/anatomy2206-v148-kael-native-body-page-8.png",
+      "sha256": "e8fb352d0a0a5d559c2c21beb464659aa1fd3a2e77ae1c9a3a6f04349af9caa6"
+    },
+    {
+      "file": "art-source/anatomy2206-v153-kael-boot-proposals-0.png",
+      "sha256": "e857c9fe5ce5824ad00c5663ce5baf46185dc3cbd766935fec4efad83f05c765"
+    },
+    {
+      "file": "art-source/anatomy2206-v153-kael-boot-proposals-1.png",
+      "sha256": "36732773f753ab15559c535229262084ef33d046fc94a03c26bb41221b739bae"
+    },
+    {
+      "file": "art-source/anatomy2206-v153-kael-boot-proposals-2.png",
+      "sha256": "430ecfc32ab00f4483814b53428852f95a3af1e920ee9b75876438a5bca80499"
+    },
+    {
+      "file": "art-source/anatomy2206-v153-kael-new-native-body-page-0.png",
+      "sha256": "c0c38d1781f8bbc748fb1e7f69d65dbb48e882d1287c8ccbc0be40ec8e634ea1"
+    },
+    {
+      "file": "art-source/anatomy2206-v153-kael-new-native-body-page-1.png",
+      "sha256": "86888916ffce30745c68fdc35399eeee70b959e9648e4d1466a77d610cba3f55"
+    },
+    {
+      "file": "art-source/anatomy2206-v153-kael-new-native-body-page-2.png",
+      "sha256": "a24aabf78b612e1cc55c59ec7fd290cf3c84dbd19518500be54f0a31a8a18343"
+    },
+    {
+      "file": "art-source/anatomy2206-v156-kael-boot-proposals-0.png",
+      "sha256": "97bf8a6a6a0c4fff21a5f88076c32a916629f0997f4ecf53d798cee8dc421afb"
+    },
+    {
+      "file": "art-source/anatomy2206-v156-kael-boot-proposals-1.png",
+      "sha256": "c41bb60f0bfba1ff82bba6b5dbebd837d39ad3bbab84e5ea074716282e726ff3"
+    },
+    {
+      "file": "art-source/anatomy2206-v156-kael-new-native-body-page-0.png",
+      "sha256": "da76dacf2df42541d2d36f91216b7d1ebbfc37396c749ed9a70ed4d6fa96982a"
     }
   ],
   "historicalEvidence": [

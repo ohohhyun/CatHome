@@ -1,0 +1,627 @@
+[
+  {
+    "id": "kael",
+    "templateVersion": 2,
+    "faceInputSha256": "74c960385c7c09b7919e5560b5469d07769cafbea6cd8042dc63217c0bd16e18",
+    "sourceSha256": {
+      "movement": "e81b56b669f0b4d57e13b0fdb321ae7afa0a8b79ca695f67c0f9afcd9008dedb",
+      "locomotion": "32d44f3461fd4e2a6fdc01eb81eee375a591adcaec9a4561958bc4fd6f4f3d32",
+      "combat": "462631295730faadad7f33605c45373d5b4f81a468c486c91b372c5e55a71107"
+    },
+    "method": "Actual RGBA facial-anatomy template matching, excluding hats/hair/weapons, at one normalized body scale, seven rotations and 16 sizes; uncertain or excess-scale cases require visual inspection.",
+    "rows": [
+      {
+        "bank": "walk",
+        "frame": 0,
+        "sourceFrame": 0,
+        "score": 0.7916,
+        "scale": 0.95,
+        "angle": 15,
+        "manual": false
+      },
+      {
+        "bank": "walk",
+        "frame": 1,
+        "sourceFrame": 1,
+        "score": 0.7823,
+        "scale": 0.95,
+        "angle": 15,
+        "manual": false
+      },
+      {
+        "bank": "walk",
+        "frame": 2,
+        "sourceFrame": 2,
+        "score": 0.7799,
+        "scale": 0.95,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "walk",
+        "frame": 3,
+        "sourceFrame": 3,
+        "score": 0.8005,
+        "scale": 0.95,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "walk",
+        "frame": 4,
+        "sourceFrame": 4,
+        "score": 0.8036,
+        "scale": 1.05,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "walk",
+        "frame": 5,
+        "sourceFrame": 5,
+        "score": 0.8225,
+        "scale": 1.05,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "walk",
+        "frame": 6,
+        "sourceFrame": 6,
+        "score": 0.7382,
+        "scale": 1.0,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "walk",
+        "frame": 7,
+        "sourceFrame": 7,
+        "score": 0.8038,
+        "scale": 1.05,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "run",
+        "frame": 0,
+        "sourceFrame": 8,
+        "score": 0.7564,
+        "scale": 1.05,
+        "angle": -15,
+        "manual": false
+      },
+      {
+        "bank": "run",
+        "frame": 1,
+        "sourceFrame": 9,
+        "score": 0.7436,
+        "scale": 1.05,
+        "angle": -15,
+        "manual": false
+      },
+      {
+        "bank": "run",
+        "frame": 2,
+        "sourceFrame": 10,
+        "score": 0.7645,
+        "scale": 1.05,
+        "angle": -15,
+        "manual": false
+      },
+      {
+        "bank": "run",
+        "frame": 3,
+        "sourceFrame": 11,
+        "score": 0.7536,
+        "scale": 1.05,
+        "angle": -15,
+        "manual": false
+      },
+      {
+        "bank": "run",
+        "frame": 4,
+        "sourceFrame": 12,
+        "score": 0.7496,
+        "scale": 0.95,
+        "angle": -15,
+        "manual": false
+      },
+      {
+        "bank": "run",
+        "frame": 5,
+        "sourceFrame": 13,
+        "score": 0.7128,
+        "scale": 1.05,
+        "angle": -15,
+        "manual": false
+      },
+      {
+        "bank": "run",
+        "frame": 6,
+        "sourceFrame": 14,
+        "score": 0.7475,
+        "scale": 1.05,
+        "angle": -15,
+        "manual": false
+      },
+      {
+        "bank": "run",
+        "frame": 7,
+        "sourceFrame": 15,
+        "score": 0.7266,
+        "scale": 1.05,
+        "angle": -15,
+        "manual": false
+      },
+      {
+        "bank": "reaction",
+        "frame": 0,
+        "sourceFrame": 8,
+        "score": 1.0,
+        "scale": 1.0,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "reaction",
+        "frame": 1,
+        "sourceFrame": 9,
+        "score": 0.9409,
+        "scale": 1.0,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "reaction",
+        "frame": 2,
+        "sourceFrame": 10,
+        "score": 0.9165,
+        "scale": 1.0,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "reaction",
+        "frame": 3,
+        "sourceFrame": 11,
+        "score": 0.9583,
+        "scale": 1.0,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "reaction",
+        "frame": 4,
+        "sourceFrame": 12,
+        "score": 0.8402,
+        "scale": 1.05,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "reaction",
+        "frame": 5,
+        "sourceFrame": 13,
+        "score": 0.7745,
+        "scale": 1.05,
+        "angle": 30,
+        "manual": false
+      },
+      {
+        "bank": "reaction",
+        "frame": 6,
+        "sourceFrame": 14,
+        "score": 0.7782,
+        "scale": 1.05,
+        "angle": -30,
+        "manual": false
+      },
+      {
+        "bank": "reaction",
+        "frame": 7,
+        "sourceFrame": 15,
+        "score": -1,
+        "scale": null,
+        "angle": null,
+        "manual": true
+      },
+      {
+        "bank": "jump",
+        "frame": 0,
+        "sourceFrame": 16,
+        "score": 0.7862,
+        "scale": 1.05,
+        "angle": -15,
+        "manual": false
+      },
+      {
+        "bank": "jump",
+        "frame": 1,
+        "sourceFrame": 17,
+        "score": 0.8515,
+        "scale": 1.05,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "jump",
+        "frame": 2,
+        "sourceFrame": 18,
+        "score": 0.8489,
+        "scale": 1.0,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "jump",
+        "frame": 3,
+        "sourceFrame": 19,
+        "score": 0.8288,
+        "scale": 1.05,
+        "angle": -15,
+        "manual": false
+      },
+      {
+        "bank": "jump",
+        "frame": 4,
+        "sourceFrame": 20,
+        "score": 0.7996,
+        "scale": 1.05,
+        "angle": -15,
+        "manual": false
+      },
+      {
+        "bank": "jump",
+        "frame": 5,
+        "sourceFrame": 21,
+        "score": 0.7992,
+        "scale": 1.05,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "jump",
+        "frame": 6,
+        "sourceFrame": 22,
+        "score": 0.8101,
+        "scale": 1.05,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "jump",
+        "frame": 7,
+        "sourceFrame": 23,
+        "score": 0.8246,
+        "scale": 1.05,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "dash",
+        "frame": 0,
+        "sourceFrame": 24,
+        "score": 0.8254,
+        "scale": 1.05,
+        "angle": -15,
+        "manual": false
+      },
+      {
+        "bank": "dash",
+        "frame": 1,
+        "sourceFrame": 26,
+        "score": 0.8284,
+        "scale": 0.95,
+        "angle": -15,
+        "manual": false
+      },
+      {
+        "bank": "dash",
+        "frame": 2,
+        "sourceFrame": 29,
+        "score": 0.8146,
+        "scale": 1.05,
+        "angle": -15,
+        "manual": false
+      },
+      {
+        "bank": "dash",
+        "frame": 3,
+        "sourceFrame": 31,
+        "score": 0.8627,
+        "scale": 1.0,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 0,
+        "sourceFrame": 0,
+        "score": 0.9072,
+        "scale": 0.95,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 1,
+        "sourceFrame": 1,
+        "score": 0.8924,
+        "scale": 1.0,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 2,
+        "sourceFrame": 2,
+        "score": 0.8965,
+        "scale": 1.0,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 3,
+        "sourceFrame": 3,
+        "score": 0.8396,
+        "scale": 1.0,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 4,
+        "sourceFrame": 4,
+        "score": 0.8599,
+        "scale": 1.05,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 5,
+        "sourceFrame": 5,
+        "score": 0.7721,
+        "scale": 1.05,
+        "angle": -15,
+        "manual": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 6,
+        "sourceFrame": 6,
+        "score": 0.8559,
+        "scale": 1.05,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "combo0",
+        "frame": 7,
+        "sourceFrame": 7,
+        "score": 0.8988,
+        "scale": 0.95,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "combo1",
+        "frame": 0,
+        "sourceFrame": 8,
+        "score": 0.8333,
+        "scale": 0.95,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "combo1",
+        "frame": 1,
+        "sourceFrame": 9,
+        "score": 0.8473,
+        "scale": 1.05,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "combo1",
+        "frame": 2,
+        "sourceFrame": 10,
+        "score": 0.8286,
+        "scale": 1.05,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "combo1",
+        "frame": 3,
+        "sourceFrame": 11,
+        "score": 0.7975,
+        "scale": 1.05,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "combo1",
+        "frame": 4,
+        "sourceFrame": 12,
+        "score": 0.7233,
+        "scale": 0.9,
+        "angle": 15,
+        "manual": false
+      },
+      {
+        "bank": "combo1",
+        "frame": 5,
+        "sourceFrame": 13,
+        "score": 0.734,
+        "scale": 0.65,
+        "angle": 45,
+        "manual": true
+      },
+      {
+        "bank": "combo1",
+        "frame": 6,
+        "sourceFrame": 14,
+        "score": 0.7729,
+        "scale": 1.0,
+        "angle": -15,
+        "manual": false
+      },
+      {
+        "bank": "combo1",
+        "frame": 7,
+        "sourceFrame": 15,
+        "score": 0.8456,
+        "scale": 0.95,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "combo2",
+        "frame": 0,
+        "sourceFrame": 16,
+        "score": 0.9109,
+        "scale": 0.95,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "combo2",
+        "frame": 1,
+        "sourceFrame": 17,
+        "score": 0.8483,
+        "scale": 1.05,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "combo2",
+        "frame": 2,
+        "sourceFrame": 18,
+        "score": 0.9047,
+        "scale": 1.05,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "combo2",
+        "frame": 3,
+        "sourceFrame": 19,
+        "score": 0.8261,
+        "scale": 0.95,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "combo2",
+        "frame": 4,
+        "sourceFrame": 20,
+        "score": 0.7878,
+        "scale": 1.05,
+        "angle": -15,
+        "manual": false
+      },
+      {
+        "bank": "combo2",
+        "frame": 5,
+        "sourceFrame": 21,
+        "score": 0.7695,
+        "scale": 1.05,
+        "angle": -15,
+        "manual": false
+      },
+      {
+        "bank": "combo2",
+        "frame": 6,
+        "sourceFrame": 22,
+        "score": 0.8212,
+        "scale": 1.05,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "combo2",
+        "frame": 7,
+        "sourceFrame": 23,
+        "score": 0.8721,
+        "scale": 1.05,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "cast",
+        "frame": 0,
+        "sourceFrame": 24,
+        "score": 0.9138,
+        "scale": 1.05,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "cast",
+        "frame": 1,
+        "sourceFrame": 25,
+        "score": 0.9083,
+        "scale": 1.0,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "cast",
+        "frame": 2,
+        "sourceFrame": 26,
+        "score": 0.867,
+        "scale": 0.95,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "cast",
+        "frame": 3,
+        "sourceFrame": 27,
+        "score": 0.8708,
+        "scale": 0.95,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "cast",
+        "frame": 4,
+        "sourceFrame": 28,
+        "score": 0.897,
+        "scale": 1.0,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "cast",
+        "frame": 5,
+        "sourceFrame": 29,
+        "score": 0.8596,
+        "scale": 0.95,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "cast",
+        "frame": 6,
+        "sourceFrame": 30,
+        "score": 0.8894,
+        "scale": 1.0,
+        "angle": 0,
+        "manual": false
+      },
+      {
+        "bank": "cast",
+        "frame": 7,
+        "sourceFrame": 31,
+        "score": 0.8874,
+        "scale": 1.0,
+        "angle": 0,
+        "manual": false
+      }
+    ]
+  }
+]

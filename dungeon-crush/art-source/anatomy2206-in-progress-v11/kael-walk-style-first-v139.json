@@ -1,0 +1,44 @@
+{
+  "id": "kael-walk-style-first-v139",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 2,
+  "rows": 3,
+  "preferred": 830,
+  "targetAsset": "kael-locomotion",
+  "offset": 0,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-96655702-fc39-4925-b803-1373337cc4fa.png",
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-62d4c60d-ffc2-4c92-8e62-bb87790fdc6a.png",
+  "approved": false,
+  "rejected": true,
+  "rejectionReason": "Style matches canonical neutral but rawIndex3 repeats the strapped near leg forward like contact0 instead of near leg trailing/toeoff and unstrapped far leg swinging forward for the opposite next contact. Actual original6figure sheet visually reviewed. Do not package; fix rawIndex3 limb identity first.",
+  "rawSha256": "684ed808b1c140d50b4229a68d791bbaef18bc219edba63f466245eca9c3a7a8",
+  "rawBytes": 2213430,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-62d4c60d-ffc2-4c92-8e62-bb87790fdc6a.png",
+      "sha256": "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael.png",
+      "sha256": "fc6d933b80177450a792529989be6c8c30082457075a27b9e7b36539e41cb725"
+    },
+    {
+      "path": "art-source/anatomy2206-in-progress-v11/guides/kael-walk-fullbody-v138.png",
+      "sha256": "4e6d114c6def8c48fbf8bcb1baf12520b77a33ab50bee62f31591babcd7f9216"
+    }
+  ],
+  "generationInputs": "Exactly 3 image inputs listed by SHA256 in actualImageInputs: exec-62d4c60d-ffc2-4c92-8e62-bb87790fdc6a.png, kael.png, kael-walk-fullbody-v138.png."
+}

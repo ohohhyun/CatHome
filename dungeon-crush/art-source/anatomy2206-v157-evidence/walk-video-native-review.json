@@ -1,0 +1,17 @@
+{
+  "approved": false,
+  "videoSha256": "eac312f8da050724f7cea9c36ebfe63f9052938c9e20e773bd4a75f8ecbcf3f7",
+  "sampleStart": 7.2,
+  "duration": 7,
+  "fps": 10,
+  "crop": [
+    450,
+    180,
+    380,
+    300
+  ],
+  "frames": 70,
+  "allThreePagesViewed": true,
+  "wholeLeftScreenshotViewed": true,
+  "scope": "Actual current walking both directions/turn, native380x300 viewport crops no resampling; town foreground props can occlude boots. Separate native all8 source/DPRboards also reviewed."
+}

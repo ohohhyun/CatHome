@@ -182,6 +182,146 @@
       "correctionDirection": "upward",
       "minimumCorrection": 40,
       "reason": "Actual native rear boot ends at394; swordtip at436 is42px lower. Complete body and separate native 4xfootgrid inspected, ROI excludes sword. Contact only, not wholeartapproval."
+    },
+    {
+      "id": "kael-uppercut-missed-lower-near-boot-v150",
+      "file": "tests/fixtures/anatomy2206/kael-uppercut-lower-near-boot-v150.png",
+      "sha256": "f5d39226cd02eae14ecadbd6df89c8175cc97c9d4ea9065a3ca207f184a43a47",
+      "rawSha256": "4f6e7c1df194fdb902acb8d9e807a21aecbe2d60f83da904391d54f30afcd18d",
+      "rawIndex": 6,
+      "previousPoseSole": 432,
+      "previousPoseX": 242,
+      "previousReview": {
+        "reviewed": true,
+        "rawIndex": 6,
+        "sourceCellPixelSha256": "9e3e4d4d2affac1102af981aafe0e7ac68e9a47cdb81ad3351923f5b995ecafb",
+        "width": 335,
+        "height": 463,
+        "bootRegions": [
+          [
+            217,
+            367,
+            276,
+            445
+          ]
+        ],
+        "sole": 451,
+        "contactReview": "art-source/anatomy2206-kael-uppercut-matte-review-v150.json",
+        "note": "All8 full native dark/white figures and boot board inspected. Frame6 old single-far-boot region missed the lower near boot; corrected by adding visible near-boot ROI[70,395,120,height]. Contact review only, full anatomy/motion separate.",
+        "evidence": [
+          {
+            "file": "art-source/anatomy2206-v150-boot-proposals.png",
+            "sha256": "1d7ea26f765d34428be80ccd72a7446fadabdaa4edb149df61d798930ef0d653"
+          },
+          {
+            "file": "art-source/anatomy2206-v150-pose6-feet-coordinates.png",
+            "sha256": "7d0a0427e38c559a49da0365c62f017ec58d8b8a1f6d63c54bea729039301de4"
+          },
+          {
+            "file": "art-source/anatomy2206-v150-pose-0-view.png",
+            "sha256": "a66bd8ef8f87d3a89e98006ef3efb87571019c32f96e51ba04c2646c6fe9fc82"
+          },
+          {
+            "file": "art-source/anatomy2206-v150-pose-1-view.png",
+            "sha256": "e60b8f5e97eafb02f409b27357b16a44f5330f42dbe5e3498a47626c3b3cdc4c"
+          },
+          {
+            "file": "art-source/anatomy2206-v150-pose-2-view.png",
+            "sha256": "698c340f7daaa8b2bcb6f939cb665c77b495679c7df9eca1ffd2e636e4ea74b3"
+          },
+          {
+            "file": "art-source/anatomy2206-v150-pose-3-view.png",
+            "sha256": "e7cd3c26f33461de12ed86b03cd0cf97ac65df1dbab17e17710f38f6010d20ca"
+          },
+          {
+            "file": "art-source/anatomy2206-v150-pose-4-view.png",
+            "sha256": "6c1bcf9cc671e371081c79e9f678f354b87b7ff06d27e269fb690b6b03481c8c"
+          },
+          {
+            "file": "art-source/anatomy2206-v150-pose-5-view.png",
+            "sha256": "538b78f720fd17d29499008eab7d18275599b705756c506725926ae069c0027d"
+          },
+          {
+            "file": "art-source/anatomy2206-v150-pose-6-view.png",
+            "sha256": "ddb591f6a98cc688ea03d4d76fe64cdab34469d7d96c8ad9a294ebfb6ed67733"
+          },
+          {
+            "file": "art-source/anatomy2206-v150-pose-7-view.png",
+            "sha256": "31bde5223e8ddda012d88760c289fba75ed82b8ce9df454a1e2ccf8cab03348e"
+          }
+        ]
+      },
+      "excludePreviousPoint": false,
+      "expectedSole": 451,
+      "minimumCorrection": 18,
+      "correctionDirection": "downward",
+      "review": {
+        "reviewed": true,
+        "rawIndex": 6,
+        "sourceCellPixelSha256": "9e3e4d4d2affac1102af981aafe0e7ac68e9a47cdb81ad3351923f5b995ecafb",
+        "width": 335,
+        "height": 463,
+        "bootRegions": [
+          [
+            217,
+            367,
+            276,
+            445
+          ],
+          [
+            70,
+            395,
+            120,
+            463
+          ]
+        ],
+        "sole": 451,
+        "contactReview": "art-source/anatomy2206-kael-uppercut-matte-review-v150.json",
+        "note": "All8 full native dark/white figures and boot board inspected. Frame6 old single-far-boot region missed the lower near boot; corrected by adding visible near-boot ROI[70,395,120,height]. Contact review only, full anatomy/motion separate.",
+        "evidence": [
+          {
+            "file": "art-source/anatomy2206-v150-boot-proposals.png",
+            "sha256": "1d7ea26f765d34428be80ccd72a7446fadabdaa4edb149df61d798930ef0d653"
+          },
+          {
+            "file": "art-source/anatomy2206-v150-pose6-feet-coordinates.png",
+            "sha256": "7d0a0427e38c559a49da0365c62f017ec58d8b8a1f6d63c54bea729039301de4"
+          },
+          {
+            "file": "art-source/anatomy2206-v150-pose-0-view.png",
+            "sha256": "a66bd8ef8f87d3a89e98006ef3efb87571019c32f96e51ba04c2646c6fe9fc82"
+          },
+          {
+            "file": "art-source/anatomy2206-v150-pose-1-view.png",
+            "sha256": "e60b8f5e97eafb02f409b27357b16a44f5330f42dbe5e3498a47626c3b3cdc4c"
+          },
+          {
+            "file": "art-source/anatomy2206-v150-pose-2-view.png",
+            "sha256": "698c340f7daaa8b2bcb6f939cb665c77b495679c7df9eca1ffd2e636e4ea74b3"
+          },
+          {
+            "file": "art-source/anatomy2206-v150-pose-3-view.png",
+            "sha256": "e7cd3c26f33461de12ed86b03cd0cf97ac65df1dbab17e17710f38f6010d20ca"
+          },
+          {
+            "file": "art-source/anatomy2206-v150-pose-4-view.png",
+            "sha256": "6c1bcf9cc671e371081c79e9f678f354b87b7ff06d27e269fb690b6b03481c8c"
+          },
+          {
+            "file": "art-source/anatomy2206-v150-pose-5-view.png",
+            "sha256": "538b78f720fd17d29499008eab7d18275599b705756c506725926ae069c0027d"
+          },
+          {
+            "file": "art-source/anatomy2206-v150-pose-6-view.png",
+            "sha256": "ddb591f6a98cc688ea03d4d76fe64cdab34469d7d96c8ad9a294ebfb6ed67733"
+          },
+          {
+            "file": "art-source/anatomy2206-v150-pose-7-view.png",
+            "sha256": "31bde5223e8ddda012d88760c289fba75ed82b8ce9df454a1e2ccf8cab03348e"
+          }
+        ]
+      },
+      "scope": "A real old single-far-boot ROI selects opaque raised boot432 while near boot touches451. Both regions reviewed in actual native figures, lower support preserves recovery contact. This control approves contact only, not whole art."
     }
   ]
 }

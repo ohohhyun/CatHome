@@ -1,119 +1,10 @@
 {
-  "version": 2,
-  "method": "Constant semantic face-to-neutral-root offset for locomotion; actual opaque boot contact, smooth two-step run flight, constant clip scale. No per-frame resizing or anatomical deformation.",
+  "version": 3,
+  "reviewedNonLocomotionLooks": [
+    "kael"
+  ],
+  "method": "Only basic Kael roots changed by this checkpoint; all35 other look source roots and reviewed registration evidence preserved.",
   "banks": [
-    {
-      "id": "kael",
-      "bank": "walk",
-      "contactHeightDifference": 2.2890853923402332,
-      "eyeVerticalRange": 2.3389912400252513,
-      "points": [
-        {
-          "frame": 0,
-          "eyeX": 4.5937810256325395,
-          "eyeY": -218.7737287011003,
-          "supportY": 0.0
-        },
-        {
-          "frame": 1,
-          "eyeX": 4.593774952316591,
-          "eyeY": -219.46692364350002,
-          "supportY": 0.0
-        },
-        {
-          "frame": 2,
-          "eyeX": 4.593795728653971,
-          "eyeY": -219.8895504223897,
-          "supportY": 0.0
-        },
-        {
-          "frame": 3,
-          "eyeX": 4.593764325904507,
-          "eyeY": -218.72382285341527,
-          "supportY": 0.0
-        },
-        {
-          "frame": 4,
-          "eyeX": 4.593819795019268,
-          "eyeY": -221.06281409344052,
-          "supportY": 0.0
-        },
-        {
-          "frame": 5,
-          "eyeX": 4.593776442283272,
-          "eyeY": -220.80811346052167,
-          "supportY": 0.0
-        },
-        {
-          "frame": 6,
-          "eyeX": 4.593793066378485,
-          "eyeY": -220.34705693356503,
-          "supportY": 0.0
-        },
-        {
-          "frame": 7,
-          "eyeX": 4.593778423863317,
-          "eyeY": -219.4735923316006,
-          "supportY": 0.0
-        }
-      ]
-    },
-    {
-      "id": "kael",
-      "bank": "run",
-      "contactHeightDifference": 0.978190928658853,
-      "eyeVerticalRange": 5.169078015019778,
-      "points": [
-        {
-          "frame": 0,
-          "eyeX": 4.593768282912923,
-          "eyeY": -180.07775242298464,
-          "supportY": 0.0
-        },
-        {
-          "frame": 1,
-          "eyeX": 4.593817724618819,
-          "eyeY": -182.27448823832074,
-          "supportY": -2.0944097145601055
-        },
-        {
-          "frame": 2,
-          "eyeX": 4.593805053998738,
-          "eyeY": -184.26863950934558,
-          "supportY": -15.502017157772995
-        },
-        {
-          "frame": 3,
-          "eyeX": 4.593766821322733,
-          "eyeY": -181.58279101524948,
-          "supportY": -19.082392443282178
-        },
-        {
-          "frame": 4,
-          "eyeX": 4.593797767077815,
-          "eyeY": -179.0995614943258,
-          "supportY": 0.0
-        },
-        {
-          "frame": 5,
-          "eyeX": 4.593763393420496,
-          "eyeY": -181.58278587865368,
-          "supportY": -3.179763464046828
-        },
-        {
-          "frame": 6,
-          "eyeX": 4.593785043882537,
-          "eyeY": -184.26863394951954,
-          "supportY": -24.36154015990759
-        },
-        {
-          "frame": 7,
-          "eyeX": 4.593768798149737,
-          "eyeY": -182.27453032607235,
-          "supportY": -3.6593218499063465
-        }
-      ]
-    },
     {
       "id": "kael-noel",
       "bank": "walk",
@@ -4033,6 +3924,195 @@
           "supportY": -5.382337531113899
         }
       ]
+    },
+    {
+      "id": "kael",
+      "bank": "walk",
+      "contactHeightDifference": 2.3464403203533246,
+      "eyeVerticalRange": 4.104856058404124,
+      "points": [
+        {
+          "frame": 0,
+          "eyeX": 6.426683798524796,
+          "eyeY": -214.21461689704898,
+          "supportY": 0.0
+        },
+        {
+          "frame": 1,
+          "eyeX": 6.4266673292424965,
+          "eyeY": -215.7453681627741,
+          "supportY": 0.0
+        },
+        {
+          "frame": 2,
+          "eyeX": 6.426690479072064,
+          "eyeY": -213.67499800547506,
+          "supportY": 0.0
+        },
+        {
+          "frame": 3,
+          "eyeX": 6.426677229613763,
+          "eyeY": -212.45620115899814,
+          "supportY": 0.0
+        },
+        {
+          "frame": 4,
+          "eyeX": 6.4266847961992015,
+          "eyeY": -216.56105721740226,
+          "supportY": 0.0
+        },
+        {
+          "frame": 5,
+          "eyeX": 6.426683685053285,
+          "eyeY": -216.17672262300738,
+          "supportY": 0.0
+        },
+        {
+          "frame": 6,
+          "eyeX": 6.4266894301443065,
+          "eyeY": -216.25380350635416,
+          "supportY": 0.0
+        },
+        {
+          "frame": 7,
+          "eyeX": 6.426684281136771,
+          "eyeY": -214.70819155853815,
+          "supportY": 0.0
+        }
+      ]
+    },
+    {
+      "id": "kael",
+      "bank": "run",
+      "contactHeightDifference": 2.3253187689647414,
+      "eyeVerticalRange": 6.841746177108803,
+      "points": [
+        {
+          "frame": 0,
+          "eyeX": 6.426685542682494,
+          "eyeY": -177.9269836397209,
+          "supportY": 0.0
+        },
+        {
+          "frame": 1,
+          "eyeX": 6.4266919575139,
+          "eyeY": -179.9264416564414,
+          "supportY": -7.392380568617761
+        },
+        {
+          "frame": 2,
+          "eyeX": 6.426685766195769,
+          "eyeY": -181.44431999602668,
+          "supportY": -22.145968575498653
+        },
+        {
+          "frame": 3,
+          "eyeX": 6.426679295486031,
+          "eyeY": -182.44341104786497,
+          "supportY": 0.0
+        },
+        {
+          "frame": 4,
+          "eyeX": 6.426661709539405,
+          "eyeY": -175.60166487075617,
+          "supportY": 0.0
+        },
+        {
+          "frame": 5,
+          "eyeX": 6.426692899414931,
+          "eyeY": -178.28217995166972,
+          "supportY": -6.887514983114741
+        },
+        {
+          "frame": 6,
+          "eyeX": 6.4266580309622565,
+          "eyeY": -181.4443151826795,
+          "supportY": -23.476597091178856
+        },
+        {
+          "frame": 7,
+          "eyeX": 6.426661196768057,
+          "eyeY": -182.01916655668094,
+          "supportY": 0.0
+        }
+      ]
+    },
+    {
+      "id": "kael",
+      "bank": "reaction",
+      "method": "One upright-guard translation per native source; semantic pelvis for every frame; upright leg span for jumps.",
+      "sourceHorizontalOffsets": {
+        "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2": 0.0
+      },
+      "sourceStandingLegSpans": {
+        "67b800601c2702f0ded6bf1288f15a5e7e14b19999f399137702095be44edcb2": 263.94943012297153
+      }
+    },
+    {
+      "id": "kael",
+      "bank": "jump",
+      "method": "One upright-guard translation per native source; semantic pelvis for every frame; upright leg span for jumps.",
+      "sourceHorizontalOffsets": {
+        "0548048207ec7c34c996927f15f21e236d36b625bc683c162e4b3256ba1624ef": 1.093001474374887
+      },
+      "sourceStandingLegSpans": {
+        "0548048207ec7c34c996927f15f21e236d36b625bc683c162e4b3256ba1624ef": 251.04074421525002
+      }
+    },
+    {
+      "id": "kael",
+      "bank": "dash",
+      "method": "One upright-guard translation per native source; semantic pelvis for every frame; upright leg span for jumps.",
+      "sourceHorizontalOffsets": {
+        "8f1a94d3e9dab88dd1beb4ef689023569dcd141ca68d94629edcf27172374d0b": -1.1649064431184115
+      },
+      "sourceStandingLegSpans": {
+        "8f1a94d3e9dab88dd1beb4ef689023569dcd141ca68d94629edcf27172374d0b": 262.43330228328705
+      }
+    },
+    {
+      "id": "kael",
+      "bank": "combo0",
+      "method": "One upright-guard translation per native source; semantic pelvis for every frame; upright leg span for jumps.",
+      "sourceHorizontalOffsets": {
+        "ab56907c2e703937d4c51a6a53071a2a1411b774dd51b1bc8d116a7e92c347c1": 6.220817337310905
+      },
+      "sourceStandingLegSpans": {
+        "ab56907c2e703937d4c51a6a53071a2a1411b774dd51b1bc8d116a7e92c347c1": 256.65636695176363
+      }
+    },
+    {
+      "id": "kael",
+      "bank": "combo1",
+      "method": "One upright-guard translation per native source; semantic pelvis for every frame; upright leg span for jumps.",
+      "sourceHorizontalOffsets": {
+        "4f6e7c1df194fdb902acb8d9e807a21aecbe2d60f83da904391d54f30afcd18d": -6.053603784530424
+      },
+      "sourceStandingLegSpans": {
+        "4f6e7c1df194fdb902acb8d9e807a21aecbe2d60f83da904391d54f30afcd18d": 254.00304466485977
+      }
+    },
+    {
+      "id": "kael",
+      "bank": "combo2",
+      "method": "One upright-guard translation per native source; semantic pelvis for every frame; upright leg span for jumps.",
+      "sourceHorizontalOffsets": {
+        "95e8c465c010cf2cdfa4f2f3c51ceab0141a3ef4aa8d6a14fef4f3468da655b7": -4.404626031602959
+      },
+      "sourceStandingLegSpans": {
+        "95e8c465c010cf2cdfa4f2f3c51ceab0141a3ef4aa8d6a14fef4f3468da655b7": 246.932860866189
+      }
+    },
+    {
+      "id": "kael",
+      "bank": "cast",
+      "method": "One upright-guard translation per native source; semantic pelvis for every frame; upright leg span for jumps.",
+      "sourceHorizontalOffsets": {
+        "f09fd522d15189e5d425b1943181842ae791b8783695910b0f8f1842926a5de9": -6.154021809785917
+      },
+      "sourceStandingLegSpans": {
+        "f09fd522d15189e5d425b1943181842ae791b8783695910b0f8f1842926a5de9": 257.6722850725055
+      }
     }
   ]
 }

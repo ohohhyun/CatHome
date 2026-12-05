@@ -1,0 +1,11 @@
+Integrated 3 atlases; 408 basic poses; 1920 paid poses
+Applied 23 reference changes; 36 looks; no head fitting
+Registered 72 gaits and 7 reviewed source clips
+Worst contact differences [(10.22, 'aria', 'run'), (7.12, 'rin-lunar', 'run'), (6.47, 'elian-lunar', 'run'), (6.22, 'kael-aurora', 'run'), (5.75, 'bane-lunar', 'run'), (5.7, 'rin-lunar', 'walk'), (5.1, 'elian-aurora', 'run'), (4.64, 'kael-lunar', 'run'), (4.32, 'rin-ember', 'run'), (3.84, 'kael-ember', 'run')]
+Worst head ranges [(11.07, 'aria', 'run'), (8.41, 'rin-lunar', 'run'), (8.28, 'elian-aurora', 'run'), (7.92, 'elian-lunar', 'run'), (7.79, 'kael-aurora', 'run'), (7.56, 'bane-lunar', 'run'), (7.0, 'kael-lunar', 'run'), (6.84, 'rin-ember', 'run'), (6.84, 'kael', 'run'), (6.6, 'kael-ember', 'run')]
+Restored exact other35 runtime look banks and prior review/calibration records; only basic Kael changes.
+Traceback (most recent call last):
+  File "/workspace/work/polish2206/promote-kael-v157.py", line 19, in <module>
+    x=json.load(open(SNAP/'art-source/anatomy2206-review.json'));y=json.load(open(R/'art-source/anatomy2206-review.json'));assert all(x['looks'][id]==y['looks'][id]for id in x['looks']if id!='kael');assert y['looks']['kael']==json.load(open(P/'art-source/anatomy2206-review.json'))['looks']['kael']
+                                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1197,6 +1197,114 @@
           }
         }
       ]
+    },
+    {
+      "id": "kael-current-walk-opposite-v154",
+      "expectedAccept": true,
+      "samples": [
+        {
+          "file": "tests/fixtures/anatomy2206/gait-kael-walk-v154-0.png",
+          "sha256": "1024cbc602eb36c3bd79a83e767e2e7fb00f8d697e2ad3c0002aa8d3da105e52",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-349f1c1b-f067-4cc1-97e1-199012b99e83.png",
+          "rawSha256": "a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea",
+          "rawIndex": 0,
+          "phase": 0,
+          "width": 388,
+          "height": 499,
+          "reference": 540.171701,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea-standing5.png",
+            "sha256": "162c96a55bb52d79c6e736f0a83cb72ac2332ca679a09c8b29c0fd7214fd1c69",
+            "rawSha256": "a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea",
+            "rawIndex": 5,
+            "sourceCellPixelSha256": "89433172b70720771e99d927d4c888e9fe23c7a4206fe3438af0c1f17e6ab6f2",
+            "sole": 484,
+            "eye": [
+              208.8876495361328,
+              33.728973388671875
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "legIdentityReviewed": true,
+            "phase": 0,
+            "rawSha256": "a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea",
+            "rawIndex": 0,
+            "width": 388,
+            "height": 499,
+            "reference": 540.171701,
+            "sourceCellPixelSha256": "927649b4e6ba2e6f041a4f1c8d7e259b3b19cd614eb52f5b7bcca643ffa1fbc5",
+            "nearBootRegions": [
+              [
+                297,
+                389,
+                388,
+                498
+              ]
+            ],
+            "farBootRegions": [
+              [
+                92,
+                389,
+                162,
+                498
+              ]
+            ],
+            "note": "All native current source figures and both boot regions viewed. Near limb is explicitly traced from Kael asymmetric thigh buckles, not inferred from silhouette: near0/1front2..5back6/7front. Native body style/head/gait independent; boot center never estimates stride or rescales artwork."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-kael-walk-v154-4.png",
+          "sha256": "daafb06f69085b22ee74e09345910e6c47b78bfd1132b4de1d54d51031f313d2",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-ca8269d4-0425-4f21-93ff-fb7257520553.png",
+          "rawSha256": "2429b23c5ce82c37046c907d9b4ae9a89a22478f145128da1476f03a687ce4d3",
+          "rawIndex": 0,
+          "phase": 4,
+          "width": 364,
+          "height": 506,
+          "reference": 548.42032,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/2429b23c5ce82c37046c907d9b4ae9a89a22478f145128da1476f03a687ce4d3-standing5.png",
+            "sha256": "0c7dd9552ffd2c42b4c725922c6702d95d889c67801280ac467967fc67f81051",
+            "rawSha256": "2429b23c5ce82c37046c907d9b4ae9a89a22478f145128da1476f03a687ce4d3",
+            "rawIndex": 5,
+            "sourceCellPixelSha256": "0d0548e210b4ef3d53be7854f9e12ba1df85b150d7a5c6087498f4b6e0c6d680",
+            "sole": 494,
+            "eye": [
+              200.50907135009766,
+              36.85317039489746
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "legIdentityReviewed": true,
+            "phase": 4,
+            "rawSha256": "2429b23c5ce82c37046c907d9b4ae9a89a22478f145128da1476f03a687ce4d3",
+            "rawIndex": 0,
+            "width": 364,
+            "height": 506,
+            "reference": 548.42032,
+            "sourceCellPixelSha256": "5701d50f708ebe1183d90b882032c3e2d0c8027698288a8a7fd19e5eb7ca5a2f",
+            "nearBootRegions": [
+              [
+                75,
+                405,
+                135,
+                506
+              ]
+            ],
+            "farBootRegions": [
+              [
+                280,
+                400,
+                364,
+                506
+              ]
+            ],
+            "note": "All native current source figures and both boot regions viewed. Near limb is explicitly traced from Kael asymmetric thigh buckles, not inferred from silhouette: near0/1front2..5back6/7front. Native body style/head/gait independent; boot center never estimates stride or rescales artwork."
+          }
+        }
+      ]
     }
   ],
   "runningCycles": [
@@ -4102,6 +4210,420 @@
               ]
             ],
             "note": "Native fullbody/thigh-symbol/feet reviewed. Near goldarmor emerald-thigh0/1front,2..5back (partly cape/weapon occluded2/3),6/7front; far thigh plain. Phase3 front plain confirmed in native thigh crop, not presumed emerald from thumbnail. Real loaded near1 and far5 below recoveringboot; exactRGBA/densitybound. Leg order only, no head/style/fullmotion approval."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kael-current-matte-running-cycle-v154",
+      "expectedAccept": true,
+      "samples": [
+        {
+          "file": "tests/fixtures/anatomy2206/gait-kael-run-v154-0.png",
+          "sha256": "502baf528b37bc9c2d205dd6dd1cbb044291f328e03e92e38feecd3d814b9533",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-f558b4d1-b828-42b9-ac0f-51222c9ba51c.png",
+          "rawSha256": "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482",
+          "rawIndex": 0,
+          "phase": 0,
+          "width": 476,
+          "height": 444,
+          "reference": 567.989156,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482-standing4.png",
+            "sha256": "6917a0b57aaac74e0b55b60bb3a73b25234d5158c2c3174e71c6dc7b1b142872",
+            "rawSha256": "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "afc3aaa3e071bebf048969ec970a8738237701224f4ee61bc2c3b8b22710e7ca",
+            "sole": 515,
+            "eye": [
+              289.2709655761719,
+              41.54117202758789
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "legIdentityReviewed": true,
+            "phase": 0,
+            "rawSha256": "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482",
+            "rawIndex": 0,
+            "width": 476,
+            "height": 444,
+            "reference": 567.989156,
+            "sourceCellPixelSha256": "39a63df199c99883f64407e27a964e281c14d69b2686f2c6c78e25d00001f9af",
+            "nearBootRegions": [
+              [
+                349,
+                348,
+                474,
+                438
+              ]
+            ],
+            "farBootRegions": [
+              [
+                24,
+                323,
+                74,
+                405
+              ]
+            ],
+            "note": "All native current source figures and both boot regions viewed. Near limb is explicitly traced from Kael asymmetric thigh buckles, not inferred from silhouette: near0/1front2..5back6/7front. Native body style/head/gait independent; boot center never estimates stride or rescales artwork."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-kael-run-v154-1.png",
+          "sha256": "0e8e65a193393981f4a66d08d42f730f78f39b06dffdbd86aa24e1702ddf645f",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-f558b4d1-b828-42b9-ac0f-51222c9ba51c.png",
+          "rawSha256": "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482",
+          "rawIndex": 1,
+          "phase": 1,
+          "width": 401,
+          "height": 432,
+          "reference": 567.989156,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482-standing4.png",
+            "sha256": "6917a0b57aaac74e0b55b60bb3a73b25234d5158c2c3174e71c6dc7b1b142872",
+            "rawSha256": "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "afc3aaa3e071bebf048969ec970a8738237701224f4ee61bc2c3b8b22710e7ca",
+            "sole": 515,
+            "eye": [
+              289.2709655761719,
+              41.54117202758789
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "legIdentityReviewed": true,
+            "phase": 1,
+            "rawSha256": "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482",
+            "rawIndex": 1,
+            "width": 401,
+            "height": 432,
+            "reference": 567.989156,
+            "sourceCellPixelSha256": "7bc54a95877ff1273396efd31de3902844af9e76b673fa49de87355278fce943",
+            "nearBootRegions": [
+              [
+                235,
+                339,
+                345,
+                427
+              ]
+            ],
+            "farBootRegions": [
+              [
+                145,
+                274,
+                190,
+                344
+              ]
+            ],
+            "note": "All native current source figures and both boot regions viewed. Near limb is explicitly traced from Kael asymmetric thigh buckles, not inferred from silhouette: near0/1front2..5back6/7front. Native body style/head/gait independent; boot center never estimates stride or rescales artwork."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-kael-run-v154-2.png",
+          "sha256": "68023721b4ce0f9b6e21ee7f1290787899847ea0fdf765f4598ea6170987b039",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-f558b4d1-b828-42b9-ac0f-51222c9ba51c.png",
+          "rawSha256": "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482",
+          "rawIndex": 2,
+          "phase": 2,
+          "width": 421,
+          "height": 448,
+          "reference": 567.989156,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482-standing4.png",
+            "sha256": "6917a0b57aaac74e0b55b60bb3a73b25234d5158c2c3174e71c6dc7b1b142872",
+            "rawSha256": "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "afc3aaa3e071bebf048969ec970a8738237701224f4ee61bc2c3b8b22710e7ca",
+            "sole": 515,
+            "eye": [
+              289.2709655761719,
+              41.54117202758789
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "legIdentityReviewed": true,
+            "phase": 2,
+            "rawSha256": "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482",
+            "rawIndex": 2,
+            "width": 421,
+            "height": 448,
+            "reference": 567.989156,
+            "sourceCellPixelSha256": "0a16b8ac6cf6e194c7741c4c640e0319ddaa4c607da9ba19479ddf6587b965ed",
+            "nearBootRegions": [
+              [
+                31,
+                328,
+                76,
+                398
+              ]
+            ],
+            "farBootRegions": [
+              [
+                261,
+                293,
+                351,
+                368
+              ]
+            ],
+            "note": "All native current source figures and both boot regions viewed. Near limb is explicitly traced from Kael asymmetric thigh buckles, not inferred from silhouette: near0/1front2..5back6/7front. Native body style/head/gait independent; boot center never estimates stride or rescales artwork."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-kael-run-v154-3.png",
+          "sha256": "48a2adc3b6ff3f3047c7eb7d224fcaf1762ab9634db2a374cef3ac0ca5462523",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-f558b4d1-b828-42b9-ac0f-51222c9ba51c.png",
+          "rawSha256": "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482",
+          "rawIndex": 3,
+          "phase": 3,
+          "width": 478,
+          "height": 453,
+          "reference": 567.989156,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482-standing4.png",
+            "sha256": "6917a0b57aaac74e0b55b60bb3a73b25234d5158c2c3174e71c6dc7b1b142872",
+            "rawSha256": "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "afc3aaa3e071bebf048969ec970a8738237701224f4ee61bc2c3b8b22710e7ca",
+            "sole": 515,
+            "eye": [
+              289.2709655761719,
+              41.54117202758789
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "legIdentityReviewed": true,
+            "phase": 3,
+            "rawSha256": "1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482",
+            "rawIndex": 3,
+            "width": 478,
+            "height": 453,
+            "reference": 567.989156,
+            "sourceCellPixelSha256": "f8c134bed8974a00dcaf7fdf6f91a671ad28a4175cc639bb42e3970521ea09af",
+            "nearBootRegions": [
+              [
+                41,
+                259,
+                81,
+                334
+              ]
+            ],
+            "farBootRegions": [
+              [
+                351,
+                349,
+                476,
+                449
+              ]
+            ],
+            "note": "All native current source figures and both boot regions viewed. Near limb is explicitly traced from Kael asymmetric thigh buckles, not inferred from silhouette: near0/1front2..5back6/7front. Native body style/head/gait independent; boot center never estimates stride or rescales artwork."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-kael-run-v154-4.png",
+          "sha256": "5ab22c010e0e933bc2b94b37bcfc8a231c2582c6a4d144b9eb49ab2996f1af9a",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-8ddb0e54-4b34-465f-b6b3-e51bddc80c36.png",
+          "rawSha256": "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+          "rawIndex": 0,
+          "phase": 4,
+          "width": 471,
+          "height": 441,
+          "reference": 569.439342,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4-standing4.png",
+            "sha256": "5d754f01af206f8bbc114e2b5c32576ba9acdf0f1e79c50754fa68c39dd66766",
+            "rawSha256": "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "def7bc1c1271d71bd7453219ec1f9d4afe82c21f6c233807e26d3aa256df8883",
+            "sole": 514,
+            "eye": [
+              288.1538391113281,
+              39.332340240478516
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "legIdentityReviewed": true,
+            "phase": 4,
+            "rawSha256": "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+            "rawIndex": 0,
+            "width": 471,
+            "height": 441,
+            "reference": 569.439342,
+            "sourceCellPixelSha256": "1e5e362bff5eafa3a04a3cf6badd2d60631ada1017cd36e8d3822915f248714e",
+            "nearBootRegions": [
+              [
+                18,
+                320,
+                68,
+                402
+              ]
+            ],
+            "farBootRegions": [
+              [
+                343,
+                345,
+                468,
+                435
+              ]
+            ],
+            "note": "All native current source figures and both boot regions viewed. Near limb is explicitly traced from Kael asymmetric thigh buckles, not inferred from silhouette: near0/1front2..5back6/7front. Native body style/head/gait independent; boot center never estimates stride or rescales artwork."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-kael-run-v154-5.png",
+          "sha256": "dd363f39b708ffe8ddea86b2c44ea803e0cb68fcebee9405f01ee4d5c108c5a9",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-8ddb0e54-4b34-465f-b6b3-e51bddc80c36.png",
+          "rawSha256": "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+          "rawIndex": 1,
+          "phase": 5,
+          "width": 406,
+          "height": 436,
+          "reference": 569.439342,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4-standing4.png",
+            "sha256": "5d754f01af206f8bbc114e2b5c32576ba9acdf0f1e79c50754fa68c39dd66766",
+            "rawSha256": "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "def7bc1c1271d71bd7453219ec1f9d4afe82c21f6c233807e26d3aa256df8883",
+            "sole": 514,
+            "eye": [
+              288.1538391113281,
+              39.332340240478516
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "legIdentityReviewed": true,
+            "phase": 5,
+            "rawSha256": "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+            "rawIndex": 1,
+            "width": 406,
+            "height": 436,
+            "reference": 569.439342,
+            "sourceCellPixelSha256": "0961c1e1b57c9b96fb1d05a10a636c466fd02f1741992cd53ccb8cd9dadb32f7",
+            "nearBootRegions": [
+              [
+                147,
+                272,
+                192,
+                342
+              ]
+            ],
+            "farBootRegions": [
+              [
+                237,
+                337,
+                347,
+                427
+              ]
+            ],
+            "note": "All native current source figures and both boot regions viewed. Near limb is explicitly traced from Kael asymmetric thigh buckles, not inferred from silhouette: near0/1front2..5back6/7front. Native body style/head/gait independent; boot center never estimates stride or rescales artwork."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-kael-run-v154-6.png",
+          "sha256": "8b05ead509b06f7c91fcf7b803f6485ce5dd1cd922bfac979c8a5ab381daa251",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-8ddb0e54-4b34-465f-b6b3-e51bddc80c36.png",
+          "rawSha256": "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+          "rawIndex": 2,
+          "phase": 6,
+          "width": 424,
+          "height": 455,
+          "reference": 569.439342,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4-standing4.png",
+            "sha256": "5d754f01af206f8bbc114e2b5c32576ba9acdf0f1e79c50754fa68c39dd66766",
+            "rawSha256": "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "def7bc1c1271d71bd7453219ec1f9d4afe82c21f6c233807e26d3aa256df8883",
+            "sole": 514,
+            "eye": [
+              288.1538391113281,
+              39.332340240478516
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "legIdentityReviewed": true,
+            "phase": 6,
+            "rawSha256": "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+            "rawIndex": 2,
+            "width": 424,
+            "height": 455,
+            "reference": 569.439342,
+            "sourceCellPixelSha256": "598db7d5556e71e4c4f590420ead0f047ed2b8214738cbde4f8d4dc99ba58a73",
+            "nearBootRegions": [
+              [
+                262,
+                294,
+                352,
+                374
+              ]
+            ],
+            "farBootRegions": [
+              [
+                32,
+                329,
+                77,
+                402
+              ]
+            ],
+            "note": "All native current source figures and both boot regions viewed. Near limb is explicitly traced from Kael asymmetric thigh buckles, not inferred from silhouette: near0/1front2..5back6/7front. Native body style/head/gait independent; boot center never estimates stride or rescales artwork."
+          }
+        },
+        {
+          "file": "tests/fixtures/anatomy2206/gait-kael-run-v154-7.png",
+          "sha256": "a7fce78a88b4a2e990dc4f66b39791de5fbf0a6389f98cd3d1662065800c34cb",
+          "rawFile": "art-source/anatomy2206/incomplete-action-sources/exec-8ddb0e54-4b34-465f-b6b3-e51bddc80c36.png",
+          "rawSha256": "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+          "rawIndex": 3,
+          "phase": 7,
+          "width": 472,
+          "height": 457,
+          "reference": 569.439342,
+          "densityEvidence": {
+            "file": "art-source/anatomy2206-calibration-probes/227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4-standing4.png",
+            "sha256": "5d754f01af206f8bbc114e2b5c32576ba9acdf0f1e79c50754fa68c39dd66766",
+            "rawSha256": "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "def7bc1c1271d71bd7453219ec1f9d4afe82c21f6c233807e26d3aa256df8883",
+            "sole": 514,
+            "eye": [
+              288.1538391113281,
+              39.332340240478516
+            ]
+          },
+          "review": {
+            "reviewed": true,
+            "legIdentityReviewed": true,
+            "phase": 7,
+            "rawSha256": "227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4",
+            "rawIndex": 3,
+            "width": 472,
+            "height": 457,
+            "reference": 569.439342,
+            "sourceCellPixelSha256": "970845ef1fe4f8bfb2498354176828b03b0fd075a7fae7afe4d7002d77904371",
+            "nearBootRegions": [
+              [
+                345,
+                348,
+                470,
+                451
+              ]
+            ],
+            "farBootRegions": [
+              [
+                35,
+                258,
+                75,
+                338
+              ]
+            ],
+            "note": "All native current source figures and both boot regions viewed. Near limb is explicitly traced from Kael asymmetric thigh buckles, not inferred from silhouette: near0/1front2..5back6/7front. Native body style/head/gait independent; boot center never estimates stride or rescales artwork."
           }
         }
       ]

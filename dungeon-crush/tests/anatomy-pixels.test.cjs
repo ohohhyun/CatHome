@@ -26,7 +26,8 @@ console.log('PASS: two actual forward-heel source controls and stale-source reje
 // A real pose detector placed Aria's contact on her robe,74px above the boot.
 for(const spec of read('tests/fixtures/anatomy2206/contact-region-controls.json').cases){
  assert.equal(sha(spec.file),spec.sha256);const im=pixels(fs.readFileSync(spec.file));
- assert(im.data[(spec.previousPoseSole*im.width+spec.previousPoseX)*4+3]>200,'the old contact really lies on opaque cloth, so alpha alone cannot validate it');
+ if(spec.previousReview){const old=JSON.parse(require('node:child_process').execFileSync('python3',['tools/anatomy_boot_pixels.py','--width',String(im.width),'--height',String(im.height),'--review',JSON.stringify(spec.previousReview)],{input:Buffer.from(im.data)}));assert.equal(old.sole,spec.previousPoseSole,spec.id+' reproduces prior reviewed-region omission');}
+ assert(im.data[(spec.previousPoseSole*im.width+spec.previousPoseX)*4+3]>200,'the old contact lies on actual opaque pixels, so opacity alone cannot validate support');
  if(spec.excludePreviousPoint!==false)assert(!spec.review.bootRegions.some(([l,t,r,b])=>spec.previousPoseX>=l&&spec.previousPoseX<r&&spec.previousPoseSole>=t&&spec.previousPoseSole<b),'reviewed boot region excludes the robe label');
  const output=require('node:child_process').execFileSync('python3',['tools/anatomy_boot_pixels.py','--width',String(im.width),'--height',String(im.height),'--review',JSON.stringify(spec.review)],{input:Buffer.from(im.data)});
  assert.equal(JSON.parse(output).sole,spec.expectedSole);const direction=spec.correctionDirection==='upward'?-1:1;assert(direction*(spec.expectedSole-spec.previousPoseSole)>(spec.minimumCorrection??70),'actual cloth/ankle/weapon false positives must be corrected toward the reviewed body contact');

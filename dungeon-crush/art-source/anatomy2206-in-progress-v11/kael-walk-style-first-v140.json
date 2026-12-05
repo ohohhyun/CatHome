@@ -1,0 +1,44 @@
+{
+  "id": "kael-walk-style-first-v140",
+  "kind": "locomotion-part",
+  "basic": true,
+  "columns": 2,
+  "rows": 3,
+  "preferred": 840,
+  "targetAsset": "kael-locomotion",
+  "offset": 3,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-717ba88d-1996-4a6b-9739-9c6370add8d3.png",
+  "reference": "art-source/anatomy2206/incomplete-action-sources/exec-62d4c60d-ffc2-4c92-8e62-bb87790fdc6a.png",
+  "approved": false,
+  "rejected": true,
+  "rawSha256": "614ba1d7251b19b24424833cd3b8926bbafcb9288e4a3244105de1e4074a8a8a",
+  "rawBytes": 2260250,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-96655702-fc39-4925-b803-1373337cc4fa.png",
+      "sha256": "684ed808b1c140d50b4229a68d791bbaef18bc219edba63f466245eca9c3a7a8"
+    }
+  ],
+  "generationInputs": "Exactly 1 image inputs listed by SHA256 in actualImageInputs: exec-96655702-fc39-4925-b803-1373337cc4fa.png.",
+  "repairReason": "RawIndex3 near strapped leg back/toeoff and far unstrapped leg forward; retain allotherposes/style. Freshmatte/nativeleg/boot/ownreference/head/actual8posegait checks required.",
+  "targetIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "selectionOrderReason": "Explicit targetIndices0..3; applyafterexistingper-phaseoffset1/2/3 patches. Existing packer appliesoffset order, so offset0 alone onlyreplacedframe0 despite four intended targets. Validateactualselectedsourceforeachframe.",
+  "rejectionReason": "V150 exact independent face-pixel gate: all4walking faces1.1 at fixed source units, NCC.8525..8628, normalizedmedian1.102236 exceeds unchanged8percent rule. Maskedskullgate pass was scoped, not full size approval. Newfirst151 corrected source andpassed face/core/body/gait; original retained."
+}
