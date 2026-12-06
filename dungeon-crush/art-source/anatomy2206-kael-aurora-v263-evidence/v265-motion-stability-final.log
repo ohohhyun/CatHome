@@ -1,0 +1,1 @@
+PASS: 200 reviewed locomotion/idle banks with original source hashes and first-pose anchors; 1104 chase/lane cases across all 92 monsters, both directions and 30/60/120Hz, no overshoot/facing chatter, deterministic snapshots.

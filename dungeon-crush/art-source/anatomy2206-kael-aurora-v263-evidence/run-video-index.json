@@ -1,0 +1,18 @@
+[
+  {
+    "kind": "run",
+    "videoSha256": "4a4c17eeb7600050a20e07b003a1b41fcd75a8e2a2b7218cfa88305e0cc73bf4",
+    "duration": 14.76,
+    "start": 7.56,
+    "count": 72,
+    "fps": 10,
+    "crop": [
+      410,
+      200,
+      430,
+      280
+    ],
+    "scope": "Native video pixels cropped, no rescale/pose edit. Actual held joystick and equip. Visual review required; not source/root acceptance.",
+    "allThreePagesViewed": true
+  }
+]

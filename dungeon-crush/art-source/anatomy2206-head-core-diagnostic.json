@@ -2,8 +2,8 @@
   "version": 3,
   "releaseApproved": false,
   "poses": 2328,
-  "needsReview": 924,
-  "guardNeedsReview": 154,
+  "needsReview": 915,
+  "guardNeedsReview": 146,
   "tool": "tools/audit-head-core.py",
   "controls": "tests/fixtures/anatomy2206/head-core-controls.json",
   "maskedCanonicalTemplates": "36 canonical face/close-hair/helmet masks visually inspected; excludes floating ornaments and weapons; no runtime scale fitted to this diagnostic",
@@ -643,158 +643,158 @@
     {
       "id": "kael-aurora",
       "sourceSha256": {
-        "movement": "54667c681c19309454c425ad45041818203d143ff5b1c38927af4845df5fdd25",
-        "locomotion": "d4c158bc0e6910c70d0fe467390ecdfd88a7d0df32db1e1b5146efa852ccc70d",
-        "combat": "ec89ce4c2eb1d75253b702b9e63d4abd41c9518ecfb8a9a9109328faa7d6de4b"
+        "movement": "5e0a9582077cfea3f6eb8233b5b4a93a2fcacde245815e36091d9931c910bbbf",
+        "locomotion": "c4ebcd4c9f6d6410bc2e50d8f68c71c9987d9f30a9fb0aa3e6bcd292dfc2e681",
+        "combat": "49887363092c7ae506ba112cc5d6c47bcd6083ff65773a7c8d7a2ecf03fa5c08"
       },
-      "fingerprint": "1ab0478f6e6417edd7d4b7f4bb9e410572e79331fc88444a7a40377a671622a0",
+      "fingerprint": "ec226ab53e685db44d87f6d04ba216300c5cee863716ddcf9a5ef452856d9de2",
       "poses": 64,
-      "review": 43,
-      "guardReview": 8,
+      "review": 34,
+      "guardReview": 0,
       "guards": [
         {
           "bank": "combo0",
           "frame": 0,
-          "score": 0.7832,
-          "scale": 1.175,
+          "score": 0.8755,
+          "scale": 0.95,
           "angle": 0,
           "estimatedAnchor": false,
-          "reference": 163.600335,
+          "reference": 439.394609,
           "match": [
-            213,
-            120,
-            53,
-            56
+            152,
+            112,
+            46,
+            46
           ],
-          "anchorErrorWorld": 3.8596,
+          "anchorErrorWorld": 0.3008,
           "maxAnchorErrorWorld": 4,
-          "needsReview": true
+          "needsReview": false
         },
         {
           "bank": "combo0",
           "frame": 7,
-          "score": 0.7899,
-          "scale": 1.15,
+          "score": 0.7699,
+          "scale": 0.95,
           "angle": 0,
           "estimatedAnchor": false,
-          "reference": 163.600335,
+          "reference": 439.394609,
           "match": [
-            208,
-            114,
-            52,
-            55
+            148,
+            106,
+            46,
+            46
           ],
-          "anchorErrorWorld": 0.7351,
+          "anchorErrorWorld": 1.1088,
           "maxAnchorErrorWorld": 4,
-          "needsReview": true
+          "needsReview": false
         },
         {
           "bank": "combo1",
           "frame": 0,
-          "score": 0.7125,
-          "scale": 1.1,
-          "angle": -15,
+          "score": 0.8501,
+          "scale": 1.05,
+          "angle": 0,
           "estimatedAnchor": false,
-          "reference": 164.891811,
+          "reference": 432.606635,
           "match": [
-            210,
-            116,
-            53,
-            54
+            155,
+            113,
+            50,
+            50
           ],
-          "anchorErrorWorld": 3.2277,
+          "anchorErrorWorld": 0.1754,
           "maxAnchorErrorWorld": 4,
-          "needsReview": true
+          "needsReview": false
         },
         {
           "bank": "combo1",
           "frame": 7,
-          "score": 0.7926,
-          "scale": 1.15,
+          "score": 0.7883,
+          "scale": 1.025,
           "angle": 0,
           "estimatedAnchor": false,
-          "reference": 164.891811,
+          "reference": 432.606635,
           "match": [
-            206,
-            113,
-            52,
-            55
-          ],
-          "anchorErrorWorld": 1.4029,
-          "maxAnchorErrorWorld": 4,
-          "needsReview": true
-        },
-        {
-          "bank": "combo2",
-          "frame": 0,
-          "score": 0.7912,
-          "scale": 1.15,
-          "angle": 0,
-          "estimatedAnchor": false,
-          "reference": 165.017913,
-          "match": [
-            208,
+            155,
             111,
-            52,
-            55
+            49,
+            49
           ],
-          "anchorErrorWorld": 2.12,
+          "anchorErrorWorld": 0.3465,
           "maxAnchorErrorWorld": 4,
-          "needsReview": true
+          "needsReview": false
+        },
+        {
+          "bank": "combo2",
+          "frame": 0,
+          "score": 0.8114,
+          "scale": 1.1,
+          "angle": 0,
+          "estimatedAnchor": false,
+          "reference": 410.339996,
+          "match": [
+            152,
+            124,
+            53,
+            53
+          ],
+          "anchorErrorWorld": 0.8735,
+          "maxAnchorErrorWorld": 4,
+          "needsReview": false
         },
         {
           "bank": "combo2",
           "frame": 7,
-          "score": 0.8092,
-          "scale": 1.125,
+          "score": 0.8533,
+          "scale": 1.025,
           "angle": 0,
           "estimatedAnchor": false,
-          "reference": 165.017913,
+          "reference": 410.339996,
           "match": [
-            207,
-            113,
-            51,
-            54
+            153,
+            122,
+            49,
+            49
           ],
-          "anchorErrorWorld": 1.4939,
+          "anchorErrorWorld": 0.6027,
           "maxAnchorErrorWorld": 4,
-          "needsReview": true
+          "needsReview": false
         },
         {
           "bank": "cast",
           "frame": 0,
-          "score": 0.4993,
-          "scale": 0.875,
-          "angle": -15,
+          "score": 0.8851,
+          "scale": 1.025,
+          "angle": 0,
           "estimatedAnchor": false,
-          "reference": 161.510736,
+          "reference": 442.111987,
           "match": [
-            220,
-            126,
-            42,
-            43
+            151,
+            112,
+            49,
+            49
           ],
-          "anchorErrorWorld": 3.9799,
+          "anchorErrorWorld": 0.3731,
           "maxAnchorErrorWorld": 4,
-          "needsReview": true
+          "needsReview": false
         },
         {
           "bank": "cast",
           "frame": 7,
-          "score": 0.782,
-          "scale": 1.175,
+          "score": 0.8797,
+          "scale": 1.025,
           "angle": 0,
           "estimatedAnchor": false,
-          "reference": 161.510736,
+          "reference": 442.111987,
           "match": [
-            209,
-            116,
-            53,
-            56
+            152,
+            112,
+            49,
+            49
           ],
-          "anchorErrorWorld": 2.599,
+          "anchorErrorWorld": 0.7516,
           "maxAnchorErrorWorld": 4,
-          "needsReview": true
+          "needsReview": false
         }
       ]
     },

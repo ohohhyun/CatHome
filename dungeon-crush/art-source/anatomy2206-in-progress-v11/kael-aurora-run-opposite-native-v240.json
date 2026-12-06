@@ -1,0 +1,36 @@
+{
+  "id": "kael-aurora-run-opposite-native-v240",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 1240,
+  "targetAsset": "kael-aurora-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-e3e5d7cd-2703-4b63-9bb4-79c03992c079.png",
+  "approved": false,
+  "rejected": false,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-15c2fb8a-6ada-4cbf-9a63-b331e6e7eb7b.png",
+      "sha256": "553c05d0e92b5eb1935e52b3dcc1fc4f690d73da3b716be34fbdc3d93d0701e5"
+    }
+  ],
+  "generationInputs": "Exactly1 actualimageinputs, SHA-bound.",
+  "repairReason": "Alpha/matte-edge-only repair requested for prior239runopposite or237jump: retain head/body/pose geometry, remove pale exterior rim/cloud. Still unapproved; independent source units, head metrics, geometry, alpha and actual transitions required.",
+  "rawSha256": "160b834b9ee097de564d289935afbab33535c85a5870db86af8fb74734fc3f0f",
+  "rawBytes": 2111016
+}

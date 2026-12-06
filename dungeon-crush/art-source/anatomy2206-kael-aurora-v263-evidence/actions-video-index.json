@@ -1,0 +1,48 @@
+{
+  "viewed": true,
+  "videoSha256": "68ae4d368adce0f28f8395347eb462741407c677b64246b9e8b2e27f4af3aedd",
+  "nativeVideoCrop": [
+    390,
+    20,
+    500,
+    480
+  ],
+  "pages": [
+    {
+      "event": "jump",
+      "start": 8.210700000000012,
+      "frames": 12,
+      "page": "/dev/shm/dungeon-crush-2206/v259-actions-video/event-0.png"
+    },
+    {
+      "event": "dodge",
+      "start": 9.349100000000035,
+      "frames": 12,
+      "page": "/dev/shm/dungeon-crush-2206/v259-actions-video/event-1.png"
+    },
+    {
+      "event": "basic three-stage",
+      "start": 10.086200000000012,
+      "frames": 12,
+      "page": "/dev/shm/dungeon-crush-2206/v259-actions-video/event-2.png"
+    },
+    {
+      "event": "uppercut",
+      "start": 12.489900000000024,
+      "frames": 12,
+      "page": "/dev/shm/dungeon-crush-2206/v259-actions-video/event-3.png"
+    },
+    {
+      "event": "rush",
+      "start": 13.6795,
+      "frames": 12,
+      "page": "/dev/shm/dungeon-crush-2206/v259-actions-video/event-4.png"
+    },
+    {
+      "event": "cast",
+      "start": 14.844400000000023,
+      "frames": 12,
+      "page": "/dev/shm/dungeon-crush-2206/v259-actions-video/event-5.png"
+    }
+  ]
+}

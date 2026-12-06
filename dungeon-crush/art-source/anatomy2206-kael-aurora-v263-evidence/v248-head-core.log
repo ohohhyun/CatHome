@@ -1,0 +1,2 @@
+kael-aurora review 34 of 64 guards [('combo0', 0, 0.95, 0.8755), ('combo0', 7, 0.95, 0.7699), ('combo1', 0, 1.05, 0.8501), ('combo1', 7, 1.025, 0.7883), ('combo2', 0, 1.1, 0.8114), ('combo2', 7, 1.025, 0.8533), ('cast', 0, 1.025, 0.8851), ('cast', 7, 1.025, 0.8797)]
+Diagnostic only: 34 poses need source-pixel/manual review; this is not a release approval.

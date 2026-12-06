@@ -1,0 +1,1286 @@
+{
+  "viewed": true,
+  "scope": "64rightdirection actual PC DPR2 sourcebody crops from unchanged renderer; exact native screenshot pixels, no resize. Otherdirection numeric128 + actual heldjoystick/video separate.",
+  "rows": [
+    {
+      "bank": "reaction",
+      "index": 0,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/reaction-desktop-dpr2.png",
+      "sourceRect": [
+        541,
+        459,
+        857,
+        1018
+      ],
+      "nativeRGBSha256": "70f6107b1a651935f04080c26ec8c5f0e43b149b357775106681179099737308",
+      "page": "reaction-0.png",
+      "boardRect": [
+        0,
+        25,
+        316,
+        584
+      ]
+    },
+    {
+      "bank": "reaction",
+      "index": 1,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/reaction-desktop-dpr2.png",
+      "sourceRect": [
+        1187,
+        456,
+        1496,
+        1018
+      ],
+      "nativeRGBSha256": "9ce3129b0d4e7672e0d8699fbf120d3cabb8e9d3e65707f200ff2ca35360c748",
+      "page": "reaction-0.png",
+      "boardRect": [
+        316,
+        25,
+        625,
+        587
+      ]
+    },
+    {
+      "bank": "reaction",
+      "index": 2,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/reaction-desktop-dpr2.png",
+      "sourceRect": [
+        1826,
+        455,
+        2137,
+        1018
+      ],
+      "nativeRGBSha256": "b2622f542c8088991b62db5980605b461453c2970ac799174df994f2310349d2",
+      "page": "reaction-0.png",
+      "boardRect": [
+        0,
+        613,
+        311,
+        1176
+      ]
+    },
+    {
+      "bank": "reaction",
+      "index": 3,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/reaction-desktop-dpr2.png",
+      "sourceRect": [
+        2464,
+        463,
+        2778,
+        1018
+      ],
+      "nativeRGBSha256": "77dc0d25f8a8ca466217301e041003d69b185aa0e96c05b29e65370311b5a6e5",
+      "page": "reaction-0.png",
+      "boardRect": [
+        316,
+        613,
+        630,
+        1168
+      ]
+    },
+    {
+      "bank": "reaction",
+      "index": 4,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/reaction-desktop-dpr2.png",
+      "sourceRect": [
+        3081,
+        476,
+        3431,
+        1017
+      ],
+      "nativeRGBSha256": "393955d8186fa70773343b7fe100b6f7435347727b9faa250837740adfd8613a",
+      "page": "reaction-1.png",
+      "boardRect": [
+        0,
+        25,
+        350,
+        566
+      ]
+    },
+    {
+      "bank": "reaction",
+      "index": 5,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/reaction-desktop-dpr2.png",
+      "sourceRect": [
+        3708,
+        482,
+        4058,
+        1017
+      ],
+      "nativeRGBSha256": "81a9a0e532ae173d4f988df20406f3ab4b30f86b5a684f4b7f25df9c22a90493",
+      "page": "reaction-1.png",
+      "boardRect": [
+        536,
+        25,
+        886,
+        560
+      ]
+    },
+    {
+      "bank": "reaction",
+      "index": 6,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/reaction-desktop-dpr2.png",
+      "sourceRect": [
+        4355,
+        594,
+        4785,
+        1024
+      ],
+      "nativeRGBSha256": "86c583691b79f7a35b875e9ecea08480f2076673ed89567820afa2e951eb240e",
+      "page": "reaction-1.png",
+      "boardRect": [
+        0,
+        591,
+        430,
+        1021
+      ]
+    },
+    {
+      "bank": "reaction",
+      "index": 7,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/reaction-desktop-dpr2.png",
+      "sourceRect": [
+        4932,
+        795,
+        5468,
+        1023
+      ],
+      "nativeRGBSha256": "786a05436fc9481c59cde847c800ad6e48e2a34f4b67029c547afc995055cf89",
+      "page": "reaction-1.png",
+      "boardRect": [
+        536,
+        591,
+        1072,
+        819
+      ]
+    },
+    {
+      "bank": "walk",
+      "index": 0,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/walk-desktop-dpr2.png",
+      "sourceRect": [
+        536,
+        476,
+        861,
+        1016
+      ],
+      "nativeRGBSha256": "fe3653b4657174e07a34309ac463f293dd483c25ee106a6e129044cb9a0aaf45",
+      "page": "walk-0.png",
+      "boardRect": [
+        0,
+        25,
+        325,
+        565
+      ]
+    },
+    {
+      "bank": "walk",
+      "index": 1,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/walk-desktop-dpr2.png",
+      "sourceRect": [
+        1192,
+        476,
+        1499,
+        1017
+      ],
+      "nativeRGBSha256": "9fa3d3ed0c034524e4dea6036237496699cf8b6ab5b7fddae91e945c25ea42a2",
+      "page": "walk-0.png",
+      "boardRect": [
+        327,
+        25,
+        634,
+        566
+      ]
+    },
+    {
+      "bank": "walk",
+      "index": 2,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/walk-desktop-dpr2.png",
+      "sourceRect": [
+        1833,
+        474,
+        2136,
+        1016
+      ],
+      "nativeRGBSha256": "16bbf66a103936457de9bc8cad75fcf23d1715fa8cd37e6c7f937a9d33f0b2f3",
+      "page": "walk-0.png",
+      "boardRect": [
+        0,
+        600,
+        303,
+        1142
+      ]
+    },
+    {
+      "bank": "walk",
+      "index": 3,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/walk-desktop-dpr2.png",
+      "sourceRect": [
+        2445,
+        466,
+        2772,
+        1016
+      ],
+      "nativeRGBSha256": "c70830ff23cb148e56d2e9c507ff76a0fbd741d4487ac2d47b021070fd25cf5d",
+      "page": "walk-0.png",
+      "boardRect": [
+        327,
+        600,
+        654,
+        1150
+      ]
+    },
+    {
+      "bank": "walk",
+      "index": 4,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/walk-desktop-dpr2.png",
+      "sourceRect": [
+        3069,
+        480,
+        3419,
+        1018
+      ],
+      "nativeRGBSha256": "bff872667cad0e12eab22b51db0a3443aa89a8435de65b26da42f2687b94f7ec",
+      "page": "walk-1.png",
+      "boardRect": [
+        0,
+        25,
+        350,
+        563
+      ]
+    },
+    {
+      "bank": "walk",
+      "index": 5,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/walk-desktop-dpr2.png",
+      "sourceRect": [
+        3747,
+        478,
+        4062,
+        1016
+      ],
+      "nativeRGBSha256": "b29267bc2d53116827505006d8ab377589c9222602dc3360e42726501dbdeba5",
+      "page": "walk-1.png",
+      "boardRect": [
+        350,
+        25,
+        665,
+        563
+      ]
+    },
+    {
+      "bank": "walk",
+      "index": 6,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/walk-desktop-dpr2.png",
+      "sourceRect": [
+        4396,
+        480,
+        4687,
+        1016
+      ],
+      "nativeRGBSha256": "a7d3d21d80c42d52bfeb0b335df75de3ed2fcc319eced142c7deb4e575ba5187",
+      "page": "walk-1.png",
+      "boardRect": [
+        0,
+        592,
+        291,
+        1128
+      ]
+    },
+    {
+      "bank": "walk",
+      "index": 7,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/walk-desktop-dpr2.png",
+      "sourceRect": [
+        5002,
+        476,
+        5350,
+        1018
+      ],
+      "nativeRGBSha256": "558939f5bbb2684ad0810d2f13674cc55e795225193369fe73cf7f41a6298912",
+      "page": "walk-1.png",
+      "boardRect": [
+        350,
+        592,
+        698,
+        1134
+      ]
+    },
+    {
+      "bank": "run",
+      "index": 0,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/run-desktop-dpr2.png",
+      "sourceRect": [
+        324,
+        486,
+        860,
+        1018
+      ],
+      "nativeRGBSha256": "bd18743a14ca3561c05de86087df4b54e205bb96f5cb4ba2d04a44f89e645af1",
+      "page": "run-0.png",
+      "boardRect": [
+        0,
+        25,
+        536,
+        557
+      ]
+    },
+    {
+      "bank": "run",
+      "index": 1,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/run-desktop-dpr2.png",
+      "sourceRect": [
+        979,
+        483,
+        1436,
+        1010
+      ],
+      "nativeRGBSha256": "d0bf4177aedaeb616b6c05c0ba59555dce37701e3eaeec06486bab440337668e",
+      "page": "run-0.png",
+      "boardRect": [
+        554,
+        25,
+        1011,
+        552
+      ]
+    },
+    {
+      "bank": "run",
+      "index": 2,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/run-desktop-dpr2.png",
+      "sourceRect": [
+        1596,
+        484,
+        2088,
+        990
+      ],
+      "nativeRGBSha256": "c7d3883d44f32b56ba4dfa64a741e5fcbf746e1bf8e4bebc5461dc974f3246cb",
+      "page": "run-0.png",
+      "boardRect": [
+        0,
+        583,
+        492,
+        1089
+      ]
+    },
+    {
+      "bank": "run",
+      "index": 3,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/run-desktop-dpr2.png",
+      "sourceRect": [
+        2223,
+        485,
+        2777,
+        1018
+      ],
+      "nativeRGBSha256": "24f7915390ef9bad28570ae6bf1f9a2d2bac8c289706649e2b3735d99fd2b540",
+      "page": "run-0.png",
+      "boardRect": [
+        554,
+        583,
+        1108,
+        1116
+      ]
+    },
+    {
+      "bank": "run",
+      "index": 4,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/run-desktop-dpr2.png",
+      "sourceRect": [
+        2926,
+        493,
+        3459,
+        1017
+      ],
+      "nativeRGBSha256": "d942fb8fe41cd78474ddbaeaddd437da46745f06057f7c3149db0ce7268a3d7f",
+      "page": "run-1.png",
+      "boardRect": [
+        0,
+        25,
+        533,
+        549
+      ]
+    },
+    {
+      "bank": "run",
+      "index": 5,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/run-desktop-dpr2.png",
+      "sourceRect": [
+        3568,
+        483,
+        4010,
+        1016
+      ],
+      "nativeRGBSha256": "4b3fe51d74f9a9793e4b8baabbad2f01da9fee4f156f7f7dd4eef8205919336e",
+      "page": "run-1.png",
+      "boardRect": [
+        533,
+        25,
+        975,
+        558
+      ]
+    },
+    {
+      "bank": "run",
+      "index": 6,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/run-desktop-dpr2.png",
+      "sourceRect": [
+        4182,
+        484,
+        4652,
+        1015
+      ],
+      "nativeRGBSha256": "2880a3c472fd4b3d9218cb6393125dba95cefea18993b6a30af233621fceaca2",
+      "page": "run-1.png",
+      "boardRect": [
+        0,
+        588,
+        470,
+        1119
+      ]
+    },
+    {
+      "bank": "run",
+      "index": 7,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/run-desktop-dpr2.png",
+      "sourceRect": [
+        4841,
+        479,
+        5374,
+        1017
+      ],
+      "nativeRGBSha256": "67eb28fb796de7c2f741b9ea6eea4499ce5d56af317ccb09e273888f804b572c",
+      "page": "run-1.png",
+      "boardRect": [
+        533,
+        588,
+        1066,
+        1126
+      ]
+    },
+    {
+      "bank": "jump",
+      "index": 0,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/jump-desktop-dpr2.png",
+      "sourceRect": [
+        527,
+        489,
+        897,
+        975
+      ],
+      "nativeRGBSha256": "5ff7fa029a335d54f1577d545945cb2993388649f6267edae31e9ea3990d0509",
+      "page": "jump-0.png",
+      "boardRect": [
+        0,
+        25,
+        370,
+        511
+      ]
+    },
+    {
+      "bank": "jump",
+      "index": 1,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/jump-desktop-dpr2.png",
+      "sourceRect": [
+        1154,
+        280,
+        1559,
+        726
+      ],
+      "nativeRGBSha256": "36ac60d8827014c312180a1df1039305c4b2c6a20382635e3102c6f3c72fd89c",
+      "page": "jump-0.png",
+      "boardRect": [
+        405,
+        25,
+        810,
+        471
+      ]
+    },
+    {
+      "bank": "jump",
+      "index": 2,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/jump-desktop-dpr2.png",
+      "sourceRect": [
+        1814,
+        216,
+        2203,
+        733
+      ],
+      "nativeRGBSha256": "49bc459b0c84af6e8690c2443498136141ba3b9a8604bfcde33a911edc9d5a59",
+      "page": "jump-0.png",
+      "boardRect": [
+        0,
+        567,
+        389,
+        1084
+      ]
+    },
+    {
+      "bank": "jump",
+      "index": 3,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/jump-desktop-dpr2.png",
+      "sourceRect": [
+        2434,
+        381,
+        2814,
+        864
+      ],
+      "nativeRGBSha256": "6f61ad0326964aaa1ee86dd155ddb21b6ee2b815e4b3e045b201073eeb0668c4",
+      "page": "jump-0.png",
+      "boardRect": [
+        405,
+        567,
+        785,
+        1050
+      ]
+    },
+    {
+      "bank": "dash",
+      "index": 0,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/dash-desktop-dpr2.png",
+      "sourceRect": [
+        402,
+        576,
+        853,
+        1016
+      ],
+      "nativeRGBSha256": "5ffe3a6ebfd325779e88b3a550c5034cfa01bd9ed53c5eb1f6878695428d2ab6",
+      "page": "dash-0.png",
+      "boardRect": [
+        0,
+        25,
+        451,
+        465
+      ]
+    },
+    {
+      "bank": "dash",
+      "index": 1,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/dash-desktop-dpr2.png",
+      "sourceRect": [
+        1008,
+        576,
+        1606,
+        1017
+      ],
+      "nativeRGBSha256": "967c5699dcb5ad60bbb885f5fc6e934ffaee0bd5307014e55cef291efb2093c0",
+      "page": "dash-0.png",
+      "boardRect": [
+        598,
+        25,
+        1196,
+        466
+      ]
+    },
+    {
+      "bank": "dash",
+      "index": 2,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/dash-desktop-dpr2.png",
+      "sourceRect": [
+        1659,
+        571,
+        2123,
+        1016
+      ],
+      "nativeRGBSha256": "ef44fb5c6f8a8a676e7147ef2ab055115394922ea4b941e32b276189d0c75bb0",
+      "page": "dash-0.png",
+      "boardRect": [
+        0,
+        545,
+        464,
+        990
+      ]
+    },
+    {
+      "bank": "dash",
+      "index": 3,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/dash-desktop-dpr2.png",
+      "sourceRect": [
+        2446,
+        522,
+        2883,
+        1017
+      ],
+      "nativeRGBSha256": "9217a01abda5aa0380b2173f38af053acfe380b1d95f28f8dea429cfc7e8f744",
+      "page": "dash-0.png",
+      "boardRect": [
+        598,
+        545,
+        1035,
+        1040
+      ]
+    },
+    {
+      "bank": "combo0",
+      "index": 0,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo0-desktop-dpr2.png",
+      "sourceRect": [
+        535,
+        457,
+        858,
+        1017
+      ],
+      "nativeRGBSha256": "cb033ee7af83d62e98929da84446ef3108fccbc0b95b417dcbce032b7d943ad1",
+      "page": "combo0-0.png",
+      "boardRect": [
+        0,
+        25,
+        323,
+        585
+      ]
+    },
+    {
+      "bank": "combo0",
+      "index": 1,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo0-desktop-dpr2.png",
+      "sourceRect": [
+        1170,
+        465,
+        1531,
+        1017
+      ],
+      "nativeRGBSha256": "8e5ac3557062fb0744898e1e5c060bcbf5161acda08da23f979ad0b646bf1bfd",
+      "page": "combo0-0.png",
+      "boardRect": [
+        433,
+        25,
+        794,
+        577
+      ]
+    },
+    {
+      "bank": "combo0",
+      "index": 2,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo0-desktop-dpr2.png",
+      "sourceRect": [
+        1805,
+        466,
+        2160,
+        1018
+      ],
+      "nativeRGBSha256": "cdaf19ed5f7e50fd7e26b4af998e3099656d9a135d30bee609b44aeb4ae2e613",
+      "page": "combo0-0.png",
+      "boardRect": [
+        0,
+        610,
+        355,
+        1162
+      ]
+    },
+    {
+      "bank": "combo0",
+      "index": 3,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo0-desktop-dpr2.png",
+      "sourceRect": [
+        2435,
+        466,
+        2868,
+        1018
+      ],
+      "nativeRGBSha256": "58845409279905ea44b40125392c3d7d6a0038d28b32e347ff40031a99b3eea2",
+      "page": "combo0-0.png",
+      "boardRect": [
+        433,
+        610,
+        866,
+        1162
+      ]
+    },
+    {
+      "bank": "combo0",
+      "index": 4,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo0-desktop-dpr2.png",
+      "sourceRect": [
+        3077,
+        470,
+        3558,
+        1017
+      ],
+      "nativeRGBSha256": "1980a92b6773ee468502bd7e8ef8e587c113c64e7049c598000ff24d0985db09",
+      "page": "combo0-1.png",
+      "boardRect": [
+        0,
+        25,
+        481,
+        572
+      ]
+    },
+    {
+      "bank": "combo0",
+      "index": 5,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo0-desktop-dpr2.png",
+      "sourceRect": [
+        3711,
+        471,
+        4169,
+        1018
+      ],
+      "nativeRGBSha256": "8e1a9a7e58ed2325a93c49f44d65ecdea603992a15af83002ad479830065894a",
+      "page": "combo0-1.png",
+      "boardRect": [
+        481,
+        25,
+        939,
+        572
+      ]
+    },
+    {
+      "bank": "combo0",
+      "index": 6,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo0-desktop-dpr2.png",
+      "sourceRect": [
+        4371,
+        470,
+        4722,
+        1017
+      ],
+      "nativeRGBSha256": "3c6c68c5bbc41bed2bc7cfc47c009d98a378dc5138b50f3a3922990bc99c003d",
+      "page": "combo0-1.png",
+      "boardRect": [
+        0,
+        603,
+        351,
+        1150
+      ]
+    },
+    {
+      "bank": "combo0",
+      "index": 7,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo0-desktop-dpr2.png",
+      "sourceRect": [
+        5015,
+        465,
+        5334,
+        1018
+      ],
+      "nativeRGBSha256": "052765967f04ce2627bf937c5bf79e44d793e2c8f6f96e1c392b00720805ff42",
+      "page": "combo0-1.png",
+      "boardRect": [
+        481,
+        603,
+        800,
+        1156
+      ]
+    },
+    {
+      "bank": "combo1",
+      "index": 0,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo1-desktop-dpr2.png",
+      "sourceRect": [
+        525,
+        448,
+        860,
+        1018
+      ],
+      "nativeRGBSha256": "87a834e44e7ee59fc068e9bb2cbffb8e81fdae18cc38c28c02da443c4afab108",
+      "page": "combo1-0.png",
+      "boardRect": [
+        0,
+        25,
+        335,
+        595
+      ]
+    },
+    {
+      "bank": "combo1",
+      "index": 1,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo1-desktop-dpr2.png",
+      "sourceRect": [
+        1169,
+        488,
+        1543,
+        1017
+      ],
+      "nativeRGBSha256": "11bd54209cb8481fe18fc17a8e43325feb843332324c36b33ac26bbefb112e4a",
+      "page": "combo1-0.png",
+      "boardRect": [
+        396,
+        25,
+        770,
+        554
+      ]
+    },
+    {
+      "bank": "combo1",
+      "index": 2,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo1-desktop-dpr2.png",
+      "sourceRect": [
+        1779,
+        530,
+        2175,
+        1017
+      ],
+      "nativeRGBSha256": "608787154492176b8b8124fece9255a3a8628c6bb0709133bf20f28a3f88a5ee",
+      "page": "combo1-0.png",
+      "boardRect": [
+        0,
+        620,
+        396,
+        1107
+      ]
+    },
+    {
+      "bank": "combo1",
+      "index": 3,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo1-desktop-dpr2.png",
+      "sourceRect": [
+        2448,
+        501,
+        2840,
+        1017
+      ],
+      "nativeRGBSha256": "20a04888589bb6298e09874e2c6ef221c5e6844805756524b1bea08177d32e33",
+      "page": "combo1-0.png",
+      "boardRect": [
+        396,
+        620,
+        788,
+        1136
+      ]
+    },
+    {
+      "bank": "combo1",
+      "index": 4,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo1-desktop-dpr2.png",
+      "sourceRect": [
+        3084,
+        427,
+        3434,
+        1017
+      ],
+      "nativeRGBSha256": "365e0d38259b120596870b880a95ec9d4a7104f61d2b30d6400e2cf4b35d62d1",
+      "page": "combo1-1.png",
+      "boardRect": [
+        0,
+        25,
+        350,
+        615
+      ]
+    },
+    {
+      "bank": "combo1",
+      "index": 5,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo1-desktop-dpr2.png",
+      "sourceRect": [
+        3723,
+        436,
+        4089,
+        1017
+      ],
+      "nativeRGBSha256": "e3f9e0eea30f1b2ed62a3a13bd757106f8eae4282833b6fa2f7e5dee3b3a2832",
+      "page": "combo1-1.png",
+      "boardRect": [
+        366,
+        25,
+        732,
+        606
+      ]
+    },
+    {
+      "bank": "combo1",
+      "index": 6,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo1-desktop-dpr2.png",
+      "sourceRect": [
+        4369,
+        456,
+        4714,
+        1018
+      ],
+      "nativeRGBSha256": "a4eed7701fe1e000ddcac0793ea2dcf5d69568f39093f90d88ffafe27e489738",
+      "page": "combo1-1.png",
+      "boardRect": [
+        0,
+        640,
+        345,
+        1202
+      ]
+    },
+    {
+      "bank": "combo1",
+      "index": 7,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo1-desktop-dpr2.png",
+      "sourceRect": [
+        5007,
+        454,
+        5337,
+        1017
+      ],
+      "nativeRGBSha256": "cf74690b23c9d9fbc1d20158ee09abf097feeda72b217ac3be1a815cef144400",
+      "page": "combo1-1.png",
+      "boardRect": [
+        366,
+        640,
+        696,
+        1203
+      ]
+    },
+    {
+      "bank": "combo2",
+      "index": 0,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo2-desktop-dpr2.png",
+      "sourceRect": [
+        532,
+        435,
+        857,
+        1017
+      ],
+      "nativeRGBSha256": "2b5507f9cd71106463a74adcb5ba5ce634e0562435438af9c2ef04c6c6789668",
+      "page": "combo2-0.png",
+      "boardRect": [
+        0,
+        25,
+        325,
+        607
+      ]
+    },
+    {
+      "bank": "combo2",
+      "index": 1,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo2-desktop-dpr2.png",
+      "sourceRect": [
+        1172,
+        415,
+        1485,
+        1019
+      ],
+      "nativeRGBSha256": "3048a59714849ddca6e127353b6b00837f68849f3bf3bc2aa0f6425695761ea8",
+      "page": "combo2-0.png",
+      "boardRect": [
+        460,
+        25,
+        773,
+        629
+      ]
+    },
+    {
+      "bank": "combo2",
+      "index": 2,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo2-desktop-dpr2.png",
+      "sourceRect": [
+        1730,
+        440,
+        2125,
+        1019
+      ],
+      "nativeRGBSha256": "e3218b570100ae46fc2809dbcfb2f7565c33f2834765c263387b143abe9bd8ba",
+      "page": "combo2-0.png",
+      "boardRect": [
+        0,
+        654,
+        395,
+        1233
+      ]
+    },
+    {
+      "bank": "combo2",
+      "index": 3,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo2-desktop-dpr2.png",
+      "sourceRect": [
+        2456,
+        464,
+        2916,
+        1017
+      ],
+      "nativeRGBSha256": "3a372c79d907c89e68a73db0b258e27c6e6929c6d15209195f38ea02300bd26f",
+      "page": "combo2-0.png",
+      "boardRect": [
+        460,
+        654,
+        920,
+        1207
+      ]
+    },
+    {
+      "bank": "combo2",
+      "index": 4,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo2-desktop-dpr2.png",
+      "sourceRect": [
+        3088,
+        482,
+        3521,
+        1019
+      ],
+      "nativeRGBSha256": "9343bdff2cb07f41b80f0fbae47e33a769bee532f9ced2c45c4be1d90341fac2",
+      "page": "combo2-1.png",
+      "boardRect": [
+        0,
+        25,
+        433,
+        562
+      ]
+    },
+    {
+      "bank": "combo2",
+      "index": 5,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo2-desktop-dpr2.png",
+      "sourceRect": [
+        3725,
+        466,
+        4163,
+        1019
+      ],
+      "nativeRGBSha256": "cf290f768c5ccf83057f7af7e3b056fbca19e96f0dd9e241524a23e281da884a",
+      "page": "combo2-1.png",
+      "boardRect": [
+        438,
+        25,
+        876,
+        578
+      ]
+    },
+    {
+      "bank": "combo2",
+      "index": 6,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo2-desktop-dpr2.png",
+      "sourceRect": [
+        4370,
+        452,
+        4741,
+        1017
+      ],
+      "nativeRGBSha256": "f51d2fdb5d9485a52ab6f757f191d28c9ae07ba2b3a0e7df14fbebf1f21e95c1",
+      "page": "combo2-1.png",
+      "boardRect": [
+        0,
+        623,
+        371,
+        1188
+      ]
+    },
+    {
+      "bank": "combo2",
+      "index": 7,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/combo2-desktop-dpr2.png",
+      "sourceRect": [
+        5006,
+        444,
+        5338,
+        1017
+      ],
+      "nativeRGBSha256": "49d56b11f2ed09345bba661d63c8c4fdfe5cbd5d3a5b8875dea833a12346585d",
+      "page": "combo2-1.png",
+      "boardRect": [
+        438,
+        623,
+        770,
+        1196
+      ]
+    },
+    {
+      "bank": "cast",
+      "index": 0,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/cast-desktop-dpr2.png",
+      "sourceRect": [
+        531,
+        454,
+        849,
+        1016
+      ],
+      "nativeRGBSha256": "cc7ff3065bea4e3589056f0d30b350f85adf6b79e2972c4c7b1fdc287d8d92c4",
+      "page": "cast-0.png",
+      "boardRect": [
+        0,
+        25,
+        318,
+        587
+      ]
+    },
+    {
+      "bank": "cast",
+      "index": 1,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/cast-desktop-dpr2.png",
+      "sourceRect": [
+        1161,
+        454,
+        1452,
+        1016
+      ],
+      "nativeRGBSha256": "efc706f3a943650c35f1fa5a93000c1efbfe5cf43a89b5cbd455378992b24fb9",
+      "page": "cast-0.png",
+      "boardRect": [
+        323,
+        25,
+        614,
+        587
+      ]
+    },
+    {
+      "bank": "cast",
+      "index": 2,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/cast-desktop-dpr2.png",
+      "sourceRect": [
+        1809,
+        454,
+        2103,
+        1016
+      ],
+      "nativeRGBSha256": "34d22b1f1864a6ac8ca7335759e28c74c69ecaf8d04e7b87c8c9e6186f8158f7",
+      "page": "cast-0.png",
+      "boardRect": [
+        0,
+        612,
+        294,
+        1174
+      ]
+    },
+    {
+      "bank": "cast",
+      "index": 3,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/cast-desktop-dpr2.png",
+      "sourceRect": [
+        2452,
+        454,
+        2775,
+        1016
+      ],
+      "nativeRGBSha256": "6ba10dc1c794a75979f3c4770c18f795a28f9a18b1a22c814417c8dfb2b236bf",
+      "page": "cast-0.png",
+      "boardRect": [
+        323,
+        612,
+        646,
+        1174
+      ]
+    },
+    {
+      "bank": "cast",
+      "index": 4,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/cast-desktop-dpr2.png",
+      "sourceRect": [
+        3078,
+        455,
+        3443,
+        1016
+      ],
+      "nativeRGBSha256": "58aac26e84fe78610c6a34f8cc9bebfcfcdb9c9e4bd7f8c500b802f7c9fa38b9",
+      "page": "cast-1.png",
+      "boardRect": [
+        0,
+        25,
+        365,
+        586
+      ]
+    },
+    {
+      "bank": "cast",
+      "index": 5,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/cast-desktop-dpr2.png",
+      "sourceRect": [
+        3697,
+        454,
+        4064,
+        1016
+      ],
+      "nativeRGBSha256": "78871738eef7b96f979096727fc2684eaa9e6d5ec95b55ed8d78ebdf4ce99775",
+      "page": "cast-1.png",
+      "boardRect": [
+        367,
+        25,
+        734,
+        587
+      ]
+    },
+    {
+      "bank": "cast",
+      "index": 6,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/cast-desktop-dpr2.png",
+      "sourceRect": [
+        4373,
+        454,
+        4713,
+        1018
+      ],
+      "nativeRGBSha256": "b87eea560eb59959f77b758a8774771468e06a27ecbe65c261d8b678a95d401f",
+      "page": "cast-1.png",
+      "boardRect": [
+        0,
+        614,
+        340,
+        1178
+      ]
+    },
+    {
+      "bank": "cast",
+      "index": 7,
+      "dir": 1,
+      "sourceFile": "/dev/shm/dungeon-crush-2206/v249-aurora-full-render/cast-desktop-dpr2.png",
+      "sourceRect": [
+        5013,
+        454,
+        5332,
+        1016
+      ],
+      "nativeRGBSha256": "63472e6e18c1e9c6223ac436de4b4676fc9acbc3892a3cbcc43a8934d326e6b5",
+      "page": "cast-1.png",
+      "boardRect": [
+        367,
+        614,
+        686,
+        1176
+      ]
+    }
+  ]
+}

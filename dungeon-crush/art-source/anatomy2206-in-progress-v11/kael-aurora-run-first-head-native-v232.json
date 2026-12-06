@@ -1,0 +1,41 @@
+{
+  "id": "kael-aurora-run-first-head-native-v232",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 1232,
+  "targetAsset": "kael-aurora-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-c06709ae-dd7e-40a2-8a0f-d1e1084c1f48.png",
+  "approved": false,
+  "rejected": true,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-021feaad-956e-40c2-aa39-fbb0c05247cc.png",
+      "sha256": "9722c1d695973d40290ae6762c69c6c1b20f30168ebc2a474957485fd784e989"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-2ab65649-4a12-46e4-ac2a-523b66757f3d.png",
+      "sha256": "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73"
+    }
+  ],
+  "generationInputs": "Exactly2actualimageinputs: original200 target and172 neutral, SHA-bound.",
+  "repairReason": "V229 independent face-pixel gate rejects jump/dash/run. First head-only correction target: reduce runfirst head12percent, preserve originaladultbody/limbs/nearfar cycle. New source is unapproved until native anatomy/density/pixel gates/limbs/actual transitions pass. Prior200 retained, not silently approved.",
+  "rawSha256": "7a341ce8c602f8d9ad54ca35eacc5a72fd87ee5a91f5078cd59af466c52528ad",
+  "rawBytes": 2126227,
+  "rejectionReason": "Actual independent face gate: first4 median1.1, above unchanged8percent bound; head correction insufficient. Original and failed evidence retained."
+}

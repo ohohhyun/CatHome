@@ -2460,8 +2460,8 @@
     {
       "id": "kael-aurora-movement",
       "file": "art/premium/kael-aurora-movement.webp",
-      "width": 1064,
-      "height": 1668,
+      "width": 2088,
+      "height": 2808,
       "columns": 4,
       "rows": 6,
       "frames": 24,
@@ -2469,161 +2469,186 @@
         [
           0,
           0,
-          222,
-          266
+          273,
+          457
         ],
         [
-          266,
+          522,
           0,
-          211,
-          264
+          257,
+          458
         ],
         [
-          532,
+          1044,
           0,
-          205,
-          264
+          254,
+          459
         ],
         [
-          798,
+          1566,
           0,
-          196,
-          266
-        ],
-        [
-          0,
-          278,
-          201,
-          265
-        ],
-        [
-          266,
-          278,
-          193,
-          264
-        ],
-        [
-          532,
-          278,
-          195,
-          264
-        ],
-        [
-          798,
-          278,
-          197,
-          264
+          275,
+          466
         ],
         [
           0,
-          556,
-          191,
-          268
+          468,
+          293,
+          453
         ],
         [
-          266,
-          556,
-          176,
-          271
+          522,
+          468,
+          263,
+          454
         ],
         [
-          532,
-          556,
-          178,
-          268
+          1044,
+          468,
+          242,
+          452
         ],
         [
-          798,
-          556,
-          178,
-          268
-        ],
-        [
-          0,
-          834,
-          202,
-          253
-        ],
-        [
-          266,
-          834,
-          228,
-          243
-        ],
-        [
-          532,
-          834,
-          251,
-          205
-        ],
-        [
-          798,
-          834,
-          266,
-          104
+          1566,
+          468,
+          291,
+          457
         ],
         [
           0,
-          1112,
-          217,
-          191
+          936,
+          260,
+          463
         ],
         [
-          266,
-          1112,
-          205,
-          214
+          522,
+          936,
+          253,
+          466
         ],
         [
-          532,
-          1112,
-          198,
-          196
+          1044,
+          936,
+          255,
+          467
         ],
         [
-          798,
-          1112,
-          196,
-          278
-        ],
-        [
-          0,
-          1390,
+          1566,
+          936,
           258,
-          225
+          460
         ],
         [
-          266,
-          1390,
-          266,
-          219
+          0,
+          1404,
+          288,
+          448
         ],
         [
-          532,
-          1390,
-          224,
-          248
+          522,
+          1404,
+          288,
+          443
         ],
         [
-          798,
-          1390,
-          225,
-          265
+          1044,
+          1404,
+          355,
+          355
+        ],
+        [
+          1566,
+          1404,
+          445,
+          185
+        ],
+        [
+          0,
+          1872,
+          333,
+          439
+        ],
+        [
+          522,
+          1872,
+          366,
+          403
+        ],
+        [
+          1044,
+          1872,
+          351,
+          468
+        ],
+        [
+          1566,
+          1872,
+          342,
+          437
+        ],
+        [
+          0,
+          2340,
+          392,
+          382
+        ],
+        [
+          522,
+          2340,
+          522,
+          383
+        ],
+        [
+          1044,
+          2340,
+          404,
+          387
+        ],
+        [
+          1566,
+          2340,
+          380,
+          431
         ]
       ],
-      "sha256": "8f8a73b3da6d4e2971778506a0f1cba45671aa5cb1748492cccae6eab1ac259f",
+      "sha256": "b4fc4604d60383bb2a78782d6ceaeb074af1c4c3813d57f66e6c6663576df1e9",
       "originalFile": "art-source/anatomy2206/kael-aurora-movement.png",
       "originalOutput": "kael-aurora-movement.png",
-      "originalSha256": "54667c681c19309454c425ad45041818203d143ff5b1c38927af4845df5fdd25",
+      "originalSha256": "5e0a9582077cfea3f6eb8233b5b4a93a2fcacde245815e36091d9931c910bbbf",
       "tool": "OpenAI image_gen",
       "opaqueRgbPSNR": 99,
-      "encoding": "lossless WebP; exact approved authoring RGBA",
+      "encoding": "lossless WebP; source-native whole-body RGBA, no anatomy fitting",
       "packaged": true,
       "rawGeneratorSources": [
         {
-          "file": "exec-0a90d47b-2b5f-4542-a426-f46f6c610a13.png",
-          "sha256": "95df72ce1e7d4421693460215fbbac62140d9f7db333d98e00da534dffa38518",
-          "uniformResolutionScale": 1
+          "file": "exec-bafb783a-d4dd-4966-b0da-398c58677ae8.png",
+          "sha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-5aa85bdb-1922-452e-ac04-6652eaf9428a.png",
+          "sha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-2ab65649-4a12-46e4-ac2a-523b66757f3d.png",
+          "sha256": "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-d19ecd68-e5e2-48c2-b3db-864cbc2a5289.png",
+          "sha256": "5df38a9d98c0a8106cf538ca2fd8625bd78ddbd44b6941d3e6b785dd63b03771",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-e643c8d6-5cb4-43b0-9a3a-9c5be0eb7f7d.png",
+          "sha256": "d8e3851fc69f232b0d8b6086bb837ef5a287239fcae78d194ff9f06488b96d5a",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
         }
       ]
     },
@@ -8666,8 +8691,8 @@
     {
       "id": "kael-aurora-combat",
       "file": "art/premium/kael-aurora-combat.webp",
-      "width": 844,
-      "height": 1576,
+      "width": 1604,
+      "height": 3880,
       "columns": 4,
       "rows": 8,
       "frames": 32,
@@ -8675,209 +8700,228 @@
         [
           0,
           0,
-          148,
-          187
+          267,
+          467
         ],
         [
-          211,
+          401,
           0,
-          145,
-          186
+          299,
+          460
         ],
         [
-          422,
+          802,
           0,
-          157,
-          186
+          294,
+          460
         ],
         [
-          633,
+          1203,
           0,
-          198,
-          181
-        ],
-        [
-          0,
-          197,
-          211,
-          178
-        ],
-        [
-          211,
-          197,
-          206,
-          179
-        ],
-        [
-          422,
-          197,
-          162,
-          187
-        ],
-        [
-          633,
-          197,
-          146,
-          187
+          360,
+          460
         ],
         [
           0,
-          394,
-          146,
-          189
+          485,
+          401,
+          456
         ],
         [
-          211,
-          394,
-          144,
-          183
+          401,
+          485,
+          381,
+          456
         ],
         [
-          422,
-          394,
-          148,
-          181
+          802,
+          485,
+          291,
+          456
         ],
         [
-          633,
-          394,
-          170,
-          182
-        ],
-        [
-          0,
-          591,
-          172,
-          183
-        ],
-        [
-          211,
-          591,
-          153,
-          186
-        ],
-        [
-          422,
-          591,
-          151,
-          197
-        ],
-        [
-          633,
-          591,
-          145,
-          188
+          1203,
+          485,
+          263,
+          461
         ],
         [
           0,
-          788,
-          147,
-          185
+          970,
+          273,
+          468
         ],
         [
-          211,
-          788,
-          123,
-          186
+          401,
+          970,
+          305,
+          434
         ],
         [
-          422,
-          788,
-          132,
-          186
+          802,
+          970,
+          323,
+          399
         ],
         [
-          633,
-          788,
-          125,
-          189
-        ],
-        [
-          0,
-          985,
-          127,
-          190
-        ],
-        [
-          211,
-          985,
-          124,
-          186
-        ],
-        [
-          422,
-          985,
-          192,
-          175
-        ],
-        [
-          633,
-          985,
-          146,
-          187
+          1203,
+          970,
+          321,
+          423
         ],
         [
           0,
-          1182,
-          146,
-          186
+          1455,
+          285,
+          485
         ],
         [
-          211,
-          1182,
-          160,
-          186
+          401,
+          1455,
+          299,
+          477
         ],
         [
-          422,
-          1182,
-          172,
-          184
+          802,
+          1455,
+          281,
+          462
         ],
         [
-          633,
-          1182,
-          173,
-          181
+          1203,
+          1455,
+          269,
+          462
         ],
         [
           0,
-          1379,
-          175,
-          180
+          1940,
+          251,
+          454
         ],
         [
-          211,
-          1379,
-          169,
-          184
+          401,
+          1940,
+          241,
+          471
         ],
         [
-          422,
-          1379,
-          152,
-          186
+          802,
+          1940,
+          306,
+          451
         ],
         [
-          633,
-          1379,
-          146,
-          188
+          1203,
+          1940,
+          357,
+          431
+        ],
+        [
+          0,
+          2425,
+          336,
+          418
+        ],
+        [
+          401,
+          2425,
+          340,
+          431
+        ],
+        [
+          802,
+          2425,
+          287,
+          441
+        ],
+        [
+          1203,
+          2425,
+          257,
+          447
+        ],
+        [
+          0,
+          2910,
+          265,
+          472
+        ],
+        [
+          401,
+          2910,
+          242,
+          472
+        ],
+        [
+          802,
+          2910,
+          244,
+          472
+        ],
+        [
+          1203,
+          2910,
+          269,
+          472
+        ],
+        [
+          0,
+          3395,
+          304,
+          471
+        ],
+        [
+          401,
+          3395,
+          306,
+          472
+        ],
+        [
+          802,
+          3395,
+          283,
+          473
+        ],
+        [
+          1203,
+          3395,
+          265,
+          472
         ]
       ],
-      "sha256": "37f5b07e40d51fabca8b6cce8f34bd8d755be05a2c63a7c2db34045674dcaba3",
+      "sha256": "1a28fed8a7ebf390763b88ed305c7ca8d884d59e3c6fbce1cd89b2018e098847",
       "originalFile": "art-source/anatomy2206/kael-aurora-combat.png",
       "originalOutput": "kael-aurora-combat.png",
-      "originalSha256": "ec89ce4c2eb1d75253b702b9e63d4abd41c9518ecfb8a9a9109328faa7d6de4b",
+      "originalSha256": "49887363092c7ae506ba112cc5d6c47bcd6083ff65773a7c8d7a2ecf03fa5c08",
       "tool": "OpenAI image_gen",
       "opaqueRgbPSNR": 99,
-      "encoding": "lossless WebP; exact approved authoring RGBA",
+      "encoding": "lossless WebP; source-native whole-body RGBA, no anatomy fitting",
       "packaged": true,
       "rawGeneratorSources": [
         {
-          "file": "exec-9b83105c-c330-4bf5-9d87-5a30989f8c9a.png",
-          "sha256": "2e581ec3285dfec83c3354c0747c71c16974b60de3602c810798db20c29cadbf",
-          "uniformResolutionScale": 1
+          "file": "exec-546498a8-1e5d-4fc4-a49a-23bbe3d97d2e.png",
+          "sha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-bc7d94cf-f611-4b1a-857f-750deb8d1aaf.png",
+          "sha256": "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-d4829c85-195f-48d7-8389-0c8ec21022ff.png",
+          "sha256": "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-caa67796-4936-4efa-86ba-08895dca2dc8.png",
+          "sha256": "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
         }
       ]
     },
@@ -12836,8 +12880,8 @@
     {
       "id": "kael-aurora-locomotion",
       "file": "art/locomotion2203/kael-aurora.webp",
-      "width": 1160,
-      "height": 1648,
+      "width": 1856,
+      "height": 1864,
       "columns": 4,
       "rows": 4,
       "frames": 16,
@@ -12845,118 +12889,132 @@
         [
           0,
           0,
-          290,
-          411
+          273,
+          457
         ],
         [
-          290,
+          464,
           0,
-          287,
-          410
-        ],
-        [
-          580,
-          0,
-          286,
-          411
-        ],
-        [
-          870,
-          0,
-          283,
-          411
-        ],
-        [
-          0,
-          412,
-          286,
-          411
-        ],
-        [
-          290,
-          412,
-          285,
-          412
-        ],
-        [
-          580,
-          412,
-          285,
-          411
-        ],
-        [
-          870,
-          412,
-          283,
-          412
-        ],
-        [
-          0,
-          824,
           257,
-          343
+          458
         ],
         [
-          290,
-          824,
-          241,
-          344
+          928,
+          0,
+          254,
+          459
         ],
         [
-          580,
-          824,
-          240,
-          320
-        ],
-        [
-          870,
-          824,
-          266,
-          332
+          1392,
+          0,
+          275,
+          466
         ],
         [
           0,
-          1236,
-          260,
-          352
+          466,
+          293,
+          453
         ],
         [
-          290,
-          1236,
-          264,
-          345
+          464,
+          466,
+          263,
+          454
         ],
         [
-          580,
-          1236,
-          258,
-          314
+          928,
+          466,
+          242,
+          452
         ],
         [
-          870,
-          1236,
-          278,
-          314
+          1392,
+          466,
+          291,
+          457
+        ],
+        [
+          0,
+          932,
+          449,
+          445
+        ],
+        [
+          464,
+          932,
+          382,
+          441
+        ],
+        [
+          928,
+          932,
+          411,
+          423
+        ],
+        [
+          1392,
+          932,
+          464,
+          446
+        ],
+        [
+          0,
+          1398,
+          457,
+          449
+        ],
+        [
+          464,
+          1398,
+          378,
+          457
+        ],
+        [
+          928,
+          1398,
+          402,
+          455
+        ],
+        [
+          1392,
+          1398,
+          457,
+          461
         ]
       ],
-      "sha256": "1f6a759ac3776cc382bd698e32ecc59e6e889cb5eb5398309d3cf420209eb9b9",
+      "sha256": "e38fe63dc99b966718de4b497abbb67e9d37dfc20c8eee6b03077c31b9c5c837",
       "originalFile": "art-source/anatomy2206/kael-aurora-locomotion.png",
       "originalOutput": "kael-aurora-locomotion.png",
-      "originalSha256": "d4c158bc0e6910c70d0fe467390ecdfd88a7d0df32db1e1b5146efa852ccc70d",
+      "originalSha256": "c4ebcd4c9f6d6410bc2e50d8f68c71c9987d9f30a9fb0aa3e6bcd292dfc2e681",
       "tool": "OpenAI image_gen",
       "opaqueRgbPSNR": 99,
-      "encoding": "lossless WebP; exact approved authoring RGBA",
+      "encoding": "lossless WebP; source-native whole-body RGBA, no anatomy fitting",
       "packaged": true,
       "rawGeneratorSources": [
         {
-          "file": "exec-d6277b97-cfed-45bc-bc45-a2c6f942271b.png",
-          "sha256": "5660d19d5bbc189e5e71e95e5d0a2574c03d7417b69d6e121d8ef28f8a1de1fa",
-          "uniformResolutionScale": 1
+          "file": "exec-bafb783a-d4dd-4966-b0da-398c58677ae8.png",
+          "sha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
         },
         {
-          "file": "exec-0aa3cfa3-ccdb-45a9-831e-3f0633859b37.png",
-          "sha256": "ccc36e1f9278cd006be76639d221be3b6968ba6e8eeba2afe2c4c9268f5d6c81",
-          "uniformResolutionScale": 1
+          "file": "exec-5aa85bdb-1922-452e-ac04-6652eaf9428a.png",
+          "sha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-1be61af7-e364-4918-98ae-ea2f234d92bc.png",
+          "sha256": "77ccebef3bdb2df63d766f6c67f272b0efbf623334c4638aa75cadeb6e0a5721",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-e3e5d7cd-2703-4b63-9bb4-79c03992c079.png",
+          "sha256": "160b834b9ee097de564d289935afbab33535c85a5870db86af8fb74734fc3f0f",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
         }
       ]
     },

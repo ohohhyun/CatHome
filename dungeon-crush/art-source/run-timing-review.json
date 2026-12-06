@@ -15,19 +15,27 @@
         0.75,
         0.875
       ],
-      "lowerBodyPoseDistances": [
-        0.09817914712219962,
-        0.08907646650353117,
-        0.11984055041598711,
-        0.10126631302393174,
-        0.09616405856202413,
-        0.12034772749380664,
-        0.10076427930448859,
-        0.048781685197327014
-      ],
       "sourceSha256": {
-        "art/locomotion2203/kael.webp": "6a38ddf3807357d17ecda01c55211301ec61d980bde4a91b7f7a819c0757c576"
-      }
+        "art/locomotion2203/kael.webp": "e41362b90ca26df22aa7d114b74417b61f1662182d283a47054aab47f1dc6bbc"
+      },
+      "previousLowerBodyPoseDistanceEvidence": {
+        "sourceSha256": {
+          "art/locomotion2203/kael.webp": "6a38ddf3807357d17ecda01c55211301ec61d980bde4a91b7f7a819c0757c576"
+        },
+        "values": [
+          0.09817914712219962,
+          0.08907646650353117,
+          0.11984055041598711,
+          0.10126631302393174,
+          0.09616405856202413,
+          0.12034772749380664,
+          0.10076427930448859,
+          0.048781685197327014
+        ],
+        "scope": "Historical original source metric; not relabelled as a new source measurement."
+      },
+      "phaseTimingEvidence": "Eight complete native source poses, equal eighth-cycle dwell and opposite contacts0/4; unchanged movement-parity regression. No source-pixel distance or facial fit changes timing.",
+      "nativeReview": "art-source/anatomy2206-kael-source-approval-v157.json"
     },
     {
       "id": "rin",
@@ -249,19 +257,27 @@
         0.75,
         0.875
       ],
-      "lowerBodyPoseDistances": [
-        0.21522909589495656,
-        0.14351643882860793,
-        0.13528307926052535,
-        0.19132130409022055,
-        0.2107421574733452,
-        0.1276794134701751,
-        0.14817692201120727,
-        0.2212235891242436
-      ],
       "sourceSha256": {
-        "art/locomotion2203/kael-aurora.webp": "1f6a759ac3776cc382bd698e32ecc59e6e889cb5eb5398309d3cf420209eb9b9"
-      }
+        "art/locomotion2203/kael-aurora.webp": "e38fe63dc99b966718de4b497abbb67e9d37dfc20c8eee6b03077c31b9c5c837"
+      },
+      "previousLowerBodyPoseDistanceEvidence": {
+        "sourceSha256": {
+          "art/locomotion2203/kael-aurora.webp": "1f6a759ac3776cc382bd698e32ecc59e6e889cb5eb5398309d3cf420209eb9b9"
+        },
+        "values": [
+          0.21522909589495656,
+          0.14351643882860793,
+          0.13528307926052535,
+          0.19132130409022055,
+          0.2107421574733452,
+          0.1276794134701751,
+          0.14817692201120727,
+          0.2212235891242436
+        ],
+        "scope": "Historical original source metric; not relabelled as a new source measurement."
+      },
+      "phaseTimingEvidence": "Eight complete native source poses, equal eighth-cycle dwell and opposite contacts0/4; unchanged movement-parity regression. No source-pixel distance or facial fit changes timing.",
+      "nativeReview": "art-source/anatomy2206-kael-aurora-source-approval-v263.json"
     },
     {
       "id": "kael-abyss",

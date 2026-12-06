@@ -1,0 +1,562 @@
+{
+  "passed": true,
+  "approved": false,
+  "finalRoiPageViewed": true,
+  "scope": "Current8run source limb identity/phase/load predicate only; finalROI/actual animation review pending.",
+  "contacts": [
+    {
+      "phase": 0,
+      "feet": {
+        "near": {
+          "x": 386.0,
+          "sole": 433
+        },
+        "far": {
+          "x": 45.0,
+          "sole": 421
+        }
+      },
+      "soleDifferenceWorld": 7.076852098329857,
+      "leadWorld": 201.1005471275401
+    },
+    {
+      "phase": 1,
+      "feet": {
+        "near": {
+          "x": 281.5,
+          "sole": 429
+        },
+        "far": {
+          "x": 93.5,
+          "sole": 326
+        }
+      },
+      "soleDifferenceWorld": 60.7429805106646,
+      "leadWorld": 110.87068287383443
+    },
+    {
+      "phase": 2,
+      "feet": {
+        "near": {
+          "x": 59.5,
+          "sole": 412
+        },
+        "far": {
+          "x": 293.0,
+          "sole": 360
+        }
+      },
+      "soleDifferenceWorld": 30.66635909276271,
+      "leadWorld": -137.7037470800018
+    },
+    {
+      "phase": 3,
+      "feet": {
+        "near": {
+          "x": 100.0,
+          "sole": 334
+        },
+        "far": {
+          "x": 396.0,
+          "sole": 434
+        }
+      },
+      "soleDifferenceWorld": -58.97376748608214,
+      "leadWorld": -174.56235175880315
+    },
+    {
+      "phase": 4,
+      "feet": {
+        "near": {
+          "x": 42.0,
+          "sole": 412
+        },
+        "far": {
+          "x": 394.5,
+          "sole": 437
+        }
+      },
+      "soleDifferenceWorld": -14.398379995293103,
+      "leadWorld": -203.01715793363275
+    },
+    {
+      "phase": 5,
+      "feet": {
+        "near": {
+          "x": 97.5,
+          "sole": 338
+        },
+        "far": {
+          "x": 291.0,
+          "sole": 446
+        }
+      },
+      "soleDifferenceWorld": -62.201001579666205,
+      "leadWorld": -111.44346116356861
+    },
+    {
+      "phase": 6,
+      "feet": {
+        "near": {
+          "x": 302.5,
+          "sole": 366
+        },
+        "far": {
+          "x": 70.0,
+          "sole": 443
+        }
+      },
+      "soleDifferenceWorld": -44.347010385502756,
+      "leadWorld": 133.90493395622585
+    },
+    {
+      "phase": 7,
+      "feet": {
+        "near": {
+          "x": 392.0,
+          "sole": 449
+        },
+        "far": {
+          "x": 116.0,
+          "sole": 374
+        }
+      },
+      "soleDifferenceWorld": 43.19513998587931,
+      "leadWorld": 158.95811514803586
+    }
+  ],
+  "rows": [
+    {
+      "kind": "run",
+      "phase": 0,
+      "rawSha256": "77ccebef3bdb2df63d766f6c67f272b0efbf623334c4638aa75cadeb6e0a5721",
+      "rawIndex": 0,
+      "width": 449,
+      "height": 445,
+      "reference": 440.873987,
+      "file": "/dev/shm/dungeon-crush-2206/v252-run-limbs/run-0.png",
+      "pngSha256": "0d0882286f4e1e578d67ba826745d9e19b0a8d830106f7108f505a07e3f6757a",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 0,
+        "rawSha256": "77ccebef3bdb2df63d766f6c67f272b0efbf623334c4638aa75cadeb6e0a5721",
+        "rawIndex": 0,
+        "width": 449,
+        "height": 445,
+        "reference": 440.873987,
+        "sourceCellPixelSha256": "b76843d1515bddd7d4c049df8f407df7fcd05063181a92ec2d07cfd69fe52aeb",
+        "nearBootRegions": [
+          [
+            351,
+            365,
+            445,
+            445
+          ]
+        ],
+        "farBootRegions": [
+          [
+            20,
+            324,
+            87,
+            445
+          ]
+        ],
+        "note": "Directly viewed all8 current complete native figures, traced brightnear rightleg and shadedfar leftleg through hip/thigh, then two exact bootROI pages. Phase5far toe margin expanded for full shoe; finalpage viewed; actual stride/transition review remains separate. Limb identity only, not torso/stride/wholeanimation approval."
+      },
+      "contactProposal": {
+        "phase": 0,
+        "feet": {
+          "near": {
+            "x": 386.0,
+            "sole": 433
+          },
+          "far": {
+            "x": 45.0,
+            "sole": 421
+          }
+        },
+        "soleDifferenceWorld": 7.076852098329857,
+        "leadWorld": 201.1005471275401
+      }
+    },
+    {
+      "kind": "run",
+      "phase": 1,
+      "rawSha256": "77ccebef3bdb2df63d766f6c67f272b0efbf623334c4638aa75cadeb6e0a5721",
+      "rawIndex": 1,
+      "width": 382,
+      "height": 441,
+      "reference": 440.873987,
+      "file": "/dev/shm/dungeon-crush-2206/v252-run-limbs/run-1.png",
+      "pngSha256": "065a4f2619bb2835df80d79140cbe20a8554eb1457e8858c94c1c84d0e573ed8",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 1,
+        "rawSha256": "77ccebef3bdb2df63d766f6c67f272b0efbf623334c4638aa75cadeb6e0a5721",
+        "rawIndex": 1,
+        "width": 382,
+        "height": 441,
+        "reference": 440.873987,
+        "sourceCellPixelSha256": "1ebb2f364ba020bbeab73f0b8b7f3c3780c144dbaeb1042e0cbf80c1cce700e6",
+        "nearBootRegions": [
+          [
+            197,
+            361,
+            303,
+            441
+          ]
+        ],
+        "farBootRegions": [
+          [
+            71,
+            264,
+            144,
+            366
+          ]
+        ],
+        "note": "Directly viewed all8 current complete native figures, traced brightnear rightleg and shadedfar leftleg through hip/thigh, then two exact bootROI pages. Phase5far toe margin expanded for full shoe; finalpage viewed; actual stride/transition review remains separate. Limb identity only, not torso/stride/wholeanimation approval."
+      },
+      "contactProposal": {
+        "phase": 1,
+        "feet": {
+          "near": {
+            "x": 281.5,
+            "sole": 429
+          },
+          "far": {
+            "x": 93.5,
+            "sole": 326
+          }
+        },
+        "soleDifferenceWorld": 60.7429805106646,
+        "leadWorld": 110.87068287383443
+      }
+    },
+    {
+      "kind": "run",
+      "phase": 2,
+      "rawSha256": "77ccebef3bdb2df63d766f6c67f272b0efbf623334c4638aa75cadeb6e0a5721",
+      "rawIndex": 2,
+      "width": 411,
+      "height": 423,
+      "reference": 440.873987,
+      "file": "/dev/shm/dungeon-crush-2206/v252-run-limbs/run-2.png",
+      "pngSha256": "477e6df84c96d4e78b7fd3eb908f1554979bfb6965d158d4d73897467a9f19b6",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 2,
+        "rawSha256": "77ccebef3bdb2df63d766f6c67f272b0efbf623334c4638aa75cadeb6e0a5721",
+        "rawIndex": 2,
+        "width": 411,
+        "height": 423,
+        "reference": 440.873987,
+        "sourceCellPixelSha256": "15150ffdfd82447b013c65c39900963e73afbcb457161602dc674f90b213aa0f",
+        "nearBootRegions": [
+          [
+            30,
+            310,
+            113,
+            423
+          ]
+        ],
+        "farBootRegions": [
+          [
+            288,
+            280,
+            379,
+            380
+          ]
+        ],
+        "note": "Directly viewed all8 current complete native figures, traced brightnear rightleg and shadedfar leftleg through hip/thigh, then two exact bootROI pages. Phase5far toe margin expanded for full shoe; finalpage viewed; actual stride/transition review remains separate. Limb identity only, not torso/stride/wholeanimation approval."
+      },
+      "contactProposal": {
+        "phase": 2,
+        "feet": {
+          "near": {
+            "x": 59.5,
+            "sole": 412
+          },
+          "far": {
+            "x": 293.0,
+            "sole": 360
+          }
+        },
+        "soleDifferenceWorld": 30.66635909276271,
+        "leadWorld": -137.7037470800018
+      }
+    },
+    {
+      "kind": "run",
+      "phase": 3,
+      "rawSha256": "77ccebef3bdb2df63d766f6c67f272b0efbf623334c4638aa75cadeb6e0a5721",
+      "rawIndex": 3,
+      "width": 464,
+      "height": 446,
+      "reference": 440.873987,
+      "file": "/dev/shm/dungeon-crush-2206/v252-run-limbs/run-3.png",
+      "pngSha256": "f84b8a1e8fe9553a290ece9ee0cfd05dbce24d48c630f35a2c2a9da259aaf997",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 3,
+        "rawSha256": "77ccebef3bdb2df63d766f6c67f272b0efbf623334c4638aa75cadeb6e0a5721",
+        "rawIndex": 3,
+        "width": 464,
+        "height": 446,
+        "reference": 440.873987,
+        "sourceCellPixelSha256": "b514118edadb1cb6e7bfeb14e987be9055e1a3e4ce8a45a896c484b22f080b9c",
+        "nearBootRegions": [
+          [
+            70,
+            264,
+            144,
+            366
+          ]
+        ],
+        "farBootRegions": [
+          [
+            366,
+            371,
+            459,
+            446
+          ]
+        ],
+        "note": "Directly viewed all8 current complete native figures, traced brightnear rightleg and shadedfar leftleg through hip/thigh, then two exact bootROI pages. Phase5far toe margin expanded for full shoe; finalpage viewed; actual stride/transition review remains separate. Limb identity only, not torso/stride/wholeanimation approval."
+      },
+      "contactProposal": {
+        "phase": 3,
+        "feet": {
+          "near": {
+            "x": 100.0,
+            "sole": 334
+          },
+          "far": {
+            "x": 396.0,
+            "sole": 434
+          }
+        },
+        "soleDifferenceWorld": -58.97376748608214,
+        "leadWorld": -174.56235175880315
+      }
+    },
+    {
+      "kind": "run",
+      "phase": 4,
+      "rawSha256": "160b834b9ee097de564d289935afbab33535c85a5870db86af8fb74734fc3f0f",
+      "rawIndex": 0,
+      "width": 457,
+      "height": 449,
+      "reference": 451.439676,
+      "file": "/dev/shm/dungeon-crush-2206/v252-run-limbs/run-4.png",
+      "pngSha256": "b4f30bdd439e414dfaf1d92e659f955ae6d62a3c63b7c46321ebd5dbe8e91a22",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 4,
+        "rawSha256": "160b834b9ee097de564d289935afbab33535c85a5870db86af8fb74734fc3f0f",
+        "rawIndex": 0,
+        "width": 457,
+        "height": 449,
+        "reference": 451.439676,
+        "sourceCellPixelSha256": "fce1ebe9d8110abf90b80d6f61b8cdaf461fd894e463c2b9178e420bd9c5b46d",
+        "nearBootRegions": [
+          [
+            15,
+            343,
+            91,
+            449
+          ]
+        ],
+        "farBootRegions": [
+          [
+            358,
+            368,
+            452,
+            449
+          ]
+        ],
+        "note": "Directly viewed all8 current complete native figures, traced brightnear rightleg and shadedfar leftleg through hip/thigh, then two exact bootROI pages. Phase5far toe margin expanded for full shoe; finalpage viewed; actual stride/transition review remains separate. Limb identity only, not torso/stride/wholeanimation approval."
+      },
+      "contactProposal": {
+        "phase": 4,
+        "feet": {
+          "near": {
+            "x": 42.0,
+            "sole": 412
+          },
+          "far": {
+            "x": 394.5,
+            "sole": 437
+          }
+        },
+        "soleDifferenceWorld": -14.398379995293103,
+        "leadWorld": -203.01715793363275
+      }
+    },
+    {
+      "kind": "run",
+      "phase": 5,
+      "rawSha256": "160b834b9ee097de564d289935afbab33535c85a5870db86af8fb74734fc3f0f",
+      "rawIndex": 1,
+      "width": 378,
+      "height": 457,
+      "reference": 451.439676,
+      "file": "/dev/shm/dungeon-crush-2206/v252-run-limbs/run-5.png",
+      "pngSha256": "cc4d093f7347b88b603ed352072efed3f8d3927cdffa6afa787f021c989a7a6a",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 5,
+        "rawSha256": "160b834b9ee097de564d289935afbab33535c85a5870db86af8fb74734fc3f0f",
+        "rawIndex": 1,
+        "width": 378,
+        "height": 457,
+        "reference": 451.439676,
+        "sourceCellPixelSha256": "df44458a3086bc63a6747266381321f700d6fd881c47366728bb759701ab34af",
+        "nearBootRegions": [
+          [
+            65,
+            274,
+            145,
+            375
+          ]
+        ],
+        "farBootRegions": [
+          [
+            204,
+            375,
+            375,
+            457
+          ]
+        ],
+        "note": "Directly viewed all8 current complete native figures, traced brightnear rightleg and shadedfar leftleg through hip/thigh, then two exact bootROI pages. Phase5far toe margin expanded for full shoe; finalpage viewed; actual stride/transition review remains separate. Limb identity only, not torso/stride/wholeanimation approval."
+      },
+      "contactProposal": {
+        "phase": 5,
+        "feet": {
+          "near": {
+            "x": 97.5,
+            "sole": 338
+          },
+          "far": {
+            "x": 291.0,
+            "sole": 446
+          }
+        },
+        "soleDifferenceWorld": -62.201001579666205,
+        "leadWorld": -111.44346116356861
+      }
+    },
+    {
+      "kind": "run",
+      "phase": 6,
+      "rawSha256": "160b834b9ee097de564d289935afbab33535c85a5870db86af8fb74734fc3f0f",
+      "rawIndex": 2,
+      "width": 402,
+      "height": 455,
+      "reference": 451.439676,
+      "file": "/dev/shm/dungeon-crush-2206/v252-run-limbs/run-6.png",
+      "pngSha256": "808ce2b2f8579d45399c16497784dbf86f2eff0539146c271587c49183288b0a",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 6,
+        "rawSha256": "160b834b9ee097de564d289935afbab33535c85a5870db86af8fb74734fc3f0f",
+        "rawIndex": 2,
+        "width": 402,
+        "height": 455,
+        "reference": 451.439676,
+        "sourceCellPixelSha256": "5189f8825e481beb07b5e866da6d205b48884dcb59fa234bb6010f51457f01c4",
+        "nearBootRegions": [
+          [
+            275,
+            288,
+            359,
+            389
+          ]
+        ],
+        "farBootRegions": [
+          [
+            39,
+            344,
+            120,
+            455
+          ]
+        ],
+        "note": "Directly viewed all8 current complete native figures, traced brightnear rightleg and shadedfar leftleg through hip/thigh, then two exact bootROI pages. Phase5far toe margin expanded for full shoe; finalpage viewed; actual stride/transition review remains separate. Limb identity only, not torso/stride/wholeanimation approval."
+      },
+      "contactProposal": {
+        "phase": 6,
+        "feet": {
+          "near": {
+            "x": 302.5,
+            "sole": 366
+          },
+          "far": {
+            "x": 70.0,
+            "sole": 443
+          }
+        },
+        "soleDifferenceWorld": -44.347010385502756,
+        "leadWorld": 133.90493395622585
+      }
+    },
+    {
+      "kind": "run",
+      "phase": 7,
+      "rawSha256": "160b834b9ee097de564d289935afbab33535c85a5870db86af8fb74734fc3f0f",
+      "rawIndex": 3,
+      "width": 457,
+      "height": 461,
+      "reference": 451.439676,
+      "file": "/dev/shm/dungeon-crush-2206/v252-run-limbs/run-7.png",
+      "pngSha256": "fd1ca4e117010d86cf3a27b308e0745e0f95e9e300ad972ba94751e239818096",
+      "review": {
+        "reviewed": true,
+        "legIdentityReviewed": true,
+        "phase": 7,
+        "rawSha256": "160b834b9ee097de564d289935afbab33535c85a5870db86af8fb74734fc3f0f",
+        "rawIndex": 3,
+        "width": 457,
+        "height": 461,
+        "reference": 451.439676,
+        "sourceCellPixelSha256": "bde8e8e8f50342ec32f11dd88979d4bfd25c0fa868e800e4ffd1735c3e89c9b8",
+        "nearBootRegions": [
+          [
+            353,
+            379,
+            452,
+            461
+          ]
+        ],
+        "farBootRegions": [
+          [
+            76,
+            283,
+            148,
+            378
+          ]
+        ],
+        "note": "Directly viewed all8 current complete native figures, traced brightnear rightleg and shadedfar leftleg through hip/thigh, then two exact bootROI pages. Phase5far toe margin expanded for full shoe; finalpage viewed; actual stride/transition review remains separate. Limb identity only, not torso/stride/wholeanimation approval."
+      },
+      "contactProposal": {
+        "phase": 7,
+        "feet": {
+          "near": {
+            "x": 392.0,
+            "sole": 449
+          },
+          "far": {
+            "x": 116.0,
+            "sole": 374
+          }
+        },
+        "soleDifferenceWorld": 43.19513998587931,
+        "leadWorld": 158.95811514803586
+      }
+    }
+  ]
+}

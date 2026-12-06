@@ -959,25 +959,25 @@
     {
       "id": "kael/walk",
       "frames": 8,
-      "method": "actual pixel hip and foot landmarks; constant source-model anatomy",
+      "method": "Reviewed complete native source/actual opaque boot support, constant physical source unit and authored root; unchanged gait timing, no body/face fitting.",
       "sourceSha256": {
-        "art/locomotion2203/kael.webp": "6a38ddf3807357d17ecda01c55211301ec61d980bde4a91b7f7a819c0757c576"
+        "art/locomotion2203/kael.webp": "e41362b90ca26df22aa7d114b74417b61f1662182d283a47054aab47f1dc6bbc"
       }
     },
     {
       "id": "kael/run",
       "frames": 8,
-      "method": "actual pixel hip and foot landmarks; constant source-model anatomy",
+      "method": "Reviewed complete native source/actual opaque boot support, constant physical source unit and authored root; unchanged gait timing, no body/face fitting.",
       "sourceSha256": {
-        "art/locomotion2203/kael.webp": "6a38ddf3807357d17ecda01c55211301ec61d980bde4a91b7f7a819c0757c576"
+        "art/locomotion2203/kael.webp": "e41362b90ca26df22aa7d114b74417b61f1662182d283a47054aab47f1dc6bbc"
       }
     },
     {
       "id": "kael/reaction",
       "frames": 4,
-      "method": "actual pixel hip and foot landmarks; constant source-model anatomy",
+      "method": "Reviewed complete native source/actual opaque boot support, constant physical source unit and authored root; unchanged gait timing, no body/face fitting.",
       "sourceSha256": {
-        "art/anatomy2206/kael-movement.webp": "1719133b06a3339cee77cbabf253ad60f3a46f9587c0a9b1fcf10455961ca991"
+        "art/anatomy2206/kael-movement.webp": "2dbcb223c5806ababeab3bfc7f186f355ef3d97c5fc48f21dfc81bc4c2a29874"
       }
     },
     {
@@ -1055,25 +1055,25 @@
     {
       "id": "kael-aurora/walk",
       "frames": 8,
-      "method": "actual pixel hip and foot landmarks; constant source-model anatomy",
+      "method": "Reviewed complete native source/actual opaque boot support, constant physical source unit and authored root; unchanged gait timing, no body/face fitting.",
       "sourceSha256": {
-        "art/locomotion2203/kael-aurora.webp": "1f6a759ac3776cc382bd698e32ecc59e6e889cb5eb5398309d3cf420209eb9b9"
+        "art/locomotion2203/kael-aurora.webp": "e38fe63dc99b966718de4b497abbb67e9d37dfc20c8eee6b03077c31b9c5c837"
       }
     },
     {
       "id": "kael-aurora/run",
       "frames": 8,
-      "method": "actual pixel hip and foot landmarks; constant source-model anatomy",
+      "method": "Reviewed complete native source/actual opaque boot support, constant physical source unit and authored root; unchanged gait timing, no body/face fitting.",
       "sourceSha256": {
-        "art/locomotion2203/kael-aurora.webp": "1f6a759ac3776cc382bd698e32ecc59e6e889cb5eb5398309d3cf420209eb9b9"
+        "art/locomotion2203/kael-aurora.webp": "e38fe63dc99b966718de4b497abbb67e9d37dfc20c8eee6b03077c31b9c5c837"
       }
     },
     {
       "id": "kael-aurora/reaction",
       "frames": 4,
-      "method": "actual pixel hip and foot landmarks; constant source-model anatomy",
+      "method": "Reviewed complete native source/actual opaque boot support, constant physical source unit and authored root; unchanged gait timing, no body/face fitting.",
       "sourceSha256": {
-        "art/premium/kael-aurora-movement.webp": "8f8a73b3da6d4e2971778506a0f1cba45671aa5cb1748492cccae6eab1ac259f"
+        "art/premium/kael-aurora-movement.webp": "b4fc4604d60383bb2a78782d6ceaeb074af1c4c3813d57f66e6c6663576df1e9"
       }
     },
     {

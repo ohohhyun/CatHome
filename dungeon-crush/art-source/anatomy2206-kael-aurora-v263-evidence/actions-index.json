@@ -1,0 +1,251 @@
+{
+  "viewed": true,
+  "scope": "Current V247 actual WebP banks and normal engine input. Native scene crops only; no source resize.",
+  "rows": [
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/cast-1.png",
+      "sha256": "9c7d189da7f58c27ed7dd048a4bd425b717ba0da88c16ec47eb2fa3b55aa4564",
+      "page": 0
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/cast-3.png",
+      "sha256": "a089311e71c5a3767d89c53a5988a5b8671a30dcb7045510b27bbef5798dd43b",
+      "page": 0
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/cast-4.png",
+      "sha256": "618f2a96ac84e215425b423e3373d55b083730e1730bb881016fd27b5f02acdd",
+      "page": 0
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/cast-5.png",
+      "sha256": "c1565536b29a9148ac2e4e43c09a74a29a0a746ab808d5f7a6ac6b43bcebdfa3",
+      "page": 0
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/cast-6.png",
+      "sha256": "ccec1d9ef028ac7c8fc27598e6d414fb320ed3d90c663fed96046ff2513b9f0b",
+      "page": 0
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/cast-7.png",
+      "sha256": "59dc63a36a7e5bfc4363bdf9152a64e95252aa55e4e611491361176b9757329c",
+      "page": 0
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo0-0.png",
+      "sha256": "c74c0ab2cefc02cd1478f0fb0b38c9d8ac03450e3a44b273992c282c2e150fe3",
+      "page": 0
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo0-2.png",
+      "sha256": "04c7d05481e7454c10fd84c73d70f13e8b585853717a72618e3420eb0b8b59aa",
+      "page": 0
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo0-3.png",
+      "sha256": "ad85a74da2fbd89be75e62389031257183542a71f6e6962ee1192661dabd5b4b",
+      "page": 1
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo0-4.png",
+      "sha256": "87053acd38333dd5126bc4b0938eb3fcef8ace54e7014f03e2025b35f5817910",
+      "page": 1
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo0-5.png",
+      "sha256": "d1d2d2ebcdef8ff54f35ac62f36805e3cc6448cca32c343186b6271694d27383",
+      "page": 1
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo0-6.png",
+      "sha256": "c9b57fdc933633428aab4c5c5daed2f40169cb78cab9ebb09c2be23fb995c38f",
+      "page": 1
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo0-7.png",
+      "sha256": "5d7f7e0dc84db47cd0b23741ccc9e391b449962e4b8816ae0e5f3856ff24753e",
+      "page": 1
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo1-0.png",
+      "sha256": "49cebe94aa12e5704b7459fdb0ec90e9bbdfe414eb24212823da5f7a8a59066e",
+      "page": 1
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo1-1.png",
+      "sha256": "bdcae18a8419c76711a2cedfb5cef2e21d2abc2542c2c989a31e25122a1d0970",
+      "page": 1
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo1-2.png",
+      "sha256": "f46d7cfe4060784c67ed02c392e101a09c0afd6cdd84959a8df014307ba112be",
+      "page": 1
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo1-3.png",
+      "sha256": "18850c819ca693e4825c15e7ecb93528d176fd642d3ad2c50df7d4e871332191",
+      "page": 2
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo1-4.png",
+      "sha256": "71f372a5714834d11eb6246d47de8c8f53bcdf9ab7f51c67b213c4aa8221b3a5",
+      "page": 2
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo1-5.png",
+      "sha256": "22bfabd28ff9483497e5b99765536e5ac8590e8016385381dd1c09a658cb1af0",
+      "page": 2
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo1-6.png",
+      "sha256": "61f7b954b61c74f1a52d3460f29c5e356a755e08fff3fc4df47e4b03e6b9764e",
+      "page": 2
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo1-7.png",
+      "sha256": "0020a80d0df0df10237c078af445481e03bf2a6ca743436c55ffcfc9cce853a8",
+      "page": 2
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo2-0.png",
+      "sha256": "6035299802ed0748ebb1864984429ea84ec795a01062c138bac44b40d6d11cbd",
+      "page": 2
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo2-1.png",
+      "sha256": "1e683adce9828fa683b8aa1ae3a4f168905e1f41af5dc5ca009e5af9d9a85185",
+      "page": 2
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo2-2.png",
+      "sha256": "d8fa0ebbd702e58460ffd7d8727993a5fd9e4d772f11b3ef8b4a83526f7ba964",
+      "page": 2
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo2-3.png",
+      "sha256": "57ea574b0c5e59e7b9a669526098e9709113078360eb958797b802b34d6affff",
+      "page": 3
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo2-4.png",
+      "sha256": "299cec0495e0ca51ff9bb178ae01a857d3c6a95b0a322cfceabe5f8d03b5ba6b",
+      "page": 3
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo2-5.png",
+      "sha256": "2de09b168fc419bfcc915231ca87c983d6e4733117fb022785ae1d45d3eab35d",
+      "page": 3
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo2-6.png",
+      "sha256": "7cce2f90b53e478d7dc2eb73379e81ad576d52185bdd2c6ad6a8d3bf1f98c33d",
+      "page": 3
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/combo2-7.png",
+      "sha256": "7fca19e746e46aa169795a3bee5b2097436c5baea018df1bb6db2e1c5c5299a7",
+      "page": 3
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/dash-0.png",
+      "sha256": "58b932c606ae771fef70ed0fa2e95d21ad142fe829adb154583a83cebd50b0a1",
+      "page": 3
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/dash-1.png",
+      "sha256": "368c100598b2545b447c4877c03403cfd62bf4a2b487a52b47bec27015f5aa26",
+      "page": 3
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/dash-2.png",
+      "sha256": "47c49d798605651aad7d8bbf7764b04175ecf26ae077299af0a68f38bfd98111",
+      "page": 3
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/dash-3.png",
+      "sha256": "cebe6e8552f77197891640faac48ad02ef2fbf05ac9438ef0aa288399edd7105",
+      "page": 4
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/jump-0.png",
+      "sha256": "8dfa25175fd539cdac3023df34ffb663bf5fbd623fb04af0e195cc0dd6d0bbf8",
+      "page": 4
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/jump-1.png",
+      "sha256": "5333a2591d04756ebc56cde03ca3c7e43551bb54158f55452849082e8a3028b7",
+      "page": 4
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/jump-2.png",
+      "sha256": "9308f0b88dd8dc89c145f78a1ab521b0e448e5d9f2ab78b231864c997bb6aaa6",
+      "page": 4
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/jump-3.png",
+      "sha256": "2d3d5170e9d1508ca5c738022127af9f4e94dfcd58ce85f5ef4bedb55931bdb7",
+      "page": 4
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/reaction-0.png",
+      "sha256": "aa04027a2e95c237dbf3d96e5598ebd849c4349315d94c64c0969d3f272f7b86",
+      "page": 4
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/reaction-1.png",
+      "sha256": "ade85849eaef1cf25f83513b02866d41de97efdcf3d8b438ed5bc47a554a27e5",
+      "page": 4
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/reaction-2.png",
+      "sha256": "9632e4b7a3468e69111a0a6a1d21c57470837767422e4f5b38552e5750d35841",
+      "page": 4
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/reaction-3.png",
+      "sha256": "6f340af632fad160fdfb041e30662fabd79905f473f514eb965fc9ed889e6542",
+      "page": 5
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/reaction-6.png",
+      "sha256": "91fe3ef69c85280e15aec6e7201bb06a3f0686a10e4b7cb0b2f272ba6d2c668e",
+      "page": 5
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/run-0.png",
+      "sha256": "95160c09842dc8255b62d22aed6bbc14880072500c69c26f72a7d0f3fb47498b",
+      "page": 5
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/run-1.png",
+      "sha256": "5ca3c481f238514d3c0ec1de8822be8ec602792527ec7dec4bd4c62754c5e107",
+      "page": 5
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/run-2.png",
+      "sha256": "de1182f3a9b1b1dc0ee64a287dbde953eb91040c33e373d6e7d6e588555e02e1",
+      "page": 5
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/run-3.png",
+      "sha256": "44ae89f7186fc0a7ad37163d31bb06568993ee5e6f51cc7d186836ba1d577b98",
+      "page": 5
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/run-4.png",
+      "sha256": "5cdcff271b99d45d1805a2cc3a2cf4de50b87d8b98aebfb466d202fa42ad42e3",
+      "page": 5
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/run-5.png",
+      "sha256": "140527422e30af18e982038bb08194aec13e0dfe40522dfd4535d29c8656c3b4",
+      "page": 5
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v250-live-actions/walk-5.png",
+      "sha256": "5fd466d0cfd4afd3056a0d7926c4a45485614d09900df094abcc32a19718835d",
+      "page": 6
+    }
+  ]
+}

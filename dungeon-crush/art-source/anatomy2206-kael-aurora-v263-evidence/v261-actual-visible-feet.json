@@ -1,0 +1,681 @@
+{
+  "scope": "Correct16source review foot metadata only. Empty pose-detected feet had projected floor point at hip-centre, not a boot; existing actual Canvas test detected it. Exact sourcebound visible toes/heels and independent support segment now recorded. Runtime source/RGBA/units/pivots/physics unchanged.",
+  "passed": true,
+  "frames": [
+    {
+      "bank": "walk",
+      "index": 0,
+      "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+      "rawIndex": 0,
+      "sourceCellPixelSha256": "4f436849bb4f95ba76274207bffc04e20c13090974a8a7a5cba9099f2425fa03",
+      "previousAutoFeet": [],
+      "actualFeet": [
+        {
+          "side": "near",
+          "confidence": 1,
+          "x": 210.0,
+          "sole": 445
+        },
+        {
+          "side": "far",
+          "confidence": 1,
+          "x": 60.5,
+          "sole": 442
+        },
+        {
+          "side": "support",
+          "x": 204.0,
+          "sole": 446,
+          "confidence": 1
+        }
+      ],
+      "actualSupport": {
+        "x": 204.0,
+        "sole": 446,
+        "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+      },
+      "bodyRootAndDensityUnchanged": true
+    },
+    {
+      "bank": "walk",
+      "index": 1,
+      "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+      "rawIndex": 1,
+      "sourceCellPixelSha256": "56b4ee31790bfc184dffc4587fea8dbb165ad46e58cd010a2110afad2eb8d083",
+      "previousAutoFeet": [
+        {
+          "side": 0,
+          "sole": 428,
+          "x": 50.5,
+          "confidence": 0.816072940826416
+        },
+        {
+          "side": 1,
+          "sole": 446,
+          "x": 145.5734597156398,
+          "confidence": 0.9782370527585348
+        }
+      ],
+      "actualFeet": [
+        {
+          "side": "near",
+          "confidence": 1,
+          "x": 157.0,
+          "sole": 446
+        },
+        {
+          "side": "far",
+          "confidence": 1,
+          "x": 51.5,
+          "sole": 428
+        },
+        {
+          "side": "support",
+          "x": 157.0,
+          "sole": 446,
+          "confidence": 1
+        }
+      ],
+      "actualSupport": {
+        "x": 157.0,
+        "sole": 446,
+        "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+      },
+      "bodyRootAndDensityUnchanged": true
+    },
+    {
+      "bank": "walk",
+      "index": 2,
+      "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+      "rawIndex": 2,
+      "sourceCellPixelSha256": "2fae1fa9f5d51c95a748d384f1f32e003b129d0e3ea5d65e68d99f35da8cf44e",
+      "previousAutoFeet": [
+        {
+          "side": 0,
+          "sole": 425,
+          "x": 167.18867924528303,
+          "confidence": 0.7182725667953491
+        },
+        {
+          "side": 1,
+          "sole": 448,
+          "x": 70.91946308724832,
+          "confidence": 0.9506096839904785
+        }
+      ],
+      "actualFeet": [
+        {
+          "side": "near",
+          "confidence": 1,
+          "x": 77.0,
+          "sole": 448
+        },
+        {
+          "side": "far",
+          "confidence": 1,
+          "x": 164.0,
+          "sole": 425
+        },
+        {
+          "side": "support",
+          "x": 77.0,
+          "sole": 448,
+          "confidence": 1
+        }
+      ],
+      "actualSupport": {
+        "x": 77.0,
+        "sole": 448,
+        "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+      },
+      "bodyRootAndDensityUnchanged": true
+    },
+    {
+      "bank": "walk",
+      "index": 3,
+      "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+      "rawIndex": 3,
+      "sourceCellPixelSha256": "40c044afae18f16923fe1f95dc429c5066908af47d2c79e5048debe63aca6de9",
+      "previousAutoFeet": [
+        {
+          "side": 0,
+          "sole": 455,
+          "x": 202.9298245614035,
+          "confidence": 0.92436416943868
+        },
+        {
+          "side": 1,
+          "sole": 453,
+          "x": 45.714285714285715,
+          "confidence": 0.9042580723762512
+        }
+      ],
+      "actualFeet": [
+        {
+          "side": "near",
+          "confidence": 1,
+          "x": 47.0,
+          "sole": 453
+        },
+        {
+          "side": "far",
+          "confidence": 1,
+          "x": 200.0,
+          "sole": 455
+        },
+        {
+          "side": "support",
+          "x": 200.0,
+          "sole": 455,
+          "confidence": 1
+        }
+      ],
+      "actualSupport": {
+        "x": 200.0,
+        "sole": 455,
+        "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+      },
+      "bodyRootAndDensityUnchanged": true
+    },
+    {
+      "bank": "walk",
+      "index": 4,
+      "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+      "rawIndex": 0,
+      "sourceCellPixelSha256": "339f053ceefcca85d61e9f5f546ea1ffa12a32c51c895ce05871f03bb4ceb927",
+      "previousAutoFeet": [
+        {
+          "side": 0,
+          "sole": 441,
+          "x": 235.4552845528455,
+          "confidence": 0.9043575723965963
+        },
+        {
+          "side": 1,
+          "sole": 441,
+          "x": 45.5,
+          "confidence": 0.918291707833608
+        }
+      ],
+      "actualFeet": [
+        {
+          "side": "near",
+          "confidence": 1,
+          "x": 47.0,
+          "sole": 441
+        },
+        {
+          "side": "far",
+          "confidence": 1,
+          "x": 222.0,
+          "sole": 441
+        },
+        {
+          "side": "support",
+          "x": 47.0,
+          "sole": 441,
+          "confidence": 1
+        }
+      ],
+      "actualSupport": {
+        "x": 47.0,
+        "sole": 441,
+        "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+      },
+      "bodyRootAndDensityUnchanged": true
+    },
+    {
+      "bank": "walk",
+      "index": 5,
+      "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+      "rawIndex": 1,
+      "sourceCellPixelSha256": "e9a4ae05454f3aff24f696f18382f2913fd2338e175825a9c657a4ac05ac544b",
+      "previousAutoFeet": [
+        {
+          "side": 0,
+          "sole": 442,
+          "x": 112.75862068965517,
+          "confidence": 0.8074368238449097
+        },
+        {
+          "side": 1,
+          "sole": 443,
+          "x": 126.58252427184466,
+          "confidence": 0.9585745135943095
+        }
+      ],
+      "actualFeet": [
+        {
+          "side": "near",
+          "confidence": 1,
+          "x": 30.0,
+          "sole": 420
+        },
+        {
+          "side": "far",
+          "confidence": 1,
+          "x": 152.0,
+          "sole": 443
+        },
+        {
+          "side": "support",
+          "x": 152.0,
+          "sole": 443,
+          "confidence": 1
+        }
+      ],
+      "actualSupport": {
+        "x": 152.0,
+        "sole": 443,
+        "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+      },
+      "bodyRootAndDensityUnchanged": true
+    },
+    {
+      "bank": "walk",
+      "index": 6,
+      "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+      "rawIndex": 2,
+      "sourceCellPixelSha256": "e391e05db610b2b465cb93dcf70d29b5f1e97cb951cfd8eca62b5fce684489d5",
+      "previousAutoFeet": [
+        {
+          "side": 0,
+          "sole": 439,
+          "x": 79.83333333333333,
+          "confidence": 0.939977248509725
+        },
+        {
+          "side": 1,
+          "sole": 441,
+          "x": 72.72727272727273,
+          "confidence": 0.981722374757131
+        }
+      ],
+      "actualFeet": [
+        {
+          "side": "near",
+          "confidence": 1,
+          "x": 185.0,
+          "sole": 417
+        },
+        {
+          "side": "far",
+          "confidence": 1,
+          "x": 60.5,
+          "sole": 441
+        },
+        {
+          "side": "support",
+          "x": 60.5,
+          "sole": 441,
+          "confidence": 1
+        }
+      ],
+      "actualSupport": {
+        "x": 60.5,
+        "sole": 441,
+        "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+      },
+      "bodyRootAndDensityUnchanged": true
+    },
+    {
+      "bank": "walk",
+      "index": 7,
+      "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+      "rawIndex": 3,
+      "sourceCellPixelSha256": "8a16c9088d22fdba44b732981c6ec3b803f0f7f9617cb83f2180ca2715579b8c",
+      "previousAutoFeet": [
+        {
+          "side": 0,
+          "sole": 445,
+          "x": 225.11764705882354,
+          "confidence": 0.9577144185702006
+        },
+        {
+          "side": 1,
+          "sole": 440,
+          "x": 37.73170731707317,
+          "confidence": 0.9478693604469299
+        }
+      ],
+      "actualFeet": [
+        {
+          "side": "near",
+          "confidence": 1,
+          "x": 223.5,
+          "sole": 445
+        },
+        {
+          "side": "far",
+          "confidence": 1,
+          "x": 38.5,
+          "sole": 440
+        },
+        {
+          "side": "support",
+          "x": 223.5,
+          "sole": 445,
+          "confidence": 1
+        }
+      ],
+      "actualSupport": {
+        "x": 223.5,
+        "sole": 445,
+        "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+      },
+      "bodyRootAndDensityUnchanged": true
+    },
+    {
+      "bank": "run",
+      "index": 0,
+      "rawSha256": "77ccebef3bdb2df63d766f6c67f272b0efbf623334c4638aa75cadeb6e0a5721",
+      "rawIndex": 0,
+      "sourceCellPixelSha256": "b76843d1515bddd7d4c049df8f407df7fcd05063181a92ec2d07cfd69fe52aeb",
+      "previousAutoFeet": [
+        {
+          "side": 0,
+          "sole": 421,
+          "x": 45.0,
+          "confidence": 0.9805890520413717
+        },
+        {
+          "side": 1,
+          "sole": 433,
+          "x": 384.4375,
+          "confidence": 0.9878145853678385
+        }
+      ],
+      "actualFeet": [
+        {
+          "side": "near",
+          "confidence": 1,
+          "x": 386.0,
+          "sole": 433
+        },
+        {
+          "side": "far",
+          "confidence": 1,
+          "x": 45.0,
+          "sole": 421
+        },
+        {
+          "side": "support",
+          "x": 386.0,
+          "sole": 433,
+          "confidence": 1
+        }
+      ],
+      "actualSupport": {
+        "x": 386.0,
+        "sole": 433,
+        "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+      },
+      "bodyRootAndDensityUnchanged": true
+    },
+    {
+      "bank": "run",
+      "index": 1,
+      "rawSha256": "77ccebef3bdb2df63d766f6c67f272b0efbf623334c4638aa75cadeb6e0a5721",
+      "rawIndex": 1,
+      "sourceCellPixelSha256": "1ebb2f364ba020bbeab73f0b8b7f3c3780c144dbaeb1042e0cbf80c1cce700e6",
+      "previousAutoFeet": [],
+      "actualFeet": [
+        {
+          "side": "near",
+          "confidence": 1,
+          "x": 281.5,
+          "sole": 429
+        },
+        {
+          "side": "far",
+          "confidence": 1,
+          "x": 93.5,
+          "sole": 326
+        },
+        {
+          "side": "support",
+          "x": 281.5,
+          "sole": 429,
+          "confidence": 1
+        }
+      ],
+      "actualSupport": {
+        "x": 281.5,
+        "sole": 429,
+        "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+      },
+      "bodyRootAndDensityUnchanged": true
+    },
+    {
+      "bank": "run",
+      "index": 2,
+      "rawSha256": "77ccebef3bdb2df63d766f6c67f272b0efbf623334c4638aa75cadeb6e0a5721",
+      "rawIndex": 2,
+      "sourceCellPixelSha256": "15150ffdfd82447b013c65c39900963e73afbcb457161602dc674f90b213aa0f",
+      "previousAutoFeet": [
+        {
+          "side": 0,
+          "sole": 360,
+          "x": 290.7317073170732,
+          "confidence": 0.9835145672162374
+        },
+        {
+          "side": 1,
+          "sole": 349,
+          "x": 123.86666666666666,
+          "confidence": 0.9949305057525635
+        }
+      ],
+      "actualFeet": [
+        {
+          "side": "near",
+          "confidence": 1,
+          "x": 59.5,
+          "sole": 412
+        },
+        {
+          "side": "far",
+          "confidence": 1,
+          "x": 293.0,
+          "sole": 360
+        },
+        {
+          "side": "support",
+          "x": 59.5,
+          "sole": 412,
+          "confidence": 1
+        }
+      ],
+      "actualSupport": {
+        "x": 59.5,
+        "sole": 412,
+        "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+      },
+      "bodyRootAndDensityUnchanged": true
+    },
+    {
+      "bank": "run",
+      "index": 3,
+      "rawSha256": "77ccebef3bdb2df63d766f6c67f272b0efbf623334c4638aa75cadeb6e0a5721",
+      "rawIndex": 3,
+      "sourceCellPixelSha256": "b514118edadb1cb6e7bfeb14e987be9055e1a3e4ce8a45a896c484b22f080b9c",
+      "previousAutoFeet": [],
+      "actualFeet": [
+        {
+          "side": "near",
+          "confidence": 1,
+          "x": 100.0,
+          "sole": 334
+        },
+        {
+          "side": "far",
+          "confidence": 1,
+          "x": 396.0,
+          "sole": 434
+        },
+        {
+          "side": "support",
+          "x": 396.0,
+          "sole": 434,
+          "confidence": 1
+        }
+      ],
+      "actualSupport": {
+        "x": 396.0,
+        "sole": 434,
+        "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+      },
+      "bodyRootAndDensityUnchanged": true
+    },
+    {
+      "bank": "run",
+      "index": 4,
+      "rawSha256": "160b834b9ee097de564d289935afbab33535c85a5870db86af8fb74734fc3f0f",
+      "rawIndex": 0,
+      "sourceCellPixelSha256": "fce1ebe9d8110abf90b80d6f61b8cdaf461fd894e463c2b9178e420bd9c5b46d",
+      "previousAutoFeet": [],
+      "actualFeet": [
+        {
+          "side": "near",
+          "confidence": 1,
+          "x": 42.0,
+          "sole": 412
+        },
+        {
+          "side": "far",
+          "confidence": 1,
+          "x": 394.5,
+          "sole": 437
+        },
+        {
+          "side": "support",
+          "x": 394.5,
+          "sole": 437,
+          "confidence": 1
+        }
+      ],
+      "actualSupport": {
+        "x": 394.5,
+        "sole": 437,
+        "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+      },
+      "bodyRootAndDensityUnchanged": true
+    },
+    {
+      "bank": "run",
+      "index": 5,
+      "rawSha256": "160b834b9ee097de564d289935afbab33535c85a5870db86af8fb74734fc3f0f",
+      "rawIndex": 1,
+      "sourceCellPixelSha256": "df44458a3086bc63a6747266381321f700d6fd881c47366728bb759701ab34af",
+      "previousAutoFeet": [],
+      "actualFeet": [
+        {
+          "side": "near",
+          "confidence": 1,
+          "x": 97.5,
+          "sole": 338
+        },
+        {
+          "side": "far",
+          "confidence": 1,
+          "x": 291.0,
+          "sole": 446
+        },
+        {
+          "side": "support",
+          "x": 291.0,
+          "sole": 446,
+          "confidence": 1
+        }
+      ],
+      "actualSupport": {
+        "x": 291.0,
+        "sole": 446,
+        "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+      },
+      "bodyRootAndDensityUnchanged": true
+    },
+    {
+      "bank": "run",
+      "index": 6,
+      "rawSha256": "160b834b9ee097de564d289935afbab33535c85a5870db86af8fb74734fc3f0f",
+      "rawIndex": 2,
+      "sourceCellPixelSha256": "5189f8825e481beb07b5e866da6d205b48884dcb59fa234bb6010f51457f01c4",
+      "previousAutoFeet": [
+        {
+          "side": 0,
+          "sole": 366,
+          "x": 301.8409090909091,
+          "confidence": 0.8977520863215128
+        },
+        {
+          "side": 1,
+          "sole": 366,
+          "x": 301.8409090909091,
+          "confidence": 0.9449114402135214
+        }
+      ],
+      "actualFeet": [
+        {
+          "side": "near",
+          "confidence": 1,
+          "x": 302.5,
+          "sole": 366
+        },
+        {
+          "side": "far",
+          "confidence": 1,
+          "x": 70.0,
+          "sole": 443
+        },
+        {
+          "side": "support",
+          "x": 70.0,
+          "sole": 443,
+          "confidence": 1
+        }
+      ],
+      "actualSupport": {
+        "x": 70.0,
+        "sole": 443,
+        "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+      },
+      "bodyRootAndDensityUnchanged": true
+    },
+    {
+      "bank": "run",
+      "index": 7,
+      "rawSha256": "160b834b9ee097de564d289935afbab33535c85a5870db86af8fb74734fc3f0f",
+      "rawIndex": 3,
+      "sourceCellPixelSha256": "bde8e8e8f50342ec32f11dd88979d4bfd25c0fa868e800e4ffd1735c3e89c9b8",
+      "previousAutoFeet": [],
+      "actualFeet": [
+        {
+          "side": "near",
+          "confidence": 1,
+          "x": 392.0,
+          "sole": 449
+        },
+        {
+          "side": "far",
+          "confidence": 1,
+          "x": 116.0,
+          "sole": 374
+        },
+        {
+          "side": "support",
+          "x": 392.0,
+          "sole": 449,
+          "confidence": 1
+        }
+      ],
+      "actualSupport": {
+        "x": 392.0,
+        "sole": 449,
+        "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+      },
+      "bodyRootAndDensityUnchanged": true
+    }
+  ],
+  "runtimeBanksSha256Unchanged": "1d46f9ba2066acd8dfde65d9dd11d1423772408aa35b724b96415e76c49367ad"
+}

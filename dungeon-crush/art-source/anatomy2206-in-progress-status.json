@@ -1,9 +1,9 @@
 {
   "version": "2.20.6",
   "releaseApproved": false,
-  "runtimeAssetsUpdatedByThisCheckpoint": false,
+  "runtimeAssetsUpdatedByThisCheckpoint": true,
   "sourceSnapshot": "f9eb54715b4f968decb6693a6d82d40ae9b04484",
-  "purpose": "Source candidates plus explicitly scoped basicKael68-pose acceptance; complete game anatomy/release remains unapproved.",
+  "purpose": "Scoped basicKael68 and paidKaelAurora64 integration; remaining roster anatomy and release unapproved.",
   "sourceRecords": [
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/aria-abyss-reaction-v38-matte.json",
@@ -1286,6 +1286,16 @@
       "preferred": 1173
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-dash-native-v238.json",
+      "id": "kael-aurora-dash-native-v238",
+      "kind": "movement-part",
+      "rawSha256": "d8e3851fc69f232b0d8b6086bb837ef5a287239fcae78d194ff9f06488b96d5a",
+      "rawBytes": 2101441,
+      "approved": false,
+      "rejected": false,
+      "preferred": 1238
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-jump-native-v174.json",
       "id": "kael-aurora-jump-native-v174",
       "kind": "movement-part",
@@ -1326,6 +1336,26 @@
       "preferred": 1187
     },
     {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-jump-native-v237.json",
+      "id": "kael-aurora-jump-native-v237",
+      "kind": "movement-part",
+      "rawSha256": "24a9f2a75c14d55010c912c39b4d4ca8fb4b070131c0d70679a8abc2b1d09e7a",
+      "rawBytes": 2367840,
+      "approved": false,
+      "rejected": true,
+      "preferred": 1237
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-jump-native-v241.json",
+      "id": "kael-aurora-jump-native-v241",
+      "kind": "movement-part",
+      "rawSha256": "5df38a9d98c0a8106cf538ca2fd8625bd78ddbd44b6941d3e6b785dd63b03771",
+      "rawBytes": 2185083,
+      "approved": false,
+      "rejected": false,
+      "preferred": 1241
+    },
+    {
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-reaction-native-v172.json",
       "id": "kael-aurora-reaction-native-v172",
       "kind": "movement-part",
@@ -1354,6 +1384,26 @@
       "approved": false,
       "rejected": null,
       "preferred": 130
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-first-head-native-v232.json",
+      "id": "kael-aurora-run-first-head-native-v232",
+      "kind": "locomotion-part",
+      "rawSha256": "7a341ce8c602f8d9ad54ca35eacc5a72fd87ee5a91f5078cd59af466c52528ad",
+      "rawBytes": 2126227,
+      "approved": false,
+      "rejected": true,
+      "preferred": 1232
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-first-head-native-v234.json",
+      "id": "kael-aurora-run-first-head-native-v234",
+      "kind": "locomotion-part",
+      "rawSha256": "77ccebef3bdb2df63d766f6c67f272b0efbf623334c4638aa75cadeb6e0a5721",
+      "rawBytes": 2117182,
+      "approved": false,
+      "rejected": false,
+      "preferred": 1234
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-first-native-v177.json",
@@ -1444,6 +1494,36 @@
       "approved": false,
       "rejected": false,
       "preferred": 1197
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-native-v236.json",
+      "id": "kael-aurora-run-opposite-native-v236",
+      "kind": "locomotion-part",
+      "rawSha256": "99e1f2f470526e247b0e865ce6ce400fc03abfacffbbf6c637f372973556eeef",
+      "rawBytes": 2183416,
+      "approved": false,
+      "rejected": true,
+      "preferred": 1236
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-native-v239.json",
+      "id": "kael-aurora-run-opposite-native-v239",
+      "kind": "locomotion-part",
+      "rawSha256": "553c05d0e92b5eb1935e52b3dcc1fc4f690d73da3b716be34fbdc3d93d0701e5",
+      "rawBytes": 2181334,
+      "approved": false,
+      "rejected": true,
+      "preferred": 1239
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-native-v240.json",
+      "id": "kael-aurora-run-opposite-native-v240",
+      "kind": "locomotion-part",
+      "rawSha256": "160b834b9ee097de564d289935afbab33535c85a5870db86af8fb74734fc3f0f",
+      "rawBytes": 2111016,
+      "approved": false,
+      "rejected": false,
+      "preferred": 1240
     },
     {
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-aurora-run-opposite-v110.json",
@@ -11143,9 +11223,8 @@
     }
   },
   "pending": [
-    "V218KaelAurora64source candidate: natural low-knee walk and coherent16limb identities verified with237actualinputs/304sources, scoped rendering+realcontrols. Still unapproved:34new/48oldcanonical headflags,13missingwaistanchors and actionendpoint X offsets, formalroots/all-state/fourplayers/integration. Product remainsV157; noAPK.",
-    "BasicKael68 active poses integrated only after scoped native/body/head/weapon/boot/DPR/joystick approval. Other35 source anatomy and all-state transitions remain. Current production next fails KaelAurora combo0 skull1.175; no APK.",
-    "Current P157 exact unchanged other35 roster gait audit has10 failed rows: KaelAurora run2, RinLunar walk2+run2, basicAria run2, ElianAurora run2. Earlier V129 wholecandidate pass is historical and does not describe current runtime.",
+    "Current V263/V266 exact runtime source gate still fails untouched rin/combo2/7 head .9/.7468; remaining34look source anatomy/all-state review unapproved.",
+    "Current 36look actual gait audit has8failedrows: RinLunarwalk2+run2, basicAria run2, ElianAurora run2. CurrentKaelAurora all4pass.",
     "V137 selected BaneNoel slam8 is only private candidate/source-scope approved; whole outfit/otherbanks/style/all-state rendering pending. V131 flight remains; airborne hit art/Rin falling attack/RinNoel sweep pending.",
     "Fullroster anatomy/style/allstates remainunapproved. Kael/Sera/Bane correctedbasic run leglayouts, Bane12headchecks, candidateheadheight andrealstick pass only scopedgates. R/A/E symmetriclimbidentities mustnot be declaredfailed fromraisedfrontknee/rearboot silhouette alone; source-specific tracing remains.",
     "Remaining24paid HD selection cutouts; six total source/pixel/browser-reviewed cutouts are integrated.",
@@ -11155,16 +11234,17 @@
     "Only exact hash-bound fully reviewed motion sources may be integrated. Full74exact-source checks/native54to55/signing/public complete download remain pending.",
     "Physical Wi-Fi2to4, system keyboard/touch/audio and sustained FPS/heat remain outside automated evidence."
   ],
-  "runtimeCharacterArtUpdatedByThisCheckpoint": false,
-  "runtimeChangeScope": "V218 source candidates and source-bound limb tests only; no runtime changes. Runtime still V157basicKael68 and6priorHDselection, V131physics/LAN13. Other35look banks preserved. NoAPK/tag/release.",
-  "updatedAt": "2026-12-05T15:32:29.316230+00:00",
+  "runtimeCharacterArtUpdatedByThisCheckpoint": true,
+  "runtimeChangeScope": "KaelAurora64 source PNGs, exact tested WebPs and banks only. Other35runtime banks unchanged; inherited basicKael stale provenance hashes corrected. No APK/tag/release.",
+  "updatedAt": "2026-12-06T02:48:34.242632+00:00",
   "latestSourceCandidates": {
-    "records": 304,
-    "uniqueOriginals": 301,
-    "rejectedRecords": 73,
+    "records": 312,
+    "uniqueOriginals": 309,
+    "rejectedRecords": 77,
+    "actualInputs": 251,
     "allApproved": false,
     "originalsAndActualInputsRehashed": true,
-    "scope": "All generator records including rejected/superseded trials. Only source parts explicitly listed in V157 basicKael approval are accepted."
+    "scope": "Only exact source parts in V157 basicKael and V263 KaelAurora approval are accepted; remaining roster/source candidates and release unapproved."
   },
   "knownRejectedPackingSources": [
     {
@@ -11183,6 +11263,19 @@
       "metadata": "art-source/anatomy2206-in-progress-v11/kael-locomotion-run-v23-gait.json"
     }
   ],
-  "runtimeGameplayArtUpdatedByThisCheckpoint": false,
-  "remainingPlanSummaryScope": "Historical candidate diagnostic counts; not a fresh whole-roster current runtime pass."
+  "runtimeGameplayArtUpdatedByThisCheckpoint": true,
+  "remainingPlanSummaryScope": "Historical candidate diagnostic counts; not a fresh whole-roster current runtime pass.",
+  "latestKaelAuroraV263": {
+    "reportFile": "art-source/anatomy2206-kael-aurora-source-approval-v263.json",
+    "productionIntegrated": true,
+    "approvedSelectedSourceParts": true,
+    "releaseApproved": false,
+    "poses": 64,
+    "actualDraws": 512,
+    "normalActionSamples": 196,
+    "runSamples": 362,
+    "all36GaitPassed": false,
+    "remainingGaitFailureRows": 8,
+    "wholeAnatomyGatePassed": false
+  }
 }

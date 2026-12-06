@@ -1190,131 +1190,131 @@
       "cls": 0,
       "base": "kael",
       "banks": {
-        "walk": {
-          "src": "art/locomotion2203/kael-aurora.webp",
-          "sha256": "1f6a759ac3776cc382bd698e32ecc59e6e889cb5eb5398309d3cf420209eb9b9",
-          "frame": 0,
-          "rect": [
-            0,
-            0,
-            290,
-            411
-          ],
-          "eyeY": 69.04088592529297,
-          "soleY": 400,
-          "reference": 397.412755
-        },
-        "run": {
-          "src": "art/locomotion2203/kael-aurora.webp",
-          "sha256": "1f6a759ac3776cc382bd698e32ecc59e6e889cb5eb5398309d3cf420209eb9b9",
-          "frame": 0,
-          "rect": [
-            0,
-            824,
-            257,
-            343
-          ],
-          "eyeY": 63.04682159423828,
-          "soleY": 331,
-          "reference": 303.130191
-        },
         "reaction": {
           "src": "art/premium/kael-aurora-movement.webp",
-          "sha256": "8f8a73b3da6d4e2971778506a0f1cba45671aa5cb1748492cccae6eab1ac259f",
+          "sha256": "b4fc4604d60383bb2a78782d6ceaeb074af1c4c3813d57f66e6c6663576df1e9",
           "frame": 0,
           "rect": [
             0,
-            556,
-            191,
-            268
+            936,
+            260,
+            463
           ],
-          "eyeY": 46.585985819498696,
-          "soleY": 256,
-          "reference": 251.225412
+          "eyeY": 86.97492599487305,
+          "soleY": 451,
+          "reference": 436.705966
         },
         "jump": {
           "src": "art/premium/kael-aurora-movement.webp",
-          "sha256": "8f8a73b3da6d4e2971778506a0f1cba45671aa5cb1748492cccae6eab1ac259f",
+          "sha256": "b4fc4604d60383bb2a78782d6ceaeb074af1c4c3813d57f66e6c6663576df1e9",
           "frame": 0,
           "rect": [
             0,
-            1112,
-            217,
-            191
+            1872,
+            333,
+            439
           ],
-          "eyeY": 53.469365437825516,
-          "soleY": 179,
-          "reference": 251.225412
+          "eyeY": 111.24203109741211,
+          "soleY": 428,
+          "reference": 477.176107
         },
         "dash": {
           "src": "art/premium/kael-aurora-movement.webp",
-          "sha256": "8f8a73b3da6d4e2971778506a0f1cba45671aa5cb1748492cccae6eab1ac259f",
+          "sha256": "b4fc4604d60383bb2a78782d6ceaeb074af1c4c3813d57f66e6c6663576df1e9",
           "frame": 0,
           "rect": [
             0,
-            1390,
-            258,
-            225
+            2340,
+            392,
+            382
           ],
-          "eyeY": 54.815582275390625,
-          "soleY": 213,
-          "reference": 263.786683
+          "eyeY": 101.29297256469727,
+          "soleY": 371,
+          "reference": 459.227506
+        },
+        "walk": {
+          "src": "art/locomotion2203/kael-aurora.webp",
+          "sha256": "e38fe63dc99b966718de4b497abbb67e9d37dfc20c8eee6b03077c31b9c5c837",
+          "frame": 0,
+          "rect": [
+            0,
+            0,
+            273,
+            457
+          ],
+          "eyeY": 91.20340728759766,
+          "soleY": 446,
+          "reference": 445.744211
+        },
+        "run": {
+          "src": "art/locomotion2203/kael-aurora.webp",
+          "sha256": "e38fe63dc99b966718de4b497abbb67e9d37dfc20c8eee6b03077c31b9c5c837",
+          "frame": 0,
+          "rect": [
+            0,
+            932,
+            449,
+            445
+          ],
+          "eyeY": 115.51705169677734,
+          "soleY": 433,
+          "reference": 440.873987
         },
         "combo0": {
           "src": "art/premium/kael-aurora-combat.webp",
-          "sha256": "37f5b07e40d51fabca8b6cce8f34bd8d755be05a2c63a7c2db34045674dcaba3",
+          "sha256": "1a28fed8a7ebf390763b88ed305c7ca8d884d59e3c6fbce1cd89b2018e098847",
           "frame": 7,
           "rect": [
-            633,
-            197,
-            146,
-            187
+            1203,
+            485,
+            263,
+            461
           ],
-          "eyeY": 36.684201558430985,
-          "soleY": 176,
-          "reference": 163.600335
+          "eyeY": 82.7337532043457,
+          "soleY": 449,
+          "reference": 439.394609
         },
         "combo1": {
           "src": "art/premium/kael-aurora-combat.webp",
-          "sha256": "37f5b07e40d51fabca8b6cce8f34bd8d755be05a2c63a7c2db34045674dcaba3",
+          "sha256": "1a28fed8a7ebf390763b88ed305c7ca8d884d59e3c6fbce1cd89b2018e098847",
           "frame": 7,
           "rect": [
-            633,
-            591,
-            145,
-            188
+            1203,
+            1455,
+            269,
+            462
           ],
-          "eyeY": 37.213410695393875,
-          "soleY": 176,
-          "reference": 164.891811
+          "eyeY": 90.39200592041016,
+          "soleY": 451,
+          "reference": 432.606635
         },
         "combo2": {
           "src": "art/premium/kael-aurora-combat.webp",
-          "sha256": "37f5b07e40d51fabca8b6cce8f34bd8d755be05a2c63a7c2db34045674dcaba3",
+          "sha256": "1a28fed8a7ebf390763b88ed305c7ca8d884d59e3c6fbce1cd89b2018e098847",
           "frame": 7,
           "rect": [
-            633,
-            985,
-            146,
-            187
+            1203,
+            2425,
+            257,
+            447
           ],
-          "eyeY": 37.0971082051595,
-          "soleY": 175,
-          "reference": 165.017913
+          "eyeY": 97.47775650024414,
+          "soleY": 436,
+          "reference": 410.339996
         },
         "cast": {
           "src": "art/premium/kael-aurora-combat.webp",
-          "sha256": "37f5b07e40d51fabca8b6cce8f34bd8d755be05a2c63a7c2db34045674dcaba3",
+          "sha256": "1a28fed8a7ebf390763b88ed305c7ca8d884d59e3c6fbce1cd89b2018e098847",
           "frame": 7,
           "rect": [
-            633,
-            1379,
-            146,
-            188
+            1203,
+            3395,
+            265,
+            472
           ],
-          "eyeY": 38.51013056437174,
-          "soleY": 176,
-          "reference": 161.510736
+          "eyeY": 91.99856948852539,
+          "soleY": 461,
+          "reference": 442.111987
         }
       }
     },

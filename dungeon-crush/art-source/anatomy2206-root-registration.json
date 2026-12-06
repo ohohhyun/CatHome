@@ -1,7 +1,8 @@
 {
   "version": 3,
   "reviewedNonLocomotionLooks": [
-    "kael"
+    "kael",
+    "kael-aurora"
   ],
   "method": "Only basic Kael roots changed by this checkpoint; all35 other look source roots and reviewed registration evidence preserved.",
   "banks": [
@@ -338,118 +339,6 @@
           "eyeX": 13.026299980292851,
           "eyeY": -204.54219902207217,
           "supportY": -3.7981372054551614
-        }
-      ]
-    },
-    {
-      "id": "kael-aurora",
-      "bank": "walk",
-      "contactHeightDifference": 0.40864770355039104,
-      "eyeVerticalRange": 1.6323721407571554,
-      "points": [
-        {
-          "frame": 0,
-          "eyeX": 13.414913544986755,
-          "eyeY": -216.52392525605734,
-          "supportY": 0.0
-        },
-        {
-          "frame": 1,
-          "eyeX": 13.414909647708406,
-          "eyeY": -215.94574993751272,
-          "supportY": 0.0
-        },
-        {
-          "frame": 2,
-          "eyeX": 13.414951814982322,
-          "eyeY": -215.83747418117477,
-          "supportY": 0.0
-        },
-        {
-          "frame": 3,
-          "eyeX": 13.414905990016845,
-          "eyeY": -216.99540958500998,
-          "supportY": 0.0
-        },
-        {
-          "frame": 4,
-          "eyeX": 13.414907587262052,
-          "eyeY": -216.93257295960774,
-          "supportY": 0.0
-        },
-        {
-          "frame": 5,
-          "eyeX": 13.414953843483753,
-          "eyeY": -217.30938556928126,
-          "supportY": 0.0
-        },
-        {
-          "frame": 6,
-          "eyeX": 13.41491269046056,
-          "eyeY": -216.81151425008403,
-          "supportY": 0.0
-        },
-        {
-          "frame": 7,
-          "eyeX": 13.41493029210293,
-          "eyeY": -217.46984632193193,
-          "supportY": 0.0
-        }
-      ]
-    },
-    {
-      "id": "kael-aurora",
-      "bank": "run",
-      "contactHeightDifference": 7.07276467179534,
-      "eyeVerticalRange": 8.377024989701482,
-      "points": [
-        {
-          "frame": 0,
-          "eyeX": 13.414915832972603,
-          "eyeY": -229.82806877688418,
-          "supportY": 0.0
-        },
-        {
-          "frame": 1,
-          "eyeX": 13.414958404730688,
-          "eyeY": -233.20385122156264,
-          "supportY": -2.250392802345432
-        },
-        {
-          "frame": 2,
-          "eyeX": 13.414943809297647,
-          "eyeY": -238.0444173976705,
-          "supportY": -30.562867952667876
-        },
-        {
-          "frame": 3,
-          "eyeX": 13.41489408989566,
-          "eyeY": -238.20503423313355,
-          "supportY": -17.117549337076774
-        },
-        {
-          "frame": 4,
-          "eyeX": 13.414923238881016,
-          "eyeY": -236.90083344867952,
-          "supportY": 0.0
-        },
-        {
-          "frame": 5,
-          "eyeX": 13.414952541429026,
-          "eyeY": -238.20509376658566,
-          "supportY": -7.239476849074404
-        },
-        {
-          "frame": 6,
-          "eyeX": 13.414944514289882,
-          "eyeY": -238.04446982535939,
-          "supportY": -37.263526812477735
-        },
-        {
-          "frame": 7,
-          "eyeX": 13.414909187897415,
-          "eyeY": -233.2038509667882,
-          "supportY": -28.10216287562064
         }
       ]
     },
@@ -4113,6 +4002,2075 @@
       "sourceStandingLegSpans": {
         "f09fd522d15189e5d425b1943181842ae791b8783695910b0f8f1842926a5de9": 257.6722850725055
       }
+    },
+    {
+      "id": "kael-aurora",
+      "bank": "walk",
+      "contactHeightDifference": 0.0,
+      "eyeVerticalRange": 7.267002126854322,
+      "points": [
+        {
+          "frame": 0,
+          "eyeX": -2.5717742679632036,
+          "eyeY": -206.95078439330445,
+          "supportY": 0.0
+        },
+        {
+          "frame": 1,
+          "eyeX": -2.5717629111003735,
+          "eyeY": -206.59664786121604,
+          "supportY": 0.0
+        },
+        {
+          "frame": 2,
+          "eyeX": -2.5717618928988846,
+          "eyeY": -207.50271813620157,
+          "supportY": 0.0
+        },
+        {
+          "frame": 3,
+          "eyeX": -2.571804308467438,
+          "eyeY": -212.22715304559492,
+          "supportY": 0.0
+        },
+        {
+          "frame": 4,
+          "eyeX": -2.571752381668593,
+          "eyeY": -204.9601509187406,
+          "supportY": 0.0
+        },
+        {
+          "frame": 5,
+          "eyeX": -2.571767148696421,
+          "eyeY": -206.4448306293118,
+          "supportY": 0.0
+        },
+        {
+          "frame": 6,
+          "eyeX": -2.571788466940754,
+          "eyeY": -205.40621365960794,
+          "supportY": 0.0
+        },
+        {
+          "frame": 7,
+          "eyeX": -2.5717522816500242,
+          "eyeY": -206.5488410146067,
+          "supportY": 0.0
+        }
+      ]
+    },
+    {
+      "id": "kael-aurora",
+      "bank": "run",
+      "contactHeightDifference": 0.0,
+      "eyeVerticalRange": 7.189819714034485,
+      "points": [
+        {
+          "frame": 0,
+          "eyeX": -2.5717916480240355,
+          "eyeY": -187.23165574030088,
+          "supportY": 0.0
+        },
+        {
+          "frame": 1,
+          "eyeX": -2.5717707278863053,
+          "eyeY": -188.91558307210738,
+          "supportY": -3.825510349287186
+        },
+        {
+          "frame": 2,
+          "eyeX": -2.5717733627006067,
+          "eyeY": -189.6716381420145,
+          "supportY": -13.087104637906425
+        },
+        {
+          "frame": 3,
+          "eyeX": -2.571779913741674,
+          "eyeY": -188.96089211662027,
+          "supportY": 0.0
+        },
+        {
+          "frame": 4,
+          "eyeX": -2.5717630010815204,
+          "eyeY": -182.75163362489815,
+          "supportY": 0.0
+        },
+        {
+          "frame": 5,
+          "eyeX": -2.5717824895138115,
+          "eyeY": -187.76049511177087,
+          "supportY": 0.0
+        },
+        {
+          "frame": 6,
+          "eyeX": -2.5718039464746454,
+          "eyeY": -189.67166029102867,
+          "supportY": -1.1949503525693548
+        },
+        {
+          "frame": 7,
+          "eyeX": -2.5717988423614195,
+          "eyeY": -189.94145333893263,
+          "supportY": 0.0
+        }
+      ]
+    },
+    {
+      "id": "kael-aurora",
+      "bank": "reaction",
+      "method": "Source-front waist axis with one clip translation; three explicitly authored occluded estimates, no measured internal pelvis claim; unchanged fixed source density.",
+      "roots": [
+        {
+          "bank": "reaction",
+          "index": 0,
+          "oldFrame": [
+            0,
+            936,
+            260,
+            463,
+            147.6977,
+            451,
+            436.7059656433827
+          ],
+          "newFrame": [
+            0,
+            936,
+            260,
+            463,
+            147.6977,
+            451,
+            436.7059656433827
+          ],
+          "anchor": {
+            "rawSha256": "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73",
+            "rawIndex": 0,
+            "sourceCellPixelSha256": "e91cdb4b7cfd571f52a7f058d3c7ec13ec0e030ea971a209c4992d41bf0ef688",
+            "width": 260,
+            "height": 463,
+            "xy": [
+              150.5,
+              221
+            ],
+            "type": "Manual visible front-waist ornament/casing axis",
+            "actualSurfaceMeasurement": true,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Exact native4x view: tiny differentlylit emeraldfragment or visible goldfrontcasing; Xaxis on the SAME frontwaist ornament. CoordinateY locates visible surface only, never an asserted hipjoint. Not auto green detection."
+          },
+          "method": "Unchanged exact idle eye axis; no new per-frame scale.",
+          "approved": false
+        },
+        {
+          "bank": "reaction",
+          "index": 1,
+          "oldFrame": [
+            522,
+            936,
+            253,
+            466,
+            142.0678,
+            454,
+            436.7059656433827
+          ],
+          "newFrame": [
+            522,
+            936,
+            253,
+            466,
+            142.0678,
+            454,
+            436.7059656433827
+          ],
+          "anchor": {
+            "rawSha256": "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73",
+            "rawIndex": 1,
+            "sourceCellPixelSha256": "fdf3b6f6f36e6a0d82641dbd2c5672ffa0fb541f0465fd3490b2117be63d5f36",
+            "width": 253,
+            "height": 466,
+            "xy": [
+              142.3181818181818,
+              224.22727272727272
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Unchanged exact idle eye axis; no new per-frame scale.",
+          "approved": false
+        },
+        {
+          "bank": "reaction",
+          "index": 2,
+          "oldFrame": [
+            1044,
+            936,
+            255,
+            467,
+            142.9647,
+            455,
+            436.7059656433827
+          ],
+          "newFrame": [
+            1044,
+            936,
+            255,
+            467,
+            142.9647,
+            455,
+            436.7059656433827
+          ],
+          "anchor": {
+            "rawSha256": "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73",
+            "rawIndex": 2,
+            "sourceCellPixelSha256": "c246af6eb3756ef39e2c3cd65b21fd4e23934d66ef290ea3f03e2e800c0babfc",
+            "width": 255,
+            "height": 467,
+            "xy": [
+              142.71428571428572,
+              223.04761904761904
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Unchanged exact idle eye axis; no new per-frame scale.",
+          "approved": false
+        },
+        {
+          "bank": "reaction",
+          "index": 3,
+          "oldFrame": [
+            1566,
+            936,
+            258,
+            460,
+            145.0617,
+            448,
+            436.7059656433827
+          ],
+          "newFrame": [
+            1566,
+            936,
+            258,
+            460,
+            145.0617,
+            448,
+            436.7059656433827
+          ],
+          "anchor": {
+            "rawSha256": "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73",
+            "rawIndex": 3,
+            "sourceCellPixelSha256": "ade66d9dbd0ebcd42d20d0a4ee8914a112837c2746d4799f120757aef2d0fc52",
+            "width": 258,
+            "height": 460,
+            "xy": [
+              147.1,
+              218
+            ],
+            "type": "Manual visible front-waist ornament/casing axis",
+            "actualSurfaceMeasurement": true,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Exact native4x view: tiny differentlylit emeraldfragment or visible goldfrontcasing; Xaxis on the SAME frontwaist ornament. CoordinateY locates visible surface only, never an asserted hipjoint. Not auto green detection."
+          },
+          "method": "Unchanged exact idle eye axis; no new per-frame scale.",
+          "approved": false
+        },
+        {
+          "bank": "reaction",
+          "index": 4,
+          "oldFrame": [
+            0,
+            1404,
+            288,
+            448,
+            139.0,
+            437,
+            436.7059656433827
+          ],
+          "newFrame": [
+            0,
+            1404,
+            288,
+            448,
+            164.4831,
+            437,
+            436.7059656433827
+          ],
+          "anchor": {
+            "rawSha256": "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "000033a96d443347bbb1a7092c6644b35b8aaff5312d9f15481ab66ea514b4d5",
+            "width": 288,
+            "height": 448,
+            "xy": [
+              165.62745098039215,
+              223.09803921568627
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "reaction",
+          "index": 5,
+          "oldFrame": [
+            522,
+            1404,
+            288,
+            443,
+            153.0,
+            432,
+            436.7059656433827
+          ],
+          "newFrame": [
+            522,
+            1404,
+            288,
+            443,
+            175.3875,
+            432,
+            436.7059656433827
+          ],
+          "anchor": {
+            "rawSha256": "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73",
+            "rawIndex": 5,
+            "sourceCellPixelSha256": "69fe13fc714f7b1aaf5b46c9287f2dcc89fab9c160e279cc28dce0036111af42",
+            "width": 288,
+            "height": 443,
+            "xy": [
+              176.53191489361703,
+              213.2127659574468
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "reaction",
+          "index": 6,
+          "oldFrame": [
+            1044,
+            1404,
+            355,
+            355,
+            179.0,
+            343,
+            436.7059656433827
+          ],
+          "newFrame": [
+            1044,
+            1404,
+            355,
+            355,
+            168.8556,
+            343,
+            436.7059656433827
+          ],
+          "anchor": {
+            "rawSha256": "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73",
+            "rawIndex": 6,
+            "sourceCellPixelSha256": "f84418df81694f683932f04cd9d2a1466ab105df6a5fd069fd845f44546d337e",
+            "width": 355,
+            "height": 355,
+            "xy": [
+              170,
+              210
+            ],
+            "type": "AUTHORED OCCLUDED horizontalwaistaxis estimate",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Waist ornament occluded by actual hand/weapon. Authored axis at projected waist, uncertainty +/-8nativepixels. NOT a measured/internalpelvis coordinate, not an eye fallback; must pass actual transition and native visual review."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "reaction",
+          "index": 7,
+          "oldFrame": [
+            1566,
+            1404,
+            445,
+            185,
+            222.5,
+            169,
+            436.7059656433827
+          ],
+          "newFrame": [
+            1566,
+            1404,
+            445,
+            185,
+            222.5,
+            169,
+            436.7059656433827
+          ],
+          "anchor": null,
+          "method": "Unchanged explicit prone bboxhorizontalcenter/actualboot169, eyes and waist remain unknown.",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "id": "kael-aurora",
+      "bank": "jump",
+      "method": "Source-front waist axis with one clip translation; three explicitly authored occluded estimates, no measured internal pelvis claim; unchanged fixed source density.",
+      "roots": [
+        {
+          "bank": "jump",
+          "index": 0,
+          "oldFrame": [
+            0,
+            1872,
+            333,
+            439,
+            173.7025,
+            428.0,
+            477.17610665634504
+          ],
+          "newFrame": [
+            0,
+            1872,
+            333,
+            439,
+            173.7025,
+            428.0,
+            477.17610665634504
+          ],
+          "anchor": {
+            "rawSha256": "5df38a9d98c0a8106cf538ca2fd8625bd78ddbd44b6941d3e6b785dd63b03771",
+            "rawIndex": 0,
+            "sourceCellPixelSha256": "9e94e4a5487cb9e31f4c2c05b01812b61f13f8ac3a6d6ffdf93167915db62c31",
+            "width": 333,
+            "height": 439,
+            "xy": [
+              174.12121212121212,
+              260.45454545454544
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "jump",
+          "index": 1,
+          "oldFrame": [
+            522,
+            1872,
+            366,
+            403,
+            186.233,
+            464.8751,
+            477.17610665634504
+          ],
+          "newFrame": [
+            522,
+            1872,
+            366,
+            403,
+            186.233,
+            464.8751,
+            477.17610665634504
+          ],
+          "anchor": {
+            "rawSha256": "5df38a9d98c0a8106cf538ca2fd8625bd78ddbd44b6941d3e6b785dd63b03771",
+            "rawIndex": 1,
+            "sourceCellPixelSha256": "82bdefec31bd6931e7f5a38e15ced4915d9b1f69f97bc9e756037ca332dc952d",
+            "width": 366,
+            "height": 403,
+            "xy": [
+              186.65168539325842,
+              231.38202247191012
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "jump",
+          "index": 2,
+          "oldFrame": [
+            1044,
+            1872,
+            351,
+            468,
+            167.6401,
+            480.7981,
+            477.17610665634504
+          ],
+          "newFrame": [
+            1044,
+            1872,
+            351,
+            468,
+            167.6401,
+            480.7981,
+            477.17610665634504
+          ],
+          "anchor": {
+            "rawSha256": "5df38a9d98c0a8106cf538ca2fd8625bd78ddbd44b6941d3e6b785dd63b03771",
+            "rawIndex": 2,
+            "sourceCellPixelSha256": "f9e9521200765d04544f8871be765589cf36b9185fb38e6f3b6e3dbda5970b0d",
+            "width": 351,
+            "height": 468,
+            "xy": [
+              168.05882352941177,
+              231.27941176470588
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "jump",
+          "index": 3,
+          "oldFrame": [
+            1566,
+            1872,
+            342,
+            437,
+            185.4702,
+            425.0,
+            477.17610665634504
+          ],
+          "newFrame": [
+            1566,
+            1872,
+            342,
+            437,
+            185.4702,
+            425.0,
+            477.17610665634504
+          ],
+          "anchor": {
+            "rawSha256": "5df38a9d98c0a8106cf538ca2fd8625bd78ddbd44b6941d3e6b785dd63b03771",
+            "rawIndex": 3,
+            "sourceCellPixelSha256": "435aa2e360e12cf9435fdd6c38864f37ce105a2a2cbb74c2fad046acb91c509a",
+            "width": 342,
+            "height": 437,
+            "xy": [
+              185.88888888888889,
+              261.5740740740741
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "id": "kael-aurora",
+      "bank": "dash",
+      "method": "Source-front waist axis with one clip translation; three explicitly authored occluded estimates, no measured internal pelvis claim; unchanged fixed source density.",
+      "roots": [
+        {
+          "bank": "dash",
+          "index": 0,
+          "oldFrame": [
+            0,
+            2340,
+            392,
+            382,
+            225.0,
+            371,
+            459.2275063318837
+          ],
+          "newFrame": [
+            0,
+            2340,
+            392,
+            382,
+            277.5767,
+            371,
+            459.2275063318837
+          ],
+          "anchor": {
+            "rawSha256": "d8e3851fc69f232b0d8b6086bb837ef5a287239fcae78d194ff9f06488b96d5a",
+            "rawIndex": 0,
+            "sourceCellPixelSha256": "0ea2d37ea6e4a892c92072e208d80f5cfeebfc79af33f0a57c84a65f6b15a0b8",
+            "width": 392,
+            "height": 382,
+            "xy": [
+              272.9866666666667,
+              206.81333333333333
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "dash",
+          "index": 1,
+          "oldFrame": [
+            522,
+            2340,
+            522,
+            383,
+            314.0,
+            371,
+            459.2275063318837
+          ],
+          "newFrame": [
+            522,
+            2340,
+            522,
+            383,
+            308.0637,
+            371,
+            459.2275063318837
+          ],
+          "anchor": {
+            "rawSha256": "d8e3851fc69f232b0d8b6086bb837ef5a287239fcae78d194ff9f06488b96d5a",
+            "rawIndex": 1,
+            "sourceCellPixelSha256": "8e9b8793fc12726b03b9dbc235dafd950655d384ff57bcf22637e1fb24394999",
+            "width": 522,
+            "height": 383,
+            "xy": [
+              303.4736842105263,
+              207.69473684210527
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "dash",
+          "index": 2,
+          "oldFrame": [
+            1044,
+            2340,
+            404,
+            387,
+            265.0,
+            376,
+            459.2275063318837
+          ],
+          "newFrame": [
+            1044,
+            2340,
+            404,
+            387,
+            298.3476,
+            376,
+            459.2275063318837
+          ],
+          "anchor": {
+            "rawSha256": "d8e3851fc69f232b0d8b6086bb837ef5a287239fcae78d194ff9f06488b96d5a",
+            "rawIndex": 2,
+            "sourceCellPixelSha256": "929ca1cbca8ac3b8d3da82803a6df5f5f570a5450fb8228c6f0522633a6cdb6b",
+            "width": 404,
+            "height": 387,
+            "xy": [
+              293.75757575757575,
+              197.13636363636363
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "dash",
+          "index": 3,
+          "oldFrame": [
+            1566,
+            2340,
+            380,
+            431,
+            145.0,
+            419,
+            459.2275063318837
+          ],
+          "newFrame": [
+            1566,
+            2340,
+            380,
+            431,
+            168.6427,
+            419,
+            459.2275063318837
+          ],
+          "anchor": {
+            "rawSha256": "d8e3851fc69f232b0d8b6086bb837ef5a287239fcae78d194ff9f06488b96d5a",
+            "rawIndex": 3,
+            "sourceCellPixelSha256": "04b6d5d31466fee2e635a0c15a83a63442eb45559770a6e02e05d59582289372",
+            "width": 380,
+            "height": 431,
+            "xy": [
+              164.05263157894737,
+              231.0
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "id": "kael-aurora",
+      "bank": "combo0",
+      "method": "Source-front waist axis with one clip translation; three explicitly authored occluded estimates, no measured internal pelvis claim; unchanged fixed source density.",
+      "roots": [
+        {
+          "bank": "combo0",
+          "index": 0,
+          "oldFrame": [
+            0,
+            0,
+            267,
+            467,
+            137.0,
+            456,
+            439.3946088098892
+          ],
+          "newFrame": [
+            0,
+            0,
+            267,
+            467,
+            152.9952,
+            456,
+            439.3946088098892
+          ],
+          "anchor": {
+            "rawSha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07",
+            "rawIndex": 0,
+            "sourceCellPixelSha256": "32fb9f44c66a30c2012dcf407af33117c8b0398e555d88628483212863c5a580",
+            "width": 267,
+            "height": 467,
+            "xy": [
+              150,
+              221
+            ],
+            "type": "Manual visible front-waist ornament/casing axis",
+            "actualSurfaceMeasurement": true,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Exact native4x view: tiny differentlylit emeraldfragment or visible goldfrontcasing; Xaxis on the SAME frontwaist ornament. CoordinateY locates visible surface only, never an asserted hipjoint. Not auto green detection."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "combo0",
+          "index": 1,
+          "oldFrame": [
+            401,
+            0,
+            299,
+            460,
+            142.0,
+            449,
+            439.3946088098892
+          ],
+          "newFrame": [
+            401,
+            0,
+            299,
+            460,
+            157.3569,
+            449,
+            439.3946088098892
+          ],
+          "anchor": {
+            "rawSha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07",
+            "rawIndex": 1,
+            "sourceCellPixelSha256": "6720b85027ead9bd402625ed3596845547aaa91efde8d0dd894e1165ca768a41",
+            "width": 299,
+            "height": 460,
+            "xy": [
+              154.36170212765958,
+              218.5531914893617
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "combo0",
+          "index": 2,
+          "oldFrame": [
+            802,
+            0,
+            294,
+            460,
+            155.0,
+            448,
+            439.3946088098892
+          ],
+          "newFrame": [
+            802,
+            0,
+            294,
+            460,
+            161.781,
+            448,
+            439.3946088098892
+          ],
+          "anchor": {
+            "rawSha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07",
+            "rawIndex": 2,
+            "sourceCellPixelSha256": "93f92206223138ba0761d4687176a43574238660c9c13a61c395327732202938",
+            "width": 294,
+            "height": 460,
+            "xy": [
+              158.78571428571428,
+              217.92857142857142
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "combo0",
+          "index": 3,
+          "oldFrame": [
+            1203,
+            0,
+            360,
+            460,
+            174.0,
+            448,
+            439.3946088098892
+          ],
+          "newFrame": [
+            1203,
+            0,
+            360,
+            460,
+            170.5259,
+            448,
+            439.3946088098892
+          ],
+          "anchor": {
+            "rawSha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07",
+            "rawIndex": 3,
+            "sourceCellPixelSha256": "1ab76e3fcc9b18bfd376e487289ce13ccca157d6d2e9a651f649cb0eb0077729",
+            "width": 360,
+            "height": 460,
+            "xy": [
+              167.53061224489795,
+              231.12244897959184
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "combo0",
+          "index": 4,
+          "oldFrame": [
+            0,
+            485,
+            401,
+            456,
+            160.0,
+            445,
+            439.3946088098892
+          ],
+          "newFrame": [
+            0,
+            485,
+            401,
+            456,
+            168.7612,
+            445,
+            439.3946088098892
+          ],
+          "anchor": {
+            "rawSha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "1bd96d2df3f7c5e6cac1041723f867d3cf7c81eb87423f62f3b0d90ccd2e977c",
+            "width": 401,
+            "height": 456,
+            "xy": [
+              165.7659574468085,
+              222.9787234042553
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "combo0",
+          "index": 5,
+          "oldFrame": [
+            401,
+            485,
+            381,
+            456,
+            150.0,
+            444,
+            439.3946088098892
+          ],
+          "newFrame": [
+            401,
+            485,
+            381,
+            456,
+            173.7877,
+            444,
+            439.3946088098892
+          ],
+          "anchor": {
+            "rawSha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07",
+            "rawIndex": 5,
+            "sourceCellPixelSha256": "05e8c2fb20b6ceeb7584d3020132e767433f3a78f8cdcdb8348f8fe84a5e5942",
+            "width": 381,
+            "height": 456,
+            "xy": [
+              170.79245283018867,
+              218.67924528301887
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "combo0",
+          "index": 6,
+          "oldFrame": [
+            802,
+            485,
+            291,
+            456,
+            144.0,
+            445,
+            439.3946088098892
+          ],
+          "newFrame": [
+            802,
+            485,
+            291,
+            456,
+            156.9952,
+            445,
+            439.3946088098892
+          ],
+          "anchor": {
+            "rawSha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07",
+            "rawIndex": 6,
+            "sourceCellPixelSha256": "806d7f28b428852dce27dc8d30e8714d4d680bac27ecc6b527c923abb568ec3f",
+            "width": 291,
+            "height": 456,
+            "xy": [
+              154,
+              222
+            ],
+            "type": "Manual visible front-waist ornament/casing axis",
+            "actualSurfaceMeasurement": true,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Exact native4x view: tiny differentlylit emeraldfragment or visible goldfrontcasing; Xaxis on the SAME frontwaist ornament. CoordinateY locates visible surface only, never an asserted hipjoint. Not auto green detection."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "combo0",
+          "index": 7,
+          "oldFrame": [
+            1203,
+            485,
+            263,
+            461,
+            126.0,
+            449,
+            439.3946088098892
+          ],
+          "newFrame": [
+            1203,
+            485,
+            263,
+            461,
+            152.9952,
+            449,
+            439.3946088098892
+          ],
+          "anchor": {
+            "rawSha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07",
+            "rawIndex": 7,
+            "sourceCellPixelSha256": "b66bebe3203f9db7bdfb0a1ce664f8cc62d4e431a1f7c9b59fdfe57fd0625d95",
+            "width": 263,
+            "height": 461,
+            "xy": [
+              150,
+              220
+            ],
+            "type": "Manual visible front-waist ornament/casing axis",
+            "actualSurfaceMeasurement": true,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Exact native4x view: tiny differentlylit emeraldfragment or visible goldfrontcasing; Xaxis on the SAME frontwaist ornament. CoordinateY locates visible surface only, never an asserted hipjoint. Not auto green detection."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "id": "kael-aurora",
+      "bank": "combo1",
+      "method": "Source-front waist axis with one clip translation; three explicitly authored occluded estimates, no measured internal pelvis claim; unchanged fixed source density.",
+      "roots": [
+        {
+          "bank": "combo1",
+          "index": 0,
+          "oldFrame": [
+            0,
+            970,
+            273,
+            468,
+            140.0,
+            456,
+            432.6066348688732
+          ],
+          "newFrame": [
+            0,
+            970,
+            273,
+            468,
+            159.5907,
+            456,
+            432.6066348688732
+          ],
+          "anchor": {
+            "rawSha256": "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e",
+            "rawIndex": 0,
+            "sourceCellPixelSha256": "344a4183b1d90cdd0af70680ecf42d21f21837aa5512c473dbfbb97e434a14be",
+            "width": 273,
+            "height": 468,
+            "xy": [
+              158.88235294117646,
+              228.23529411764707
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "index": 1,
+          "oldFrame": [
+            401,
+            970,
+            305,
+            434,
+            172.0,
+            423,
+            432.6066348688732
+          ],
+          "newFrame": [
+            401,
+            970,
+            305,
+            434,
+            155.7083,
+            423,
+            432.6066348688732
+          ],
+          "anchor": {
+            "rawSha256": "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e",
+            "rawIndex": 1,
+            "sourceCellPixelSha256": "749359e9f3b01476fe4f38776554f3b0d02c1a712390ce204fefb658b95b9b4f",
+            "width": 305,
+            "height": 434,
+            "xy": [
+              155,
+              245
+            ],
+            "type": "AUTHORED OCCLUDED horizontalwaistaxis estimate",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Waist ornament occluded by actual hand/weapon. Authored axis at projected waist, uncertainty +/-8nativepixels. NOT a measured/internalpelvis coordinate, not an eye fallback; must pass actual transition and native visual review."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "index": 2,
+          "oldFrame": [
+            802,
+            970,
+            323,
+            399,
+            183.0,
+            388,
+            432.6066348688732
+          ],
+          "newFrame": [
+            802,
+            970,
+            323,
+            399,
+            180.7083,
+            388,
+            432.6066348688732
+          ],
+          "anchor": {
+            "rawSha256": "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e",
+            "rawIndex": 2,
+            "sourceCellPixelSha256": "2a96ffb9f9337717fcdefbf7059376a5ee0ebaeb97b127b65276925970e1b717",
+            "width": 323,
+            "height": 399,
+            "xy": [
+              180,
+              238
+            ],
+            "type": "AUTHORED OCCLUDED horizontalwaistaxis estimate",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Waist ornament occluded by actual hand/weapon. Authored axis at projected waist, uncertainty +/-8nativepixels. NOT a measured/internalpelvis coordinate, not an eye fallback; must pass actual transition and native visual review."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "index": 3,
+          "oldFrame": [
+            1203,
+            970,
+            321,
+            423,
+            171.0,
+            412,
+            432.6066348688732
+          ],
+          "newFrame": [
+            1203,
+            970,
+            321,
+            423,
+            157.2083,
+            412,
+            432.6066348688732
+          ],
+          "anchor": {
+            "rawSha256": "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e",
+            "rawIndex": 3,
+            "sourceCellPixelSha256": "9ddae95ca526b35e333883289d4ec920a2698cf99528e0b7c6366f05c64ae953",
+            "width": 321,
+            "height": 423,
+            "xy": [
+              156.5,
+              239
+            ],
+            "type": "Manual visible front-waist ornament/casing axis",
+            "actualSurfaceMeasurement": true,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Exact native4x view: tiny differentlylit emeraldfragment or visible goldfrontcasing; Xaxis on the SAME frontwaist ornament. CoordinateY locates visible surface only, never an asserted hipjoint. Not auto green detection."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "index": 4,
+          "oldFrame": [
+            0,
+            1455,
+            285,
+            485,
+            139.0,
+            474,
+            432.6066348688732
+          ],
+          "newFrame": [
+            0,
+            1455,
+            285,
+            485,
+            160.0833,
+            474,
+            432.6066348688732
+          ],
+          "anchor": {
+            "rawSha256": "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "12e3342601b27a0403b52cdf1591b1db600de185613daefc5fc66927ba4878d6",
+            "width": 285,
+            "height": 485,
+            "xy": [
+              159.375,
+              237.75
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "index": 5,
+          "oldFrame": [
+            401,
+            1455,
+            299,
+            477,
+            134.0,
+            466,
+            432.6066348688732
+          ],
+          "newFrame": [
+            401,
+            1455,
+            299,
+            477,
+            161.1262,
+            466,
+            432.6066348688732
+          ],
+          "anchor": {
+            "rawSha256": "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e",
+            "rawIndex": 5,
+            "sourceCellPixelSha256": "d907f6df72fb09cfbf68f6a029549da2a2155d6a2c5f765a96332365ed021abe",
+            "width": 299,
+            "height": 477,
+            "xy": [
+              160.4179104477612,
+              224.01492537313433
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "index": 6,
+          "oldFrame": [
+            802,
+            1455,
+            281,
+            462,
+            152.0,
+            450,
+            432.6066348688732
+          ],
+          "newFrame": [
+            802,
+            1455,
+            281,
+            462,
+            156.0798,
+            450,
+            432.6066348688732
+          ],
+          "anchor": {
+            "rawSha256": "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e",
+            "rawIndex": 6,
+            "sourceCellPixelSha256": "f1ef51b820c1a86ab348c133610d52d46141dd97aacbd3b5819f8208df6d272e",
+            "width": 281,
+            "height": 462,
+            "xy": [
+              155.37142857142857,
+              221.85714285714286
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "combo1",
+          "index": 7,
+          "oldFrame": [
+            1203,
+            1455,
+            269,
+            462,
+            145.0,
+            451,
+            432.6066348688732
+          ],
+          "newFrame": [
+            1203,
+            1455,
+            269,
+            462,
+            157.5602,
+            451,
+            432.6066348688732
+          ],
+          "anchor": {
+            "rawSha256": "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e",
+            "rawIndex": 7,
+            "sourceCellPixelSha256": "e03cf4bce7377e5e0962c235688a553864d9e2ea44b34ab81e6d24556fa5685f",
+            "width": 269,
+            "height": 462,
+            "xy": [
+              156.85185185185185,
+              223.0
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "id": "kael-aurora",
+      "bank": "combo2",
+      "method": "Source-front waist axis with one clip translation; three explicitly authored occluded estimates, no measured internal pelvis claim; unchanged fixed source density.",
+      "roots": [
+        {
+          "bank": "combo2",
+          "index": 0,
+          "oldFrame": [
+            0,
+            1940,
+            251,
+            454,
+            129.0,
+            443,
+            410.33999609587045
+          ],
+          "newFrame": [
+            0,
+            1940,
+            251,
+            454,
+            145.7565,
+            443,
+            410.33999609587045
+          ],
+          "anchor": {
+            "rawSha256": "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9",
+            "rawIndex": 0,
+            "sourceCellPixelSha256": "3d5c2d264b18c960e0deebf7d86d150aa9eb8023b3cf33653ae79f39d0a34b50",
+            "width": 251,
+            "height": 454,
+            "xy": [
+              143.56521739130434,
+              231.7391304347826
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "index": 1,
+          "oldFrame": [
+            401,
+            1940,
+            241,
+            471,
+            139.0,
+            459,
+            410.33999609587045
+          ],
+          "newFrame": [
+            401,
+            1940,
+            241,
+            471,
+            145.3853,
+            459,
+            410.33999609587045
+          ],
+          "anchor": {
+            "rawSha256": "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9",
+            "rawIndex": 1,
+            "sourceCellPixelSha256": "687fd849d358a7981ddfd0b1b51a9d3aeb71d0194efc67facb1d36b905d3eb7a",
+            "width": 241,
+            "height": 471,
+            "xy": [
+              143.19402985074626,
+              253.34328358208955
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "index": 2,
+          "oldFrame": [
+            802,
+            1940,
+            306,
+            451,
+            190.0,
+            439,
+            410.33999609587045
+          ],
+          "newFrame": [
+            802,
+            1940,
+            306,
+            451,
+            210.3685,
+            439,
+            410.33999609587045
+          ],
+          "anchor": {
+            "rawSha256": "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9",
+            "rawIndex": 2,
+            "sourceCellPixelSha256": "9d57924aaa7f969b33f372cab0f23835eedb155c60ea5568b3150cd85bfff746",
+            "width": 306,
+            "height": 451,
+            "xy": [
+              208.1772151898734,
+              229.79746835443038
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "index": 3,
+          "oldFrame": [
+            1203,
+            1940,
+            357,
+            431,
+            190.0,
+            420,
+            410.33999609587045
+          ],
+          "newFrame": [
+            1203,
+            1940,
+            357,
+            431,
+            142.0728,
+            420,
+            410.33999609587045
+          ],
+          "anchor": {
+            "rawSha256": "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9",
+            "rawIndex": 3,
+            "sourceCellPixelSha256": "53bdd8b87d6a9f5a4351a56f76f285743a6e61a8aff3b41c3d9a103f4a8b39cf",
+            "width": 357,
+            "height": 431,
+            "xy": [
+              139.8815789473684,
+              219.56578947368422
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "index": 4,
+          "oldFrame": [
+            0,
+            2425,
+            336,
+            418,
+            169.0,
+            406,
+            410.33999609587045
+          ],
+          "newFrame": [
+            0,
+            2425,
+            336,
+            418,
+            148.8066,
+            406,
+            410.33999609587045
+          ],
+          "anchor": {
+            "rawSha256": "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "d6de20c038fe0725af889802f0b2fb3955a411b58a8a1f5668c0a990b8dd06b8",
+            "width": 336,
+            "height": 418,
+            "xy": [
+              146.6153846153846,
+              221.2
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "index": 5,
+          "oldFrame": [
+            401,
+            2425,
+            340,
+            431,
+            163.0,
+            419,
+            410.33999609587045
+          ],
+          "newFrame": [
+            401,
+            2425,
+            340,
+            431,
+            151.3939,
+            419,
+            410.33999609587045
+          ],
+          "anchor": {
+            "rawSha256": "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9",
+            "rawIndex": 5,
+            "sourceCellPixelSha256": "bce94948c9ff6e75cec70e0f416d6d00a785a85796d0eb2ca8f841e24c754c2b",
+            "width": 340,
+            "height": 431,
+            "xy": [
+              149.2027027027027,
+              221.78378378378378
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "index": 6,
+          "oldFrame": [
+            802,
+            2425,
+            287,
+            441,
+            150.0,
+            430,
+            410.33999609587045
+          ],
+          "newFrame": [
+            802,
+            2425,
+            287,
+            441,
+            147.1912,
+            430,
+            410.33999609587045
+          ],
+          "anchor": {
+            "rawSha256": "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9",
+            "rawIndex": 6,
+            "sourceCellPixelSha256": "18ac05f96aa1694fe88abf906a9a087003771f3689a048120be71c019ec70f73",
+            "width": 287,
+            "height": 441,
+            "xy": [
+              145,
+              230
+            ],
+            "type": "Manual visible front-waist ornament/casing axis",
+            "actualSurfaceMeasurement": true,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Exact native4x view: tiny differentlylit emeraldfragment or visible goldfrontcasing; Xaxis on the SAME frontwaist ornament. CoordinateY locates visible surface only, never an asserted hipjoint. Not auto green detection."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "combo2",
+          "index": 7,
+          "oldFrame": [
+            1203,
+            2425,
+            257,
+            447,
+            146.0,
+            436,
+            410.33999609587045
+          ],
+          "newFrame": [
+            1203,
+            2425,
+            257,
+            447,
+            150.5246,
+            436,
+            410.33999609587045
+          ],
+          "anchor": {
+            "rawSha256": "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9",
+            "rawIndex": 7,
+            "sourceCellPixelSha256": "c4c871877723a3f3e225b7aa02bc2b4f5462c7fe7b42ba8abea156107814d1f2",
+            "width": 257,
+            "height": 447,
+            "xy": [
+              148.33333333333334,
+              225.91228070175438
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        }
+      ]
+    },
+    {
+      "id": "kael-aurora",
+      "bank": "cast",
+      "method": "Source-front waist axis with one clip translation; three explicitly authored occluded estimates, no measured internal pelvis claim; unchanged fixed source density.",
+      "roots": [
+        {
+          "bank": "cast",
+          "index": 0,
+          "oldFrame": [
+            0,
+            2910,
+            265,
+            472,
+            139.0,
+            461,
+            442.1119867901734
+          ],
+          "newFrame": [
+            0,
+            2910,
+            265,
+            472,
+            158.0388,
+            461,
+            442.1119867901734
+          ],
+          "anchor": {
+            "rawSha256": "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7",
+            "rawIndex": 0,
+            "sourceCellPixelSha256": "46c163458aecd9539f79ef09844aeb3b4e8852406bfbb7ee4e938e63e89f57d1",
+            "width": 265,
+            "height": 472,
+            "xy": [
+              156.3,
+              221.1
+            ],
+            "type": "Manual visible front-waist ornament/casing axis",
+            "actualSurfaceMeasurement": true,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Exact native4x view: tiny differentlylit emeraldfragment or visible goldfrontcasing; Xaxis on the SAME frontwaist ornament. CoordinateY locates visible surface only, never an asserted hipjoint. Not auto green detection."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "index": 1,
+          "oldFrame": [
+            401,
+            2910,
+            242,
+            472,
+            143.0,
+            461,
+            442.1119867901734
+          ],
+          "newFrame": [
+            401,
+            2910,
+            242,
+            472,
+            166.624,
+            461,
+            442.1119867901734
+          ],
+          "anchor": {
+            "rawSha256": "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7",
+            "rawIndex": 1,
+            "sourceCellPixelSha256": "1d4032f366502c696de7f467b37d5066b66a528640b800ae643246002b488139",
+            "width": 242,
+            "height": 472,
+            "xy": [
+              164.88524590163934,
+              221.54098360655738
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "index": 2,
+          "oldFrame": [
+            802,
+            2910,
+            244,
+            472,
+            156.0,
+            461,
+            442.1119867901734
+          ],
+          "newFrame": [
+            802,
+            2910,
+            244,
+            472,
+            159.3048,
+            461,
+            442.1119867901734
+          ],
+          "anchor": {
+            "rawSha256": "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7",
+            "rawIndex": 2,
+            "sourceCellPixelSha256": "0bf34d55998ec2e9247d17d91890bc290017efcea2bd2a7ff9020e88ae574f95",
+            "width": 244,
+            "height": 472,
+            "xy": [
+              157.56603773584905,
+              221.66037735849056
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "index": 3,
+          "oldFrame": [
+            1203,
+            2910,
+            269,
+            472,
+            172.0,
+            461,
+            442.1119867901734
+          ],
+          "newFrame": [
+            1203,
+            2910,
+            269,
+            472,
+            157.1416,
+            461,
+            442.1119867901734
+          ],
+          "anchor": {
+            "rawSha256": "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7",
+            "rawIndex": 3,
+            "sourceCellPixelSha256": "c646749900bde11b30eaffcb94c134639ed4bdb5b1d25717c5721de96795a862",
+            "width": 269,
+            "height": 472,
+            "xy": [
+              155.40277777777777,
+              221.15277777777777
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "index": 4,
+          "oldFrame": [
+            0,
+            3395,
+            304,
+            471,
+            150.0,
+            460,
+            442.1119867901734
+          ],
+          "newFrame": [
+            0,
+            3395,
+            304,
+            471,
+            168.5721,
+            460,
+            442.1119867901734
+          ],
+          "anchor": {
+            "rawSha256": "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7",
+            "rawIndex": 4,
+            "sourceCellPixelSha256": "666e4f4d681cb1a077cc568a51ab33f0b1f6b208180a64491c28a52c1a90408b",
+            "width": 304,
+            "height": 471,
+            "xy": [
+              166.83333333333334,
+              227.55555555555554
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "index": 5,
+          "oldFrame": [
+            401,
+            3395,
+            306,
+            472,
+            152.0,
+            461,
+            442.1119867901734
+          ],
+          "newFrame": [
+            401,
+            3395,
+            306,
+            472,
+            186.5649,
+            461,
+            442.1119867901734
+          ],
+          "anchor": {
+            "rawSha256": "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7",
+            "rawIndex": 5,
+            "sourceCellPixelSha256": "f8d6da1c20ae744d59ddebd92a006762bb287e1b5a6ee0035a3a3f0d8ad395f5",
+            "width": 306,
+            "height": 472,
+            "xy": [
+              184.82608695652175,
+              221.34782608695653
+            ],
+            "type": "Automatic emeraldcentroid PROPOSAL",
+            "actualSurfaceMeasurement": false,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Needs actual native semantic approval: iridescentcapeblade components can be false. No automaticsource/anatomy approval."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "index": 6,
+          "oldFrame": [
+            802,
+            3395,
+            283,
+            473,
+            158.0,
+            461,
+            442.1119867901734
+          ],
+          "newFrame": [
+            802,
+            3395,
+            283,
+            473,
+            155.7388,
+            461,
+            442.1119867901734
+          ],
+          "anchor": {
+            "rawSha256": "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7",
+            "rawIndex": 6,
+            "sourceCellPixelSha256": "39754924fa6a0d45a33d7451b8882ee839b34d62364feed4cfa2bd755cfe99fe",
+            "width": 283,
+            "height": 473,
+            "xy": [
+              154,
+              242
+            ],
+            "type": "Manual visible front-waist ornament/casing axis",
+            "actualSurfaceMeasurement": true,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Exact native4x view: tiny differentlylit emeraldfragment or visible goldfrontcasing; Xaxis on the SAME frontwaist ornament. CoordinateY locates visible surface only, never an asserted hipjoint. Not auto green detection."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        },
+        {
+          "bank": "cast",
+          "index": 7,
+          "oldFrame": [
+            1203,
+            3395,
+            265,
+            472,
+            172.0,
+            461,
+            442.1119867901734
+          ],
+          "newFrame": [
+            1203,
+            3395,
+            265,
+            472,
+            155.7388,
+            461,
+            442.1119867901734
+          ],
+          "anchor": {
+            "rawSha256": "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7",
+            "rawIndex": 7,
+            "sourceCellPixelSha256": "4979db2791bdad95e7f4ea7df916be48f0394f1c97ee147fcde23905fb1b7b3e",
+            "width": 265,
+            "height": 472,
+            "xy": [
+              154,
+              224
+            ],
+            "type": "Manual visible front-waist ornament/casing axis",
+            "actualSurfaceMeasurement": true,
+            "reviewed": false,
+            "anatomyApproval": false,
+            "reason": "Exact native4x view: tiny differentlylit emeraldfragment or visible goldfrontcasing; Xaxis on the SAME frontwaist ornament. CoordinateY locates visible surface only, never an asserted hipjoint. Not auto green detection."
+          },
+          "method": "Actual sourcefrontwaist horizontalanchor proposal + ONE ownuprightguard cliptranslation. No eye/root switching inside clip; three occluded estimates explicitly labelled. Ground/physicalscale unchanged.",
+          "approved": false
+        }
+      ]
     }
-  ]
+  ],
+  "lookMethods": {
+    "kael-aurora": "Authored source-front waist-surface axis plus one clip translation; three occluded authored horizontal-axis estimates are explicitly NOT measured pelvis landmarks. Eyes/waist stay unknown in prone7; actualboot169 and horizontalbboxcentre retained. Fixed per-raw source unit, no body/face fitting."
+  }
 }

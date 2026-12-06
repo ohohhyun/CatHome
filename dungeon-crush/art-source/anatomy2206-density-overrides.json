@@ -1446,108 +1446,209 @@
     }
   },
   "kael-aurora": {
+    "reaction": {
+      "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73": {
+        "reviewed": true,
+        "reference": 436.705966,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-2a010abc193f-0.png",
+          "sha256": "28132388cdaf5b7afd8c262ad730f068cc1bcd4bfb13187ec093b3edfd2a16ce",
+          "rawSha256": "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73",
+          "rawIndex": 0,
+          "sourceCellPixelSha256": "e91cdb4b7cfd571f52a7f058d3c7ec13ec0e030ea971a209c4992d41bf0ef688",
+          "eye": [
+            143.3780059814453,
+            86.97492599487305
+          ],
+          "sole": 451
+        },
+        "reason": "Highest face confidence upright guard chosen before head-size diagnostics; source-native uniform density for the whole raw. Independent skull gate retained."
+      }
+    },
+    "jump": {
+      "5df38a9d98c0a8106cf538ca2fd8625bd78ddbd44b6941d3e6b785dd63b03771": {
+        "reviewed": true,
+        "reference": 477.176107,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-5df38a9d98c0-4.png",
+          "sha256": "9b3494e612e57147f079b14c82bc18670294950f97c7112e832770ba80f7a396",
+          "rawSha256": "5df38a9d98c0a8106cf538ca2fd8625bd78ddbd44b6941d3e6b785dd63b03771",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "a64d4a636078e84185d846aa24dd0fbf8e27093d5db83bba21cdec7f36096c4f",
+          "eye": [
+            162.39380645751953,
+            103.2402229309082
+          ],
+          "sole": 501
+        },
+        "reason": "Highest face confidence upright guard chosen before head-size diagnostics; source-native uniform density for the whole raw. Independent skull gate retained."
+      }
+    },
+    "dash": {
+      "d8e3851fc69f232b0d8b6086bb837ef5a287239fcae78d194ff9f06488b96d5a": {
+        "reviewed": true,
+        "reference": 459.227506,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-d8e3851fc69f-5.png",
+          "sha256": "6948c9284d357aa7fbfbbdbdc5566fbdf6b085fe88555e809e07650349a261c8",
+          "rawSha256": "d8e3851fc69f232b0d8b6086bb837ef5a287239fcae78d194ff9f06488b96d5a",
+          "rawIndex": 5,
+          "sourceCellPixelSha256": "e534fbf3f0f2b7f122f73d0f0a51812abfe6c08e1be7acaa9d37334098e10f80",
+          "eye": [
+            149.16818237304688,
+            91.20164108276367
+          ],
+          "sole": 474
+        },
+        "reason": "Highest face confidence upright guard chosen before head-size diagnostics; source-native uniform density for the whole raw. Independent skull gate retained."
+      }
+    },
+    "walk": {
+      "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b": {
+        "reviewed": true,
+        "reference": 444.253428,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-f9fcf9ed8c5b-5.png",
+          "sha256": "c7e23311f19e5f7552fb57cad2012a5902babe84d704b7d7cf6b6c0289a31836",
+          "rawSha256": "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b",
+          "rawIndex": 5,
+          "sourceCellPixelSha256": "875fb75df08aeb2d21b32d7ee88df1e96811302a785a9e431b78de9d6eca1922",
+          "eye": [
+            132.20542907714844,
+            91.68358612060547
+          ],
+          "sole": 462
+        },
+        "reason": "Highest face confidence upright guard chosen before head-size diagnostics; source-native uniform density for the whole raw. Independent skull gate retained."
+      },
+      "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8": {
+        "reviewed": true,
+        "reference": 445.744211,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-e1cabeeebc4d-5.png",
+          "sha256": "8c8bec4e074d026ab44dee1fc260a272f49890a37dbbe69646e8fc02ce932de4",
+          "rawSha256": "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8",
+          "rawIndex": 5,
+          "sourceCellPixelSha256": "af7b41b575b2d2a8e0574af75f29cd6b50e8e6b6c202e6119f2c08319e6cd4f3",
+          "eye": [
+            133.9636688232422,
+            92.44091415405273
+          ],
+          "sole": 464
+        },
+        "reason": "Highest face confidence upright guard chosen before head-size diagnostics; source-native uniform density for the whole raw. Independent skull gate retained."
+      }
+    },
     "run": {
-      "d022df49800c4770c67d0ed841ad95159b1cfe9b414f8558e494f6464b9e8f88": {
+      "77ccebef3bdb2df63d766f6c67f272b0efbf623334c4638aa75cadeb6e0a5721": {
         "reviewed": true,
-        "reference": 497.794578,
+        "reference": 440.873987,
         "standingReferenceEvidence": {
-          "file": "art-source/anatomy2206-calibration-probes/d022df49800c4770c67d0ed841ad95159b1cfe9b414f8558e494f6464b9e8f88-standing4.png",
-          "sha256": "18da64af0c064350bcc12254cf5d75d10e52602d0801798ff65993af92ce380f",
-          "rawSha256": "d022df49800c4770c67d0ed841ad95159b1cfe9b414f8558e494f6464b9e8f88",
+          "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-77ccebef3bdb-4.png",
+          "sha256": "8509a5054aca139154e75965790cf6d28981d3a9d8da920e19a1c70148aa4289",
+          "rawSha256": "77ccebef3bdb2df63d766f6c67f272b0efbf623334c4638aa75cadeb6e0a5721",
           "rawIndex": 4,
-          "sourceCellPixelSha256": "2c4a54e9beae1468b4d07825a05b789beac63a2c2c2c1f874e8853063ad3f440",
-          "sole": 510,
+          "sourceCellPixelSha256": "77102fd17d116ef62b3cf1b9a22d01663792d929cee4bd4426693e947c80f80a",
           "eye": [
-            214.2322235107422,
-            95.05327987670898
-          ]
+            162.67372131347656,
+            107.5005874633789
+          ],
+          "sole": 475
         },
-        "scope": "Independent unused upright4 eye-to-actual-boot density; upright5 within1percent. No head/body fitting and no per-frame rescaling. Full anatomy/style/legcycle approval separate."
+        "reason": "Highest face confidence upright guard chosen before head-size diagnostics; source-native uniform density for the whole raw. Independent skull gate retained."
       },
-      "12510a19dc44c36061deb5023ecd6047a9b97192a61d1f173d65f075a42ad071": {
+      "160b834b9ee097de564d289935afbab33535c85a5870db86af8fb74734fc3f0f": {
         "reviewed": true,
-        "reference": 496.191483,
+        "reference": 451.439676,
         "standingReferenceEvidence": {
-          "file": "art-source/anatomy2206-calibration-probes/12510a19dc44c36061deb5023ecd6047a9b97192a61d1f173d65f075a42ad071-standing4.png",
-          "sha256": "3ca2a5ba27ae9b84520bc5fb1084ab3bac090d59cd0f7a6789eaac3282793fc5",
-          "rawSha256": "12510a19dc44c36061deb5023ecd6047a9b97192a61d1f173d65f075a42ad071",
+          "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-160b834b9ee0-4.png",
+          "sha256": "b8b9d507cbbe7aea27b7afb933235e9c57d9d12a6741092e3c8d0081bd8c1a8a",
+          "rawSha256": "160b834b9ee097de564d289935afbab33535c85a5870db86af8fb74734fc3f0f",
           "rawIndex": 4,
-          "sourceCellPixelSha256": "b3311ed76c4c71f797997954fcd49e39fe22a5877f550cd9832c44ce6eb2dcfe",
-          "sole": 503,
+          "sourceCellPixelSha256": "a8228bb0e69e330514c023921b734b7349ab1bdc1dfab179e39c99a6f745a310",
           "eye": [
-            213.96733856201172,
-            89.38957214355469
-          ]
+            153.84397888183594,
+            113.69334411621094
+          ],
+          "sole": 490
         },
-        "scope": "Independent unused upright4 eye-to-actual-boot density; upright5 within1percent. No head/body fitting and no per-frame rescaling. Full anatomy/style/legcycle approval separate."
-      },
-      "69008758daeb1da3980ba423a699381445070df203ac7b3893aba95273a430ec": {
+        "reason": "Highest face confidence upright guard chosen before head-size diagnostics; source-native uniform density for the whole raw. Independent skull gate retained."
+      }
+    },
+    "combo0": {
+      "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07": {
         "reviewed": true,
-        "reference": 502.394844,
+        "reference": 439.394609,
         "standingReferenceEvidence": {
-          "file": "art-source/anatomy2206-calibration-probes/69008758daeb1da3980ba423a699381445070df203ac7b3893aba95273a430ec-standing4.png",
-          "sha256": "5a208b7f295a0ab1e6ff62d068713f5948d7bb0cfce27bbb03ef4a3fe6ac3c76",
-          "rawSha256": "69008758daeb1da3980ba423a699381445070df203ac7b3893aba95273a430ec",
-          "rawIndex": 4,
-          "sourceCellPixelSha256": "0bba15762c75359f55d2326bc81fa605280ba57ff9eddd4dda76f4b13ba971ab",
-          "sole": 517,
+          "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-f2a1e99220eb-7.png",
+          "sha256": "43c31fea7ce095c3882c0435c945fbd22c87f9145781fd598619b6b2dde46164",
+          "rawSha256": "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07",
+          "rawIndex": 7,
+          "sourceCellPixelSha256": "b66bebe3203f9db7bdfb0a1ce664f8cc62d4e431a1f7c9b59fdfe57fd0625d95",
           "eye": [
-            217.2351837158203,
-            98.21863555908203
-          ]
+            146.8567123413086,
+            82.7337532043457
+          ],
+          "sole": 449
         },
-        "scope": "Independent unused upright4 eye-to-actual-boot density; upright5 within1percent. No head/body fitting and no per-frame rescaling. Full anatomy/style/legcycle approval separate."
-      },
-      "e71f5c803d87be7693083d9cb7cc0b7dfc83eac0e21c5979a3a5dfa7dc65a7ae": {
+        "reason": "Highest face confidence upright guard chosen before head-size diagnostics; source-native uniform density for the whole raw. Independent skull gate retained."
+      }
+    },
+    "combo1": {
+      "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e": {
         "reviewed": true,
-        "reference": 500.156896,
+        "reference": 432.606635,
         "standingReferenceEvidence": {
-          "file": "art-source/anatomy2206-calibration-probes/e71f5c803d87be7693083d9cb7cc0b7dfc83eac0e21c5979a3a5dfa7dc65a7ae-standing4.png",
-          "sha256": "503bc255c38e0ca0d4b0343dc66499fa10c35fd401a36d8ded607d3e58c2aa03",
-          "rawSha256": "e71f5c803d87be7693083d9cb7cc0b7dfc83eac0e21c5979a3a5dfa7dc65a7ae",
-          "rawIndex": 4,
-          "sourceCellPixelSha256": "bbb1065b986d67413646e775101cf1d3eeff80efdd107b69dd0e8d09f8d584f1",
-          "sole": 509,
+          "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-4018ad252231-7.png",
+          "sha256": "6af9cab956985492f6e430456c514e31682b81b237fc224fd6ddeb4e6d653312",
+          "rawSha256": "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e",
+          "rawIndex": 7,
+          "sourceCellPixelSha256": "e03cf4bce7377e5e0962c235688a553864d9e2ea44b34ab81e6d24556fa5685f",
           "eye": [
-            218.9812774658203,
-            92.08412170410156
-          ]
+            153.88504791259766,
+            90.39200592041016
+          ],
+          "sole": 451
         },
-        "scope": "Independent unused upright4 eye-to-actual-boot density; upright5 within1percent. No head/body fitting and no per-frame rescaling. Full anatomy/style/legcycle approval separate."
-      },
-      "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18": {
+        "reason": "Highest face confidence upright guard chosen before head-size diagnostics; source-native uniform density for the whole raw. Independent skull gate retained."
+      }
+    },
+    "combo2": {
+      "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9": {
         "reviewed": true,
-        "reference": 501.263239,
+        "reference": 410.339996,
         "standingReferenceEvidence": {
-          "file": "art-source/anatomy2206-calibration-probes/59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18-standing4.png",
-          "sha256": "e3bef280d8fb3e7f73012cac200905eb28723d85c1ca007e6bd222e1d4dbc436",
-          "rawSha256": "59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18",
-          "rawIndex": 4,
-          "sourceCellPixelSha256": "cb7eaa0dbb7daa94dd563d86574970cb51797bda0feccb86d6cd53c8c3cfb47a",
-          "sole": 517,
+          "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-318e54647e7d-0.png",
+          "sha256": "c23ff47fb2f7ce45757422239094ef7a3465b855c748d09b7b3485eb8940ce97",
+          "rawSha256": "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9",
+          "rawIndex": 0,
+          "sourceCellPixelSha256": "3d5c2d264b18c960e0deebf7d86d150aa9eb8023b3cf33653ae79f39d0a34b50",
           "eye": [
-            217.55062103271484,
-            99.16190719604492
-          ]
+            144.43994903564453,
+            100.95281219482422
+          ],
+          "sole": 443
         },
-        "scope": "Independent unused upright4 eye-to-actual-boot density; upright5 within1percent. No head/body fitting and no per-frame rescaling. Full anatomy/style/legcycle approval separate."
-      },
-      "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304": {
+        "reason": "Highest face confidence upright guard chosen before head-size diagnostics; source-native uniform density for the whole raw. Independent skull gate retained."
+      }
+    },
+    "cast": {
+      "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7": {
         "reviewed": true,
-        "reference": 500.253334,
+        "reference": 442.111987,
         "standingReferenceEvidence": {
-          "file": "art-source/anatomy2206-calibration-probes/ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304-standing4.png",
-          "sha256": "d6637e75003d5b8172d3f9b6695cba96dc66a6b347ffe54c9818c0527d4cbd9f",
-          "rawSha256": "ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304",
-          "rawIndex": 4,
-          "sourceCellPixelSha256": "4c62fa431da074534c654f81baedb83f4c21aac9d4f61ec6301c2de06515d92b",
-          "sole": 515,
+          "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-fcebd9275484-0.png",
+          "sha256": "74dba499cd23d1027c654558940db47ec48087a1560ab82e5227c3f3ad0d92a1",
+          "rawSha256": "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7",
+          "rawIndex": 0,
+          "sourceCellPixelSha256": "46c163458aecd9539f79ef09844aeb3b4e8852406bfbb7ee4e938e63e89f57d1",
           "eye": [
-            217.42288208007812,
-            98.00373458862305
-          ]
+            152.18302154541016,
+            92.4686279296875
+          ],
+          "sole": 461
         },
-        "scope": "Independent unused upright4 eye-to-actual-boot density; upright5 within1percent. No head/body fitting and no per-frame rescaling. Full anatomy/style/legcycle approval separate."
+        "reason": "Highest face confidence upright guard chosen before head-size diagnostics; source-native uniform density for the whole raw. Independent skull gate retained."
       }
     }
   },

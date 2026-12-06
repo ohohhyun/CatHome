@@ -25195,6 +25195,1193 @@
           "note": "Two changed figures and both related boot pages visually reviewed; remaining23figures exactly match prior reviewed RGBA. Two opaque boot regions only; sword excluded in walk3 and airborne run2/6. ROI corrections walk2 and walk6 retained in review history. Source contact only; anatomy, matte, head and actual motion remain separate."
         }
       }
+    },
+    "2a010abc193f625eb7d64f749fa695b664b6853d35076d3f4f622571858e9f73": {
+      "id": "kael-aurora",
+      "bank": "reaction",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "e91cdb4b7cfd571f52a7f058d3c7ec13ec0e030ea971a209c4992d41bf0ef688",
+          "width": 260,
+          "height": 463,
+          "rawIndex": 0,
+          "bootRegions": [
+            [
+              0,
+              378,
+              260,
+              463
+            ]
+          ],
+          "sole": 451
+        },
+        "1": {
+          "reviewed": true,
+          "width": 253,
+          "height": 466,
+          "rawIndex": 1,
+          "bootRegions": [
+            [
+              0,
+              381,
+              253,
+              466
+            ]
+          ],
+          "sourceCellPixelSha256": "fdf3b6f6f36e6a0d82641dbd2c5672ffa0fb541f0465fd3490b2117be63d5f36",
+          "sole": 454
+        },
+        "2": {
+          "reviewed": true,
+          "width": 255,
+          "height": 467,
+          "rawIndex": 2,
+          "bootRegions": [
+            [
+              0,
+              382,
+              255,
+              467
+            ]
+          ],
+          "sourceCellPixelSha256": "c246af6eb3756ef39e2c3cd65b21fd4e23934d66ef290ea3f03e2e800c0babfc",
+          "sole": 455
+        },
+        "3": {
+          "reviewed": true,
+          "width": 258,
+          "height": 460,
+          "rawIndex": 3,
+          "bootRegions": [
+            [
+              0,
+              375,
+              258,
+              460
+            ]
+          ],
+          "sourceCellPixelSha256": "ade66d9dbd0ebcd42d20d0a4ee8914a112837c2746d4799f120757aef2d0fc52",
+          "sole": 448
+        },
+        "4": {
+          "reviewed": true,
+          "width": 288,
+          "height": 448,
+          "rawIndex": 4,
+          "bootRegions": [
+            [
+              0,
+              363,
+              288,
+              448
+            ]
+          ],
+          "sourceCellPixelSha256": "000033a96d443347bbb1a7092c6644b35b8aaff5312d9f15481ab66ea514b4d5",
+          "sole": 437
+        },
+        "5": {
+          "reviewed": true,
+          "width": 288,
+          "height": 443,
+          "rawIndex": 5,
+          "bootRegions": [
+            [
+              0,
+              358,
+              288,
+              443
+            ]
+          ],
+          "sourceCellPixelSha256": "69fe13fc714f7b1aaf5b46c9287f2dcc89fab9c160e279cc28dce0036111af42",
+          "sole": 432
+        },
+        "6": {
+          "reviewed": true,
+          "width": 355,
+          "height": 355,
+          "rawIndex": 6,
+          "bootRegions": [
+            [
+              0,
+              270,
+              355,
+              355
+            ]
+          ],
+          "sourceCellPixelSha256": "f84418df81694f683932f04cd9d2a1466ab105df6a5fd069fd845f44546d337e",
+          "sole": 343
+        },
+        "7": {
+          "reviewed": true,
+          "width": 445,
+          "height": 185,
+          "rawIndex": 7,
+          "bootRegions": [
+            [
+              0,
+              95,
+              140,
+              185
+            ]
+          ],
+          "sourceCellPixelSha256": "966148c24cf06baf101fdeaa98aab9f0911f62119c55f67be5ffcd1798028b31",
+          "semanticReview": "Viewed exact native prone7 and marked boot region: golden boots at left, sword hilt outside. Original broad bottom proposal chose hilt row174; actual opaque boot sole row169. Eyes not visible; automatic detector ear candidate retained but never adopted as eyes.",
+          "sole": 169
+        }
+      }
+    },
+    "5df38a9d98c0a8106cf538ca2fd8625bd78ddbd44b6941d3e6b785dd63b03771": {
+      "id": "kael-aurora",
+      "bank": "jump",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 333,
+          "height": 439,
+          "rawIndex": 0,
+          "bootRegions": [
+            [
+              0,
+              354,
+              333,
+              439
+            ]
+          ],
+          "sourceCellPixelSha256": "9e94e4a5487cb9e31f4c2c05b01812b61f13f8ac3a6d6ffdf93167915db62c31",
+          "sole": 428
+        },
+        "1": {
+          "reviewed": true,
+          "width": 366,
+          "height": 403,
+          "rawIndex": 1,
+          "bootRegions": [
+            [
+              0,
+              318,
+              366,
+              403
+            ]
+          ],
+          "sourceCellPixelSha256": "82bdefec31bd6931e7f5a38e15ced4915d9b1f69f97bc9e756037ca332dc952d",
+          "sole": 392
+        },
+        "2": {
+          "reviewed": true,
+          "width": 351,
+          "height": 468,
+          "rawIndex": 2,
+          "bootRegions": [
+            [
+              0,
+              383,
+              351,
+              468
+            ]
+          ],
+          "sourceCellPixelSha256": "f9e9521200765d04544f8871be765589cf36b9185fb38e6f3b6e3dbda5970b0d",
+          "sole": 456
+        },
+        "3": {
+          "reviewed": true,
+          "width": 342,
+          "height": 437,
+          "rawIndex": 3,
+          "bootRegions": [
+            [
+              0,
+              352,
+              342,
+              437
+            ]
+          ],
+          "sourceCellPixelSha256": "435aa2e360e12cf9435fdd6c38864f37ce105a2a2cbb74c2fad046acb91c509a",
+          "sole": 425
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "a64d4a636078e84185d846aa24dd0fbf8e27093d5db83bba21cdec7f36096c4f",
+          "width": 295,
+          "height": 513,
+          "rawIndex": 4,
+          "bootRegions": [
+            [
+              0,
+              428,
+              295,
+              513
+            ]
+          ],
+          "sole": 501
+        }
+      }
+    },
+    "d8e3851fc69f232b0d8b6086bb837ef5a287239fcae78d194ff9f06488b96d5a": {
+      "id": "kael-aurora",
+      "bank": "dash",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 392,
+          "height": 382,
+          "rawIndex": 0,
+          "bootRegions": [
+            [
+              0,
+              297,
+              392,
+              382
+            ]
+          ],
+          "sourceCellPixelSha256": "0ea2d37ea6e4a892c92072e208d80f5cfeebfc79af33f0a57c84a65f6b15a0b8",
+          "sole": 371
+        },
+        "1": {
+          "reviewed": true,
+          "width": 522,
+          "height": 383,
+          "rawIndex": 1,
+          "bootRegions": [
+            [
+              0,
+              298,
+              522,
+              383
+            ]
+          ],
+          "sourceCellPixelSha256": "8e9b8793fc12726b03b9dbc235dafd950655d384ff57bcf22637e1fb24394999",
+          "sole": 371
+        },
+        "2": {
+          "reviewed": true,
+          "width": 404,
+          "height": 387,
+          "rawIndex": 2,
+          "bootRegions": [
+            [
+              0,
+              302,
+              404,
+              387
+            ]
+          ],
+          "sourceCellPixelSha256": "929ca1cbca8ac3b8d3da82803a6df5f5f570a5450fb8228c6f0522633a6cdb6b",
+          "sole": 376
+        },
+        "3": {
+          "reviewed": true,
+          "width": 380,
+          "height": 431,
+          "rawIndex": 3,
+          "bootRegions": [
+            [
+              0,
+              346,
+              380,
+              431
+            ]
+          ],
+          "sourceCellPixelSha256": "04b6d5d31466fee2e635a0c15a83a63442eb45559770a6e02e05d59582289372",
+          "sole": 419
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "e534fbf3f0f2b7f122f73d0f0a51812abfe6c08e1be7acaa9d37334098e10f80",
+          "width": 263,
+          "height": 486,
+          "rawIndex": 5,
+          "bootRegions": [
+            [
+              0,
+              401,
+              263,
+              486
+            ]
+          ],
+          "sole": 474
+        }
+      }
+    },
+    "e1cabeeebc4d666be5e81f6307ff15e3e39df6fdb004b0181fc11b4df2052fa8": {
+      "id": "kael-aurora",
+      "bank": "walk",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 273,
+          "height": 457,
+          "rawIndex": 0,
+          "bootRegions": [
+            [
+              0,
+              372,
+              273,
+              457
+            ]
+          ],
+          "sourceCellPixelSha256": "4f436849bb4f95ba76274207bffc04e20c13090974a8a7a5cba9099f2425fa03",
+          "sole": 446
+        },
+        "1": {
+          "reviewed": true,
+          "width": 257,
+          "height": 458,
+          "rawIndex": 1,
+          "bootRegions": [
+            [
+              0,
+              373,
+              257,
+              458
+            ]
+          ],
+          "sourceCellPixelSha256": "56b4ee31790bfc184dffc4587fea8dbb165ad46e58cd010a2110afad2eb8d083",
+          "sole": 446
+        },
+        "2": {
+          "reviewed": true,
+          "width": 254,
+          "height": 459,
+          "rawIndex": 2,
+          "bootRegions": [
+            [
+              0,
+              374,
+              254,
+              459
+            ]
+          ],
+          "sourceCellPixelSha256": "2fae1fa9f5d51c95a748d384f1f32e003b129d0e3ea5d65e68d99f35da8cf44e",
+          "sole": 448
+        },
+        "3": {
+          "reviewed": true,
+          "width": 275,
+          "height": 466,
+          "rawIndex": 3,
+          "bootRegions": [
+            [
+              0,
+              381,
+              275,
+              466
+            ]
+          ],
+          "sourceCellPixelSha256": "40c044afae18f16923fe1f95dc429c5066908af47d2c79e5048debe63aca6de9",
+          "sole": 455
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "af7b41b575b2d2a8e0574af75f29cd6b50e8e6b6c202e6119f2c08319e6cd4f3",
+          "width": 254,
+          "height": 475,
+          "rawIndex": 5,
+          "bootRegions": [
+            [
+              0,
+              390,
+              254,
+              475
+            ]
+          ],
+          "sole": 464
+        }
+      }
+    },
+    "f9fcf9ed8c5b9e1440e31e22eee515e05ff29c21d695a766b570a17c3fe5c89b": {
+      "id": "kael-aurora",
+      "bank": "walk",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 293,
+          "height": 453,
+          "rawIndex": 0,
+          "bootRegions": [
+            [
+              0,
+              368,
+              293,
+              453
+            ]
+          ],
+          "sourceCellPixelSha256": "339f053ceefcca85d61e9f5f546ea1ffa12a32c51c895ce05871f03bb4ceb927",
+          "sole": 441
+        },
+        "1": {
+          "reviewed": true,
+          "width": 263,
+          "height": 454,
+          "rawIndex": 1,
+          "bootRegions": [
+            [
+              0,
+              369,
+              263,
+              454
+            ]
+          ],
+          "sourceCellPixelSha256": "e9a4ae05454f3aff24f696f18382f2913fd2338e175825a9c657a4ac05ac544b",
+          "sole": 443
+        },
+        "2": {
+          "reviewed": true,
+          "width": 242,
+          "height": 452,
+          "rawIndex": 2,
+          "bootRegions": [
+            [
+              0,
+              367,
+              242,
+              452
+            ]
+          ],
+          "sourceCellPixelSha256": "e391e05db610b2b465cb93dcf70d29b5f1e97cb951cfd8eca62b5fce684489d5",
+          "sole": 441
+        },
+        "3": {
+          "reviewed": true,
+          "width": 291,
+          "height": 457,
+          "rawIndex": 3,
+          "bootRegions": [
+            [
+              0,
+              372,
+              291,
+              457
+            ]
+          ],
+          "sourceCellPixelSha256": "8a16c9088d22fdba44b732981c6ec3b803f0f7f9617cb83f2180ca2715579b8c",
+          "sole": 445
+        },
+        "5": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "875fb75df08aeb2d21b32d7ee88df1e96811302a785a9e431b78de9d6eca1922",
+          "width": 253,
+          "height": 473,
+          "rawIndex": 5,
+          "bootRegions": [
+            [
+              0,
+              388,
+              253,
+              473
+            ]
+          ],
+          "sole": 462
+        }
+      }
+    },
+    "77ccebef3bdb2df63d766f6c67f272b0efbf623334c4638aa75cadeb6e0a5721": {
+      "id": "kael-aurora",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 449,
+          "height": 445,
+          "rawIndex": 0,
+          "bootRegions": [
+            [
+              0,
+              360,
+              449,
+              445
+            ]
+          ],
+          "sourceCellPixelSha256": "b76843d1515bddd7d4c049df8f407df7fcd05063181a92ec2d07cfd69fe52aeb",
+          "sole": 433
+        },
+        "1": {
+          "reviewed": true,
+          "width": 382,
+          "height": 441,
+          "rawIndex": 1,
+          "bootRegions": [
+            [
+              0,
+              356,
+              382,
+              441
+            ]
+          ],
+          "sourceCellPixelSha256": "1ebb2f364ba020bbeab73f0b8b7f3c3780c144dbaeb1042e0cbf80c1cce700e6",
+          "sole": 429
+        },
+        "2": {
+          "reviewed": true,
+          "width": 411,
+          "height": 423,
+          "rawIndex": 2,
+          "bootRegions": [
+            [
+              0,
+              338,
+              411,
+              423
+            ]
+          ],
+          "sourceCellPixelSha256": "15150ffdfd82447b013c65c39900963e73afbcb457161602dc674f90b213aa0f",
+          "sole": 412
+        },
+        "3": {
+          "reviewed": true,
+          "width": 464,
+          "height": 446,
+          "rawIndex": 3,
+          "bootRegions": [
+            [
+              0,
+              361,
+              464,
+              446
+            ]
+          ],
+          "sourceCellPixelSha256": "b514118edadb1cb6e7bfeb14e987be9055e1a3e4ce8a45a896c484b22f080b9c",
+          "sole": 434
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "77102fd17d116ef62b3cf1b9a22d01663792d929cee4bd4426693e947c80f80a",
+          "width": 276,
+          "height": 486,
+          "rawIndex": 4,
+          "bootRegions": [
+            [
+              0,
+              401,
+              276,
+              486
+            ]
+          ],
+          "sole": 475
+        }
+      }
+    },
+    "160b834b9ee097de564d289935afbab33535c85a5870db86af8fb74734fc3f0f": {
+      "id": "kael-aurora",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 457,
+          "height": 449,
+          "rawIndex": 0,
+          "bootRegions": [
+            [
+              0,
+              364,
+              457,
+              449
+            ]
+          ],
+          "sourceCellPixelSha256": "fce1ebe9d8110abf90b80d6f61b8cdaf461fd894e463c2b9178e420bd9c5b46d",
+          "sole": 437
+        },
+        "1": {
+          "reviewed": true,
+          "width": 378,
+          "height": 457,
+          "rawIndex": 1,
+          "bootRegions": [
+            [
+              0,
+              372,
+              378,
+              457
+            ]
+          ],
+          "sourceCellPixelSha256": "df44458a3086bc63a6747266381321f700d6fd881c47366728bb759701ab34af",
+          "sole": 446
+        },
+        "2": {
+          "reviewed": true,
+          "width": 402,
+          "height": 455,
+          "rawIndex": 2,
+          "bootRegions": [
+            [
+              0,
+              370,
+              402,
+              455
+            ]
+          ],
+          "sourceCellPixelSha256": "5189f8825e481beb07b5e866da6d205b48884dcb59fa234bb6010f51457f01c4",
+          "sole": 443
+        },
+        "3": {
+          "reviewed": true,
+          "width": 457,
+          "height": 461,
+          "rawIndex": 3,
+          "bootRegions": [
+            [
+              0,
+              376,
+              457,
+              461
+            ]
+          ],
+          "sourceCellPixelSha256": "bde8e8e8f50342ec32f11dd88979d4bfd25c0fa868e800e4ffd1735c3e89c9b8",
+          "sole": 449
+        },
+        "4": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "a8228bb0e69e330514c023921b734b7349ab1bdc1dfab179e39c99a6f745a310",
+          "width": 269,
+          "height": 502,
+          "rawIndex": 4,
+          "bootRegions": [
+            [
+              0,
+              417,
+              269,
+              502
+            ]
+          ],
+          "sole": 490
+        }
+      }
+    },
+    "f2a1e99220eb474275061dd1e8a0a7027ce4308690cc32e71dc632066ba18f07": {
+      "id": "kael-aurora",
+      "bank": "combo0",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 267,
+          "height": 467,
+          "bootRegions": [
+            [
+              0,
+              392,
+              267,
+              467
+            ]
+          ],
+          "rawIndex": 0,
+          "sourceCellPixelSha256": "32fb9f44c66a30c2012dcf407af33117c8b0398e555d88628483212863c5a580",
+          "sole": 456
+        },
+        "1": {
+          "reviewed": true,
+          "width": 299,
+          "height": 460,
+          "bootRegions": [
+            [
+              0,
+              385,
+              299,
+              460
+            ]
+          ],
+          "rawIndex": 1,
+          "sourceCellPixelSha256": "6720b85027ead9bd402625ed3596845547aaa91efde8d0dd894e1165ca768a41",
+          "sole": 449
+        },
+        "2": {
+          "reviewed": true,
+          "width": 294,
+          "height": 460,
+          "bootRegions": [
+            [
+              0,
+              385,
+              294,
+              460
+            ]
+          ],
+          "rawIndex": 2,
+          "sourceCellPixelSha256": "93f92206223138ba0761d4687176a43574238660c9c13a61c395327732202938",
+          "sole": 448
+        },
+        "3": {
+          "reviewed": true,
+          "width": 360,
+          "height": 460,
+          "bootRegions": [
+            [
+              0,
+              385,
+              360,
+              460
+            ]
+          ],
+          "rawIndex": 3,
+          "sourceCellPixelSha256": "1ab76e3fcc9b18bfd376e487289ce13ccca157d6d2e9a651f649cb0eb0077729",
+          "sole": 448
+        },
+        "4": {
+          "reviewed": true,
+          "width": 401,
+          "height": 456,
+          "bootRegions": [
+            [
+              0,
+              381,
+              401,
+              456
+            ]
+          ],
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "1bd96d2df3f7c5e6cac1041723f867d3cf7c81eb87423f62f3b0d90ccd2e977c",
+          "sole": 445
+        },
+        "5": {
+          "reviewed": true,
+          "width": 381,
+          "height": 456,
+          "bootRegions": [
+            [
+              0,
+              381,
+              381,
+              456
+            ]
+          ],
+          "rawIndex": 5,
+          "sourceCellPixelSha256": "05e8c2fb20b6ceeb7584d3020132e767433f3a78f8cdcdb8348f8fe84a5e5942",
+          "sole": 444
+        },
+        "6": {
+          "reviewed": true,
+          "width": 291,
+          "height": 456,
+          "bootRegions": [
+            [
+              0,
+              381,
+              291,
+              456
+            ]
+          ],
+          "rawIndex": 6,
+          "sourceCellPixelSha256": "806d7f28b428852dce27dc8d30e8714d4d680bac27ecc6b527c923abb568ec3f",
+          "sole": 445
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "b66bebe3203f9db7bdfb0a1ce664f8cc62d4e431a1f7c9b59fdfe57fd0625d95",
+          "width": 263,
+          "height": 461,
+          "rawIndex": 7,
+          "bootRegions": [
+            [
+              0,
+              376,
+              263,
+              461
+            ]
+          ],
+          "sole": 449
+        }
+      }
+    },
+    "4018ad252231e895bdd4eab28fc806c505a4920c22ac3115ffe3c6e56e80e74e": {
+      "id": "kael-aurora",
+      "bank": "combo1",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 273,
+          "height": 468,
+          "bootRegions": [
+            [
+              0,
+              393,
+              273,
+              468
+            ]
+          ],
+          "rawIndex": 0,
+          "sourceCellPixelSha256": "344a4183b1d90cdd0af70680ecf42d21f21837aa5512c473dbfbb97e434a14be",
+          "sole": 456
+        },
+        "1": {
+          "reviewed": true,
+          "width": 305,
+          "height": 434,
+          "bootRegions": [
+            [
+              0,
+              359,
+              305,
+              434
+            ]
+          ],
+          "rawIndex": 1,
+          "sourceCellPixelSha256": "749359e9f3b01476fe4f38776554f3b0d02c1a712390ce204fefb658b95b9b4f",
+          "sole": 423
+        },
+        "2": {
+          "reviewed": true,
+          "width": 323,
+          "height": 399,
+          "bootRegions": [
+            [
+              0,
+              324,
+              323,
+              399
+            ]
+          ],
+          "rawIndex": 2,
+          "sourceCellPixelSha256": "2a96ffb9f9337717fcdefbf7059376a5ee0ebaeb97b127b65276925970e1b717",
+          "sole": 388
+        },
+        "3": {
+          "reviewed": true,
+          "width": 321,
+          "height": 423,
+          "bootRegions": [
+            [
+              0,
+              348,
+              321,
+              423
+            ]
+          ],
+          "rawIndex": 3,
+          "sourceCellPixelSha256": "9ddae95ca526b35e333883289d4ec920a2698cf99528e0b7c6366f05c64ae953",
+          "sole": 412
+        },
+        "4": {
+          "reviewed": true,
+          "width": 285,
+          "height": 485,
+          "bootRegions": [
+            [
+              0,
+              410,
+              285,
+              485
+            ]
+          ],
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "12e3342601b27a0403b52cdf1591b1db600de185613daefc5fc66927ba4878d6",
+          "sole": 474
+        },
+        "5": {
+          "reviewed": true,
+          "width": 299,
+          "height": 477,
+          "bootRegions": [
+            [
+              0,
+              402,
+              299,
+              477
+            ]
+          ],
+          "rawIndex": 5,
+          "sourceCellPixelSha256": "d907f6df72fb09cfbf68f6a029549da2a2155d6a2c5f765a96332365ed021abe",
+          "sole": 466
+        },
+        "6": {
+          "reviewed": true,
+          "width": 281,
+          "height": 462,
+          "bootRegions": [
+            [
+              0,
+              387,
+              281,
+              462
+            ]
+          ],
+          "rawIndex": 6,
+          "sourceCellPixelSha256": "f1ef51b820c1a86ab348c133610d52d46141dd97aacbd3b5819f8208df6d272e",
+          "sole": 450
+        },
+        "7": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "e03cf4bce7377e5e0962c235688a553864d9e2ea44b34ab81e6d24556fa5685f",
+          "width": 269,
+          "height": 462,
+          "rawIndex": 7,
+          "bootRegions": [
+            [
+              0,
+              377,
+              269,
+              462
+            ]
+          ],
+          "sole": 451
+        }
+      }
+    },
+    "318e54647e7d914cee7e0e20527a281270a2143cce0867a2794d3064d08366a9": {
+      "id": "kael-aurora",
+      "bank": "combo2",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "3d5c2d264b18c960e0deebf7d86d150aa9eb8023b3cf33653ae79f39d0a34b50",
+          "width": 251,
+          "height": 454,
+          "rawIndex": 0,
+          "bootRegions": [
+            [
+              0,
+              369,
+              251,
+              454
+            ]
+          ],
+          "sole": 443
+        },
+        "1": {
+          "reviewed": true,
+          "width": 241,
+          "height": 471,
+          "bootRegions": [
+            [
+              0,
+              396,
+              241,
+              471
+            ]
+          ],
+          "rawIndex": 1,
+          "sourceCellPixelSha256": "687fd849d358a7981ddfd0b1b51a9d3aeb71d0194efc67facb1d36b905d3eb7a",
+          "sole": 459
+        },
+        "2": {
+          "reviewed": true,
+          "width": 306,
+          "height": 451,
+          "bootRegions": [
+            [
+              0,
+              376,
+              306,
+              451
+            ]
+          ],
+          "rawIndex": 2,
+          "sourceCellPixelSha256": "9d57924aaa7f969b33f372cab0f23835eedb155c60ea5568b3150cd85bfff746",
+          "sole": 439
+        },
+        "3": {
+          "reviewed": true,
+          "width": 357,
+          "height": 431,
+          "bootRegions": [
+            [
+              0,
+              356,
+              357,
+              431
+            ]
+          ],
+          "rawIndex": 3,
+          "sourceCellPixelSha256": "53bdd8b87d6a9f5a4351a56f76f285743a6e61a8aff3b41c3d9a103f4a8b39cf",
+          "sole": 420
+        },
+        "4": {
+          "reviewed": true,
+          "width": 336,
+          "height": 418,
+          "bootRegions": [
+            [
+              0,
+              343,
+              336,
+              418
+            ]
+          ],
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "d6de20c038fe0725af889802f0b2fb3955a411b58a8a1f5668c0a990b8dd06b8",
+          "sole": 406
+        },
+        "5": {
+          "reviewed": true,
+          "width": 340,
+          "height": 431,
+          "bootRegions": [
+            [
+              0,
+              356,
+              340,
+              431
+            ]
+          ],
+          "rawIndex": 5,
+          "sourceCellPixelSha256": "bce94948c9ff6e75cec70e0f416d6d00a785a85796d0eb2ca8f841e24c754c2b",
+          "sole": 419
+        },
+        "6": {
+          "reviewed": true,
+          "width": 287,
+          "height": 441,
+          "bootRegions": [
+            [
+              0,
+              366,
+              287,
+              441
+            ]
+          ],
+          "rawIndex": 6,
+          "sourceCellPixelSha256": "18ac05f96aa1694fe88abf906a9a087003771f3689a048120be71c019ec70f73",
+          "sole": 430
+        },
+        "7": {
+          "reviewed": true,
+          "width": 257,
+          "height": 447,
+          "bootRegions": [
+            [
+              0,
+              372,
+              257,
+              447
+            ]
+          ],
+          "rawIndex": 7,
+          "sourceCellPixelSha256": "c4c871877723a3f3e225b7aa02bc2b4f5462c7fe7b42ba8abea156107814d1f2",
+          "sole": 436
+        }
+      }
+    },
+    "fcebd9275484b280781ba8a03be6cbc568add7839528a9f843408501780517a7": {
+      "id": "kael-aurora",
+      "bank": "cast",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "sourceCellPixelSha256": "46c163458aecd9539f79ef09844aeb3b4e8852406bfbb7ee4e938e63e89f57d1",
+          "width": 265,
+          "height": 472,
+          "rawIndex": 0,
+          "bootRegions": [
+            [
+              0,
+              387,
+              265,
+              472
+            ]
+          ],
+          "sole": 461
+        },
+        "1": {
+          "reviewed": true,
+          "width": 242,
+          "height": 472,
+          "bootRegions": [
+            [
+              0,
+              397,
+              242,
+              472
+            ]
+          ],
+          "rawIndex": 1,
+          "sourceCellPixelSha256": "1d4032f366502c696de7f467b37d5066b66a528640b800ae643246002b488139",
+          "sole": 461
+        },
+        "2": {
+          "reviewed": true,
+          "width": 244,
+          "height": 472,
+          "bootRegions": [
+            [
+              0,
+              397,
+              244,
+              472
+            ]
+          ],
+          "rawIndex": 2,
+          "sourceCellPixelSha256": "0bf34d55998ec2e9247d17d91890bc290017efcea2bd2a7ff9020e88ae574f95",
+          "sole": 461
+        },
+        "3": {
+          "reviewed": true,
+          "width": 269,
+          "height": 472,
+          "bootRegions": [
+            [
+              0,
+              397,
+              269,
+              472
+            ]
+          ],
+          "rawIndex": 3,
+          "sourceCellPixelSha256": "c646749900bde11b30eaffcb94c134639ed4bdb5b1d25717c5721de96795a862",
+          "sole": 461
+        },
+        "4": {
+          "reviewed": true,
+          "width": 304,
+          "height": 471,
+          "bootRegions": [
+            [
+              0,
+              396,
+              304,
+              471
+            ]
+          ],
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "666e4f4d681cb1a077cc568a51ab33f0b1f6b208180a64491c28a52c1a90408b",
+          "sole": 460
+        },
+        "5": {
+          "reviewed": true,
+          "width": 306,
+          "height": 472,
+          "bootRegions": [
+            [
+              0,
+              397,
+              306,
+              472
+            ]
+          ],
+          "rawIndex": 5,
+          "sourceCellPixelSha256": "f8d6da1c20ae744d59ddebd92a006762bb287e1b5a6ee0035a3a3f0d8ad395f5",
+          "sole": 461
+        },
+        "6": {
+          "reviewed": true,
+          "width": 283,
+          "height": 473,
+          "bootRegions": [
+            [
+              0,
+              398,
+              283,
+              473
+            ]
+          ],
+          "rawIndex": 6,
+          "sourceCellPixelSha256": "39754924fa6a0d45a33d7451b8882ee839b34d62364feed4cfa2bd755cfe99fe",
+          "sole": 461
+        },
+        "7": {
+          "reviewed": true,
+          "width": 265,
+          "height": 472,
+          "bootRegions": [
+            [
+              0,
+              397,
+              265,
+              472
+            ]
+          ],
+          "rawIndex": 7,
+          "sourceCellPixelSha256": "4979db2791bdad95e7f4ea7df916be48f0394f1c97ee147fcde23905fb1b7b3e",
+          "sole": 461
+        }
+      }
     }
   },
   "reviewNote": "All108 marked contacts viewed,20 narrow toe/heel corrections additionally checked at2x. Both new Rin gait edge corrections were rechecked in complete18-pose and boot matrices.",

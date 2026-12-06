@@ -1,0 +1,207 @@
+{
+  "passed": true,
+  "scope": "KaelAurora64 source/native runtime banks only; basicKael stale provenance hashes corrected without runtime changes. Other35runtime banks and unrelated metadata identical.",
+  "files": [
+    {
+      "file": "premium-art-sources.json",
+      "before": "432ddcf3cee3097c2283f839e3991d75e07ee7a633651f93519832d792ad5104",
+      "after": "c803b94faf6d11d7ab6f8219717162216446fd3f2a368dce685d74820cb8be9a",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "locomotion-review.json",
+      "before": "e784d3ef374c106ae4c22a426e95d3520e67f1de1caf2bd309fd3b0ff5dd310d",
+      "after": "6b473df31d5ee631d10b95dba01e4ac4aac68eb2cb63324db0848ac2050e8e53",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "premium-art-review.json",
+      "before": "263abe4a391047fc30120383c8da24eec3171707ede12c40f72fef351f66173a",
+      "after": "5cbf35017ebe4ef9f7f9df4fc209fb1a9ab7194745823e913765ebb8d87c4c0c",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "generated-art-sources.json",
+      "before": "ef5b672dfff10d84ec942696c7da8de70495963e72d08041ba01c9b4f569a4cb",
+      "after": "016fbb629bd6041e10088e9e22e81d8c19281e8beb18d9d35eb631ea9fc11972",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/locomotion-stability-review.json",
+      "before": "3a5e6e891e8b0ca2399f01bec884c5a43d60b43f707541ad6f4a4919ec8fd02a",
+      "after": "4e7f0436a37677591b52e12f4addf0632291a224c3443b2a2fae92fe8145a03b",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206-head-calibration.json",
+      "before": "c2abe3e246022598fd8380c20185bef8f76dd468e99e736228b33d359f606881",
+      "after": "3f41cf7e04cf50296ec8b0e9a80ccdb30b009dd6878a558ff849830364db5bb6",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206-review.json",
+      "before": "068667bbf994701701cecd1a8ba04d60cf3cbd99bc349a27d02222f9428a6d34",
+      "after": "0c2db9886f166497edd97a18c4cb7fe747a135dd52487229c45c2e10f9c514f0",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206-root-registration.json",
+      "before": "c7b0ac5202d0dac87ce577e0f06bec7cb4ec8d755e76c0ea80f0dd107a5b3bb6",
+      "after": "0ef21150d6725d612ecc20f80983c8b520dde250c1bca79dde823e72d5527122",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206-density-overrides.json",
+      "before": "b1c93580c75c6827baa61ad741aa155791d3ab9568a2d77b8761bdbc6304ccea",
+      "after": "fce2899d5865cc7102bd225e17a9807c4b24ca3d7c387e6deb008f6a099af65f",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206-head-pixels.json",
+      "before": "f3820981ef8fbf4a3a35779286157833de2cf1dfe5b16950cf7036a83f9610db",
+      "after": "2704bb9acd4f8f64217214f10d2b96a1db12bca5d2fd5b820603c62b84a8e080",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/premium-body-calibration.json",
+      "before": "169650d09d722d80c6b981a8f3f26910c693b225917a2e293e429082e3ae0c4f",
+      "after": "a2ed9b3ed3e326402d34b2d949feef867849f9a74fb58220c500f9e35ba4b410",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206-head-core-diagnostic.json",
+      "before": "ac8d8ae933e80ee5e52f1d6dd01ef6a81ca0a58abb7d2d64985d5fffcc5a282e",
+      "after": "af618fc5b849b947e03febffd7c2441ad799d4d0087ec32caad9bbfb4fe84ffd",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206-boot-regions.json",
+      "before": "8e763ad7733274e2688ed285d69d2ee7d19dcf854c54ffb10a6e3583fd5876f7",
+      "after": "d45b6cd8f4f88022648f8ec6f61e39a29c3dba3fa3f4d00a1f1545a286743aeb",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/run-timing-review.json",
+      "before": "ffc462a22a26751ce35dff63be82d37b8eef3d27343c190643d304617553eef3",
+      "after": "7b4378dbd9718d8cd042c24fdfe898ec264d0b6a3da9534e6e8e7c05d3b2834d",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206/atlas-provenance.json",
+      "before": "73de0a97ee07d2e0f38780c2020d52862b4272af1d7e89fee60654993dce0d05",
+      "after": "e01c785730ce37d456107e86b16573150d96f75ea8c16a3b5de164f6225983f3",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "app/src/main/assets/premium-art-data.js",
+      "before": "54d83918128707301d945772036b12e72b8e9c46ba4f249de032d8a6d71b096e",
+      "after": "1d46f9ba2066acd8dfde65d9dd11d1423772408aa35b724b96415e76c49367ad",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206/kael-aurora-movement.png",
+      "before": "54667c681c19309454c425ad45041818203d143ff5b1c38927af4845df5fdd25",
+      "after": "5e0a9582077cfea3f6eb8233b5b4a93a2fcacde245815e36091d9931c910bbbf",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "app/src/main/assets/art/premium/kael-aurora-movement.webp",
+      "before": "8f8a73b3da6d4e2971778506a0f1cba45671aa5cb1748492cccae6eab1ac259f",
+      "after": "b4fc4604d60383bb2a78782d6ceaeb074af1c4c3813d57f66e6c6663576df1e9",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206/kael-aurora-locomotion.png",
+      "before": "d4c158bc0e6910c70d0fe467390ecdfd88a7d0df32db1e1b5146efa852ccc70d",
+      "after": "c4ebcd4c9f6d6410bc2e50d8f68c71c9987d9f30a9fb0aa3e6bcd292dfc2e681",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "app/src/main/assets/art/locomotion2203/kael-aurora.webp",
+      "before": "1f6a759ac3776cc382bd698e32ecc59e6e889cb5eb5398309d3cf420209eb9b9",
+      "after": "e38fe63dc99b966718de4b497abbb67e9d37dfc20c8eee6b03077c31b9c5c837",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206/kael-aurora-combat.png",
+      "before": "ec89ce4c2eb1d75253b702b9e63d4abd41c9518ecfb8a9a9109328faa7d6de4b",
+      "after": "49887363092c7ae506ba112cc5d6c47bcd6083ff65773a7c8d7a2ecf03fa5c08",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "app/src/main/assets/art/premium/kael-aurora-combat.webp",
+      "before": "37f5b07e40d51fabca8b6cce8f34bd8d755be05a2c63a7c2db34045674dcaba3",
+      "after": "1a28fed8a7ebf390763b88ed305c7ca8d884d59e3c6fbce1cd89b2018e098847",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-fcebd9275484-0.png",
+      "before": null,
+      "after": "74dba499cd23d1027c654558940db47ec48087a1560ab82e5227c3f3ad0d92a1",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-318e54647e7d-0.png",
+      "before": null,
+      "after": "c23ff47fb2f7ce45757422239094ef7a3465b855c748d09b7b3485eb8940ce97",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-4018ad252231-7.png",
+      "before": null,
+      "after": "6af9cab956985492f6e430456c514e31682b81b237fc224fd6ddeb4e6d653312",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-f2a1e99220eb-7.png",
+      "before": null,
+      "after": "43c31fea7ce095c3882c0435c945fbd22c87f9145781fd598619b6b2dde46164",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-160b834b9ee0-4.png",
+      "before": null,
+      "after": "b8b9d507cbbe7aea27b7afb933235e9c57d9d12a6741092e3c8d0081bd8c1a8a",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-77ccebef3bdb-4.png",
+      "before": null,
+      "after": "8509a5054aca139154e75965790cf6d28981d3a9d8da920e19a1c70148aa4289",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-e1cabeeebc4d-5.png",
+      "before": null,
+      "after": "8c8bec4e074d026ab44dee1fc260a272f49890a37dbbe69646e8fc02ce932de4",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-f9fcf9ed8c5b-5.png",
+      "before": null,
+      "after": "c7e23311f19e5f7552fb57cad2012a5902babe84d704b7d7cf6b6c0289a31836",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-d8e3851fc69f-5.png",
+      "before": null,
+      "after": "6948c9284d357aa7fbfbbdbdc5566fbdf6b085fe88555e809e07650349a261c8",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-5df38a9d98c0-4.png",
+      "before": null,
+      "after": "9b3494e612e57147f079b14c82bc18670294950f97c7112e832770ba80f7a396",
+      "matchesQualifiedPreview": true
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-2a010abc193f-0.png",
+      "before": null,
+      "after": "28132388cdaf5b7afd8c262ad730f068cc1bcd4bfb13187ec093b3edfd2a16ce",
+      "matchesQualifiedPreview": true
+    }
+  ],
+  "actorsUnchanged": true,
+  "other35RuntimeBanksUnchanged": true,
+  "releaseApproved": false
+}

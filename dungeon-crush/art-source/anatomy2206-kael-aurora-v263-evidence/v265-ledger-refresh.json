@@ -1,0 +1,15 @@
+{
+  "scope": "Only currentAurora selected source hashes/alpha reviews and inherited stale basicKael source hash ledgers. Historical lower-body distances archived with original hashes rather than falsely rebound. Runtime/gait timing/other34look records unchanged.",
+  "changed": [
+    "kael-aurora-movement",
+    "kael-aurora-combat",
+    "kael/timing",
+    "kael-aurora/timing",
+    "kael/walk",
+    "kael/run",
+    "kael/reaction",
+    "kael-aurora/walk",
+    "kael-aurora/run",
+    "kael-aurora/reaction"
+  ]
+}

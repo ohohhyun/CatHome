@@ -1,0 +1,41 @@
+{
+  "id": "kael-aurora-jump-native-v237",
+  "kind": "movement-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 1237,
+  "targetAsset": "kael-aurora-movement",
+  "offset": 16,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-ace82567-f362-472f-9429-af98df93ccba.png",
+  "approved": false,
+  "rejected": true,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-9459ffd0-176e-4734-be34-8fd719f83836.png",
+      "sha256": "eb6d121ee26cc526f719fb9fd60d50012fb146c90d5731d581b8a195731d710b"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/kael-aurora-v229-2a010abc193f-0.png",
+      "sha256": "28132388cdaf5b7afd8c262ad730f068cc1bcd4bfb13187ec093b3edfd2a16ce"
+    }
+  ],
+  "generationInputs": "Exactly2 actualimageinputs, SHA-bound.",
+  "repairReason": "Further head-only correction after independent facepixel gate failure. Fixed adult body/limb geometry and near/far leg identity requested; NOT approved until strict source extraction, actual upright units, both head diagnostics, native geometry/leg semantics and actual rendering/transitions pass.",
+  "rawSha256": "24a9f2a75c14d55010c912c39b4d4ca8fb4b070131c0d70679a8abc2b1d09e7a",
+  "rawBytes": 2367840,
+  "rejectionReason": "Native head-edge review found pale opaque outline/glow; alpha repair requested. Original retained and never packaged."
+}

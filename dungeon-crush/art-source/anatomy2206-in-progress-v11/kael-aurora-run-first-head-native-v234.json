@@ -1,0 +1,40 @@
+{
+  "id": "kael-aurora-run-first-head-native-v234",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 1234,
+  "targetAsset": "kael-aurora-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-1be61af7-e364-4918-98ae-ea2f234d92bc.png",
+  "approved": false,
+  "rejected": false,
+  "notPacked": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-c06709ae-dd7e-40a2-8a0f-d1e1084c1f48.png",
+      "sha256": "7a341ce8c602f8d9ad54ca35eacc5a72fd87ee5a91f5078cd59af466c52528ad"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/kael-aurora-v229-2a010abc193f-0.png",
+      "sha256": "28132388cdaf5b7afd8c262ad730f068cc1bcd4bfb13187ec093b3edfd2a16ce"
+    }
+  ],
+  "generationInputs": "Exactly2 actualimageinputs, SHA-bound.",
+  "repairReason": "Further head-only correction after independent facepixel gate failure. Fixed adult body/limb geometry and near/far leg identity requested; NOT approved until strict source extraction, actual upright units, both head diagnostics, native geometry/leg semantics and actual rendering/transitions pass.",
+  "rawSha256": "77ccebef3bdb2df63d766f6c67f272b0efbf623334c4638aa75cadeb6e0a5721",
+  "rawBytes": 2117182
+}

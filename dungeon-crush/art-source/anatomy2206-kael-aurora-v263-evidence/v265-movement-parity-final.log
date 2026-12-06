@@ -1,0 +1,3 @@
+PASS: all six classes at three analog strengths have equal left/right distance, phase and frame; height-adjusted cadence, stable cycle contacts and no backward sliding through turns, with attack direction preserved.
+PASS: real stick normalization, all six classes / 30–120Hz / three throws / thumb drift / both turns, immediate reversed travel with continuous gait; measured timing and unmodified full-body sources for all 36 run banks.
+PASS: small LAN visual corrections preserve continuous gait, scene resets remain clean, and analog threshold noise never alternates whole walking/running models.
