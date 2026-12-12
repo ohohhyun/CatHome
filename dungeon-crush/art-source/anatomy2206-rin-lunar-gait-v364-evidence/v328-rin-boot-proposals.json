@@ -1,0 +1,218 @@
+[
+  {
+    "version": 324,
+    "index": 0,
+    "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+    "sourceCellPixelSha256": "2c0c676479c3c82d1c6cf319c0c5d9f79a4bb466bba1a99ceaabbe6b3e141fa5",
+    "width": 490,
+    "height": 474,
+    "sole": 463,
+    "bootRegions": [
+      [
+        412,
+        428,
+        462,
+        464
+      ]
+    ],
+    "reviewed": false
+  },
+  {
+    "version": 324,
+    "index": 1,
+    "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+    "sourceCellPixelSha256": "7bd2922b3533447ba314b23b9c9bab942a471a14158b42cb878a33feac1b1c1e",
+    "width": 437,
+    "height": 474,
+    "sole": 462,
+    "bootRegions": [
+      [
+        250,
+        427,
+        328,
+        463
+      ]
+    ],
+    "reviewed": false
+  },
+  {
+    "version": 324,
+    "index": 2,
+    "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+    "sourceCellPixelSha256": "67a1a67345393b943b16f83f1bddf8013fe0b06d21faf2de2fbcef253b21cc89",
+    "width": 449,
+    "height": 485,
+    "sole": 473,
+    "bootRegions": [
+      [
+        80,
+        438,
+        112,
+        474
+      ]
+    ],
+    "reviewed": false
+  },
+  {
+    "version": 324,
+    "index": 3,
+    "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+    "sourceCellPixelSha256": "a6cf034ff3b56e40f48447587251eadac1c73eb46cb2e1c7a809da315f2e4830",
+    "width": 469,
+    "height": 488,
+    "sole": 476,
+    "bootRegions": [
+      [
+        395,
+        441,
+        429,
+        477
+      ]
+    ],
+    "reviewed": false
+  },
+  {
+    "version": 324,
+    "index": 4,
+    "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+    "sourceCellPixelSha256": "1c63c04ed9c69e5e4fad3832181105641ea93fc5e1f8c3678f94decb7f933b44",
+    "width": 401,
+    "height": 527,
+    "sole": 516,
+    "bootRegions": [
+      [
+        156,
+        481,
+        308,
+        517
+      ]
+    ],
+    "reviewed": false
+  },
+  {
+    "version": 324,
+    "index": 5,
+    "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+    "sourceCellPixelSha256": "0ee621771ccc313d55c078de7447dcb0d2fa0ee23b7e5169b2edb93af1bcc9f2",
+    "width": 415,
+    "height": 528,
+    "sole": 516,
+    "bootRegions": [
+      [
+        160,
+        481,
+        312,
+        517
+      ]
+    ],
+    "reviewed": false
+  },
+  {
+    "version": 327,
+    "index": 0,
+    "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+    "sourceCellPixelSha256": "469edb0bb34f0923068dcc706edd2414678ac95f1468e4f14dd32b2a001b1845",
+    "width": 483,
+    "height": 481,
+    "sole": 469,
+    "bootRegions": [
+      [
+        408,
+        434,
+        467,
+        470
+      ]
+    ],
+    "reviewed": false
+  },
+  {
+    "version": 327,
+    "index": 1,
+    "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+    "sourceCellPixelSha256": "286e763080eb012080b7dbf5f7d7fadf6a096fed209ae5ba59c1ac7596e00016",
+    "width": 444,
+    "height": 477,
+    "sole": 465,
+    "bootRegions": [
+      [
+        248,
+        430,
+        321,
+        466
+      ]
+    ],
+    "reviewed": false
+  },
+  {
+    "version": 327,
+    "index": 2,
+    "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+    "sourceCellPixelSha256": "26faca63ca327ae9c0e2d29a55a1121fcd30eb56cb5c1b7d09600abecc660568",
+    "width": 441,
+    "height": 491,
+    "sole": 480,
+    "bootRegions": [
+      [
+        71,
+        445,
+        102,
+        481
+      ]
+    ],
+    "reviewed": false
+  },
+  {
+    "version": 327,
+    "index": 3,
+    "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+    "sourceCellPixelSha256": "cdf3ad4bd1a7ae4ad7668a6cc92c808899815b74a73616774f909880699ee40d",
+    "width": 454,
+    "height": 477,
+    "sole": 465,
+    "bootRegions": [
+      [
+        382,
+        430,
+        414,
+        466
+      ]
+    ],
+    "reviewed": false
+  },
+  {
+    "version": 327,
+    "index": 4,
+    "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+    "sourceCellPixelSha256": "9c701f0a53581566a4bcdba0100442835ab4d7cccab4e370fa4ac457065ccc78",
+    "width": 403,
+    "height": 519,
+    "sole": 507,
+    "bootRegions": [
+      [
+        156,
+        472,
+        303,
+        508
+      ]
+    ],
+    "reviewed": false
+  },
+  {
+    "version": 327,
+    "index": 5,
+    "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+    "sourceCellPixelSha256": "2f4de8a49bbcbeb5eeb127ad8149fe56e27d8f295f71d4272e72a20273d28ec1",
+    "width": 402,
+    "height": 519,
+    "sole": 507,
+    "bootRegions": [
+      [
+        155,
+        472,
+        302,
+        508
+      ]
+    ],
+    "reviewed": false
+  }
+]

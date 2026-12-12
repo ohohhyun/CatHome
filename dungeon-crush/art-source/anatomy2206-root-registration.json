@@ -794,114 +794,164 @@
     {
       "id": "rin-lunar",
       "bank": "walk",
-      "contactHeightDifference": 6.329595237737462,
-      "eyeVerticalRange": 6.329595237737465,
+      "contactHeightDifference": 5.695350258804325,
+      "eyeVerticalRange": 6.0648466384189135,
       "points": [
         {
           "frame": 0,
           "eyeX": 7.389955727622397,
           "eyeY": -209.25553153989273,
-          "supportY": 0.0
+          "supportY": 0.0,
+          "rawSha256": "850b985f188c6f042a739e495e814002dfdd8f8dfa285e191abf00f3f38e65ae",
+          "rawIndex": 0,
+          "reference": 409.936237
         },
         {
           "frame": 1,
           "eyeX": 7.389943440674377,
           "eyeY": -205.4279648058179,
-          "supportY": 0.0
+          "supportY": 0.0,
+          "rawSha256": "850b985f188c6f042a739e495e814002dfdd8f8dfa285e191abf00f3f38e65ae",
+          "rawIndex": 1,
+          "reference": 409.936237
         },
         {
           "frame": 2,
           "eyeX": 7.389952568785111,
           "eyeY": -206.5194814847648,
-          "supportY": 0.0
+          "supportY": 0.0,
+          "rawSha256": "850b985f188c6f042a739e495e814002dfdd8f8dfa285e191abf00f3f38e65ae",
+          "rawIndex": 2,
+          "reference": 409.936237
         },
         {
           "frame": 3,
           "eyeX": 7.389981702865373,
           "eyeY": -206.04125732534874,
-          "supportY": 0.0
+          "supportY": 0.0,
+          "rawSha256": "850b985f188c6f042a739e495e814002dfdd8f8dfa285e191abf00f3f38e65ae",
+          "rawIndex": 3,
+          "reference": 409.936237
         },
         {
           "frame": 4,
           "eyeX": 7.389981950617329,
-          "eyeY": -202.92593630215526,
-          "supportY": 0.0
+          "eyeY": -203.5601812810884,
+          "supportY": 0.0,
+          "rawSha256": "850b985f188c6f042a739e495e814002dfdd8f8dfa285e191abf00f3f38e65ae",
+          "rawIndex": 4,
+          "reference": 409.936237
         },
         {
           "frame": 5,
           "eyeX": 7.389955758591392,
           "eyeY": -204.23875063141307,
-          "supportY": 0.0
+          "supportY": 0.0,
+          "rawSha256": "850b985f188c6f042a739e495e814002dfdd8f8dfa285e191abf00f3f38e65ae",
+          "rawIndex": 5,
+          "reference": 409.936237
         },
         {
           "frame": 6,
           "eyeX": 7.389941690926282,
           "eyeY": -205.3371772669481,
-          "supportY": 0.0
+          "supportY": 0.0,
+          "rawSha256": "850b985f188c6f042a739e495e814002dfdd8f8dfa285e191abf00f3f38e65ae",
+          "rawIndex": 6,
+          "reference": 409.936237
         },
         {
           "frame": 7,
           "eyeX": 7.389969934647991,
           "eyeY": -203.19068490147382,
-          "supportY": 0.0
+          "supportY": 0.0,
+          "rawSha256": "850b985f188c6f042a739e495e814002dfdd8f8dfa285e191abf00f3f38e65ae",
+          "rawIndex": 7,
+          "reference": 409.936237
         }
-      ]
+      ],
+      "method": "Actual source boot support and one independent upright unit per raw. Existing neutral eye-to-authored-axis offset retained; smooth two-contact running flight. Authored registration axes are not measured hidden pelvis joints; no per-frame scale fitting."
     },
     {
       "id": "rin-lunar",
       "bank": "run",
-      "contactHeightDifference": 6.302669655930766,
-      "eyeVerticalRange": 7.831311113465631,
+      "contactHeightDifference": 2.862496957964197,
+      "eyeVerticalRange": 7.553347310869441,
       "points": [
         {
           "frame": 0,
-          "eyeX": 7.389991100647611,
-          "eyeY": -217.44903208311985,
-          "supportY": 0.0
+          "eyeX": 7.3899812748541605,
+          "eyeY": -188.77393853427705,
+          "supportY": 0.0,
+          "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+          "rawIndex": 0,
+          "reference": 497.610911
         },
         {
           "frame": 1,
-          "eyeX": 7.389948066630975,
-          "eyeY": -218.8660122015349,
-          "supportY": -10.095577170439569
+          "eyeX": 7.389937406061576,
+          "eyeY": -191.53316715247234,
+          "supportY": -2.9021027635786774,
+          "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+          "rawIndex": 1,
+          "reference": 497.610911
         },
         {
           "frame": 2,
-          "eyeX": 7.389980650096933,
-          "eyeY": -218.9776735406547,
-          "supportY": -22.684205919330964
+          "eyeX": 7.389959448886123,
+          "eyeY": -194.88518567605917,
+          "supportY": -1.7648889535703822,
+          "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+          "rawIndex": 2,
+          "reference": 497.610911
         },
         {
           "frame": 3,
-          "eyeX": 7.38996641138724,
-          "eyeY": -214.40936209434778,
-          "supportY": -5.287450308690994
+          "eyeX": 7.389955188293871,
+          "eyeY": -193.5572241563377,
+          "supportY": -0.5324240167233821,
+          "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+          "rawIndex": 3,
+          "reference": 497.610911
         },
         {
           "frame": 4,
-          "eyeX": 7.3899934185770855,
-          "eyeY": -211.14636242718908,
-          "supportY": 0.0
+          "eyeX": 7.389938116484762,
+          "eyeY": -191.63643549224125,
+          "supportY": 0.0,
+          "rawSha256": "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6",
+          "rawIndex": 0,
+          "reference": 497.307404
         },
         {
           "frame": 5,
-          "eyeX": 7.389925297940743,
-          "eyeY": -214.40934716688184,
-          "supportY": -4.033559702495954
+          "eyeX": 7.389959721422444,
+          "eyeY": -193.55725287387608,
+          "supportY": -1.9927286116626917,
+          "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+          "rawIndex": 1,
+          "reference": 496.742002
         },
         {
           "frame": 6,
-          "eyeX": 7.3899863190902195,
-          "eyeY": -218.97766358018055,
-          "supportY": -21.806694080896293
+          "eyeX": 7.389986211413952,
+          "eyeY": -196.3272858451465,
+          "supportY": 0.0,
+          "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+          "rawIndex": 2,
+          "reference": 496.742002
         },
         {
           "frame": 7,
-          "eyeX": 7.389925880734457,
-          "eyeY": -218.86604645722142,
-          "supportY": -6.644692490033219
+          "eyeX": 7.389940272427259,
+          "eyeY": -191.5331501322188,
+          "supportY": -2.614278629090048,
+          "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+          "rawIndex": 3,
+          "reference": 496.742002
         }
-      ]
+      ],
+      "method": "Actual source boot support and one independent upright unit per raw. Existing neutral eye-to-authored-axis offset retained; smooth two-contact running flight. Authored registration axes are not measured hidden pelvis joints; no per-frame scale fitting."
     },
     {
       "id": "rin-aurora",
@@ -6208,6 +6258,9 @@
       "walkRun": "Existing constant face-to-neutral-axis offset, real source-bound boots and smooth two-step flight; no per-frame scaling.",
       "reactionJumpCombat": "One source-guard clip translation applied to authored pose anchors; jump uses own upright leg span. Full figures and actual transitions reviewed.",
       "dash": "Old authored raw-canvas X axes retained through relayout; actual source-boot Y and one upright8 unit; no pose-model re-registration."
+    },
+    "rin-lunar": {
+      "gaits": "Only current selected16gait native sources/boot ROIs/physical source units/near-far limb order and actual continuous inputs qualified separately. Non-locomotion sources remain unapproved."
     }
   }
 }

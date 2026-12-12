@@ -5375,10 +5375,10 @@
   {
     "id": "rin-lunar",
     "templateVersion": 2,
-    "faceInputSha256": "299d12b235990042f480ddaeceaedd095a69cd99b9b23e3fe43789a49ce6dc61",
+    "faceInputSha256": "c61b91f8c3c2d0259559cae98c85f501e70b83642bad91959a27c8b5fc305910",
     "sourceSha256": {
       "movement": "bf44139e3481e02660f8c8cccbe480c0a12a4e0d0002b09f0fe7fcfe4b3f2b5b",
-      "locomotion": "e36ea158b76afb466d5073c544d5032b49ff19e2eb9acc3afb371d15b52937d0",
+      "locomotion": "f713635da37df48691e1a5039c2a7d114284c2ff01c4424b54ed458ff9b0c14b",
       "combat": "b99782747ecd15ba905c16a6d7630b5c2e54378d5303749c9d4a9a702cc5a7a8"
     },
     "method": "Actual RGBA facial-anatomy template matching, excluding hats/hair/weapons, at one normalized body scale, seven rotations and 16 sizes; uncertain or excess-scale cases require visual inspection.",
@@ -5459,8 +5459,8 @@
         "bank": "run",
         "frame": 0,
         "sourceFrame": 8,
-        "score": 0.9051,
-        "scale": 1.0,
+        "score": 0.8232,
+        "scale": 0.95,
         "angle": 0,
         "manual": false
       },
@@ -5468,8 +5468,8 @@
         "bank": "run",
         "frame": 1,
         "sourceFrame": 9,
-        "score": 0.9047,
-        "scale": 1.0,
+        "score": 0.83,
+        "scale": 0.95,
         "angle": 0,
         "manual": false
       },
@@ -5477,8 +5477,8 @@
         "bank": "run",
         "frame": 2,
         "sourceFrame": 10,
-        "score": 0.8774,
-        "scale": 1.0,
+        "score": 0.8471,
+        "scale": 0.95,
         "angle": 0,
         "manual": false
       },
@@ -5486,7 +5486,7 @@
         "bank": "run",
         "frame": 3,
         "sourceFrame": 11,
-        "score": 0.8936,
+        "score": 0.8215,
         "scale": 1.0,
         "angle": 0,
         "manual": false
@@ -5495,8 +5495,8 @@
         "bank": "run",
         "frame": 4,
         "sourceFrame": 12,
-        "score": 0.8777,
-        "scale": 1.0,
+        "score": 0.8793,
+        "scale": 0.85,
         "angle": 0,
         "manual": false
       },
@@ -5504,7 +5504,7 @@
         "bank": "run",
         "frame": 5,
         "sourceFrame": 13,
-        "score": 0.8665,
+        "score": 0.8637,
         "scale": 0.95,
         "angle": 0,
         "manual": false
@@ -5513,8 +5513,8 @@
         "bank": "run",
         "frame": 6,
         "sourceFrame": 14,
-        "score": 0.8718,
-        "scale": 1.05,
+        "score": 0.8665,
+        "scale": 1.0,
         "angle": 0,
         "manual": false
       },
@@ -5522,8 +5522,8 @@
         "bank": "run",
         "frame": 7,
         "sourceFrame": 15,
-        "score": 0.8668,
-        "scale": 1.0,
+        "score": 0.8745,
+        "scale": 0.9,
         "angle": 0,
         "manual": false
       },

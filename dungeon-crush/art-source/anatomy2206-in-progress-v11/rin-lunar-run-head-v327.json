@@ -1,0 +1,50 @@
+{
+  "id": "rin-lunar-run-head-v327",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 2327,
+  "targetAsset": "rin-lunar-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "rin",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-124f8c88-e147-4a6a-8b56-0a2cc9bb0dde.png",
+  "approved": false,
+  "rejected": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-23e333c3-a6c6-4ba3-9169-6c9b6e707d92.png",
+      "sha256": "48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/rin-lunar-neutral-head-reference-v317.png",
+      "sha256": "18929f5f76137ca8561a6aff6ead51a2b5aec1fca46b8779e1d0269194ff3463"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-482278b4-28d3-418b-8c0a-bef35c9d2264.png",
+      "sha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf"
+    }
+  ],
+  "generationInputs": "Exactly previous half-sheet and actual canonical neutral cutout listed byhash.",
+  "repairReason": "Internal-face-only opposite-half repair matching V324 facial design, preserving existing skull contour after rejecting V318/319 head growth. Exactly three actual image inputs below. Fresh V316 scoped face gate failed running median0.85/0.875 despite whole1152 gait render pass. Requested localized approximately10–12percent canonical facial/head consistency repair, same eye centers and fixed adult body/leg/weapon poses. No approval inferred from generation or gait pass; fresh alpha/body/head/boot/continuous input qualification required.",
+  "notPacked": true,
+  "packedButUnreviewed": false,
+  "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+  "rawBytes": 2406471,
+  "excludedSourceFrameIndices": [
+    0
+  ],
+  "excludedSourceFrameReason": "The actual fixed-body V330 source-head comparison for raw0/activephase4 measured skullscale1.125/confidence0.7588. This one cell is superseded by V338 raw0; retain all original pixels and allow separately reviewed raw1/2/3 only. This is not whole6cell source approval."
+}

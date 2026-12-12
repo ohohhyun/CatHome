@@ -1,0 +1,17 @@
+{
+  "approved": false,
+  "passed": true,
+  "scope": "Actual equipped heldjoystick gaits only. Numeric/body-count/source-density passes are not source/roots/allstate/native acceptance.",
+  "sourceReview": "/dev/shm/dungeon-crush-2206/previews/rin-lunar-v341/art-source/anatomy2206-review.json",
+  "looks": [
+    {
+      "kind": "walk",
+      "samples": 111,
+      "means": [
+        174.16369800231695,
+        174.28048036944364
+      ],
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "rin-lunar-run-head-v318",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 2318,
+  "targetAsset": "rin-lunar-locomotion",
+  "offset": 8,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "rin",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-77c540af-a282-447f-aa26-4d33eac680c5.png",
+  "approved": false,
+  "rejected": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-2061f3a7-4722-4b06-895d-93d01e88b25d.png",
+      "sha256": "4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/rin-lunar-neutral-head-reference-v317.png",
+      "sha256": "18929f5f76137ca8561a6aff6ead51a2b5aec1fca46b8779e1d0269194ff3463"
+    }
+  ],
+  "generationInputs": "Exactly previous half-sheet and actual canonical neutral cutout listed byhash.",
+  "repairReason": "Fresh V316 scoped face gate failed running median0.85/0.875 despite whole1152 gait render pass. Requested localized approximately10–12percent canonical facial/head consistency repair, same eye centers and fixed adult body/leg/weapon poses. No approval inferred from generation or gait pass; fresh alpha/body/head/boot/continuous input qualification required.",
+  "notPacked": true,
+  "packedButUnreviewed": false,
+  "rawSha256": "aaeaa4ee854ac30ad2d01d22fb6d5b9409a4f7ddfe8820cb7e70f7d56a2b108b",
+  "rawBytes": 2439699,
+  "rejectionReason": "Actual V322 fixed-physical head-core comparison and V323 full native head pairs show undesired cranial growth: run skull scale1.175–1.3 with several confidence>=0.75. Facial template alone improved but does not approve the whole head. Entire source candidate excluded from production; immutable original and all measured failures retained."
+}

@@ -1175,17 +1175,17 @@
     {
       "id": "rin-lunar/walk",
       "frames": 8,
-      "method": "actual pixel hip and foot landmarks; constant source-model anatomy",
+      "method": "Candidate only: native source support boot ROIs and fixed independent upright units; authored face-to-neutral axis and smooth two-contact flight, not measured hidden pelvis.",
       "sourceSha256": {
-        "art/locomotion2203/rin-lunar.webp": "ce771afaa0479d217ab1d29af877cc3024d31dde581d0d69bd1f54d5abf36877"
+        "art/locomotion2203/rin-lunar.webp": "09996495bbc4e1a92c8b06373fa5a15a24d6f5b641dbc8f944bebc9f5add4a91"
       }
     },
     {
       "id": "rin-lunar/run",
       "frames": 8,
-      "method": "actual pixel hip and foot landmarks; constant source-model anatomy",
+      "method": "Candidate only: native source support boot ROIs and fixed independent upright units; authored face-to-neutral axis and smooth two-contact flight, not measured hidden pelvis.",
       "sourceSha256": {
-        "art/locomotion2203/rin-lunar.webp": "ce771afaa0479d217ab1d29af877cc3024d31dde581d0d69bd1f54d5abf36877"
+        "art/locomotion2203/rin-lunar.webp": "09996495bbc4e1a92c8b06373fa5a15a24d6f5b641dbc8f944bebc9f5add4a91"
       }
     },
     {

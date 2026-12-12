@@ -1720,7 +1720,7 @@
       "banks": {
         "walk": {
           "src": "art/locomotion2203/rin-lunar.webp",
-          "sha256": "ce771afaa0479d217ab1d29af877cc3024d31dde581d0d69bd1f54d5abf36877",
+          "sha256": "09996495bbc4e1a92c8b06373fa5a15a24d6f5b641dbc8f944bebc9f5add4a91",
           "frame": 0,
           "rect": [
             0,
@@ -1734,17 +1734,17 @@
         },
         "run": {
           "src": "art/locomotion2203/rin-lunar.webp",
-          "sha256": "ce771afaa0479d217ab1d29af877cc3024d31dde581d0d69bd1f54d5abf36877",
+          "sha256": "09996495bbc4e1a92c8b06373fa5a15a24d6f5b641dbc8f944bebc9f5add4a91",
           "frame": 0,
           "rect": [
             0,
-            830,
-            261,
-            346
+            982,
+            490,
+            474
           ],
-          "eyeY": 66.79529571533203,
-          "soleY": 334,
-          "reference": 319.491986
+          "eyeY": 101.70780181884766,
+          "soleY": 463,
+          "reference": 497.610911
         },
         "reaction": {
           "src": "art/premium/rin-lunar-movement.webp",

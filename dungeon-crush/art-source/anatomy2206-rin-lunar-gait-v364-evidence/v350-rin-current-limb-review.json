@@ -1,0 +1,537 @@
+{
+  "passed": true,
+  "approvedWholeLook": false,
+  "samples": [
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v349-rin-leg-review/run-0.png",
+      "sha256": "8208e2631af682600d0ab8601393b272653bea03f32e1ce9928db49f0436bc36",
+      "rawFile": "/workspace/generated_images/exec-482278b4-28d3-418b-8c0a-bef35c9d2264.png",
+      "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+      "rawIndex": 0,
+      "phase": 0,
+      "width": 490,
+      "height": 474,
+      "reference": 497.610911,
+      "densityEvidence": {
+        "file": "art-source/anatomy2206-calibration-probes/rin-lunar-v329-1b88239f375f-4.png",
+        "sha256": "a8d3b068c60c08627896d1d95b86fcf4ce808d36a3807cadd9ef28b54d28eb32",
+        "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+        "rawIndex": 4,
+        "sourceCellPixelSha256": "1c63c04ed9c69e5e4fad3832181105641ea93fc5e1f8c3678f94decb7f933b44",
+        "sole": 516,
+        "eye": [
+          247.5263671875,
+          101.20637893676758
+        ]
+      },
+      "review": {
+        "reviewed": true,
+        "width": 490,
+        "height": 474,
+        "sourceCellPixelSha256": "2c0c676479c3c82d1c6cf319c0c5d9f79a4bb466bba1a99ceaabbe6b3e141fa5",
+        "legIdentityReviewed": true,
+        "phase": 0,
+        "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+        "rawIndex": 0,
+        "reference": 497.610911,
+        "nearBootRegions": [
+          [
+            389,
+            409,
+            490,
+            474
+          ]
+        ],
+        "farBootRegions": [
+          [
+            49,
+            394,
+            95,
+            455
+          ]
+        ],
+        "note": "All8 current native whole bodies/stocking crescent identity and near/far boot ROI pages explicitly viewed. Near crescent leg leads0/1, trails2..5, recovers6/7; actual loaded near1 and far5. Reviewed source limb geometry only, no head/stride/full-look approval."
+      }
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v349-rin-leg-review/run-1.png",
+      "sha256": "51ecd1f42e6dbeba5d98b278445bcf26df97e46f04ee1dd65aa177ad68d89cab",
+      "rawFile": "/workspace/generated_images/exec-482278b4-28d3-418b-8c0a-bef35c9d2264.png",
+      "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+      "rawIndex": 1,
+      "phase": 1,
+      "width": 437,
+      "height": 474,
+      "reference": 497.610911,
+      "densityEvidence": {
+        "file": "art-source/anatomy2206-calibration-probes/rin-lunar-v329-1b88239f375f-4.png",
+        "sha256": "a8d3b068c60c08627896d1d95b86fcf4ce808d36a3807cadd9ef28b54d28eb32",
+        "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+        "rawIndex": 4,
+        "sourceCellPixelSha256": "1c63c04ed9c69e5e4fad3832181105641ea93fc5e1f8c3678f94decb7f933b44",
+        "sole": 516,
+        "eye": [
+          247.5263671875,
+          101.20637893676758
+        ]
+      },
+      "review": {
+        "reviewed": true,
+        "width": 437,
+        "height": 474,
+        "sourceCellPixelSha256": "7bd2922b3533447ba314b23b9c9bab942a471a14158b42cb878a33feac1b1c1e",
+        "legIdentityReviewed": true,
+        "phase": 1,
+        "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+        "rawIndex": 1,
+        "reference": 497.610911,
+        "nearBootRegions": [
+          [
+            237,
+            393,
+            328,
+            474
+          ]
+        ],
+        "farBootRegions": [
+          [
+            132,
+            298,
+            198,
+            354
+          ]
+        ],
+        "note": "All8 current native whole bodies/stocking crescent identity and near/far boot ROI pages explicitly viewed. Near crescent leg leads0/1, trails2..5, recovers6/7; actual loaded near1 and far5. Reviewed source limb geometry only, no head/stride/full-look approval."
+      }
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v349-rin-leg-review/run-2.png",
+      "sha256": "9b4d33d4a9dd24429d0ee762297dd408d320a6d6811a5bdcfe325959efdbc220",
+      "rawFile": "/workspace/generated_images/exec-482278b4-28d3-418b-8c0a-bef35c9d2264.png",
+      "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+      "rawIndex": 2,
+      "phase": 2,
+      "width": 449,
+      "height": 485,
+      "reference": 497.610911,
+      "densityEvidence": {
+        "file": "art-source/anatomy2206-calibration-probes/rin-lunar-v329-1b88239f375f-4.png",
+        "sha256": "a8d3b068c60c08627896d1d95b86fcf4ce808d36a3807cadd9ef28b54d28eb32",
+        "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+        "rawIndex": 4,
+        "sourceCellPixelSha256": "1c63c04ed9c69e5e4fad3832181105641ea93fc5e1f8c3678f94decb7f933b44",
+        "sole": 516,
+        "eye": [
+          247.5263671875,
+          101.20637893676758
+        ]
+      },
+      "review": {
+        "reviewed": true,
+        "width": 449,
+        "height": 485,
+        "sourceCellPixelSha256": "67a1a67345393b943b16f83f1bddf8013fe0b06d21faf2de2fbcef253b21cc89",
+        "legIdentityReviewed": true,
+        "phase": 2,
+        "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+        "rawIndex": 2,
+        "reference": 497.610911,
+        "nearBootRegions": [
+          [
+            59,
+            422,
+            108,
+            485
+          ]
+        ],
+        "farBootRegions": [
+          [
+            219,
+            297,
+            280,
+            373
+          ]
+        ],
+        "note": "All8 current native whole bodies/stocking crescent identity and near/far boot ROI pages explicitly viewed. Near crescent leg leads0/1, trails2..5, recovers6/7; actual loaded near1 and far5. Reviewed source limb geometry only, no head/stride/full-look approval."
+      }
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v349-rin-leg-review/run-3.png",
+      "sha256": "e8cfdc8f00e60661d9c780b32c496a3b6c3906bb797241b133b136f83ab6c890",
+      "rawFile": "/workspace/generated_images/exec-482278b4-28d3-418b-8c0a-bef35c9d2264.png",
+      "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+      "rawIndex": 3,
+      "phase": 3,
+      "width": 469,
+      "height": 488,
+      "reference": 497.610911,
+      "densityEvidence": {
+        "file": "art-source/anatomy2206-calibration-probes/rin-lunar-v329-1b88239f375f-4.png",
+        "sha256": "a8d3b068c60c08627896d1d95b86fcf4ce808d36a3807cadd9ef28b54d28eb32",
+        "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+        "rawIndex": 4,
+        "sourceCellPixelSha256": "1c63c04ed9c69e5e4fad3832181105641ea93fc5e1f8c3678f94decb7f933b44",
+        "sole": 516,
+        "eye": [
+          247.5263671875,
+          101.20637893676758
+        ]
+      },
+      "review": {
+        "reviewed": true,
+        "width": 469,
+        "height": 488,
+        "sourceCellPixelSha256": "a6cf034ff3b56e40f48447587251eadac1c73eb46cb2e1c7a809da315f2e4830",
+        "legIdentityReviewed": true,
+        "phase": 3,
+        "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+        "rawIndex": 3,
+        "reference": 497.610911,
+        "nearBootRegions": [
+          [
+            105,
+            342,
+            171,
+            410
+          ]
+        ],
+        "farBootRegions": [
+          [
+            370,
+            412,
+            469,
+            488
+          ]
+        ],
+        "note": "All8 current native whole bodies/stocking crescent identity and near/far boot ROI pages explicitly viewed. Near crescent leg leads0/1, trails2..5, recovers6/7; actual loaded near1 and far5. Reviewed source limb geometry only, no head/stride/full-look approval."
+      }
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v349-rin-leg-review/run-4.png",
+      "sha256": "f50cc5bcb506f5890ca773e441c1f86eff64c45c13688d74c0683701ac54dd76",
+      "rawFile": "/workspace/generated_images/exec-37950033-73cb-4f51-8eb1-d1c9fb243cf9.png",
+      "rawSha256": "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6",
+      "rawIndex": 0,
+      "phase": 4,
+      "width": 485,
+      "height": 482,
+      "reference": 497.307404,
+      "densityEvidence": {
+        "file": "art-source/anatomy2206-calibration-probes/rin-lunar-v341-094901c592e2-5.png",
+        "sha256": "717a654badd94c6379d13c71d3f6dd051701c102cd27f248d3e1de5fa92af34f",
+        "rawSha256": "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6",
+        "rawIndex": 5,
+        "sourceCellPixelSha256": "b21abd4d2feb36c0d94ff82faf57f5ee448aa035d51c973351532d441f7d447c",
+        "sole": 509,
+        "eye": [
+          248.96143341064453,
+          94.4593734741211
+        ]
+      },
+      "review": {
+        "reviewed": true,
+        "width": 485,
+        "height": 482,
+        "sourceCellPixelSha256": "2adc8d08958c1538b18a4ca9952b9da8793ce0710932d3aff4b0664b2cdf83ee",
+        "legIdentityReviewed": true,
+        "phase": 4,
+        "rawSha256": "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6",
+        "rawIndex": 0,
+        "reference": 497.307404,
+        "nearBootRegions": [
+          [
+            64,
+            390,
+            110,
+            441
+          ]
+        ],
+        "farBootRegions": [
+          [
+            389,
+            400,
+            485,
+            481
+          ]
+        ],
+        "note": "All8 current native whole bodies/stocking crescent identity and near/far boot ROI pages explicitly viewed. Near crescent leg leads0/1, trails2..5, recovers6/7; actual loaded near1 and far5. Reviewed source limb geometry only, no head/stride/full-look approval."
+      }
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v349-rin-leg-review/run-5.png",
+      "sha256": "fcb97cb0e5f47836a9f1e80a0757c2690349564ce0dc9552f9308d8b61b535ae",
+      "rawFile": "/workspace/generated_images/exec-124f8c88-e147-4a6a-8b56-0a2cc9bb0dde.png",
+      "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+      "rawIndex": 1,
+      "phase": 5,
+      "width": 444,
+      "height": 477,
+      "reference": 496.742002,
+      "densityEvidence": {
+        "file": "art-source/anatomy2206-calibration-probes/rin-lunar-v329-5c7dfaac1244-5.png",
+        "sha256": "47ab8a8e1b378e96541fdf50629c931503005f6da4685ec9e9eb1d4f38f5042f",
+        "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+        "rawIndex": 5,
+        "sourceCellPixelSha256": "2f4de8a49bbcbeb5eeb127ad8149fe56e27d8f295f71d4272e72a20273d28ec1",
+        "sole": 507,
+        "eye": [
+          247.81883239746094,
+          92.9306755065918
+        ]
+      },
+      "review": {
+        "reviewed": true,
+        "width": 444,
+        "height": 477,
+        "sourceCellPixelSha256": "286e763080eb012080b7dbf5f7d7fadf6a096fed209ae5ba59c1ac7596e00016",
+        "legIdentityReviewed": true,
+        "phase": 5,
+        "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+        "rawIndex": 1,
+        "reference": 496.742002,
+        "nearBootRegions": [
+          [
+            144,
+            297,
+            200,
+            353
+          ]
+        ],
+        "farBootRegions": [
+          [
+            244,
+            397,
+            340,
+            477
+          ]
+        ],
+        "note": "All8 current native whole bodies/stocking crescent identity and near/far boot ROI pages explicitly viewed. Near crescent leg leads0/1, trails2..5, recovers6/7; actual loaded near1 and far5. Reviewed source limb geometry only, no head/stride/full-look approval."
+      }
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v349-rin-leg-review/run-6.png",
+      "sha256": "f469dd3702f5eb0bbf88ced9908f76de752ef9d99b8f6bb00e3b4ababffc2d24",
+      "rawFile": "/workspace/generated_images/exec-124f8c88-e147-4a6a-8b56-0a2cc9bb0dde.png",
+      "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+      "rawIndex": 2,
+      "phase": 6,
+      "width": 441,
+      "height": 491,
+      "reference": 496.742002,
+      "densityEvidence": {
+        "file": "art-source/anatomy2206-calibration-probes/rin-lunar-v329-5c7dfaac1244-5.png",
+        "sha256": "47ab8a8e1b378e96541fdf50629c931503005f6da4685ec9e9eb1d4f38f5042f",
+        "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+        "rawIndex": 5,
+        "sourceCellPixelSha256": "2f4de8a49bbcbeb5eeb127ad8149fe56e27d8f295f71d4272e72a20273d28ec1",
+        "sole": 507,
+        "eye": [
+          247.81883239746094,
+          92.9306755065918
+        ]
+      },
+      "review": {
+        "reviewed": true,
+        "width": 441,
+        "height": 491,
+        "sourceCellPixelSha256": "26faca63ca327ae9c0e2d29a55a1121fcd30eb56cb5c1b7d09600abecc660568",
+        "legIdentityReviewed": true,
+        "phase": 6,
+        "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+        "rawIndex": 2,
+        "reference": 496.742002,
+        "nearBootRegions": [
+          [
+            230,
+            294,
+            286,
+            372
+          ]
+        ],
+        "farBootRegions": [
+          [
+            75,
+            416,
+            126,
+            491
+          ]
+        ],
+        "note": "All8 current native whole bodies/stocking crescent identity and near/far boot ROI pages explicitly viewed. Near crescent leg leads0/1, trails2..5, recovers6/7; actual loaded near1 and far5. Reviewed source limb geometry only, no head/stride/full-look approval."
+      }
+    },
+    {
+      "file": "/dev/shm/dungeon-crush-2206/v349-rin-leg-review/run-7.png",
+      "sha256": "eedf2799d347c6cf8f92c428bb5efc191def93aeacd701f9df4669af805fae6c",
+      "rawFile": "/workspace/generated_images/exec-124f8c88-e147-4a6a-8b56-0a2cc9bb0dde.png",
+      "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+      "rawIndex": 3,
+      "phase": 7,
+      "width": 454,
+      "height": 477,
+      "reference": 496.742002,
+      "densityEvidence": {
+        "file": "art-source/anatomy2206-calibration-probes/rin-lunar-v329-5c7dfaac1244-5.png",
+        "sha256": "47ab8a8e1b378e96541fdf50629c931503005f6da4685ec9e9eb1d4f38f5042f",
+        "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+        "rawIndex": 5,
+        "sourceCellPixelSha256": "2f4de8a49bbcbeb5eeb127ad8149fe56e27d8f295f71d4272e72a20273d28ec1",
+        "sole": 507,
+        "eye": [
+          247.81883239746094,
+          92.9306755065918
+        ]
+      },
+      "review": {
+        "reviewed": true,
+        "width": 454,
+        "height": 477,
+        "sourceCellPixelSha256": "cdf3ad4bd1a7ae4ad7668a6cc92c808899815b74a73616774f909880699ee40d",
+        "legIdentityReviewed": true,
+        "phase": 7,
+        "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+        "rawIndex": 3,
+        "reference": 496.742002,
+        "nearBootRegions": [
+          [
+            363,
+            394,
+            454,
+            475
+          ]
+        ],
+        "farBootRegions": [
+          [
+            98,
+            329,
+            164,
+            395
+          ]
+        ],
+        "note": "All8 current native whole bodies/stocking crescent identity and near/far boot ROI pages explicitly viewed. Near crescent leg leads0/1, trails2..5, recovers6/7; actual loaded near1 and far5. Reviewed source limb geometry only, no head/stride/full-look approval."
+      }
+    }
+  ],
+  "measurements": [
+    {
+      "phase": 0,
+      "feet": {
+        "near": {
+          "x": 426.5,
+          "sole": 463
+        },
+        "far": {
+          "x": 62.0,
+          "sole": 434
+        }
+      },
+      "soleDifferenceWorld": 15.152400868476938,
+      "leadWorld": 190.45000401930497
+    },
+    {
+      "phase": 1,
+      "feet": {
+        "near": {
+          "x": 298.5,
+          "sole": 462
+        },
+        "far": {
+          "x": 147.0,
+          "sole": 342
+        }
+      },
+      "soleDifferenceWorld": 62.699589800594225,
+      "leadWorld": 79.15823212325022
+    },
+    {
+      "phase": 2,
+      "feet": {
+        "near": {
+          "x": 97.5,
+          "sole": 473
+        },
+        "far": {
+          "x": 253.5,
+          "sole": 356
+        }
+      },
+      "soleDifferenceWorld": 61.13210005557937,
+      "leadWorld": -81.5094667407725
+    },
+    {
+      "phase": 3,
+      "feet": {
+        "near": {
+          "x": 115.0,
+          "sole": 407
+        },
+        "far": {
+          "x": 412.0,
+          "sole": 476
+        }
+      },
+      "soleDifferenceWorld": -36.05226413534168,
+      "leadWorld": -155.1814847564707
+    },
+    {
+      "phase": 4,
+      "feet": {
+        "near": {
+          "x": 64.5,
+          "sole": 440
+        },
+        "far": {
+          "x": 423.5,
+          "sole": 470
+        }
+      },
+      "soleDifferenceWorld": -15.684463849245244,
+      "leadWorld": -187.6907507293014
+    },
+    {
+      "phase": 5,
+      "feet": {
+        "near": {
+          "x": 146.0,
+          "sole": 345
+        },
+        "far": {
+          "x": 295.0,
+          "sole": 465
+        }
+      },
+      "soleDifferenceWorld": -62.80926491897498,
+      "leadWorld": -77.98817060772727
+    },
+    {
+      "phase": 6,
+      "feet": {
+        "near": {
+          "x": 241.5,
+          "sole": 363
+        },
+        "far": {
+          "x": 86.5,
+          "sole": 480
+        }
+      },
+      "soleDifferenceWorld": -61.239033296000606,
+      "leadWorld": 81.12863385367602
+    },
+    {
+      "phase": 7,
+      "feet": {
+        "near": {
+          "x": 399.0,
+          "sole": 465
+        },
+        "far": {
+          "x": 108.5,
+          "sole": 393
+        }
+      },
+      "soleDifferenceWorld": 37.68555895138499,
+      "leadWorld": 152.05076215801859
+    }
+  ],
+  "scope": "8 fresh source-bound semantic running phases, unchanged predicate and explicit near/far crotch-to-crescent-to-boot visual review. Source body/head and continuous playback separately qualified."
+}

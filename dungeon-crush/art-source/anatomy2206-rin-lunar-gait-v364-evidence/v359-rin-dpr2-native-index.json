@@ -1,0 +1,118 @@
+[
+  {
+    "kind": "walk",
+    "file": "/workspace/work/polish2206/v359-rin-walk-dpr2.webp",
+    "sha256": "4f62ffce7cf5aedf859d6125d25fd948edb3ceba02f669947bd16a421440ed4d",
+    "nativeSize": [
+      5920,
+      2200
+    ],
+    "rgbaSha256": "c1acd78480bfbcfb3f9a30b16ad73c1fc2659033785cd21a7b4059cc2af5a018",
+    "sourcePNGContainerSHA256": "d11afa1f98e035b7abb23722d86f2ca5d2ccfbba67dfaf0bf37614dcfeb1f3ec",
+    "scope": "Lossless full actual-render screenshot pixels; PNG container byte reconstruction not asserted.",
+    "crops": [
+      {
+        "file": "/dev/shm/dungeon-crush-2206/v359-rin-dpr2-crops/walk-0-0.png",
+        "rect": [
+          300,
+          450,
+          3000,
+          1100
+        ],
+        "dir": 1,
+        "viewed": false
+      },
+      {
+        "file": "/dev/shm/dungeon-crush-2206/v359-rin-dpr2-crops/walk-0-1.png",
+        "rect": [
+          2860,
+          450,
+          5560,
+          1100
+        ],
+        "dir": 1,
+        "viewed": false
+      },
+      {
+        "file": "/dev/shm/dungeon-crush-2206/v359-rin-dpr2-crops/walk-1-0.png",
+        "rect": [
+          300,
+          1550,
+          3000,
+          2200
+        ],
+        "dir": -1,
+        "viewed": false
+      },
+      {
+        "file": "/dev/shm/dungeon-crush-2206/v359-rin-dpr2-crops/walk-1-1.png",
+        "rect": [
+          2860,
+          1550,
+          5560,
+          2200
+        ],
+        "dir": -1,
+        "viewed": false
+      }
+    ]
+  },
+  {
+    "kind": "run",
+    "file": "/workspace/work/polish2206/v359-rin-run-dpr2.webp",
+    "sha256": "76806c6401c8d23490dda507b9c43d0b98ca7aeff7983cf897742f46f59f6bb1",
+    "nativeSize": [
+      5920,
+      2200
+    ],
+    "rgbaSha256": "4777ee4d99328fc60b8dd1a34d1eb19999885861e9e8f4f981a2bdc855ba0117",
+    "sourcePNGContainerSHA256": "2b7ce73fed255cab257d5b5f3465b1493133a31f083bf58753294a21666e102c",
+    "scope": "Lossless full actual-render screenshot pixels; PNG container byte reconstruction not asserted.",
+    "crops": [
+      {
+        "file": "/dev/shm/dungeon-crush-2206/v359-rin-dpr2-crops/run-0-0.png",
+        "rect": [
+          300,
+          450,
+          3000,
+          1100
+        ],
+        "dir": 1,
+        "viewed": false
+      },
+      {
+        "file": "/dev/shm/dungeon-crush-2206/v359-rin-dpr2-crops/run-0-1.png",
+        "rect": [
+          2860,
+          450,
+          5560,
+          1100
+        ],
+        "dir": 1,
+        "viewed": false
+      },
+      {
+        "file": "/dev/shm/dungeon-crush-2206/v359-rin-dpr2-crops/run-1-0.png",
+        "rect": [
+          300,
+          1550,
+          3000,
+          2200
+        ],
+        "dir": -1,
+        "viewed": false
+      },
+      {
+        "file": "/dev/shm/dungeon-crush-2206/v359-rin-dpr2-crops/run-1-1.png",
+        "rect": [
+          2860,
+          1550,
+          5560,
+          2200
+        ],
+        "dir": -1,
+        "viewed": false
+      }
+    ]
+  }
+]

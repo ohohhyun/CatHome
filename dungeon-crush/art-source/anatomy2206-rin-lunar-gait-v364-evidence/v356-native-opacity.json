@@ -1,0 +1,85 @@
+{
+  "scope": "Measured selected16native source interior alpha only,5pixel erosion excludes contour AA. Not whole-look/anatomy/release approval.",
+  "rows": [
+    {
+      "index": 0,
+      "interiorPixels": 37808,
+      "opaqueInteriorFraction": 0.9962177316969953
+    },
+    {
+      "index": 1,
+      "interiorPixels": 34775,
+      "opaqueInteriorFraction": 0.999137311286844
+    },
+    {
+      "index": 2,
+      "interiorPixels": 32700,
+      "opaqueInteriorFraction": 0.9995107033639143
+    },
+    {
+      "index": 3,
+      "interiorPixels": 33006,
+      "opaqueInteriorFraction": 0.9974247106586681
+    },
+    {
+      "index": 4,
+      "interiorPixels": 33242,
+      "opaqueInteriorFraction": 0.9984357138559653
+    },
+    {
+      "index": 5,
+      "interiorPixels": 31761,
+      "opaqueInteriorFraction": 0.9978275243222821
+    },
+    {
+      "index": 6,
+      "interiorPixels": 30963,
+      "opaqueInteriorFraction": 0.9982882795594742
+    },
+    {
+      "index": 7,
+      "interiorPixels": 32561,
+      "opaqueInteriorFraction": 0.99858726697583
+    },
+    {
+      "index": 8,
+      "interiorPixels": 55900,
+      "opaqueInteriorFraction": 0.9940429338103757
+    },
+    {
+      "index": 9,
+      "interiorPixels": 50701,
+      "opaqueInteriorFraction": 0.9948521725409756
+    },
+    {
+      "index": 10,
+      "interiorPixels": 49734,
+      "opaqueInteriorFraction": 0.9941689789681103
+    },
+    {
+      "index": 11,
+      "interiorPixels": 56502,
+      "opaqueInteriorFraction": 0.9947966443665711
+    },
+    {
+      "index": 12,
+      "interiorPixels": 54861,
+      "opaqueInteriorFraction": 0.9955523960554857
+    },
+    {
+      "index": 13,
+      "interiorPixels": 49390,
+      "opaqueInteriorFraction": 0.9967604778295202
+    },
+    {
+      "index": 14,
+      "interiorPixels": 48590,
+      "opaqueInteriorFraction": 0.9953899979419634
+    },
+    {
+      "index": 15,
+      "interiorPixels": 51498,
+      "opaqueInteriorFraction": 0.9939803487514078
+    }
+  ]
+}

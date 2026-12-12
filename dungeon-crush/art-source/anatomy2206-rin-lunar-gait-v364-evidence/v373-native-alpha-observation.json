@@ -1,0 +1,86 @@
+{
+  "approved": false,
+  "rows": [
+    {
+      "frame": 0,
+      "nativeSize": [
+        316,
+        473
+      ],
+      "solidInteriorFraction": 0.9162884594951504,
+      "alphaCorner": 0,
+      "rgbaSha256": "b335094b38eead265de1f776fcea86a4a5e54f527aa9b2d22b6e918f1247e020"
+    },
+    {
+      "frame": 1,
+      "nativeSize": [
+        346,
+        467
+      ],
+      "solidInteriorFraction": 0.9243923079167761,
+      "alphaCorner": 0,
+      "rgbaSha256": "2a329d5471d3b2641382eb45a1d2c1225adcfad9aa4e52c755d17f9925fbcb5a"
+    },
+    {
+      "frame": 2,
+      "nativeSize": [
+        397,
+        436
+      ],
+      "solidInteriorFraction": 0.9295800144822592,
+      "alphaCorner": 0,
+      "rgbaSha256": "e3691e44be1ec023448d38e7a8b86ed1a39f6943d507d959b7d189f1863b197c"
+    },
+    {
+      "frame": 3,
+      "nativeSize": [
+        402,
+        379
+      ],
+      "solidInteriorFraction": 0.908926166686063,
+      "alphaCorner": 0,
+      "rgbaSha256": "b275accf26724df351f4608383a250b49ccae1ebb343bb750d62b4c5be2097f5"
+    },
+    {
+      "frame": 4,
+      "nativeSize": [
+        449,
+        372
+      ],
+      "solidInteriorFraction": 0.9157905361077935,
+      "alphaCorner": 0,
+      "rgbaSha256": "00170c9161ec32b304632864d21e82c222f9df2fb8315ab67f6b70b0fbfa9760"
+    },
+    {
+      "frame": 5,
+      "nativeSize": [
+        400,
+        401
+      ],
+      "solidInteriorFraction": 0.9215448504983389,
+      "alphaCorner": 0,
+      "rgbaSha256": "b16be5c5927d4f99b0838df70c7e0faf3be2768aec4c5b57cef2ca2b475dc803"
+    },
+    {
+      "frame": 6,
+      "nativeSize": [
+        377,
+        454
+      ],
+      "solidInteriorFraction": 0.9277156139553301,
+      "alphaCorner": 0,
+      "rgbaSha256": "067974d6beea8db29e262bfc9421999240aa3f0dba6e9587616db5fbaa8f84b6"
+    },
+    {
+      "frame": 7,
+      "nativeSize": [
+        324,
+        476
+      ],
+      "solidInteriorFraction": 0.9201837030036327,
+      "alphaCorner": 0,
+      "rgbaSha256": "7ac582a8d86c9f97683e8b809fa2bb64f22dd23009520e0f544b64e89c0b0a33"
+    }
+  ],
+  "scope": "Existing native color-aware-v2 extraction only. Interior threshold250/255 and 5px erosion are measurements, not full source/alpha/head/body acceptance."
+}

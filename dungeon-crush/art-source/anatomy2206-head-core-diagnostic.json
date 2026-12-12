@@ -2,7 +2,7 @@
   "version": 3,
   "releaseApproved": false,
   "poses": 2328,
-  "needsReview": 934,
+  "needsReview": 942,
   "guardNeedsReview": 145,
   "tool": "tools/audit-head-core.py",
   "controls": "tests/fixtures/anatomy2206/head-core-controls.json",
@@ -1434,12 +1434,12 @@
       "id": "rin-lunar",
       "sourceSha256": {
         "movement": "bf44139e3481e02660f8c8cccbe480c0a12a4e0d0002b09f0fe7fcfe4b3f2b5b",
-        "locomotion": "e36ea158b76afb466d5073c544d5032b49ff19e2eb9acc3afb371d15b52937d0",
+        "locomotion": "f713635da37df48691e1a5039c2a7d114284c2ff01c4424b54ed458ff9b0c14b",
         "combat": "b99782747ecd15ba905c16a6d7630b5c2e54378d5303749c9d4a9a702cc5a7a8"
       },
-      "fingerprint": "e8dbddf2ee81629ede726331dbb3aedd37fb506dc8367a31d1e785708b2534e5",
+      "fingerprint": "4a74ba240b87cef0f63f42d984b9818fe7493b2446626d0fe579493ac0eeda80",
       "poses": 64,
-      "review": 25,
+      "review": 33,
       "guardReview": 7,
       "guards": [
         {

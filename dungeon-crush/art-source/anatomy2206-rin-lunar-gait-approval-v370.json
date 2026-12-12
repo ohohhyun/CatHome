@@ -1,0 +1,483 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-12T22:03:55.045806+00:00",
+  "approvedSelectedGaitSources": true,
+  "approvedWholeLook": false,
+  "productionIntegrated": true,
+  "releaseApproved": false,
+  "heightCm": 170,
+  "scope": "Only RinLunar8native run source cells and walk/run registration. Oldwalk8RGBA and established physical unit retained; walk4actual sole label394->395. Other35runtime looks and RinLunar6nonlocomotion banks unchanged. This is partial work on an unreleased branch, not a claim of a finished outfit or game.",
+  "sourceBinding": {
+    "id": "rin-lunar-locomotion",
+    "file": "art/locomotion2203/rin-lunar.webp",
+    "width": 1960,
+    "height": 1964,
+    "columns": 4,
+    "rows": 4,
+    "frames": 16,
+    "cells": [
+      [
+        0,
+        0,
+        314,
+        415
+      ],
+      [
+        490,
+        0,
+        306,
+        410
+      ],
+      [
+        980,
+        0,
+        293,
+        413
+      ],
+      [
+        1470,
+        0,
+        292,
+        410
+      ],
+      [
+        0,
+        491,
+        294,
+        407
+      ],
+      [
+        490,
+        491,
+        296,
+        407
+      ],
+      [
+        980,
+        491,
+        295,
+        409
+      ],
+      [
+        1470,
+        491,
+        301,
+        406
+      ],
+      [
+        0,
+        982,
+        490,
+        474
+      ],
+      [
+        490,
+        982,
+        437,
+        474
+      ],
+      [
+        980,
+        982,
+        449,
+        485
+      ],
+      [
+        1470,
+        982,
+        469,
+        488
+      ],
+      [
+        0,
+        1473,
+        485,
+        482
+      ],
+      [
+        490,
+        1473,
+        444,
+        477
+      ],
+      [
+        980,
+        1473,
+        441,
+        491
+      ],
+      [
+        1470,
+        1473,
+        454,
+        477
+      ]
+    ],
+    "sha256": "09996495bbc4e1a92c8b06373fa5a15a24d6f5b641dbc8f944bebc9f5add4a91",
+    "originalFile": "art-source/anatomy2206/rin-lunar-locomotion.png",
+    "originalOutput": "rin-lunar-locomotion.png",
+    "originalSha256": "f713635da37df48691e1a5039c2a7d114284c2ff01c4424b54ed458ff9b0c14b",
+    "tool": "OpenAI image_gen",
+    "opaqueRgbPSNR": 99,
+    "encoding": "lossless WebP; exact approved authoring RGBA",
+    "packaged": true,
+    "rawGeneratorSources": [
+      {
+        "file": "exec-97478de2-3903-423a-a2e5-3f4ca1b7dca4.png",
+        "sha256": "850b985f188c6f042a739e495e814002dfdd8f8dfa285e191abf00f3f38e65ae",
+        "uniformResolutionScale": 1
+      },
+      {
+        "file": "exec-482278b4-28d3-418b-8c0a-bef35c9d2264.png",
+        "sha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+        "uniformResolutionScale": 1,
+        "mattePolicy": "color-aware-v2"
+      },
+      {
+        "file": "exec-124f8c88-e147-4a6a-8b56-0a2cc9bb0dde.png",
+        "sha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+        "uniformResolutionScale": 1,
+        "mattePolicy": "color-aware-v2"
+      },
+      {
+        "file": "exec-37950033-73cb-4f51-8eb1-d1c9fb243cf9.png",
+        "sha256": "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6",
+        "uniformResolutionScale": 1,
+        "mattePolicy": "color-aware-v2"
+      }
+    ]
+  },
+  "independentPreRestartCellProof": [
+    {
+      "phase": 0,
+      "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+      "rawIndex": 0,
+      "sourceCellPixelSha256": "2c0c676479c3c82d1c6cf319c0c5d9f79a4bb466bba1a99ceaabbe6b3e141fa5"
+    },
+    {
+      "phase": 1,
+      "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+      "rawIndex": 1,
+      "sourceCellPixelSha256": "7bd2922b3533447ba314b23b9c9bab942a471a14158b42cb878a33feac1b1c1e"
+    },
+    {
+      "phase": 2,
+      "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+      "rawIndex": 2,
+      "sourceCellPixelSha256": "67a1a67345393b943b16f83f1bddf8013fe0b06d21faf2de2fbcef253b21cc89"
+    },
+    {
+      "phase": 3,
+      "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+      "rawIndex": 3,
+      "sourceCellPixelSha256": "a6cf034ff3b56e40f48447587251eadac1c73eb46cb2e1c7a809da315f2e4830"
+    },
+    {
+      "phase": 4,
+      "rawSha256": "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6",
+      "rawIndex": 0,
+      "sourceCellPixelSha256": "2adc8d08958c1538b18a4ca9952b9da8793ce0710932d3aff4b0664b2cdf83ee"
+    },
+    {
+      "phase": 5,
+      "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+      "rawIndex": 1,
+      "sourceCellPixelSha256": "286e763080eb012080b7dbf5f7d7fadf6a096fed209ae5ba59c1ac7596e00016"
+    },
+    {
+      "phase": 6,
+      "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+      "rawIndex": 2,
+      "sourceCellPixelSha256": "26faca63ca327ae9c0e2d29a55a1121fcd30eb56cb5c1b7d09600abecc660568"
+    },
+    {
+      "phase": 7,
+      "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+      "rawIndex": 3,
+      "sourceCellPixelSha256": "cdf3ad4bd1a7ae4ad7668a6cc92c808899815b74a73616774f909880699ee40d"
+    }
+  ],
+  "sourceUnits": "One actual unused upright guard4or5 per generated sheet fixes its native eye-to-boot unit. Same unit for all selected siblings; no facial fitting or per-frame/body-axis scaling. Run phase0..3=V324,4=V338raw0,5..7=V327raw1..3.",
+  "headReview": {
+    "manualNativePairsViewed": 8,
+    "originalFlagsRetained": 33,
+    "unchangedCombatGuardFlags": 7,
+    "selectedRunDispositions": [
+      {
+        "bank": "run",
+        "frame": 0,
+        "score": 0.6774,
+        "scale": 1.1,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 497.610911,
+        "match": [
+          255,
+          95,
+          50,
+          61
+        ],
+        "anchorErrorWorld": 3.1512,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Selected gait head contour and adult full figure accepted after same-physical-unit comparison with neutral; angle/expression/hair uncertainty flag is retained. No replacement score or automatic anatomy pass."
+      },
+      {
+        "bank": "run",
+        "frame": 1,
+        "score": 0.68,
+        "scale": 0.925,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 497.610911,
+        "match": [
+          256,
+          100,
+          43,
+          52
+        ],
+        "anchorErrorWorld": 1.0076,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Selected gait head contour and adult full figure accepted after same-physical-unit comparison with neutral; angle/expression/hair uncertainty flag is retained. No replacement score or automatic anatomy pass."
+      },
+      {
+        "bank": "run",
+        "frame": 2,
+        "score": 0.6698,
+        "scale": 1.025,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 497.610911,
+        "match": [
+          250,
+          99,
+          47,
+          57
+        ],
+        "anchorErrorWorld": 1.9184,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Selected gait head contour and adult full figure accepted after same-physical-unit comparison with neutral; angle/expression/hair uncertainty flag is retained. No replacement score or automatic anatomy pass."
+      },
+      {
+        "bank": "run",
+        "frame": 3,
+        "score": 0.6714,
+        "scale": 1.05,
+        "angle": -15,
+        "estimatedAnchor": false,
+        "reference": 497.610911,
+        "match": [
+          256,
+          100,
+          48,
+          59
+        ],
+        "anchorErrorWorld": 2.2802,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Selected gait head contour and adult full figure accepted after same-physical-unit comparison with neutral; angle/expression/hair uncertainty flag is retained. No replacement score or automatic anatomy pass."
+      },
+      {
+        "bank": "run",
+        "frame": 4,
+        "score": 0.742,
+        "scale": 1.1,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 497.307404,
+        "match": [
+          273,
+          97,
+          50,
+          61
+        ],
+        "anchorErrorWorld": 2.9378,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Selected gait head contour and adult full figure accepted after same-physical-unit comparison with neutral; angle/expression/hair uncertainty flag is retained. No replacement score or automatic anatomy pass."
+      },
+      {
+        "bank": "run",
+        "frame": 5,
+        "score": 0.7451,
+        "scale": 1.1,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 496.742002,
+        "match": [
+          264,
+          94,
+          50,
+          61
+        ],
+        "anchorErrorWorld": 2.769,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Selected gait head contour and adult full figure accepted after same-physical-unit comparison with neutral; angle/expression/hair uncertainty flag is retained. No replacement score or automatic anatomy pass."
+      },
+      {
+        "bank": "run",
+        "frame": 6,
+        "score": 0.7386,
+        "scale": 1.075,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 496.742002,
+        "match": [
+          257,
+          99,
+          48,
+          59
+        ],
+        "anchorErrorWorld": 2.9287,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Selected gait head contour and adult full figure accepted after same-physical-unit comparison with neutral; angle/expression/hair uncertainty flag is retained. No replacement score or automatic anatomy pass."
+      },
+      {
+        "bank": "run",
+        "frame": 7,
+        "score": 0.7416,
+        "scale": 1.125,
+        "angle": 0,
+        "estimatedAnchor": false,
+        "reference": 496.742002,
+        "match": [
+          255,
+          97,
+          51,
+          62
+        ],
+        "anchorErrorWorld": 2.9429,
+        "maxAnchorErrorWorld": 4,
+        "needsReview": true,
+        "manualDisposition": "Selected gait head contour and adult full figure accepted after same-physical-unit comparison with neutral; angle/expression/hair uncertainty flag is retained. No replacement score or automatic anatomy pass."
+      }
+    ],
+    "faceDiagnostics": [
+      {
+        "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+        "samples": 4,
+        "values": [
+          0.95,
+          0.95,
+          0.95,
+          1
+        ],
+        "automaticMedianGateApplied": true,
+        "median": 0.95,
+        "needsExplicitSinglePoseManualReview": false
+      },
+      {
+        "rawSha256": "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6",
+        "samples": 1,
+        "values": [
+          0.85
+        ],
+        "automaticMedianGateApplied": false,
+        "median": 0.85,
+        "needsExplicitSinglePoseManualReview": true
+      },
+      {
+        "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+        "samples": 3,
+        "values": [
+          0.95,
+          1,
+          0.9
+        ],
+        "automaticMedianGateApplied": true,
+        "median": 0.95,
+        "needsExplicitSinglePoseManualReview": false
+      }
+    ],
+    "singlePoseFaceCaveat": "V338raw0face scale0.85 is one selected pose, so the unchanged multi-sample median test cannot automatically accept it. It is retained as an explicit manual result. Its fixed-unit skull contour and full figure were viewed; no head/body source scale was fitted to erase this diagnostic. No whole-look head approval is inferred."
+  },
+  "sourceSemantics": {
+    "native8LegsReviewed": true,
+    "uniqueNewRegressionSourceCells": 8,
+    "unchangedOldPositiveAndNegativeControls": true,
+    "excludedV327Raw0BoundByActualPNGHash": true,
+    "unchangedPredicate": true,
+    "authoredAxes": "Existing neutral face-to-authored-axis offset plus smooth two-contact flight. These are authored registration axes, not measurements of hidden pelvic joints. Native boot support determines ground and never sets scale/stride. Whole figures, actual boots and both sides viewed."
+  },
+  "rendering": {
+    "actualNativeRenders": 128,
+    "profiles": 4,
+    "directions": 2,
+    "poses": 16,
+    "nativeSourceTiles": true,
+    "uniformSourceScaleImmutableActor": true,
+    "oneBodyAlphaOne": true,
+    "actualNativeDPR2FullScreenshots": 2,
+    "all8NativeDetailCropsViewed": true,
+    "opacityEvidence": "v356-native-opacity.json"
+  },
+  "normalInput": {
+    "looks": [
+      {
+        "kind": "walk",
+        "samples": 181,
+        "means": [
+          172.19414417776258,
+          170.91535248847154
+        ],
+        "passed": true
+      },
+      {
+        "kind": "run",
+        "samples": 145,
+        "means": [
+          496.66711678268155,
+          495.8969760966944
+        ],
+        "passed": true
+      }
+    ],
+    "actualUIEquipAndHeldJoystick": true,
+    "each8PhasesBothDirectionsReversalAndStop": true,
+    "allSampleInputBodyHeights": 238.91891891891893,
+    "temporalFramesReviewed": 144,
+    "gameViewport": [
+      1280,
+      591
+    ],
+    "recordingResolution": [
+      640,
+      296
+    ],
+    "nativePixelEvidenceSeparate": true,
+    "firstNativeRecordingSampleCountFailureRetained": "v351-live.log",
+    "recordingOverhead": "Original high-resolution capture slowed the software browser. Lower recording resolution alone preserves game viewport/canvas; no assertion or product quality reduced. Native no-video baseline is a separate diagnostic, not physical-deviceFPS.",
+    "noAudioOrHardwareClaim": true
+  },
+  "fullGaitAudit": {
+    "totalLooks": 36,
+    "actualSamples": 1152,
+    "remainingFailedRows": [
+      {
+        "id": "elian-aurora",
+        "row": 2,
+        "message": "elian-aurora/2 actual composed gait head jumps between gait cels: 8.283 physical world pixels"
+      },
+      {
+        "id": "elian-aurora",
+        "row": 3,
+        "message": "elian-aurora/3 actual composed gait head jumps between gait cels: 8.283 physical world pixels"
+      }
+    ],
+    "retainedExactRootSamplesAndNativeCellProof": true,
+    "scope": "Two ElianAurora run direction rows remain; gait failures are not total game defects."
+  },
+  "globalBlockers": {
+    "anatomy": "Original whole-roster test remains failing Rin basic combo2/7 skull0.9confidence0.7468. RinLunar7combat guard flags and other sources remain unresolved.",
+    "wholeLookSourcesStillPending": 33,
+    "paidSelectionSourcesStillPending": 24,
+    "allStateNPCLoadingLANFullFinalNativeAndHardwareReviewPending": true,
+    "newAPK": false
+  },
+  "evidenceRoot": "art-source/anatomy2206-rin-lunar-gait-v364-evidence",
+  "integrationEvidence": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/promotion-v375.json"
+}

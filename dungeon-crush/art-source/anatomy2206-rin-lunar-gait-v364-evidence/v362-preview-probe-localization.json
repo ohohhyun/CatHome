@@ -1,0 +1,609 @@
+{
+  "reason": "RAM preview binary symlinks resolved outside preview root. Local copies preserve every source byte and production containment check.",
+  "files": [
+    {
+      "file": "art-source/anatomy2206-calibration-probes/898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98-standing4.png",
+      "sha256": "97a31ce2cf097ac46376294a4a66f150a441584f4472d10dbaea6289c268c79e"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-160b834b9ee0-4.png",
+      "sha256": "b8b9d507cbbe7aea27b7afb933235e9c57d9d12a6741092e3c8d0081bd8c1a8a"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/f1ac6847cc5acc7b9a3097ce23bf2b82a2d78c92f0322b20c58105bd9372515d-standing8.png",
+      "sha256": "d28f5c0080ff80c3bfbe9992e3da1580dee88eb9b4e02c6d34bd5e553ceef3f3"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/73c27941f28c6970e4d6750fb621d97ccd0f3c674e8bf872ecc2d2e587888db2-standing8.png",
+      "sha256": "4bae89c6d3508e9ef18045b6f9d6c7f81350a307c081e1b860d1c6a6b1c9b07f"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/12510a19dc44c36061deb5023ecd6047a9b97192a61d1f173d65f075a42ad071-standing4.png",
+      "sha256": "3ca2a5ba27ae9b84520bc5fb1084ab3bac090d59cd0f7a6789eaac3282793fc5"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482-standing4.png",
+      "sha256": "6917a0b57aaac74e0b55b60bb3a73b25234d5158c2c3174e71c6dc7b1b142872"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-f9fcf9ed8c5b-5.png",
+      "sha256": "c7e23311f19e5f7552fb57cad2012a5902babe84d704b7d7cf6b6c0289a31836"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/22a9f9b7291eb652e82a127c9755273e125c9d147d85a948e47a7301d782c1dd-standing4.png",
+      "sha256": "c0fcac3fa0752661adff726d3ab3a119ea1a2c2202f5fab26e2a7d06e4c4afff"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/046b6ab6bca1769919e6f36f71de77680b2af37f3cd40f8d49daa5e545bae4ef-standing4.png",
+      "sha256": "4b67e686944550f755eee224173eed1d61d0bac2f067259b9bb1b48712cef6c6"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/40fde4fc3e2aefdf14def839d45536109a0916de67fe6ca2d0262c206e61e899-standing8.png",
+      "sha256": "212302b3ff3ae7d6a86dd05927c82a6b218639184cfd2826c297656518dd8295"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/a6b8325cc22f92f1ac385d40427a2f4bd21378f8bd3349ba1384b6d23409f957-standing4.png",
+      "sha256": "d1d2e56a28cf2aa91cbf0ca18ab455c9630f99e397160274bb2cbd083bdd8384"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/0548048207ec7c34c996927f15f21e236d36b625bc683c162e4b3256ba1624ef-standing8.png",
+      "sha256": "fa4a55027be949fb8b19f7e0886ec5ec617f57f7a00be87f0c1eac9c85d7598b"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/b410e5a9606e6e79b2df7da552b0739c5e0ffbae0e19d56c7c911bbd3f0f339c-standing1.png",
+      "sha256": "ad04f6472f0d0eef601d9c5803c458e34cd07348e426549c28d6d6b2cd951105"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/6e448e459e858e45cf72064fec28d6b04c9a83cd0043c574a1b12d898c7b43d8-standing1.png",
+      "sha256": "e742e099f2a3083aeaa4edeea47fbd2352a091dbb52b9e291bf81f024f04fe34"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/fb19c81c79d0405323e22be43206f968a985b824e150da9de2fe10d5ed7648de-standing5.png",
+      "sha256": "d4c7cef3e277a8437c57bb8e43a6a7c8ccd115ac2ceb3976b71dcc41cb9f8519"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/d0e93a9336e814185eddfc2b2eb01d0583cf17ce6706f55dd06215f6b86bb6d8-standing8.png",
+      "sha256": "cfa837157b3c53ea0adac578b222917d8dfec6bcdd8e86df9835c96bdcee77b5"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/5f1f8c866aee7e5aff70c0276f569d7a31e3f146c3578284a4196d5f2c2035e2-standing8.png",
+      "sha256": "c8312e156c38ebda4f07a81492fe4c754d14e7ffa49b2e5f70606f9b5d74817c"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/614ba1d7251b19b24424833cd3b8926bbafcb9288e4a3244105de1e4074a8a8a-standing5.png",
+      "sha256": "5634e09339f3470f5e44fad8b3e5b12104c0b6412f9302abfd9e0753c59bfe05"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/2429b23c5ce82c37046c907d9b4ae9a89a22478f145128da1476f03a687ce4d3-standing4.png",
+      "sha256": "b7e654dd7c1ed24de2902cab5651bf5be0427a49f8b85b453e23484e27f952f4"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-4018ad252231-7.png",
+      "sha256": "6af9cab956985492f6e430456c514e31682b81b237fc224fd6ddeb4e6d653312"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/4d582c3e210430f7cb117add113224d8dfc83434ff7d8542093e96d1bfc4a1e1-standing8.png",
+      "sha256": "38742a0b1e31461e92cdf29009ffda60a9a6ae289953e4371bbe42b43d519d7d"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/fcffa1ae8ce6443cc9d9286d29dbf9914d258feb06a491ac175ab5c4b4e79844-standing4.png",
+      "sha256": "a328035cd813f77d43aff709c8281246cfb6bc0d7f337041e6aadb1d2d913cb4"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/046b6ab6bca1769919e6f36f71de77680b2af37f3cd40f8d49daa5e545bae4ef-standing5.png",
+      "sha256": "5cc2af25c079a6a990d3ebf508bea20605e37fcc2b640dfe48df478314dd6ad7"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4-standing4.png",
+      "sha256": "5d754f01af206f8bbc114e2b5c32576ba9acdf0f1e79c50754fa68c39dd66766"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/5a9d37ddc47bf5510a66ceb5af8dc5d184c2739e65d0d78cc4b32206e47f2e71-standing1.png",
+      "sha256": "22850652427fa8ce9ab6b046c8fc069fbf68b6dc5f5871e62bdd8a89f73fed58"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/8f1a94d3e9dab88dd1beb4ef689023569dcd141ca68d94629edcf27172374d0b-standing8.png",
+      "sha256": "841d2befa8f565880812907f88130f225f80a0a775dc34e6e0d7e3ad7482e798"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a-standing5.png",
+      "sha256": "017113d389fab0d6599d78fbf1558e9f0420c9db0f4bccd2f49ff62679006a9c"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/9e913b0f4a56c6a3e535d6637ca9389a2ecde849c20c1a920f26cdc67e5f8173-standing4.png",
+      "sha256": "1b75dac53056f966ce811483e3a8293b6b1a980cd74b34f637fdd381998e074a"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/151c39944d52cb64fcbb056065fa9274fa64d94a132780be5c16ce4a1bf9d979-standing8.png",
+      "sha256": "c26e6b4d6619ebf18ae66f13c3d94528537ef23df9a6b42c8c9cf27fcd9809bb"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/d022df49800c4770c67d0ed841ad95159b1cfe9b414f8558e494f6464b9e8f88-standing5.png",
+      "sha256": "723aed9c32929d65215569fff51d78326f0052a37f443a05e97e5ca62fcc18ad"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/a22f227eb2440858cd45a4fa5ea42957c49e614917f6f50ea231ae88a106bbe3-standing4.png",
+      "sha256": "588a5fe814c111ddc65acba60d1da36c54b33118b049360550548e95140511a4"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/9e913b0f4a56c6a3e535d6637ca9389a2ecde849c20c1a920f26cdc67e5f8173-standing5.png",
+      "sha256": "380b1fba3ad18cc9e825fbba2bfb07099f37f0dd363fe99df59d2f24a88cb518"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/37b9294c2f31bfb002ea8c7c3cece7763ee3ee1c279060cf3f7257d7353f0afe-standing8.png",
+      "sha256": "055cd7274a0069ff7bc04672ac5e2c2955f04ed7f4c28f7080ada45bf0f63436"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-limb-v218-e1cabeeebc4d-5.png",
+      "sha256": "8c8bec4e074d026ab44dee1fc260a272f49890a37dbbe69646e8fc02ce932de4"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/f8e664e6345ba74900aad096a870366ec6af7fc93ba2b4cd338b087d0867ec6f-standing8.png",
+      "sha256": "9719215e791ac922b475a90aa736c29f3f178fa5dab46c154a9a9dc205e38cdb"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/40b14dd7d525e3670dd5ad50fb7f1a05f5a0f8c6b653b6f53d7be0e97817b7f0-standing8.png",
+      "sha256": "e507e68e3fe4aada9363eef6ae8ecc2102af1d6387aa0e497da6c77b224a69f9"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/e44fc7f3b79c824ed9e29fe3a1f8ef7dc2de4e1b0aa121021e5f609b5fb9635c-standing4.png",
+      "sha256": "4945612bdb60922d390b0caa316cb33b329418c0cf1448a8ada774c602d10749"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/22a9f9b7291eb652e82a127c9755273e125c9d147d85a948e47a7301d782c1dd-standing5.png",
+      "sha256": "428996a1f84e3e06ec1e6d5e6ae5e3e2356bffaa3c45b2b1a5cff2d06a6c75b3"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/a6b8325cc22f92f1ac385d40427a2f4bd21378f8bd3349ba1384b6d23409f957-standing5.png",
+      "sha256": "4d9ce959b87b27a0feca58d613fb66122a4a856fba79baa67501f2c815a21069"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904-standing5.png",
+      "sha256": "cf5a2428fc7d7aec591c1301df1646a43f2970c3df4e9259283aaff8030e42b8"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/d63c12f511a3cdefc700675fd29a68919c93136d313792f5b8a0fecda134c338-standing8.png",
+      "sha256": "a5b1edc5e9d551e6f8b9f2b5c849c78f1b6212c9f38fdd2faf89a27d201d0093"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/b51feed962dd4ff10e875c673799b795017a464122d83f81c161fa0f3b78c157-standing1.png",
+      "sha256": "44718209ea911817471e0d9a0c9484cf86da528c7461d04b7edc92ffcfc3b839"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/2429b23c5ce82c37046c907d9b4ae9a89a22478f145128da1476f03a687ce4d3-standing5.png",
+      "sha256": "0c7dd9552ffd2c42b4c725922c6702d95d889c67801280ac467967fc67f81051"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/ae317eb0e869951deb188e6e5f2e4ee4dd7ee9e33366ecb20729f3ce71de8c5a-standing5.png",
+      "sha256": "1d1d090fe35744a5c465189cdb15f64baced11501093c1739e4a92e21680a141"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/e18fa515908834974783e60a7ef89e99eeeb38150aac5727bd27011f1141314b-standing4.png",
+      "sha256": "b7a0dd19034c4c696873ecb671f67618a48cfc018a0939f7bc0751625c892dae"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a-standing5.png",
+      "sha256": "ce85d6e8af37c692912eab87e020513a190f3acec17547ab64f6de5e2f214218"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/37dd2e8ec9941845373e070502b5bf0ad940d44dfc4a5ddaf413d4341b310097-standing8.png",
+      "sha256": "705cf2143ceab81414ce064149c0a2abedc3734e8e4a25ae0905d0196758dc9e"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/7e75f24ebba485ce2ac2c8c0501b216d694f84e374cf79a9db9d9bd7b8c3b904-standing4.png",
+      "sha256": "64f2545e1d056d13d258ca40a813cd3d9cbd93137c60a5fb51a3ce207d8cd915"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/e71f5c803d87be7693083d9cb7cc0b7dfc83eac0e21c5979a3a5dfa7dc65a7ae-standing5.png",
+      "sha256": "7279b7495afbe5b9ef8ce87a3adc2c7f14476cfe447f621da6c525e9d749f43c"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-318e54647e7d-0.png",
+      "sha256": "c23ff47fb2f7ce45757422239094ef7a3465b855c748d09b7b3485eb8940ce97"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-limb-v218-60928dbade48-4.png",
+      "sha256": "fdd4771aa26aed14bb885550fa2384e3d573913a8a9504b858b8c7cf06e18321"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/898c9efc44cad76be79fd06f32eb6ac12ae9b799caa08b29da5b3640f23c9a98-standing5.png",
+      "sha256": "81279d868064297d526524232b50c781ad8ed43fae41bfebc599acec31630506"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/421279c545e13650b9e6d4ca896d171ee7658959d8c34ff5b512fa4a908898a0-standing4.png",
+      "sha256": "70342fb88e668f51509ea4423b7af622701bbf8c9682be3c6c4d53a3c7efcdeb"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-e1cabeeebc4d-5.png",
+      "sha256": "8c8bec4e074d026ab44dee1fc260a272f49890a37dbbe69646e8fc02ce932de4"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304-standing4.png",
+      "sha256": "d6637e75003d5b8172d3f9b6695cba96dc66a6b347ffe54c9818c0527d4cbd9f"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/aff31437b0ad661df8959a142031c4d83e93f2d22053a5c7b5ca6fb3b0c4c29f-standing1.png",
+      "sha256": "1bc8719cc37207e205c5ac98bafb66c97f009937f9aa0dff18925259693abdea"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/12510a19dc44c36061deb5023ecd6047a9b97192a61d1f173d65f075a42ad071-standing5.png",
+      "sha256": "b26c93510df5208a559fb34ad380eb083d68b22cb92b3bca4485278f4966337c"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/b02ec844fb3b89767ec4392630ded41a6a7b5104db8fd1924355b0152980e8d0-standing4.png",
+      "sha256": "8f9312e2c26824e44d257c3dd2caf5fa4bcfd75452ca2270874e3d78c33ed3a2"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/69dfbdb420bf29ae084439c3f64770b6a43da132069ebe8ac226b96dc874d4aa-standing8.png",
+      "sha256": "fb411b8c4f813a6dda0c29381c79b58beb8fc8038560075d58be5ea7be60ac76"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/12f8e67e50f94368f6732283807516e1dcc56d56e5aa75e3b3213273cb391e33-standing4.png",
+      "sha256": "845b93ac59d9d9406e86df4cb8a959638494dc16cfcd20699026477b73c44991"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/118fb1b50e8c2a7ae5b6187324ff852897c46f021dcbcf4a5946a1f180565059-standing8.png",
+      "sha256": "bbc8e1faf1873c147065f12fa2e7efaf3a91224d761c776874b591a4448b99f6"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-limb-v218-f9fcf9ed8c5b-5.png",
+      "sha256": "c7e23311f19e5f7552fb57cad2012a5902babe84d704b7d7cf6b6c0289a31836"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/e42355f160436686f706a86dc14c6a4767760edd5181662a28d334a5c7c98a4d-standing1.png",
+      "sha256": "57bfe6b4be6bd0ec0ecfae074c84e87524a2824c21b095aab947c7d43c662aac"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/fdde6f5c9e4ac9143664dec548196c67f20a4f6f2b48e302b5baf9f6a3acbcab-standing4.png",
+      "sha256": "652b1a5f0e06ff51b5f86b465e604653c97c9508a2b7e594ff569b1e0894d0ea"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/fddc968d514f1e7271dd4d417800f8dfc97caaf9f86d8a002481b4e22da9ed7a-standing4.png",
+      "sha256": "f3655b57569b24d20210c12a5b74a0215d5e0d71b919a8038c35ea8b08891567"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/bc4bb53238e34db4aee3b9744e434bbc70e54610046816680b7b355f1a14ede8-standing4.png",
+      "sha256": "5b43995b33326091a89c17067b4bff828c5641da49152303e25c514d8ee1673f"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/5f647412d2617855428952cbc228675d741c6d0fda7af154d9a60fa0f2ef6e02-standing8.png",
+      "sha256": "7ec6be474452e733a0a511e8323d6d1b98524a277abe855723818cb56f7720ca"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/3c958e7ace1d5d1356c19fdda5e40f8c5c3f973b35137750a4f00251ad1d45c7-standing4.png",
+      "sha256": "df0966bddbf60620b75e4d58f2a52dc9ce6e95cbe15a79d9a1e39c4c47a02380"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476-standing4.png",
+      "sha256": "c0337fa4b844ebe3321af181851b421b60243d75030049748d66c3eb9d527c86"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/26480cd711e4bf072b356a5f3e0eba6e526072bbc1b06a5385022cf666bd0101-standing1.png",
+      "sha256": "73774478b5df40974f82197d55320a01ed3c0aebf414985896b51b38e4c95869"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/d538b64df3b92e9b7df3505da224cb2da69bbad4d736341464d89dac69534abe-standing1.png",
+      "sha256": "c1dd5ab8622d490389d4e1f84bc02485a3b6997d890c2c738a2d40d25b593f44"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/bc4bb53238e34db4aee3b9744e434bbc70e54610046816680b7b355f1a14ede8-standing5.png",
+      "sha256": "e3bab5ed09e4fda208e0c72724ebd328ba3dae7d268c1f7ab3941398df75bc6f"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/aria-v292-9bf74dc3594e-8.png",
+      "sha256": "60b059ffbcc358f2115e7871831b18a1a778a9d6a62b3c2582a59dcdff69063c"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/7ebf1ee210fe68be66027ee305ad79e3e4aab6a6f2c66e584427d83814f922d8-standing8.png",
+      "sha256": "281cb3b32f4b9c5b7ef55836276facfd7558c110a8a1033335e8e682004eac96"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/89feb40424a130d6497daa5b9717cea48a790b5dce16e3cff3c73897c6ae796e-standing1.png",
+      "sha256": "e1bdd2afcdd326378a2b37b6b63357ab34a971b2fdc713274bb7a5fbc2ad7fea"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/3a5ee7e29ab60dd7fc8a57f16e7ac7c1588ed26b63416374adf572653df57366-standing4.png",
+      "sha256": "302f29ca66e7656f13171c031f991e6a5691a1cab9ad3734451b17ba8849ba4c"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-fcebd9275484-0.png",
+      "sha256": "74dba499cd23d1027c654558940db47ec48087a1560ab82e5227c3f3ad0d92a1"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/a0cabf23817b8f3c547ac36b681a079cddb38d5c546aee2af96bc70abc602166-standing1.png",
+      "sha256": "33650b4d3690a664cdf9f8db9659fb9184114d608f52c89cfd336d5a515b1525"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea-standing5.png",
+      "sha256": "162c96a55bb52d79c6e736f0a83cb72ac2332ca679a09c8b29c0fd7214fd1c69"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/dc60843fa24ec52e972b50b045cff686d5683affefd569550493a71668f14edc-standing4.png",
+      "sha256": "4520f68dea46f7a8cd17d0a0f8d4ee107bbdd62404f2d27815ac9dfcf3cb6df3"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/dc60843fa24ec52e972b50b045cff686d5683affefd569550493a71668f14edc-standing5.png",
+      "sha256": "0cc54b32814f735a03ad6dfb5d3851851019be84c3da952d326115417b884420"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-2a010abc193f-0.png",
+      "sha256": "28132388cdaf5b7afd8c262ad730f068cc1bcd4bfb13187ec093b3edfd2a16ce"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/1d34255337249ce615175c90f620b994ba0a5b42d305dab714c2bf227d368482-standing5.png",
+      "sha256": "59a0560e347b67f3ce08bff04ad1e8b5838aee06f62065fbe3e79c175491ed43"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/69008758daeb1da3980ba423a699381445070df203ac7b3893aba95273a430ec-standing5.png",
+      "sha256": "9183ca68ef0d500ba6de6a0bf1568ef7faae3cdf767b51995be106de6f5e8e60"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/d1f69abf19b7a8c21800336f73f6e6d39146d27a13e27ec5da90d36442b2b3da-standing4.png",
+      "sha256": "f4a76e867ff87e748563c7781d56a4b36d58340404df53792aed75d88b8dc3ed"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/3c958e7ace1d5d1356c19fdda5e40f8c5c3f973b35137750a4f00251ad1d45c7-standing5.png",
+      "sha256": "b50eee34e66285f7d15af566c8e441bc7aee52540e2e23443a40b1edca86f6ef"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281-standing4.png",
+      "sha256": "9e53ef3962d21f82ee7e54b9cea2a30891f0a0d6946e633f8f134285d9a17275"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-5df38a9d98c0-4.png",
+      "sha256": "9b3494e612e57147f079b14c82bc18670294950f97c7112e832770ba80f7a396"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/bc2e36f947c905c2561c99b3194a53db412aed84ca3ab4c42df5bb4f33ae5338-standing8.png",
+      "sha256": "84170658d1de957ceff875a7d75501212f2c80c578d54b7a70f7c105c2350741"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/d1f69abf19b7a8c21800336f73f6e6d39146d27a13e27ec5da90d36442b2b3da-standing5.png",
+      "sha256": "a5eea75856cfcb3a58af5675b68d73d027d9f751fa3a9d252611420bd460d2b8"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a-standing4.png",
+      "sha256": "9467f0d2ca344e02ab1365e47666829a718207c3f56cb8220c914deafd293bed"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/3a6da2e1ba9fdff7eca1eee0eaa7537f32f36c5fc431c760ee4cbb9bbb58c080-standing5.png",
+      "sha256": "f20ddf6f278cbeef310ff658df1f2d360d6f00e3aaf18983627fe88d4f5e6e95"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/c3ed9ac751a567af0b1b3eca23cb5e1bffe9fc77396c9926e01681a22957d4ee-standing8.png",
+      "sha256": "44cb5972901eec46f87fb86a5f1f7d84e8c90962a44a9881726ec3c1eee037a7"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/b4d2bac2c15076506a684a45c54a0ff477dae565370e871a48a626cb31c3c683-standing5.png",
+      "sha256": "f4e7856fd12848f6aebc759c604df51cd67079acae95c9dd96bf3441223e4e27"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/e48c136db09883e044c89483d3c85c1e6599a1069b8923faa174b6c49b7d3d2e-standing8.png",
+      "sha256": "9e75d1101192be5a93f5c107a2f1ec397e269971a43d0583a3b7b2ba6d3310e9"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/fcffa1ae8ce6443cc9d9286d29dbf9914d258feb06a491ac175ab5c4b4e79844-standing5.png",
+      "sha256": "0bbd9213d8309d7dc340102abd657e3c4cf2e53c5a2a12636f7301d7ac9648e0"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/69008758daeb1da3980ba423a699381445070df203ac7b3893aba95273a430ec-standing4.png",
+      "sha256": "5a208b7f295a0ab1e6ff62d068713f5948d7bb0cfce27bbb03ef4a3fe6ac3c76"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18-standing4.png",
+      "sha256": "e3bef280d8fb3e7f73012cac200905eb28723d85c1ca007e6bd222e1d4dbc436"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/a823dedcd1e080dac639fcb6bc2bfcc21470d99c4bd0fb646a3743f361c7c951-standing8.png",
+      "sha256": "35bd4ab76e63e170a07a75d983cf56d7769fcb9e807ec8f9900f0a24cb158672"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/21f32314cbccc48fb0e64902f8e93e6afe9fb0ee0a6c4689a0400c33d11c6e9d-standing1.png",
+      "sha256": "132ea0e951c11135b65fbfefe0c7f1b7b3cbcbaa0026269371a372c8e2349edf"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/227044f5a0ac803ccc1a7a9b3ba0a703c3959bbccfd74f108fc9343b7f754dd4-standing5.png",
+      "sha256": "d88f8f3a72a197d3dc56848437a822595f079d62df4179527deb43a61c41daba"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/d022df49800c4770c67d0ed841ad95159b1cfe9b414f8558e494f6464b9e8f88-standing4.png",
+      "sha256": "18da64af0c064350bcc12254cf5d75d10e52602d0801798ff65993af92ce380f"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/59f6a888b22fe6880d6a75fbb55e260eba472422cec352c0008bca903f8d7d18-standing5.png",
+      "sha256": "1612ae3985affc396f8bb41ab75406f6a74b3213195e46b13c13fb0249f6a40f"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/527bb70ce3e6aee6f1a534075de547efd71c78b3ab5f78900cc9d042fa27cb8b-standing8.png",
+      "sha256": "43e9fef9d0cf9d5cd96d3721dc19b0e8393be15de83faf26a138d6abcc173e87"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/c8e955e36858dac23d1b71a2cca36d6283c8775ba7f9563d371792a38bf344fb-standing1.png",
+      "sha256": "d60179edd4574864f75fa7ae02bb2ca1e9eacaf5e505b52e3370a3dca6d0cbe0"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/8edb21f609c00e106559244606b077d31ac71ffcb3f77fd1d6ae28d9e9a3abec-standing5.png",
+      "sha256": "688dcbe6260aabb567b7c28d23cf30bffb9d904f44a97cb1aacfdb76be16517e"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/c30d6bebd3a3998a8c01f82ea4f1981401e571622e6146ef7cf6df784f3453d8-standing8.png",
+      "sha256": "80f997f7ef0e87556d65eb5339229cfb06e4219d5b466d6ca3472fb9699fd407"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/ab4b697c66a67718d2ebca6afe8ab7bcc401409a591c1a1b9cb519f8436af8e2-standing8.png",
+      "sha256": "6f3febfddf75637039e9dfd7c6cf9e96ef19babec5ba8d6643135df58044aa0e"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/ebd4343f5a613fd9adcf1185291c0df6095fd7228925d0632a374d9fa93fa476-standing5.png",
+      "sha256": "59dbd82552554126f447089894000dc9e50aa7d9f6714c2a1b32ee7e918564e0"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/ae317eb0e869951deb188e6e5f2e4ee4dd7ee9e33366ecb20729f3ce71de8c5a-standing4.png",
+      "sha256": "084a03a673ef26645fb437c0075af9c679830d6e1f7e8ce25b2a74a08c55180b"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281-standing5.png",
+      "sha256": "3e612cae91334f5204d424e47b6c3153d04301f2f2c2f73316011063b451966a"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/cbba1ae301909ffe342316e77d3e35707143dd42e23241044cdd1c764a49f0df-standing8.png",
+      "sha256": "fe8d2a40a0c6011ef70ae76a054ef236e681cb1b08f098c7629af8615b9b95b1"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-f2a1e99220eb-7.png",
+      "sha256": "43c31fea7ce095c3882c0435c945fbd22c87f9145781fd598619b6b2dde46164"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/83758aabc0a2ea6cd72f1bf087a6ec681709e8633915b469c71694e058a03a42-standing8.png",
+      "sha256": "dd0259033ca38f610e02bb0eea49c52e5fb83fbaf9313c1b668662006f737b45"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/152fa0473e384d70efbe36875f8639156f2fcdaf83d550ccd910da7713a50c83-standing4.png",
+      "sha256": "3f68736af1705a68d25e78c9daf447360f9002b86e41f61f0e6122ba5185ae02"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/806fc7957451afc98d25fbd6391f4844b5511cfb0473d1b07b6e48eab4e63734-standing1.png",
+      "sha256": "f58508c46c805cd7e289968bac4c0bb2c187089cdbca7aefa34d04be83a24604"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/d54faa2db4ecb0611cb0c049abd7ddccd9708281ea56ee5b88e20973bdba4dfa-standing1.png",
+      "sha256": "d5cb8aac8bb3dd6396f5600e94c16c8d3a7a5f89b43f7c05dae7e1f90ccc81eb"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/cb4745b914ff1caa21dd7ab89f2df3a475ca6433a02ea4921dc2ce2affc96712-standing8.png",
+      "sha256": "f8c099ef952c486052fa9dc7767d441b5cebe32039cbb47856afc61ff3922bf0"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/a22f227eb2440858cd45a4fa5ea42957c49e614917f6f50ea231ae88a106bbe3-standing5.png",
+      "sha256": "3b72982d7f39561b6a9237464adcd110a52391c9ddcfcba1e9aa33649460e1d7"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/fdde6f5c9e4ac9143664dec548196c67f20a4f6f2b48e302b5baf9f6a3acbcab-standing5.png",
+      "sha256": "c6b309af9cd0e9a22ad078aa0e66e68575a2eb27af1ca945acaf8bbd5e03908a"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/3a6da2e1ba9fdff7eca1eee0eaa7537f32f36c5fc431c760ee4cbb9bbb58c080-standing4.png",
+      "sha256": "3966821ef3d89679fe547c1f87923b1b8122b668958df5c2e744751473d87a6a"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/e8770e25e7b371c18a3ae38e8f5bbd8711975fb961eda1a11feb422da989e739-standing4.png",
+      "sha256": "5b88f88ad8c11ffdfebf7fe5b213f9b00bd5ff728a6cbd729a908ab3bd424dc7"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/f24b4e13b24f4fe139fd5010c7d4025570620a4037dc812782819e921cfd3944-standing4.png",
+      "sha256": "c44de45d7f6bfa50dfde067cb0908101a3a22c5d46e12f37dff86543791aa26f"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/48e87c0d978f92d7f29c312f73d44fb047e243636f4b863b89223e05d7876d2e-standing8.png",
+      "sha256": "bb89c3ac3db4f5f87852b070409c6ed9aeb225e42e90efe1060b6d064732c4be"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-77ccebef3bdb-4.png",
+      "sha256": "8509a5054aca139154e75965790cf6d28981d3a9d8da920e19a1c70148aa4289"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/ff725ef54d3a7a5aca6137c1153a44de01befdee34c0ca3208d46fde68aa6304-standing5.png",
+      "sha256": "b874ad96ffaecc82319abd5dfa95226854e51708adf2d44fae4136d8eec6c501"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/4dee6fdf5bbb34b8c576cfd4f51549a69dadceaa29795bfeef42e23ad2cc8f2d-standing8.png",
+      "sha256": "59159c0e9b2f5748a75ab22275506c56e9b44264e8cfa93817175769ffd67c0b"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/b4d2bac2c15076506a684a45c54a0ff477dae565370e871a48a626cb31c3c683-standing4.png",
+      "sha256": "bd91f2e3b3c796c289520d1f0fa1583c87e70e63092bf8be1112f43601dd6d13"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/99cb3a55097ddf436483f9797bed765a24553b366ee514c93925f39d8b35e330-standing8.png",
+      "sha256": "e60f5dec6063157bd44cf19f066220fd03b33f715f0842a459d0d97e28ae5703"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/e18fa515908834974783e60a7ef89e99eeeb38150aac5727bd27011f1141314b-standing5.png",
+      "sha256": "57f876bcc563069edde9d92a7ab46189daa08a423ddbfcc8ea863173f617eed9"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/e71f5c803d87be7693083d9cb7cc0b7dfc83eac0e21c5979a3a5dfa7dc65a7ae-standing4.png",
+      "sha256": "503bc255c38e0ca0d4b0343dc66499fa10c35fd401a36d8ded607d3e58c2aa03"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/e44fc7f3b79c824ed9e29fe3a1f8ef7dc2de4e1b0aa121021e5f609b5fb9635c-standing5.png",
+      "sha256": "116383d17e4fdaedbaacb9dac99135e59249e2903c8ad8b6637b5df8ccb7ac84"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/a6cc07126d81e8b936de15e4cac79c51c56298893894323dbe9a7efa09c805ea-standing4.png",
+      "sha256": "54512520b234a76bb725d8b4dcfa5560e5487f386dbdc759a55516162c6a3f19"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/8edb21f609c00e106559244606b077d31ac71ffcb3f77fd1d6ae28d9e9a3abec-standing4.png",
+      "sha256": "91c2f37d3465e63fe6c5e10f8b6ef4ca4212761a6774a4c232a5b96153048d81"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/9b8d776dea3af8e25694ded481299c6081e75c5b6a87f15d406139d35464f453-standing8.png",
+      "sha256": "29f3bdcca2a83909f3b7131afd7a00813762eb924641a13a17818679cdae7b62"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-limb-v218-9722c1d69597-4.png",
+      "sha256": "fa1f6bb03f29c1234ab9e3662abd1614c81430873d48af0b681a25d84f2a35f2"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/12f8e67e50f94368f6732283807516e1dcc56d56e5aa75e3b3213273cb391e33-standing5.png",
+      "sha256": "506259866f6a7dd5b0b7494102ef671b53d2f7449f763339883a4fc7a979d968"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/152fa0473e384d70efbe36875f8639156f2fcdaf83d550ccd910da7713a50c83-standing5.png",
+      "sha256": "8e6f71831df61e1e5f52b3688c12439551acd5f6a92c6487488c448882ea7cb6"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/756d13753e60438fc11c01a8f782627f8d49f5dc30dd8a3d67b14a0f223a13ed-standing8.png",
+      "sha256": "571f93f0281d0a2075d13ce9324290990621e46ebeb6b82f57cc7e476b38f979"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/614ba1d7251b19b24424833cd3b8926bbafcb9288e4a3244105de1e4074a8a8a-standing4.png",
+      "sha256": "5760078081a45a415ca38e2280bb36ae4519219a698d1308d958c73d9bbb058e"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/b02ec844fb3b89767ec4392630ded41a6a7b5104db8fd1924355b0152980e8d0-standing5.png",
+      "sha256": "a8f567a04c3cec187f5678604dbece12d7768e01776f413795ad9b82905eb856"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/fb19c81c79d0405323e22be43206f968a985b824e150da9de2fe10d5ed7648de-standing4.png",
+      "sha256": "d0cf7ca4f647cc24efe2a0bfc7047ee326f25a86e73db6fc9a57295fcb8df3b4"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/38255c42add3561a911ed139b2c9e08e74345e57dc26b5680a5b81d3af10441a-standing8.png",
+      "sha256": "2c6e7757c0047be38db09efb08a1ead698c505653be03823e98ae0e74cb2a49d"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/b0d8f0fd72bc1b31118b00910c0ed58d713a3b46ab29649a6e4984e65a94d2ce-standing8.png",
+      "sha256": "bb82a22467c6bd71638d023be92200b8ba547e36bd2b4945de9f5e6b888de35e"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/kael-aurora-v247-d8e3851fc69f-5.png",
+      "sha256": "6948c9284d357aa7fbfbbdbdc5566fbdf6b085fe88555e809e07650349a261c8"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/9af9fa0ba6f246eb95a1818c8e02d949496417711e53edfe9987bbc3869bb672-standing8.png",
+      "sha256": "4cda831f561aec767d0b52256428caaf482f44da15fb48ad35d08e1de0d693f2"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/035b0533e2c966d51f2dcf7d94a5bb2ced25e7d9942e1990f054bc453d130569-standing8.png",
+      "sha256": "7b819ff3aa3eae33a6a7af38b69e4d6cc2bcd7e0835b1607bc1d4ce152b664cb"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/3a5ee7e29ab60dd7fc8a57f16e7ac7c1588ed26b63416374adf572653df57366-standing5.png",
+      "sha256": "aeb73ef90b17baf9900a521284cb4aa4909e261c33e7c549ddb19975985d34f6"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/77d4fecf92ccf3759b6314c1e1df0d8b49307563ba8c25f1396c922a163f23b4-standing1.png",
+      "sha256": "f0c8ea24af4f7f668f061e86b41dc5305e45ca41910cc8c31cf66497c26fd72f"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/rin-lunar-v329-1b88239f375f-4.png",
+      "sha256": "a8d3b068c60c08627896d1d95b86fcf4ce808d36a3807cadd9ef28b54d28eb32"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/rin-lunar-v329-5c7dfaac1244-5.png",
+      "sha256": "47ab8a8e1b378e96541fdf50629c931503005f6da4685ec9e9eb1d4f38f5042f"
+    }
+  ]
+}

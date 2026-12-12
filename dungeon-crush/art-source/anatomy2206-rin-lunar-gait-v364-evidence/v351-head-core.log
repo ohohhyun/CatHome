@@ -1,0 +1,2 @@
+rin-lunar review 33 of 64 guards [('combo0', 0, 1.15, 0.9347), ('combo0', 7, 1.125, 0.9416), ('combo1', 0, 1.175, 0.9434), ('combo1', 7, 1.125, 0.9363), ('combo2', 0, 1.175, 0.9386), ('combo2', 7, 1.125, 0.91), ('cast', 0, 1.175, 0.9351), ('cast', 7, 1.1, 0.9407)]
+Diagnostic only: 33 poses need source-pixel/manual review; this is not a release approval.

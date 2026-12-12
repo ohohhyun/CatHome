@@ -1,0 +1,13 @@
+........
+----------------------------------------------------------------------
+Ran 8 tests in 7.682s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.239s
+
+OK
+PASS: actual new groundslam reaches the boot floor using its own upright density; actual old forwardpunch, stale pixel proof and wrong contact index are rejected. Source semantics only, not whole-art approval.
+PASS: 81 exact rejected source PNGs are excluded from packaged artwork.
+PASS: source-bound excluded native cells stay out of every active bank while valid sibling cells remain usable.

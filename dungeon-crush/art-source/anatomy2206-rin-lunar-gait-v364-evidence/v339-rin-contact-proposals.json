@@ -1,0 +1,56 @@
+[
+  {
+    "index": 0,
+    "rawIndex": 0,
+    "rawSha256": "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6",
+    "sourceCellPixelSha256": "2adc8d08958c1538b18a4ca9952b9da8793ce0710932d3aff4b0664b2cdf83ee",
+    "width": 485,
+    "height": 482,
+    "bootRegions": [
+      [
+        409,
+        435,
+        466,
+        471
+      ]
+    ],
+    "sole": 470,
+    "reviewed": false
+  },
+  {
+    "index": 4,
+    "rawIndex": 4,
+    "rawSha256": "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6",
+    "sourceCellPixelSha256": "1bd064c66273958e4d6da64472d931d505d9c2c559d006faad4a865a4f6628b1",
+    "width": 404,
+    "height": 521,
+    "bootRegions": [
+      [
+        157,
+        474,
+        305,
+        510
+      ]
+    ],
+    "sole": 509,
+    "reviewed": false
+  },
+  {
+    "index": 5,
+    "rawIndex": 5,
+    "rawSha256": "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6",
+    "sourceCellPixelSha256": "b21abd4d2feb36c0d94ff82faf57f5ee448aa035d51c973351532d441f7d447c",
+    "width": 403,
+    "height": 520,
+    "bootRegions": [
+      [
+        155,
+        474,
+        304,
+        510
+      ]
+    ],
+    "sole": 509,
+    "reviewed": false
+  }
+]

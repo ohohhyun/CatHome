@@ -1,0 +1,217 @@
+{
+  "approvedForProduction": true,
+  "releaseApproved": false,
+  "scope": "Only RinLunar run8native source cells and walk/run registration; walk RGBA and per-source physical unit retained. Other35runtime looks plus RinLunar6other banks/code unchanged. Whole-look/combat source failures remain.",
+  "preparedFiles": [
+    {
+      "file": "app/src/main/assets/premium-art-data.js",
+      "sha256": "54a1d250584f38836eb0ad5828686af8661350eba0e318f540aa5f289a734c38"
+    },
+    {
+      "file": "generated-art-sources.json",
+      "sha256": "0a21d7bff2368272963befe713b5628c0ff32978eab40ce7adcb31b482098b96"
+    },
+    {
+      "file": "art-source/anatomy2206/atlas-provenance.json",
+      "sha256": "db9e3134ffcce7aff033c919f065ae68091c060209c10f5024c87aee539f6553"
+    },
+    {
+      "file": "art-source/anatomy2206-review.json",
+      "sha256": "d60e5dc0efa69ae2125f2fd02e77684906699ccc69fbbf7e2801d190bb478a5b"
+    },
+    {
+      "file": "art-source/anatomy2206-head-calibration.json",
+      "sha256": "58a837618ee87fcc1d7ba6e945d0f370838deda3a60a5d2c797b720f1e5ab7f7"
+    },
+    {
+      "file": "locomotion-review.json",
+      "sha256": "e72ab1afb54b648ac719a74473be33fe189f386678a21e1151e8e547dcc89e6e"
+    },
+    {
+      "file": "premium-art-review.json",
+      "sha256": "5cbf35017ebe4ef9f7f9df4fc209fb1a9ab7194745823e913765ebb8d87c4c0c"
+    },
+    {
+      "file": "art-source/anatomy2206-head-pixels.json",
+      "sha256": "fef38c45d69184b14eb6ce5a6d920d5f61cd1aa7f411d04f0270ea2f4957e28e"
+    },
+    {
+      "file": "art-source/anatomy2206-head-core-diagnostic.json",
+      "sha256": "6deeb491ba66c3865f875f33a1cfea9a7c4088a5e4699d045c1142af9e15bb71"
+    },
+    {
+      "file": "art-source/anatomy2206-density-overrides.json",
+      "sha256": "23f2b67e0d1093c61cbbf2f7bc3b09a0035264ad159df5b356647698a7c8483b"
+    },
+    {
+      "file": "art-source/anatomy2206-boot-regions.json",
+      "sha256": "3476f515dd35c0cf8ee5ea78a29617c7878cfbe71709b4749db2a655fbf67589"
+    },
+    {
+      "file": "art-source/premium-body-calibration.json",
+      "sha256": "5ce24baa16382e252bd01986738b611e492691fd2b5e591c4234c1202b1c78e3"
+    },
+    {
+      "file": "art-source/locomotion-stability-review.json",
+      "sha256": "04b76705194154010b11935db82ef6a0b7f42584d05dcdda3ac8877eb1930585"
+    },
+    {
+      "file": "art-source/run-timing-review.json",
+      "sha256": "2fad3ae5079ae83e6d9fb1a3b78abb887950406b325c4b58f133ee4476b94bd5"
+    },
+    {
+      "file": "art-source/anatomy2206-root-registration.json",
+      "sha256": "69482b7454a2c0fd3cc53d62ca1cd66fa3c25c210ee584b4daac32da5cfa2d2c"
+    },
+    {
+      "file": "tests/fixtures/anatomy2206/gait-leg-contact-controls.json",
+      "sha256": "0951bd02e5a6b3c6b1e05e9c5adfbd781ad8c3d18ffa1d11bd968889e7278217"
+    }
+  ],
+  "assets": [
+    {
+      "file": "art-source/anatomy2206/rin-lunar-locomotion.png",
+      "sha256": "f713635da37df48691e1a5039c2a7d114284c2ff01c4424b54ed458ff9b0c14b"
+    },
+    {
+      "file": "app/src/main/assets/art/locomotion2203/rin-lunar.webp",
+      "sha256": "09996495bbc4e1a92c8b06373fa5a15a24d6f5b641dbc8f944bebc9f5add4a91"
+    }
+  ],
+  "probes": [
+    {
+      "file": "art-source/anatomy2206-calibration-probes/fcffa1ae8ce6443cc9d9286d29dbf9914d258feb06a491ac175ab5c4b4e79844-standing4.png",
+      "sha256": "a328035cd813f77d43aff709c8281246cfb6bc0d7f337041e6aadb1d2d913cb4"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/152fa0473e384d70efbe36875f8639156f2fcdaf83d550ccd910da7713a50c83-standing4.png",
+      "sha256": "3f68736af1705a68d25e78c9daf447360f9002b86e41f61f0e6122ba5185ae02"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a-standing4.png",
+      "sha256": "9467f0d2ca344e02ab1365e47666829a718207c3f56cb8220c914deafd293bed"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281-standing4.png",
+      "sha256": "9e53ef3962d21f82ee7e54b9cea2a30891f0a0d6946e633f8f134285d9a17275"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/rin-lunar-v329-1b88239f375f-4.png",
+      "sha256": "a8d3b068c60c08627896d1d95b86fcf4ce808d36a3807cadd9ef28b54d28eb32"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/rin-lunar-v329-5c7dfaac1244-5.png",
+      "sha256": "47ab8a8e1b378e96541fdf50629c931503005f6da4685ec9e9eb1d4f38f5042f"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/rin-lunar-v341-094901c592e2-5.png",
+      "sha256": "717a654badd94c6379d13c71d3f6dd051701c102cd27f248d3e1de5fa92af34f"
+    }
+  ],
+  "fixtures": [
+    {
+      "file": "tests/fixtures/anatomy2206/gait-rin-lunar-run-v350-0.png",
+      "sha256": "8208e2631af682600d0ab8601393b272653bea03f32e1ce9928db49f0436bc36"
+    },
+    {
+      "file": "tests/fixtures/anatomy2206/gait-rin-lunar-run-v350-1.png",
+      "sha256": "51ecd1f42e6dbeba5d98b278445bcf26df97e46f04ee1dd65aa177ad68d89cab"
+    },
+    {
+      "file": "tests/fixtures/anatomy2206/gait-rin-lunar-run-v350-2.png",
+      "sha256": "9b4d33d4a9dd24429d0ee762297dd408d320a6d6811a5bdcfe325959efdbc220"
+    },
+    {
+      "file": "tests/fixtures/anatomy2206/gait-rin-lunar-run-v350-3.png",
+      "sha256": "e8cfdc8f00e60661d9c780b32c496a3b6c3906bb797241b133b136f83ab6c890"
+    },
+    {
+      "file": "tests/fixtures/anatomy2206/gait-rin-lunar-run-v350-4.png",
+      "sha256": "f50cc5bcb506f5890ca773e441c1f86eff64c45c13688d74c0683701ac54dd76"
+    },
+    {
+      "file": "tests/fixtures/anatomy2206/gait-rin-lunar-run-v350-5.png",
+      "sha256": "fcb97cb0e5f47836a9f1e80a0757c2690349564ce0dc9552f9308d8b61b535ae"
+    },
+    {
+      "file": "tests/fixtures/anatomy2206/gait-rin-lunar-run-v350-6.png",
+      "sha256": "f469dd3702f5eb0bbf88ced9908f76de752ef9d99b8f6bb00e3b4ababffc2d24"
+    },
+    {
+      "file": "tests/fixtures/anatomy2206/gait-rin-lunar-run-v350-7.png",
+      "sha256": "eedf2799d347c6cf8f92c428bb5efc191def93aeacd701f9df4669af805fae6c"
+    }
+  ],
+  "raws": [
+    "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6",
+    "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+    "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7"
+  ],
+  "independentPreRestartCellProof": [
+    {
+      "phase": 0,
+      "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+      "rawIndex": 0,
+      "sourceCellPixelSha256": "2c0c676479c3c82d1c6cf319c0c5d9f79a4bb466bba1a99ceaabbe6b3e141fa5"
+    },
+    {
+      "phase": 1,
+      "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+      "rawIndex": 1,
+      "sourceCellPixelSha256": "7bd2922b3533447ba314b23b9c9bab942a471a14158b42cb878a33feac1b1c1e"
+    },
+    {
+      "phase": 2,
+      "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+      "rawIndex": 2,
+      "sourceCellPixelSha256": "67a1a67345393b943b16f83f1bddf8013fe0b06d21faf2de2fbcef253b21cc89"
+    },
+    {
+      "phase": 3,
+      "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+      "rawIndex": 3,
+      "sourceCellPixelSha256": "a6cf034ff3b56e40f48447587251eadac1c73eb46cb2e1c7a809da315f2e4830"
+    },
+    {
+      "phase": 4,
+      "rawSha256": "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6",
+      "rawIndex": 0,
+      "sourceCellPixelSha256": "2adc8d08958c1538b18a4ca9952b9da8793ce0710932d3aff4b0664b2cdf83ee"
+    },
+    {
+      "phase": 5,
+      "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+      "rawIndex": 1,
+      "sourceCellPixelSha256": "286e763080eb012080b7dbf5f7d7fadf6a096fed209ae5ba59c1ac7596e00016"
+    },
+    {
+      "phase": 6,
+      "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+      "rawIndex": 2,
+      "sourceCellPixelSha256": "26faca63ca327ae9c0e2d29a55a1121fcd30eb56cb5c1b7d09600abecc660568"
+    },
+    {
+      "phase": 7,
+      "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+      "rawIndex": 3,
+      "sourceCellPixelSha256": "cdf3ad4bd1a7ae4ad7668a6cc92c808899815b74a73616774f909880699ee40d"
+    }
+  ],
+  "actualGaitReuse": {
+    "sourceAudit": "v346-footwork-audit.json",
+    "same32RinLunarRootSamples": true,
+    "remainingFailedRows": [
+      {
+        "id": "elian-aurora",
+        "row": 2,
+        "message": "elian-aurora/2 actual composed gait head jumps between gait cels: 8.283 physical world pixels"
+      },
+      {
+        "id": "elian-aurora",
+        "row": 3,
+        "message": "elian-aurora/3 actual composed gait head jumps between gait cels: 8.283 physical world pixels"
+      }
+    ],
+    "latest128NativeRenders": "v356-native-render-audit.json"
+  }
+}

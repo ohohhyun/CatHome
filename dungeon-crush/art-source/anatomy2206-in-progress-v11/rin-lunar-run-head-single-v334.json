@@ -1,0 +1,40 @@
+{
+  "id": "rin-lunar-run-head-single-v334",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 1,
+  "rows": 2,
+  "preferred": 2334,
+  "targetAsset": "rin-lunar-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0
+  ],
+  "standingProbeIndices": [
+    1
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "rin",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-85e26da0-8d3a-4a92-af8b-6d1413f3a8cc.png",
+  "approved": false,
+  "rejected": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-124f8c88-e147-4a6a-8b56-0a2cc9bb0dde.png",
+      "sha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/rin-lunar-neutral-head-reference-v317.png",
+      "sha256": "18929f5f76137ca8561a6aff6ead51a2b5aec1fca46b8779e1d0269194ff3463"
+    }
+  ],
+  "generationInputs": "Exactly previous half-sheet and actual canonical neutral cutout listed byhash.",
+  "repairReason": "V330 opposite run4 retained skull1.125/confidence0.7588. Requested only the actual opposite contact0 and unused standing guard4 as a separate2figure source, with approximately5percent smaller external skull/hair around unchanged eye center in the running figure only, preserving face features/adult body. All native source/guard density/head/boot/continuity still pending. Not a per-frame runtime size fit.",
+  "notPacked": true,
+  "packedButUnreviewed": false,
+  "rawSha256": "97462aea0ea1cf7ac7c6d6d80147dad603e048af012cd1035fd4edfa8753d8f6",
+  "rawBytes": 2045625,
+  "rejectionReason": "Native unused-upright unit projects running contact head 10.7154world pixels away from opposite contact, exceeding unchanged6pixel paired gait bound. Separate2figure generation altered running/standing physical proportions; do not fit per-frame scale. Whole source rejected and original retained."
+}

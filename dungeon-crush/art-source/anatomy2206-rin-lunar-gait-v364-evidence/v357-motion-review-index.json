@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "walk",
+    "video": "/workspace/work/polish2206/v355-live-walk/live-walk.webm",
+    "sha256": "52da1d1186cd366376cdb7aeac781c5fdc9b8c24d233236290a99019cd8126d5",
+    "duration": 20.52,
+    "start": 13.32,
+    "frames": 72,
+    "fps": 10,
+    "crop": [
+      205,
+      95,
+      220,
+      150
+    ],
+    "sourceVideoResolution": [
+      640,
+      296
+    ],
+    "viewed": true,
+    "scope": "Temporal motion observation only. Actual game viewport1280x591 is unchanged; recording is640x296 to reduce capture overhead. Native source and DPR2 render pixel evidence is independent. No hardware/audio claim.",
+    "review": "All3pages/72temporal frames viewed per gait, right/reversal/left/stop. Some boots occluded by town foreground; independent native boot/leg source proofs and actual source-alpha contact audit supply pixel evidence. No audio, physical-device or whole-look claim."
+  },
+  {
+    "kind": "run",
+    "video": "/workspace/work/polish2206/v355-live-run/live-run.webm",
+    "sha256": "cb80e5705db9cddcf22e61c6c12e321406f19828a4604694eadccedd1e1866b7",
+    "duration": 20.84,
+    "start": 13.64,
+    "frames": 72,
+    "fps": 10,
+    "crop": [
+      205,
+      95,
+      220,
+      150
+    ],
+    "sourceVideoResolution": [
+      640,
+      296
+    ],
+    "viewed": true,
+    "scope": "Temporal motion observation only. Actual game viewport1280x591 is unchanged; recording is640x296 to reduce capture overhead. Native source and DPR2 render pixel evidence is independent. No hardware/audio claim.",
+    "review": "All3pages/72temporal frames viewed per gait, right/reversal/left/stop. Some boots occluded by town foreground; independent native boot/leg source proofs and actual source-alpha contact audit supply pixel evidence. No audio, physical-device or whole-look claim."
+  }
+]

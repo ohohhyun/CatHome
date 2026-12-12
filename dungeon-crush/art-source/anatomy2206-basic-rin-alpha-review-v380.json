@@ -1,0 +1,199 @@
+{
+  "approvedWholeLook": false,
+  "productionChanged": false,
+  "sourceRejectionCorrection": "V372 incorrectly inferred visible gradients/colored residue from straight-RGBA previews. Actual compositing and alpha0pixel checks show those background colors are invisible; the two prior locomotion rejection edits were reverted exactly to HEAD. This is not acceptance of body/gait/source completeness.",
+  "oldNativeAlpha": {
+    "approvedWholeLook": false,
+    "observations": [
+      {
+        "bank": "walk",
+        "index": 0,
+        "solidInteriorFraction": 0.9895180522433586,
+        "rgbaSha256": "d420c1b69996811b8050d3dd0b63657739137443ebd0e003557569e8d6e7e0e0"
+      },
+      {
+        "bank": "walk",
+        "index": 1,
+        "solidInteriorFraction": 0.99148430537677,
+        "rgbaSha256": "0ceb7ed8e921ebfcffc6f0d390d5ad37381e5a6def64fb790a7beec05371f74f"
+      },
+      {
+        "bank": "walk",
+        "index": 2,
+        "solidInteriorFraction": 0.9890829694323144,
+        "rgbaSha256": "da927ad8debffe46249ff107e3085f14304880eba422e834135d3dd978e03b5f"
+      },
+      {
+        "bank": "walk",
+        "index": 3,
+        "solidInteriorFraction": 0.9911962828749916,
+        "rgbaSha256": "5e048a4d8e8d16d2182fc406de17b2ea103e77f7cd24ce0816143ed726f9cb88"
+      },
+      {
+        "bank": "walk",
+        "index": 4,
+        "solidInteriorFraction": 0.9883912060817752,
+        "rgbaSha256": "4fca8cce884e1333eee5bccc588645a8a2d63525670317e848167cc0a88275c4"
+      },
+      {
+        "bank": "walk",
+        "index": 5,
+        "solidInteriorFraction": 0.9925130208333334,
+        "rgbaSha256": "f93063c8e533a9b07b40d7476c7e10f39869098205d633c562e5f457da443206"
+      },
+      {
+        "bank": "walk",
+        "index": 6,
+        "solidInteriorFraction": 0.9885806465306816,
+        "rgbaSha256": "dc4e471ac1a7acf5b3130a565eeaec08d9eb6dd9bab94923f48f2ad73d9eeb5a"
+      },
+      {
+        "bank": "walk",
+        "index": 7,
+        "solidInteriorFraction": 0.9890514683311163,
+        "rgbaSha256": "0ffd98a154b3f4386d203e3db349d41f00c14611cdf502dae463254e2b25f401"
+      },
+      {
+        "bank": "run",
+        "index": 0,
+        "solidInteriorFraction": 0.9911178898259465,
+        "rgbaSha256": "8ed1f45b244e606069bb282cb3117cb63406869f95403ab59a19d036fe97ebc3"
+      },
+      {
+        "bank": "run",
+        "index": 1,
+        "solidInteriorFraction": 0.9898198644852091,
+        "rgbaSha256": "1e4488cf802016a18b8a746bb6111ec0c7e7597e39598d5accc1a8c66b5bfbd0"
+      },
+      {
+        "bank": "run",
+        "index": 2,
+        "solidInteriorFraction": 0.9881049761417859,
+        "rgbaSha256": "5554a05ee07bbafa68f13531d28c0751d0f44babcfceb2a4ae131815cc2b99ea"
+      },
+      {
+        "bank": "run",
+        "index": 3,
+        "solidInteriorFraction": 0.989183507391835,
+        "rgbaSha256": "ca3df73fd89759c855f338a114bcbefbf4eff2e71eb3c70b23881227284ae760"
+      },
+      {
+        "bank": "run",
+        "index": 4,
+        "solidInteriorFraction": 0.9870602770011054,
+        "rgbaSha256": "058ec5394e76b84ee233f6bfd31f011efaaaad7717773b97d14eec62edc4bc4b"
+      },
+      {
+        "bank": "run",
+        "index": 5,
+        "solidInteriorFraction": 0.9854498282027908,
+        "rgbaSha256": "eae7a70dbc930ed7533fbef072ddd2f399ec19fb4f1b62476a9019235b6627be"
+      },
+      {
+        "bank": "run",
+        "index": 6,
+        "solidInteriorFraction": 0.990119740888569,
+        "rgbaSha256": "08f7720823ec84c23d09c3694487c9a874652264c029abab1f84c20e05619a24"
+      },
+      {
+        "bank": "run",
+        "index": 7,
+        "solidInteriorFraction": 0.9842552915205818,
+        "rgbaSha256": "315709db503fec34c109826dfe72160c226809d23a13e470699652226dfdf82e"
+      }
+    ],
+    "scope": "Actual composited native oldwalk8/run8 viewed; opaque background rejection is withdrawn. Background RGB under alpha0 is invisible in game. Head/body/legs/roots/source completeness remain unapproved; some rightmost board content needs wider native crops before whole-figure approval."
+  },
+  "newRejectedCandidate": {
+    "metadata": "art-source/anatomy2206-in-progress-v11/rin-combat-action2-alpha-v373.json",
+    "rawSha256": "9a8b320e2d8a81ba25b6c266b4bb52d2be0f330584efb43d0ee1f5b115a5ec2c",
+    "reason": "Actual straight-alpha compositing of all8 native extracted figures shows broad pale gray fringes around hair, spear, cloth and boots. Eroded interior alpha>=250 fraction0.9089..0.9296, lower than already qualified sources; not accepted or integrated. Retain exact generator source and extraction evidence.",
+    "measurements": {
+      "approved": false,
+      "rows": [
+        {
+          "frame": 0,
+          "nativeSize": [
+            316,
+            473
+          ],
+          "solidInteriorFraction": 0.9162884594951504,
+          "alphaCorner": 0,
+          "rgbaSha256": "b335094b38eead265de1f776fcea86a4a5e54f527aa9b2d22b6e918f1247e020"
+        },
+        {
+          "frame": 1,
+          "nativeSize": [
+            346,
+            467
+          ],
+          "solidInteriorFraction": 0.9243923079167761,
+          "alphaCorner": 0,
+          "rgbaSha256": "2a329d5471d3b2641382eb45a1d2c1225adcfad9aa4e52c755d17f9925fbcb5a"
+        },
+        {
+          "frame": 2,
+          "nativeSize": [
+            397,
+            436
+          ],
+          "solidInteriorFraction": 0.9295800144822592,
+          "alphaCorner": 0,
+          "rgbaSha256": "e3691e44be1ec023448d38e7a8b86ed1a39f6943d507d959b7d189f1863b197c"
+        },
+        {
+          "frame": 3,
+          "nativeSize": [
+            402,
+            379
+          ],
+          "solidInteriorFraction": 0.908926166686063,
+          "alphaCorner": 0,
+          "rgbaSha256": "b275accf26724df351f4608383a250b49ccae1ebb343bb750d62b4c5be2097f5"
+        },
+        {
+          "frame": 4,
+          "nativeSize": [
+            449,
+            372
+          ],
+          "solidInteriorFraction": 0.9157905361077935,
+          "alphaCorner": 0,
+          "rgbaSha256": "00170c9161ec32b304632864d21e82c222f9df2fb8315ab67f6b70b0fbfa9760"
+        },
+        {
+          "frame": 5,
+          "nativeSize": [
+            400,
+            401
+          ],
+          "solidInteriorFraction": 0.9215448504983389,
+          "alphaCorner": 0,
+          "rgbaSha256": "b16be5c5927d4f99b0838df70c7e0faf3be2768aec4c5b57cef2ca2b475dc803"
+        },
+        {
+          "frame": 6,
+          "nativeSize": [
+            377,
+            454
+          ],
+          "solidInteriorFraction": 0.9277156139553301,
+          "alphaCorner": 0,
+          "rgbaSha256": "067974d6beea8db29e262bfc9421999240aa3f0dba6e9587616db5fbaa8f84b6"
+        },
+        {
+          "frame": 7,
+          "nativeSize": [
+            324,
+            476
+          ],
+          "solidInteriorFraction": 0.9201837030036327,
+          "alphaCorner": 0,
+          "rgbaSha256": "7ac582a8d86c9f97683e8b809fa2bb64f22dd23009520e0f544b64e89c0b0a33"
+        }
+      ],
+      "scope": "Existing native color-aware-v2 extraction only. Interior threshold250/255 and 5px erosion are measurements, not full source/alpha/head/body acceptance."
+    }
+  },
+  "rule": "All transparent game sprites must be viewed with actual straight-alpha compositing over a contrast background, alongside source alpha measurements. Do not infer visible defects from hidden RGB values of zero-alpha pixels."
+}

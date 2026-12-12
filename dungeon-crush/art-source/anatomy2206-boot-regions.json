@@ -26541,6 +26541,324 @@
           "scope": "All9current native source figures/boot boxes viewed, boots below robe/staff, source-bound deepest actual boot segment. Ground evidence only, no head/motion acceptance."
         }
       }
+    },
+    "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf": {
+      "id": "rin-lunar",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "index": 0,
+          "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+          "sourceCellPixelSha256": "2c0c676479c3c82d1c6cf319c0c5d9f79a4bb466bba1a99ceaabbe6b3e141fa5",
+          "width": 490,
+          "height": 474,
+          "sole": 463,
+          "bootRegions": [
+            [
+              412,
+              428,
+              462,
+              464
+            ]
+          ],
+          "reviewed": true,
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "contactReview": "Native complete6figure and boot-bottom pages V320 reviewed; spear below/aside excluded. All lowest selected pixels belong to actual boots, including opposite run2 rear toe482; no source/body fitting."
+        },
+        "1": {
+          "index": 1,
+          "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+          "sourceCellPixelSha256": "7bd2922b3533447ba314b23b9c9bab942a471a14158b42cb878a33feac1b1c1e",
+          "width": 437,
+          "height": 474,
+          "sole": 462,
+          "bootRegions": [
+            [
+              250,
+              427,
+              328,
+              463
+            ]
+          ],
+          "reviewed": true,
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "contactReview": "Native complete6figure and boot-bottom pages V320 reviewed; spear below/aside excluded. All lowest selected pixels belong to actual boots, including opposite run2 rear toe482; no source/body fitting."
+        },
+        "2": {
+          "index": 2,
+          "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+          "sourceCellPixelSha256": "67a1a67345393b943b16f83f1bddf8013fe0b06d21faf2de2fbcef253b21cc89",
+          "width": 449,
+          "height": 485,
+          "sole": 473,
+          "bootRegions": [
+            [
+              80,
+              438,
+              112,
+              474
+            ]
+          ],
+          "reviewed": true,
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "contactReview": "Native complete6figure and boot-bottom pages V320 reviewed; spear below/aside excluded. All lowest selected pixels belong to actual boots, including opposite run2 rear toe482; no source/body fitting."
+        },
+        "3": {
+          "index": 3,
+          "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+          "sourceCellPixelSha256": "a6cf034ff3b56e40f48447587251eadac1c73eb46cb2e1c7a809da315f2e4830",
+          "width": 469,
+          "height": 488,
+          "sole": 476,
+          "bootRegions": [
+            [
+              395,
+              441,
+              429,
+              477
+            ]
+          ],
+          "reviewed": true,
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "contactReview": "Native complete6figure and boot-bottom pages V320 reviewed; spear below/aside excluded. All lowest selected pixels belong to actual boots, including opposite run2 rear toe482; no source/body fitting."
+        },
+        "4": {
+          "index": 4,
+          "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+          "sourceCellPixelSha256": "1c63c04ed9c69e5e4fad3832181105641ea93fc5e1f8c3678f94decb7f933b44",
+          "width": 401,
+          "height": 527,
+          "sole": 516,
+          "bootRegions": [
+            [
+              156,
+              481,
+              308,
+              517
+            ]
+          ],
+          "reviewed": true,
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "contactReview": "Native complete6figure and boot-bottom pages V320 reviewed; spear below/aside excluded. All lowest selected pixels belong to actual boots, including opposite run2 rear toe482; no source/body fitting."
+        },
+        "5": {
+          "index": 5,
+          "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+          "sourceCellPixelSha256": "0ee621771ccc313d55c078de7447dcb0d2fa0ee23b7e5169b2edb93af1bcc9f2",
+          "width": 415,
+          "height": 528,
+          "sole": 516,
+          "bootRegions": [
+            [
+              160,
+              481,
+              312,
+              517
+            ]
+          ],
+          "reviewed": true,
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "contactReview": "Native complete6figure and boot-bottom pages V320 reviewed; spear below/aside excluded. All lowest selected pixels belong to actual boots, including opposite run2 rear toe482; no source/body fitting."
+        }
+      }
+    },
+    "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7": {
+      "id": "rin-lunar",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "index": 0,
+          "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+          "sourceCellPixelSha256": "469edb0bb34f0923068dcc706edd2414678ac95f1468e4f14dd32b2a001b1845",
+          "width": 483,
+          "height": 481,
+          "sole": 469,
+          "bootRegions": [
+            [
+              408,
+              434,
+              467,
+              470
+            ]
+          ],
+          "reviewed": true,
+          "rawIndex": 0,
+          "supportKind": "boot",
+          "contactReview": "Native complete6figure and boot-bottom pages V320 reviewed; spear below/aside excluded. All lowest selected pixels belong to actual boots, including opposite run2 rear toe482; no source/body fitting."
+        },
+        "1": {
+          "index": 1,
+          "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+          "sourceCellPixelSha256": "286e763080eb012080b7dbf5f7d7fadf6a096fed209ae5ba59c1ac7596e00016",
+          "width": 444,
+          "height": 477,
+          "sole": 465,
+          "bootRegions": [
+            [
+              248,
+              430,
+              321,
+              466
+            ]
+          ],
+          "reviewed": true,
+          "rawIndex": 1,
+          "supportKind": "boot",
+          "contactReview": "Native complete6figure and boot-bottom pages V320 reviewed; spear below/aside excluded. All lowest selected pixels belong to actual boots, including opposite run2 rear toe482; no source/body fitting."
+        },
+        "2": {
+          "index": 2,
+          "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+          "sourceCellPixelSha256": "26faca63ca327ae9c0e2d29a55a1121fcd30eb56cb5c1b7d09600abecc660568",
+          "width": 441,
+          "height": 491,
+          "sole": 480,
+          "bootRegions": [
+            [
+              71,
+              445,
+              102,
+              481
+            ]
+          ],
+          "reviewed": true,
+          "rawIndex": 2,
+          "supportKind": "boot",
+          "contactReview": "Native complete6figure and boot-bottom pages V320 reviewed; spear below/aside excluded. All lowest selected pixels belong to actual boots, including opposite run2 rear toe482; no source/body fitting."
+        },
+        "3": {
+          "index": 3,
+          "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+          "sourceCellPixelSha256": "cdf3ad4bd1a7ae4ad7668a6cc92c808899815b74a73616774f909880699ee40d",
+          "width": 454,
+          "height": 477,
+          "sole": 465,
+          "bootRegions": [
+            [
+              382,
+              430,
+              414,
+              466
+            ]
+          ],
+          "reviewed": true,
+          "rawIndex": 3,
+          "supportKind": "boot",
+          "contactReview": "Native complete6figure and boot-bottom pages V320 reviewed; spear below/aside excluded. All lowest selected pixels belong to actual boots, including opposite run2 rear toe482; no source/body fitting."
+        },
+        "4": {
+          "index": 4,
+          "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+          "sourceCellPixelSha256": "9c701f0a53581566a4bcdba0100442835ab4d7cccab4e370fa4ac457065ccc78",
+          "width": 403,
+          "height": 519,
+          "sole": 507,
+          "bootRegions": [
+            [
+              156,
+              472,
+              303,
+              508
+            ]
+          ],
+          "reviewed": true,
+          "rawIndex": 4,
+          "supportKind": "boot",
+          "contactReview": "Native complete6figure and boot-bottom pages V320 reviewed; spear below/aside excluded. All lowest selected pixels belong to actual boots, including opposite run2 rear toe482; no source/body fitting."
+        },
+        "5": {
+          "index": 5,
+          "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+          "sourceCellPixelSha256": "2f4de8a49bbcbeb5eeb127ad8149fe56e27d8f295f71d4272e72a20273d28ec1",
+          "width": 402,
+          "height": 519,
+          "sole": 507,
+          "bootRegions": [
+            [
+              155,
+              472,
+              302,
+              508
+            ]
+          ],
+          "reviewed": true,
+          "rawIndex": 5,
+          "supportKind": "boot",
+          "contactReview": "Native complete6figure and boot-bottom pages V320 reviewed; spear below/aside excluded. All lowest selected pixels belong to actual boots, including opposite run2 rear toe482; no source/body fitting."
+        }
+      }
+    },
+    "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6": {
+      "id": "rin-lunar",
+      "bank": "run",
+      "frames": {
+        "0": {
+          "index": 0,
+          "rawIndex": 0,
+          "rawSha256": "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6",
+          "sourceCellPixelSha256": "2adc8d08958c1538b18a4ca9952b9da8793ce0710932d3aff4b0664b2cdf83ee",
+          "width": 485,
+          "height": 482,
+          "bootRegions": [
+            [
+              409,
+              435,
+              466,
+              471
+            ]
+          ],
+          "sole": 470,
+          "reviewed": true,
+          "supportKind": "boot",
+          "contactReview": "V339 native selected run0 and independent upright4/5 complete figures and bottom details viewed. Deepest pixels are actual boots; spear/cloth excluded. Source support only, not complete look approval."
+        },
+        "4": {
+          "index": 4,
+          "rawIndex": 4,
+          "rawSha256": "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6",
+          "sourceCellPixelSha256": "1bd064c66273958e4d6da64472d931d505d9c2c559d006faad4a865a4f6628b1",
+          "width": 404,
+          "height": 521,
+          "bootRegions": [
+            [
+              157,
+              474,
+              305,
+              510
+            ]
+          ],
+          "sole": 509,
+          "reviewed": true,
+          "supportKind": "boot",
+          "contactReview": "V339 native selected run0 and independent upright4/5 complete figures and bottom details viewed. Deepest pixels are actual boots; spear/cloth excluded. Source support only, not complete look approval."
+        },
+        "5": {
+          "index": 5,
+          "rawIndex": 5,
+          "rawSha256": "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6",
+          "sourceCellPixelSha256": "b21abd4d2feb36c0d94ff82faf57f5ee448aa035d51c973351532d441f7d447c",
+          "width": 403,
+          "height": 520,
+          "bootRegions": [
+            [
+              155,
+              474,
+              304,
+              510
+            ]
+          ],
+          "sole": 509,
+          "reviewed": true,
+          "supportKind": "boot",
+          "contactReview": "V339 native selected run0 and independent upright4/5 complete figures and bottom details viewed. Deepest pixels are actual boots; spear/cloth excluded. Source support only, not complete look approval."
+        }
+      }
     }
   },
   "reviewNote": "All108 marked contacts viewed,20 narrow toe/heel corrections additionally checked at2x. Both new Rin gait edge corrections were rechecked in complete18-pose and boot matrices.",

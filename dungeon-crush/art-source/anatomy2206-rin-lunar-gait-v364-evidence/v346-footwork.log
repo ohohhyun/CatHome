@@ -1,0 +1,13 @@
+AssertionError [ERR_ASSERTION]: Composed gait continuity failures: [{"id":"elian-aurora","row":2,"message":"elian-aurora/2 actual composed gait head jumps between gait cels: 8.283 physical world pixels"},{"id":"elian-aurora","row":3,"message":"elian-aurora/3 actual composed gait head jumps between gait cels: 8.283 physical world pixels"}]
+
+2 !== 0
+
+    at module.exports (/dev/shm/dungeon-crush-2206/previews/rin-lunar-v341/tests/footwork-presentation.cjs:38:433)
+    at async /workspace/work/polish2206/footwork-current-v346.cjs:1:322 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 2,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

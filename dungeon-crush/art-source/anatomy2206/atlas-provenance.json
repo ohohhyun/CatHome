@@ -13194,8 +13194,8 @@
     {
       "id": "rin-lunar-locomotion",
       "file": "art/locomotion2203/rin-lunar.webp",
-      "width": 1256,
-      "height": 1660,
+      "width": 1960,
+      "height": 1964,
       "columns": 4,
       "rows": 4,
       "frames": 16,
@@ -13207,114 +13207,127 @@
           415
         ],
         [
-          314,
+          490,
           0,
           306,
           410
         ],
         [
-          628,
+          980,
           0,
           293,
           413
         ],
         [
-          942,
+          1470,
           0,
           292,
           410
         ],
         [
           0,
-          415,
+          491,
           294,
           407
         ],
         [
-          314,
-          415,
+          490,
+          491,
           296,
           407
         ],
         [
-          628,
-          415,
+          980,
+          491,
           295,
           409
         ],
         [
-          942,
-          415,
+          1470,
+          491,
           301,
           406
         ],
         [
           0,
-          830,
-          261,
-          346
+          982,
+          490,
+          474
         ],
         [
-          314,
-          830,
-          267,
-          335
+          490,
+          982,
+          437,
+          474
         ],
         [
-          628,
-          830,
-          270,
-          321
+          980,
+          982,
+          449,
+          485
         ],
         [
-          942,
-          830,
-          272,
-          338
+          1470,
+          982,
+          469,
+          488
         ],
         [
           0,
-          1245,
-          260,
-          338
+          1473,
+          485,
+          482
         ],
         [
-          314,
-          1245,
-          273,
-          338
+          490,
+          1473,
+          444,
+          477
         ],
         [
-          628,
-          1245,
-          272,
-          322
+          980,
+          1473,
+          441,
+          491
         ],
         [
-          942,
-          1245,
-          289,
-          341
+          1470,
+          1473,
+          454,
+          477
         ]
       ],
-      "sha256": "ce771afaa0479d217ab1d29af877cc3024d31dde581d0d69bd1f54d5abf36877",
+      "sha256": "09996495bbc4e1a92c8b06373fa5a15a24d6f5b641dbc8f944bebc9f5add4a91",
       "originalFile": "art-source/anatomy2206/rin-lunar-locomotion.png",
       "originalOutput": "rin-lunar-locomotion.png",
-      "originalSha256": "e36ea158b76afb466d5073c544d5032b49ff19e2eb9acc3afb371d15b52937d0",
+      "originalSha256": "f713635da37df48691e1a5039c2a7d114284c2ff01c4424b54ed458ff9b0c14b",
       "tool": "OpenAI image_gen",
       "opaqueRgbPSNR": 99,
       "encoding": "lossless WebP; exact approved authoring RGBA",
       "packaged": true,
       "rawGeneratorSources": [
         {
-          "file": "exec-303b58b5-c647-4287-8bf7-e0412f75dd15.png",
-          "sha256": "e56daaa11c665e0d39ddfc33ff9bb46477e8ab8ccc9a3b9e42d5be93a4659030",
-          "uniformResolutionScale": 1
-        },
-        {
           "file": "exec-97478de2-3903-423a-a2e5-3f4ca1b7dca4.png",
           "sha256": "850b985f188c6f042a739e495e814002dfdd8f8dfa285e191abf00f3f38e65ae",
           "uniformResolutionScale": 1
+        },
+        {
+          "file": "exec-482278b4-28d3-418b-8c0a-bef35c9d2264.png",
+          "sha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-124f8c88-e147-4a6a-8b56-0a2cc9bb0dde.png",
+          "sha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-37950033-73cb-4f51-8eb1-d1c9fb243cf9.png",
+          "sha256": "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
         }
       ]
     },

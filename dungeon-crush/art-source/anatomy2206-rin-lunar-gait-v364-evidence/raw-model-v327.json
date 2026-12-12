@@ -1,0 +1,281 @@
+{
+  "algorithmVersion": 5,
+  "signature": "e22046a0601e81b56914564a66d44c2a653fb33374c76d6feed87d75c4b027ed",
+  "id": "qa-rin-lunar-run-v327",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "rawPath": "/workspace/generated_images/exec-124f8c88-e147-4a6a-8b56-0a2cc9bb0dde.png",
+  "models": [
+    {
+      "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+      "rawPath": "/workspace/generated_images/exec-124f8c88-e147-4a6a-8b56-0a2cc9bb0dde.png",
+      "kind": "locomotion-part",
+      "basic": false,
+      "columns": 3,
+      "rows": 2,
+      "uniformResolutionScale": 1,
+      "mattePolicy": "color-aware-v2",
+      "standingProbeIndices": [
+        4,
+        5
+      ],
+      "componentOwnership": "nearest-whole-figure",
+      "probes": [
+        {
+          "index": 4,
+          "path": "/workspace/work/polish2206/packed-v4/probes/5c7dfaac1244-4-matte-v2.png",
+          "bbox": [
+            542,
+            512,
+            383,
+            499
+          ],
+          "padding": 10
+        },
+        {
+          "index": 5,
+          "path": "/workspace/work/polish2206/packed-v4/probes/5c7dfaac1244-5-matte-v2.png",
+          "bbox": [
+            1056,
+            512,
+            382,
+            499
+          ],
+          "padding": 10
+        }
+      ]
+    }
+  ],
+  "reports": {
+    "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7": {
+      "missing": [],
+      "suspicious": [],
+      "backgroundExtracted": false,
+      "mainCount": 6,
+      "rawWidth": 1536,
+      "rawHeight": 1024,
+      "componentOwnership": "nearest-whole-figure",
+      "uniformResolutionScale": 1,
+      "mattePolicy": "color-aware-v2"
+    }
+  },
+  "source": "/workspace/work/polish2206/packed-v4/qa-rin-lunar-run-v327.png",
+  "requiresReview": [],
+  "width": 1449,
+  "height": 1038,
+  "sha256": "6e73c45a1310b6a402721d42549ad7dcfe2010ce49d49acff8cd3b9262c499e6",
+  "frames": [
+    {
+      "index": 0,
+      "rect": [
+        0,
+        0,
+        483,
+        481
+      ],
+      "bounds": [
+        11,
+        11,
+        473,
+        470
+      ],
+      "translation": [
+        -5,
+        -4
+      ],
+      "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+      "rawIndex": 0,
+      "sourceJob": "qa-rin-lunar-run-v327",
+      "nativeBBox": [
+        15,
+        14,
+        463,
+        461
+      ],
+      "nominalOrigin": [
+        0,
+        0
+      ],
+      "bodyEdge": false,
+      "component": 2,
+      "componentArea": 66763
+    },
+    {
+      "index": 1,
+      "rect": [
+        483,
+        0,
+        444,
+        477
+      ],
+      "bounds": [
+        11,
+        11,
+        433,
+        466
+      ],
+      "translation": [
+        -33,
+        -18
+      ],
+      "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+      "rawIndex": 1,
+      "sourceJob": "qa-rin-lunar-run-v327",
+      "nativeBBox": [
+        526,
+        28,
+        424,
+        457
+      ],
+      "nominalOrigin": [
+        512,
+        0
+      ],
+      "bodyEdge": false,
+      "component": 5,
+      "componentArea": 59953
+    },
+    {
+      "index": 2,
+      "rect": [
+        966,
+        0,
+        441,
+        491
+      ],
+      "bounds": [
+        13,
+        11,
+        431,
+        481
+      ],
+      "translation": [
+        -58,
+        -1
+      ],
+      "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+      "rawIndex": 2,
+      "sourceJob": "qa-rin-lunar-run-v327",
+      "nativeBBox": [
+        1034,
+        11,
+        421,
+        471
+      ],
+      "nominalOrigin": [
+        1024,
+        0
+      ],
+      "bodyEdge": false,
+      "component": 1,
+      "componentArea": 59439
+    },
+    {
+      "index": 3,
+      "rect": [
+        0,
+        519,
+        454,
+        477
+      ],
+      "bounds": [
+        11,
+        11,
+        443,
+        466
+      ],
+      "translation": [
+        -28,
+        2
+      ],
+      "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+      "rawIndex": 3,
+      "sourceJob": "qa-rin-lunar-run-v327",
+      "nativeBBox": [
+        38,
+        527,
+        434,
+        457
+      ],
+      "nominalOrigin": [
+        0,
+        512
+      ],
+      "bodyEdge": false,
+      "component": 48,
+      "componentArea": 61581
+    },
+    {
+      "index": 4,
+      "rect": [
+        483,
+        519,
+        403,
+        519
+      ],
+      "bounds": [
+        11,
+        10,
+        392,
+        508
+      ],
+      "translation": [
+        -49,
+        17
+      ],
+      "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+      "rawIndex": 4,
+      "sourceJob": "qa-rin-lunar-run-v327",
+      "nativeBBox": [
+        542,
+        512,
+        383,
+        499
+      ],
+      "nominalOrigin": [
+        512,
+        512
+      ],
+      "bodyEdge": false,
+      "component": 42,
+      "componentArea": 71744
+    },
+    {
+      "index": 5,
+      "rect": [
+        966,
+        519,
+        402,
+        519
+      ],
+      "bounds": [
+        11,
+        11,
+        391,
+        508
+      ],
+      "translation": [
+        -80,
+        17
+      ],
+      "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+      "rawIndex": 5,
+      "sourceJob": "qa-rin-lunar-run-v327",
+      "nativeBBox": [
+        1056,
+        512,
+        382,
+        499
+      ],
+      "nominalOrigin": [
+        1024,
+        512
+      ],
+      "bodyEdge": false,
+      "component": 43,
+      "componentArea": 70231
+    }
+  ]
+}

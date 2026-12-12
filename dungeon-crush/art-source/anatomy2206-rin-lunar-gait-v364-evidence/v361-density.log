@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/dev/shm/dungeon-crush-2206/previews/rin-lunar-v341/tools/normalize-anatomy-density.py", line 97, in <module>
+    p=argparse.ArgumentParser();p.add_argument('--snapshot',action='store_true');p.add_argument('--apply',action='store_true');p.add_argument('--check',action='store_true');a=p.parse_args();snapshot()if a.snapshot else normalize(a.apply,a.check)
+                                                                                                                                                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/dev/shm/dungeon-crush-2206/previews/rin-lunar-v341/tools/normalize-anatomy-density.py", line 72, in normalize
+    reference=verified_override(id,name,sha,overrides[id][name][sha],v['models'][sha],v['commonEyeRatio']);policy='reviewed-standing-source-reference'
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/dev/shm/dungeon-crush-2206/previews/rin-lunar-v341/tools/normalize-anatomy-density.py", line 42, in verified_override
+    raise ValueError('Standing calibration must use its recorded source probe')
+ValueError: Standing calibration must use its recorded source probe

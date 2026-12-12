@@ -1,0 +1,10 @@
+AssertionError [ERR_ASSERTION]: rin-lunar boot landmark touches opaque source pixels
+    at module.exports (/dev/shm/dungeon-crush-2206/previews/rin-lunar-v329/tests/footwork-presentation.cjs:6:767)
+    at /workspace/work/polish2206/footwork-current-v331.cjs:1:422 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

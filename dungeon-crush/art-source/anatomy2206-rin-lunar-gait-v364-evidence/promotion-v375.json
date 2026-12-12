@@ -1,0 +1,214 @@
+{
+  "productionIntegrated": true,
+  "approvedWholeLook": false,
+  "releaseApproved": false,
+  "baseCommit": "31dd898f2e463c193a08072b717573aa5ea79a91",
+  "files": [
+    {
+      "file": "app/src/main/assets/premium-art-data.js",
+      "sha256": "54a1d250584f38836eb0ad5828686af8661350eba0e318f540aa5f289a734c38",
+      "previousSha256": "1d46f9ba2066acd8dfde65d9dd11d1423772408aa35b724b96415e76c49367ad"
+    },
+    {
+      "file": "generated-art-sources.json",
+      "sha256": "0a21d7bff2368272963befe713b5628c0ff32978eab40ce7adcb31b482098b96",
+      "previousSha256": "0773ba496a44e7321f57aa2ef71bf6be0441f033a755428385b275f93a845d21"
+    },
+    {
+      "file": "art-source/anatomy2206/atlas-provenance.json",
+      "sha256": "db9e3134ffcce7aff033c919f065ae68091c060209c10f5024c87aee539f6553",
+      "previousSha256": "c59478ec19e2262c76db45d3c7271559adae49165b3b0b684f3d40f3c244eb8e"
+    },
+    {
+      "file": "art-source/anatomy2206-review.json",
+      "sha256": "d60e5dc0efa69ae2125f2fd02e77684906699ccc69fbbf7e2801d190bb478a5b",
+      "previousSha256": "d0e32b158c354c96cefa868fa992f7b7797df3a3b936294d24812b3665d09e38"
+    },
+    {
+      "file": "art-source/anatomy2206-head-calibration.json",
+      "sha256": "58a837618ee87fcc1d7ba6e945d0f370838deda3a60a5d2c797b720f1e5ab7f7",
+      "previousSha256": "2d506af847d709b899f8689a100d331058cd143f166d1d0badf312b71cf745a8"
+    },
+    {
+      "file": "locomotion-review.json",
+      "sha256": "e72ab1afb54b648ac719a74473be33fe189f386678a21e1151e8e547dcc89e6e",
+      "previousSha256": "65cfc3625aa86d34934380c9f133109c85eae12eec954e6aa6569efb1d45a362"
+    },
+    {
+      "file": "premium-art-review.json",
+      "sha256": "5cbf35017ebe4ef9f7f9df4fc209fb1a9ab7194745823e913765ebb8d87c4c0c",
+      "previousSha256": "5cbf35017ebe4ef9f7f9df4fc209fb1a9ab7194745823e913765ebb8d87c4c0c"
+    },
+    {
+      "file": "art-source/anatomy2206-head-pixels.json",
+      "sha256": "fef38c45d69184b14eb6ce5a6d920d5f61cd1aa7f411d04f0270ea2f4957e28e",
+      "previousSha256": "1ac2d444f86fea5c6470e6009587d42d217024a6092da9125cfae4e0e871bedc"
+    },
+    {
+      "file": "art-source/anatomy2206-head-core-diagnostic.json",
+      "sha256": "6deeb491ba66c3865f875f33a1cfea9a7c4088a5e4699d045c1142af9e15bb71",
+      "previousSha256": "1e60f53ff3f1268906573cd619383ed44eab3aa76d0b6e11d16a470c19ab1760"
+    },
+    {
+      "file": "art-source/anatomy2206-density-overrides.json",
+      "sha256": "23f2b67e0d1093c61cbbf2f7bc3b09a0035264ad159df5b356647698a7c8483b",
+      "previousSha256": "74e513107599d3eaf54bcdd61b123f2188026e07a0504d5d1da1d75b834cd6c9"
+    },
+    {
+      "file": "art-source/anatomy2206-boot-regions.json",
+      "sha256": "3476f515dd35c0cf8ee5ea78a29617c7878cfbe71709b4749db2a655fbf67589",
+      "previousSha256": "da5649d5e4c5000d35343b17dd339b8183f576e0027159513669cf3658d16236"
+    },
+    {
+      "file": "art-source/premium-body-calibration.json",
+      "sha256": "5ce24baa16382e252bd01986738b611e492691fd2b5e591c4234c1202b1c78e3",
+      "previousSha256": "dff2abd75e117dadedae5baed5c3bda25a8a2d34bcd07704f133bc4b2012a0e8"
+    },
+    {
+      "file": "art-source/locomotion-stability-review.json",
+      "sha256": "04b76705194154010b11935db82ef6a0b7f42584d05dcdda3ac8877eb1930585",
+      "previousSha256": "4935d0cd92c0ad72b645b15d2bc8156dc0717477c5975240d33a73f5a4de16cd"
+    },
+    {
+      "file": "art-source/run-timing-review.json",
+      "sha256": "2fad3ae5079ae83e6d9fb1a3b78abb887950406b325c4b58f133ee4476b94bd5",
+      "previousSha256": "d31d734bf84e6acd724d95a79d36cc7b9782cd19fa1907b8bda1b9c2f2d04aa3"
+    },
+    {
+      "file": "art-source/anatomy2206-root-registration.json",
+      "sha256": "69482b7454a2c0fd3cc53d62ca1cd66fa3c25c210ee584b4daac32da5cfa2d2c",
+      "previousSha256": "98079698848aba6802bfb01ef1cd352a56226b3a5866e754f954547bd086a2f3"
+    },
+    {
+      "file": "tests/fixtures/anatomy2206/gait-leg-contact-controls.json",
+      "sha256": "0951bd02e5a6b3c6b1e05e9c5adfbd781ad8c3d18ffa1d11bd968889e7278217",
+      "previousSha256": "5eb2f7be776355142017f7f60f59ee3541a70d4489959470c366c0d4edad28f6"
+    },
+    {
+      "file": "art-source/anatomy2206/rin-lunar-locomotion.png",
+      "sha256": "f713635da37df48691e1a5039c2a7d114284c2ff01c4424b54ed458ff9b0c14b",
+      "previousSha256": "e36ea158b76afb466d5073c544d5032b49ff19e2eb9acc3afb371d15b52937d0"
+    },
+    {
+      "file": "app/src/main/assets/art/locomotion2203/rin-lunar.webp",
+      "sha256": "09996495bbc4e1a92c8b06373fa5a15a24d6f5b641dbc8f944bebc9f5add4a91",
+      "previousSha256": "ce771afaa0479d217ab1d29af877cc3024d31dde581d0d69bd1f54d5abf36877"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/fcffa1ae8ce6443cc9d9286d29dbf9914d258feb06a491ac175ab5c4b4e79844-standing4.png",
+      "sha256": "a328035cd813f77d43aff709c8281246cfb6bc0d7f337041e6aadb1d2d913cb4",
+      "previousSha256": "a328035cd813f77d43aff709c8281246cfb6bc0d7f337041e6aadb1d2d913cb4"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/152fa0473e384d70efbe36875f8639156f2fcdaf83d550ccd910da7713a50c83-standing4.png",
+      "sha256": "3f68736af1705a68d25e78c9daf447360f9002b86e41f61f0e6122ba5185ae02",
+      "previousSha256": "3f68736af1705a68d25e78c9daf447360f9002b86e41f61f0e6122ba5185ae02"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/4728817572e05ef7f97a953a678340e9811cef8450dc4f3614d5222b791d1c4a-standing4.png",
+      "sha256": "9467f0d2ca344e02ab1365e47666829a718207c3f56cb8220c914deafd293bed",
+      "previousSha256": "9467f0d2ca344e02ab1365e47666829a718207c3f56cb8220c914deafd293bed"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/48871bc63c934ae96000c2cd4c8afbab6421fa61bd5ed5ca5909ac955cb63281-standing4.png",
+      "sha256": "9e53ef3962d21f82ee7e54b9cea2a30891f0a0d6946e633f8f134285d9a17275",
+      "previousSha256": "9e53ef3962d21f82ee7e54b9cea2a30891f0a0d6946e633f8f134285d9a17275"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/rin-lunar-v329-1b88239f375f-4.png",
+      "sha256": "a8d3b068c60c08627896d1d95b86fcf4ce808d36a3807cadd9ef28b54d28eb32",
+      "previousSha256": null
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/rin-lunar-v329-5c7dfaac1244-5.png",
+      "sha256": "47ab8a8e1b378e96541fdf50629c931503005f6da4685ec9e9eb1d4f38f5042f",
+      "previousSha256": null
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/rin-lunar-v341-094901c592e2-5.png",
+      "sha256": "717a654badd94c6379d13c71d3f6dd051701c102cd27f248d3e1de5fa92af34f",
+      "previousSha256": null
+    },
+    {
+      "file": "tests/fixtures/anatomy2206/gait-rin-lunar-run-v350-0.png",
+      "sha256": "8208e2631af682600d0ab8601393b272653bea03f32e1ce9928db49f0436bc36",
+      "previousSha256": null
+    },
+    {
+      "file": "tests/fixtures/anatomy2206/gait-rin-lunar-run-v350-1.png",
+      "sha256": "51ecd1f42e6dbeba5d98b278445bcf26df97e46f04ee1dd65aa177ad68d89cab",
+      "previousSha256": null
+    },
+    {
+      "file": "tests/fixtures/anatomy2206/gait-rin-lunar-run-v350-2.png",
+      "sha256": "9b4d33d4a9dd24429d0ee762297dd408d320a6d6811a5bdcfe325959efdbc220",
+      "previousSha256": null
+    },
+    {
+      "file": "tests/fixtures/anatomy2206/gait-rin-lunar-run-v350-3.png",
+      "sha256": "e8cfdc8f00e60661d9c780b32c496a3b6c3906bb797241b133b136f83ab6c890",
+      "previousSha256": null
+    },
+    {
+      "file": "tests/fixtures/anatomy2206/gait-rin-lunar-run-v350-4.png",
+      "sha256": "f50cc5bcb506f5890ca773e441c1f86eff64c45c13688d74c0683701ac54dd76",
+      "previousSha256": null
+    },
+    {
+      "file": "tests/fixtures/anatomy2206/gait-rin-lunar-run-v350-5.png",
+      "sha256": "fcb97cb0e5f47836a9f1e80a0757c2690349564ce0dc9552f9308d8b61b535ae",
+      "previousSha256": null
+    },
+    {
+      "file": "tests/fixtures/anatomy2206/gait-rin-lunar-run-v350-6.png",
+      "sha256": "f469dd3702f5eb0bbf88ced9908f76de752ef9d99b8f6bb00e3b4ababffc2d24",
+      "previousSha256": null
+    },
+    {
+      "file": "tests/fixtures/anatomy2206/gait-rin-lunar-run-v350-7.png",
+      "sha256": "eedf2799d347c6cf8f92c428bb5efc191def93aeacd701f9df4669af805fae6c",
+      "previousSha256": null
+    }
+  ],
+  "other35RuntimeLooksAndRinLunar6NonGaitBanksUnchanged": true,
+  "unchangedFiles": {
+    "app/src/main/assets/actors.js": "122bc39a366c928fc38bd9e78679ce5f9612809aca525283bcdc9de76d7e5e5f",
+    "app/src/main/assets/premium-art.js": "d5a4d5064b3f163c2ce9405c982cfbc2073efdbf2400e23a055bb91d0a332918",
+    "app/src/main/assets/engine.js": "eea3a9f04d3c713b3d0336c1739ea8baecf7d66af3f1c19e942441648768b79d",
+    "app/src/main/assets/motion.js": "430aa93bbc018901ae0d0d75398a8be9a39eb6d01cb0759e5958ed171b11365f",
+    "premium-art-sources.json": "c803b94faf6d11d7ab6f8219717162216446fd3f2a368dce685d74820cb8be9a"
+  },
+  "protectedOriginalFiles": {
+    "app/build.gradle": "af63e9f28ef8d1cc644c714ea6b0ba53ec5e62921091cf798a6865b65094b44a",
+    "app/src/main/AndroidManifest.xml": "85a195f17b439675e37c998c80ed8214418270a6c7a6a87b4d84906bf112f87c",
+    "app/src/main/assets/bgm.ogg": "5865d931af08b194af7557056be7e965e68692b7c1f8b0b95e9edf92c468c4a7",
+    "app/src/main/assets/index.html": "7b3481e90b519ca550a1a37d2dcca8abdefd864d3bc99a5912100df5f62cbaef",
+    "app/src/main/java/com/cathome/game/MainActivity.java": "2ce9a16b7dd647f33cf9858f2113f102508d1f8138b9e2de47e9c45ccdcf50ce",
+    "app/src/main/res/drawable/icon.xml": "810b950512d08d03708b7f6daef9b54d3464a9dd54d44b3edf1346fcb52ff73a",
+    "legacy/cathome-0.7/.github/workflows/build-apk.yml": "6b544addc1191db7e35d4092aaba285af5de6ca032261cfa2c2c78d2e3c83569",
+    "legacy/cathome-0.7/.gitignore": "0ee7e935cab1b8b5a24822a814ce4e09b000812d58a7d8844d4f9984d6616176",
+    "legacy/cathome-0.7/README.md": "1bd6353c304d17b2bfd2b2ddb7c4ae859f21778f3dc3610fd33c3b3e02db0c50",
+    "legacy/cathome-0.7/VALIDATION.md": "8c91ac49729ba400ffeb4dcac09a1047f122d51de87a2ee2100f1c83e04b02b5",
+    "legacy/cathome-0.7/app/build.gradle": "af63e9f28ef8d1cc644c714ea6b0ba53ec5e62921091cf798a6865b65094b44a",
+    "legacy/cathome-0.7/app/src/main/AndroidManifest.xml": "85a195f17b439675e37c998c80ed8214418270a6c7a6a87b4d84906bf112f87c",
+    "legacy/cathome-0.7/app/src/main/assets/bgm.ogg": "5865d931af08b194af7557056be7e965e68692b7c1f8b0b95e9edf92c468c4a7",
+    "legacy/cathome-0.7/app/src/main/assets/index.html": "7b3481e90b519ca550a1a37d2dcca8abdefd864d3bc99a5912100df5f62cbaef",
+    "legacy/cathome-0.7/app/src/main/java/com/cathome/game/MainActivity.java": "2ce9a16b7dd647f33cf9858f2113f102508d1f8138b9e2de47e9c45ccdcf50ce",
+    "legacy/cathome-0.7/app/src/main/res/drawable/icon.xml": "810b950512d08d03708b7f6daef9b54d3464a9dd54d44b3edf1346fcb52ff73a",
+    "legacy/cathome-0.7/build.gradle": "8ebf0602839be8fd4c06f07a93e45da6b4a04444fa1b38df8b9def9c1b5c8032",
+    "legacy/cathome-0.7/gradle/wrapper/gradle-wrapper.jar": "498495120a03b9a6ab5d155f5de3c8f0d986a449153702fb80fc80e134484f17",
+    "legacy/cathome-0.7/gradle/wrapper/gradle-wrapper.properties": "8127c7b5f811be4249751b214b2ace2ef7fec81ae1fa9ea49c2f718ed7412fe9",
+    "legacy/cathome-0.7/gradlew": "550835503aa2f87fd24c395faaa7e2320b4fab69fd905b81e88df2355335e32f",
+    "legacy/cathome-0.7/gradlew.bat": "fdc7cf5f91246ed7e7eeeddf455bb40dd3a35c7ef2cedfcadf959ed5e8c96c00",
+    "legacy/cathome-0.7/settings.gradle": "e8e6ac7c7dfbc7308c66e7907ca1a3b49f342153dce1405283fa6eacb7f39ac7",
+    "legacy/cathome-0.7/tests/browser.test.cjs": "bc627654fef4948010a55ba4e69ba6fb6cd0ba341ac69ac6c4a7a70f06238704",
+    "legacy/cathome-0.7/tests/game.test.cjs": "2fea0162e6f5545bd10a55cd7c1935cc1b4d20a1182cbf24d422efe0b6433a2d",
+    "legacy/cathome-0.7/tests/performance.test.cjs": "fa4490ee08dd23e35a081f4dfa3b0a7575a0008f861770886ff3c06baf6335fd",
+    "legacy/cathome-0.7/tests/preview.cjs": "310115c097da439899d6d3f8c0683366f64ea2be1f7d4c787dad58196513fa8d",
+    "tests/browser.test.cjs": "bc627654fef4948010a55ba4e69ba6fb6cd0ba341ac69ac6c4a7a70f06238704",
+    "tests/game.test.cjs": "2fea0162e6f5545bd10a55cd7c1935cc1b4d20a1182cbf24d422efe0b6433a2d",
+    "tests/performance.test.cjs": "fa4490ee08dd23e35a081f4dfa3b0a7575a0008f861770886ff3c06baf6335fd",
+    "tests/preview.cjs": "310115c097da439899d6d3f8c0683366f64ea2be1f7d4c787dad58196513fa8d"
+  },
+  "scope": "Only selected native8run and walk/run registration/source tests integrated into unreleased branch. Whole source/combat/selection/native/hardware failures remain. No APK."
+}

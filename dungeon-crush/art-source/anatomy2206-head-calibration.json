@@ -1278,19 +1278,6 @@
           "requiresVisualReview": false
         },
         {
-          "bank": "run",
-          "rawSha256": "e56daaa11c665e0d39ddfc33ff9bb46477e8ab8ccc9a3b9e42d5be93a4659030",
-          "originalReference": 319.491986,
-          "reference": 319.491986,
-          "factor": 1.0,
-          "facePixelScaleDiagnostic": 1.0,
-          "standingPhysicalHeight": false,
-          "samples": 8,
-          "medianCorrelation": 0.8776,
-          "method": "constant clip scale from upright first/last guard stature for combat; facial template is an independent diagnostic, not an instruction to grow the whole body; other actions retain native head-pixel calibration; no per-frame or per-axis scaling",
-          "requiresVisualReview": false
-        },
-        {
           "bank": "reaction",
           "rawSha256": "902adbdd8ad8e40f21ece2e9c99f887390b5af041590de5a9f448e79081e9452",
           "originalReference": 250.752616,
@@ -1379,6 +1366,51 @@
           "samples": 8,
           "medianCorrelation": 0.949,
           "method": "constant clip scale from upright first/last guard stature for combat; facial template is an independent diagnostic, not an instruction to grow the whole body; other actions retain native head-pixel calibration; no per-frame or per-axis scaling",
+          "requiresVisualReview": true
+        },
+        {
+          "bank": "run",
+          "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+          "originalReference": 497.610911,
+          "reference": 497.610911,
+          "factor": 1,
+          "retainedPhysicalReference": false,
+          "densityPolicy": "reviewed-standing-source-reference",
+          "sourceUniformResolutionScale": 1,
+          "facePixelScaleDiagnostic": null,
+          "standingPhysicalHeight": false,
+          "samples": 0,
+          "medianCorrelation": null,
+          "requiresVisualReview": true
+        },
+        {
+          "bank": "run",
+          "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+          "originalReference": 496.742002,
+          "reference": 496.742002,
+          "factor": 1,
+          "retainedPhysicalReference": false,
+          "densityPolicy": "reviewed-standing-source-reference",
+          "sourceUniformResolutionScale": 1,
+          "facePixelScaleDiagnostic": null,
+          "standingPhysicalHeight": false,
+          "samples": 0,
+          "medianCorrelation": null,
+          "requiresVisualReview": true
+        },
+        {
+          "bank": "run",
+          "rawSha256": "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6",
+          "originalReference": 497.307404,
+          "reference": 497.307404,
+          "factor": 1,
+          "retainedPhysicalReference": false,
+          "densityPolicy": "reviewed-standing-source-reference",
+          "sourceUniformResolutionScale": 1,
+          "facePixelScaleDiagnostic": null,
+          "standingPhysicalHeight": false,
+          "samples": 0,
+          "medianCorrelation": null,
           "requiresVisualReview": true
         }
       ]

@@ -1,0 +1,521 @@
+{
+  "approvedSelectedSource": true,
+  "approvedWholeLook": false,
+  "productionIntegrated": true,
+  "releaseApproved": false,
+  "scope": "Only selected RinLunar8run plus oldwalk8registration integrated. Whole-look/combat/source/selection/release remain blocked. Files include explicitly named historical failed/incorrect observations and corrected latest evidence; promotion-v375.json identifies exact installed patch. No APK.",
+  "boards": [
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/fixed-physical-head-pairs.webp",
+      "sha256": "7828d76b350cecc7a9689b652aea28522462d1bcac6ed98385d87c9a9c6cb02b",
+      "rgbaSha256": "af798e1ee584882fa4c2506a1171bbc07239fe5b8b7ab94e7347f5aa82265174",
+      "width": 1920,
+      "height": 810,
+      "losslessNativePixels": true
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/walk-temporal-0.webp",
+      "sha256": "3f9681132820c5331a624a8ecf3b5cdb382227d28d572db3340a82412562c73e",
+      "rgbaSha256": "c7ebf16c54c356a13f98dd70c92e7f1af2dfdd67f8af42daa207ced9126892a5",
+      "width": 1320,
+      "height": 704,
+      "losslessNativePixels": true
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/walk-temporal-1.webp",
+      "sha256": "e468eacedab71aef5573a7eef548c340d271956142ba7add66820d3bd1163663",
+      "rgbaSha256": "84425b92a77f58fc1a96f2d213e07c15206e7616db4fbbf59290e8fc07d04b0e",
+      "width": 1320,
+      "height": 704,
+      "losslessNativePixels": true
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/walk-temporal-2.webp",
+      "sha256": "a63e8c7928afeb140487338ddf670f8b0820be3cb09de2f76ed4c4d5f845d197",
+      "rgbaSha256": "0a7cc3d223ee671530287a087a4a7645da725d31c76a4ac4a856adf65c15afed",
+      "width": 1320,
+      "height": 704,
+      "losslessNativePixels": true
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/run-temporal-0.webp",
+      "sha256": "8b67de47d79762624d0f44c27369a56da4a939854d6ba4ddcccdd363fb9f7b08",
+      "rgbaSha256": "9385a175c1d7072d536e733bc56360643222e70897f85224c225b91dd6b3b6b8",
+      "width": 1320,
+      "height": 704,
+      "losslessNativePixels": true
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/run-temporal-1.webp",
+      "sha256": "e1ff0ca65df6096b0cb0240befdfc52fc203f456a3ef817dfd1ef1b8ab60da6a",
+      "rgbaSha256": "4b595292034dc1e34efec14ba010e1a29c0da78ca90eac3ac9f351f54762bf20",
+      "width": 1320,
+      "height": 704,
+      "losslessNativePixels": true
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/run-temporal-2.webp",
+      "sha256": "ef8b52377db4bd0dd003df35f71e45f4f53facdacdcbe5c5d24ab4ece974339f",
+      "rgbaSha256": "52f879d91fd1f5a8f4d1023fd080e703eb916fcaeee16d7031dc85e26f07056d",
+      "width": 1320,
+      "height": 704,
+      "losslessNativePixels": true
+    }
+  ],
+  "evidence": [
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/approve-rin-gait-v370.py",
+      "sha256": "634b571b3dafb65ca48381720aa5901690ce462d6aca22da765c4d4895663f5b",
+      "bytes": 6463
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/correct-rin-alpha-review-v380.py",
+      "sha256": "3d28e0afec2fa38f3a2af3c8ec92102c8af3569841de317270600fdc09cb3a26",
+      "bytes": 3619
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/current-head-core.json",
+      "sha256": "0120a3895ae215105020843d3082078501c506d24eaaba58d014268f1768897d",
+      "bytes": 23360
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/display-density-audit.json",
+      "sha256": "b8f4ec565e14f651900ccb6bbc9d1122ec3d34d6f76455f918b828d38e0ee2ba",
+      "bytes": 20941
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/exact-candidate-text.json.gz",
+      "sha256": "185887f6e0e86ee917d2a85e5ced76808bee747bd1f5615e2000dd2e55cc7097",
+      "bytes": 2827221
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/failed-native-video.webm",
+      "sha256": "ebc0bdf443f977c56ac724a6800f7588a4f393cc04eb6a4a794017e150e9bba9",
+      "bytes": 4039468
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/fixed-physical-head-pairs.webp",
+      "sha256": "7828d76b350cecc7a9689b652aea28522462d1bcac6ed98385d87c9a9c6cb02b",
+      "bytes": 330246
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/live-rin-gaits-temporal-v355.cjs",
+      "sha256": "e3b7a3e508f77346b645c6e974d9f4e1e8b38d555840400bc73b27f954eb6730",
+      "bytes": 5977
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/native-hero-cache-audit.json",
+      "sha256": "0cdef0c123e45e924f03557e0bf74acb1c4003dbf4942132ce1ace35ee01a0e9",
+      "bytes": 759
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/premium-rendering-audit.bundle.json.gz",
+      "sha256": "f4df6dd0b871cfb391c92c017008dca7aa0e95da69626c2067319958227d705e",
+      "bytes": 5334872
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/prepare-rin-gait-review-v361.py",
+      "sha256": "6bb62bb3be1a111dd99e34d5c2e21f85ea05f558bdd31a78044fd0a7148a5b89",
+      "bytes": 3585
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/prepare-rin-promotion-v363.py",
+      "sha256": "9fd069d8e2a59f8200d25f2d425b2988f8b5893561ce8511b271713c488c0cd6",
+      "bytes": 6328
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/promote-rin-gait-v375.py",
+      "sha256": "767e27f5ceefa48a1be087ced2125dda32f19fa64bd0c5b4709001afe59c7d26",
+      "bytes": 4167
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/promotion-v375.json",
+      "sha256": "a1fbed637c76d32f1ce729af586047029cb39cbb50c704dad197a9ce979e5cda",
+      "bytes": 12385
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/qualified-promotion-plan.json",
+      "sha256": "4e3bf5b8e8296af8105b02c87f2024ab7e2ada67c77e9a5db708d1faf9b267d2",
+      "bytes": 8756
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/raw-annotations-v324.json",
+      "sha256": "1f1fd12ce622e40c73488942938478dc571b20735d9b8a7539498b4c16e92575",
+      "bytes": 33158
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/raw-annotations-v327.json",
+      "sha256": "77225816653a842219e2b54870f0f30355cf36cbac77f0d2db2f391910fd7445",
+      "bytes": 33111
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/raw-annotations-v338.json",
+      "sha256": "86220b604ffb09a97f4039df7cd34d08c3e425e50b12dde89ca464545ca6e58c",
+      "bytes": 25024
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/raw-model-v324.json",
+      "sha256": "8cefb753be0d27e72a4565ab7d04bda0c41c4d43c834a0f5bf29b25b914bea7d",
+      "bytes": 5590
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/raw-model-v327.json",
+      "sha256": "956212404278568ca2b2d703da799266da6853e06303aa36d7d1f2c410af81d4",
+      "bytes": 5588
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/raw-model-v338.json",
+      "sha256": "a3193dd8110dee859c851ce618ba5500c9d6dec29e92af577f5744e4248196ad",
+      "bytes": 5588
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/rejected-basic-rin-v373-actual-alpha.webp",
+      "sha256": "874654646a53d7b549f712ddf00dea503cc6ef7c7aa3c2a83b39f48411a09fda",
+      "bytes": 1289274
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/restore-render-audit.cjs",
+      "sha256": "bada517aebc187deb7d157c81ebaeb55fdf80eb05c82f895d485af362a64a5bf",
+      "bytes": 1189
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/review-rin-heads-v360.py",
+      "sha256": "129aa06005ab72640d46b524a25bd50252d4186b00f0c3cb38a811acc57d39d4",
+      "bytes": 1943
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/run-actual-input-audit.json",
+      "sha256": "a8429c3a2b8f358137287970edd3e5e73f8313928d64185da15a46556b2c3787",
+      "bytes": 241098
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/run-native-dpr2.webp",
+      "sha256": "76806c6401c8d23490dda507b9c43d0b98ca7aeff7983cf897742f46f59f6bb1",
+      "bytes": 2222036
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/run-temporal-0.webp",
+      "sha256": "8b67de47d79762624d0f44c27369a56da4a939854d6ba4ddcccdd363fb9f7b08",
+      "bytes": 857668
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/run-temporal-1.webp",
+      "sha256": "e1ff0ca65df6096b0cb0240befdfc52fc203f456a3ef817dfd1ef1b8ab60da6a",
+      "bytes": 892794
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/run-temporal-2.webp",
+      "sha256": "ef8b52377db4bd0dd003df35f71e45f4f53facdacdcbe5c5d24ab4ece974339f",
+      "bytes": 745576
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/run-temporal.webm",
+      "sha256": "cb80e5705db9cddcf22e61c6c12e321406f19828a4604694eadccedd1e1866b7",
+      "bytes": 1849557
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v328-rin-boot-proposals.json",
+      "sha256": "87be07ce41cd0a71bfb94613322c849c1ee265440998ede4e4e29fc1baf7dc76",
+      "bytes": 4777
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v331-footwork.log",
+      "sha256": "85d43f582931ec3ec1de4604d0d878c91edfc5cef3d602b81bf19fb122e6fa8c",
+      "bytes": 387
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v333-exact-boot-x-correction.json",
+      "sha256": "32c86ff65fc2836ce78be1600c238bae6dd162d24f63679a2611033c2a3be4f9",
+      "bytes": 2776
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v339-rin-contact-proposals.json",
+      "sha256": "a7b5bb81482bfb6f6a90cd3beabeb4245f4c0a93a9a1984eb5b57a36ae996426",
+      "bytes": 1194
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v339-single-pair-source-continuity-failure.json",
+      "sha256": "1b5da0a9baee51d94d6b4d288b5b220bf7c0de3e139b7eaec29ac70692f3ab9f",
+      "bytes": 533
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v342-source-hash-verification.json",
+      "sha256": "7e38593d67ad6fd8fe5a04521babe37e903521117436b4a0ae6db666f6ee18e0",
+      "bytes": 79150
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v342-source-records.json",
+      "sha256": "27a66423cf6db0318e052428eed1a62adb493f9f3b582cf373e2f63791ad2415",
+      "bytes": 109655
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v346-footwork-audit.json",
+      "sha256": "3bc940ee9266b15f9b65facd6f40744c01ef4145a764f854cbec83d9288375f4",
+      "bytes": 704056
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v346-footwork.log",
+      "sha256": "c9d5905b1a5d4990264dac6c43c3d1ae889c1d9d2cf6584d87b11f3e7dd45acf",
+      "bytes": 666
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v350-rin-current-limb-review.json",
+      "sha256": "e829ae95b79f00cb66e239de15599d81b62463656d633a426441e8e618b29fa5",
+      "bytes": 18088
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v351-face-pixels.json",
+      "sha256": "3aeda9a01e8403ddc686c3e2033e83d1da8213b9a32add81d8b8d232ed4ed25b",
+      "bytes": 12200
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v351-head-core.log",
+      "sha256": "441dead908f3296cabefb14a305b94cd7201a18e606a2e8a0af7db5e1708921b",
+      "bytes": 356
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v351-head-pixels.log",
+      "sha256": "a2f6d3cabafd04f6c54052a2808e17573f575b2f2f15c5f8031650d0ce1ecddd",
+      "bytes": 67
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v351-live.log",
+      "sha256": "11ae53c2ae2675e8ed1ddd859af507f33b0e2800084857aa3ec7fc60e4e7124b",
+      "bytes": 433
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v352-live-summary.json",
+      "sha256": "6b27b1b0807d4ab0a57aa4c8f5d06ade5780c63158d8ee0d2ef035521f9fe7a9",
+      "bytes": 470
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v353-live-summary.json",
+      "sha256": "f2d572b2056ab1cae10bfc3ff6eb33689be6e1035022e531bc71925158522358",
+      "bytes": 469
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v355-live-summary.json",
+      "sha256": "c3ed2103a6a47e0c83ec31043e1933de0a3af243859b2da0d94d0e1129d3feba",
+      "bytes": 627
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v355-live.log",
+      "sha256": "13914d48473095c4d9f082f74636cc57499cc7f361b876ddb9b89b68cdd08464",
+      "bytes": 196
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v356-native-opacity.json",
+      "sha256": "5a5c5edea60e36f006804e40f292b3607427181ed3ee478afc77a7a98d8e2cdf",
+      "bytes": 1974
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v356-native-render-audit.json",
+      "sha256": "56ecc89aafc1665c381df21ba044fb493772aaff2575e2969eda3eef946e40d9",
+      "bytes": 140655
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v356-render.log",
+      "sha256": "da6dd9df0912bd48adbb3aebc1fcbfd30cc24e1198124922b6e07e1d08d2674c",
+      "bytes": 119
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v357-motion-review-index.json",
+      "sha256": "e289326cfa714510cc7af1d9856d5056bec04937804a63080ffd8f780d3a683f",
+      "bytes": 1812
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v359-rin-dpr2-native-index.json",
+      "sha256": "302c209fdbb95a56c68d52e87e5a0e756338514e56914c95ba47d806116ce2e5",
+      "bytes": 2929
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v361-candidate-preparation.json",
+      "sha256": "df7b9258576f7792dafd6a5aca1c79192b91fff630e66b92fe69683c4f7c1d59",
+      "bytes": 230
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v361-density.log",
+      "sha256": "109d94f6d5dde7093c33c38fbba04809e120e987638b4a1f305c92f7ee40c790",
+      "bytes": 1297
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v361-gait-controls.log",
+      "sha256": "3422620a69484070c183995380e7469ab2096cfc0ce5cacc1aa31a028f2a423d",
+      "bytes": 437
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v361-generated.log",
+      "sha256": "90e515000edecee1339743e475ce5b7a202ed0c430a4262295400557cf4c2507",
+      "bytes": 251
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v361-movement.log",
+      "sha256": "cae0eb6d51ecff69181048874cbc9e9b4272b66832da0eabebeac7702f702577",
+      "bytes": 601
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v361-native-detail-review.json",
+      "sha256": "f3174932ec42efb6c7174e5be5ce9cf9c2fa24747d9d91a82a484b2ba4624e53",
+      "bytes": 3390
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v361-premium-art.log",
+      "sha256": "21e42ed6e7c6358262b279b7463cad5654b10299679316c5e92f3ba5b48369f0",
+      "bytes": 451
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v361-stability.log",
+      "sha256": "962b404d890180369f058850415086ec5e798c661f31ddd7a6188a944817f2da",
+      "bytes": 226
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v362-density.log",
+      "sha256": "df2893f64879f99a09d7561564ad1d4049414b75566b1fcbd98c0c673c0c2fa9",
+      "bytes": 64
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v362-display-quality.log",
+      "sha256": "2ea818a33d5486f06562de88810db1917cd0a7386e389988c5d5279295f07e0e",
+      "bytes": 1045
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v362-global-anatomy.log",
+      "sha256": "3d77f40e8ae4fd668a8d9fe52070173781b8619f11c7edacc8d37b687feefdd8",
+      "bytes": 2785
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v362-premium-rendering.log",
+      "sha256": "89d451fd486a1b5a0492a57bde5318bc3ef1d2d607da0d63031ec946b894e7c2",
+      "bytes": 309
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v362-preview-probe-localization.json",
+      "sha256": "f39ce688bcc9e96782c82cd087f8f54a6b323da86ffe8bf28330e97821fbd414",
+      "bytes": 34737
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v363-exact-json-changes.json",
+      "sha256": "1888496a2c2f99c7f0dd13b025308db62335c2aa9c8d262a32f44dba1e8357f0",
+      "bytes": 114512
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v363-promotion-plan.json",
+      "sha256": "e0066c66f66005d5989e801e494ce9e1eed928a009d53220b246fd9bce7660ff",
+      "bytes": 8757
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v366-scoped-source-review.json",
+      "sha256": "716608b27dfd16a2b07b0a57c5606062a7ea43c8d888ddcd37da8d41dc4b6a8c",
+      "bytes": 4205
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v366-scoped-source.log",
+      "sha256": "9cc5c8e23a688ae0e5ac4a56e9176275578d9a9f0bf03054d13137224cd3486b",
+      "bytes": 205
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v372-superseded-alpha-observation.json",
+      "sha256": "43e30f1f9237e29243cdb8d89b473b03098d604885a0389b2d509fe00bbe98ed",
+      "bytes": 1699
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v373-native-alpha-observation.json",
+      "sha256": "8b2a4df8dc4ff082378a12fbb5ab0935c4ea7831e2c676fdf50058c0b760cfe2",
+      "bytes": 2197
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v373-native-extraction.log",
+      "sha256": "214acec4bc21eb8c7928cac3388ac72e2c2f453ebf6de22eb2ab1f079c850c22",
+      "bytes": 45
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v379-old-rin-native-alpha.json",
+      "sha256": "f50d07ed7b27ca6b176dfd9580eb4356eb24a6ab2392bfdc20737370e4111b30",
+      "bytes": 3232
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v382-installed-density.log",
+      "sha256": "df2893f64879f99a09d7561564ad1d4049414b75566b1fcbd98c0c673c0c2fa9",
+      "bytes": 64
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v382-installed-source-policy.log",
+      "sha256": "7334063bdb30ceccb490f6e7ae6ed43971716361b1b7e44f617475736b4ff0e9",
+      "bytes": 602
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v382-source-hash-verification.json",
+      "sha256": "eefc83ac2267598e87495d6d88f7ff4dd5ae7d143c33e3450334081cc0c0ee0d",
+      "bytes": 79453
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v382-source-records.json",
+      "sha256": "169f346fd4a18de4434c92f0ad3fc47eb9051c1ed6930c5247d4fca05bec16f5",
+      "bytes": 110004
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v382-source-verification.log",
+      "sha256": "8d56e366b9038c7fbfcf2127c04f3ca766536adc8b475da95cf88330da13722a",
+      "bytes": 74
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/v383-audit-restoration.log",
+      "sha256": "04346a307eabd72496d9c5aa19410d881786008d77db29bea96317845b25d637",
+      "bytes": 124
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/verify-rin-gaits-v356.cjs",
+      "sha256": "761951f7cc5acb8f90062ddad66356ce11c5c67724c149318af080253b595cc0",
+      "bytes": 4287
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/verify-rin-source-scope-v366.cjs",
+      "sha256": "94aeaf1291cdaf9981f8342e87f13d9e3407f8541e3dce08c4a8cb9cf67c95d5",
+      "bytes": 3354
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/verify-source-records-v382.py",
+      "sha256": "21fae9d05c5737d7dc2d55dbe1d82085f8b8a73fbee76e5072d75169e330db8a",
+      "bytes": 1484
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/walk-actual-input-audit.json",
+      "sha256": "06e8feda2a08b5a76b47bdff40bef1285d03d352ff42ba351c280d9fa6c953a4",
+      "bytes": 307013
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/walk-native-dpr2.webp",
+      "sha256": "4f62ffce7cf5aedf859d6125d25fd948edb3ceba02f669947bd16a421440ed4d",
+      "bytes": 1741774
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/walk-temporal-0.webp",
+      "sha256": "3f9681132820c5331a624a8ecf3b5cdb382227d28d572db3340a82412562c73e",
+      "bytes": 870138
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/walk-temporal-1.webp",
+      "sha256": "e468eacedab71aef5573a7eef548c340d271956142ba7add66820d3bd1163663",
+      "bytes": 876392
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/walk-temporal-2.webp",
+      "sha256": "a63e8c7928afeb140487338ddf670f8b0820be3cb09de2f76ed4c4d5f845d197",
+      "bytes": 631030
+    },
+    {
+      "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/walk-temporal.webm",
+      "sha256": "52da1d1186cd366376cdb7aeac781c5fdc9b8c24d233236290a99019cd8126d5",
+      "bytes": 1814417
+    }
+  ],
+  "compressedAudit": {
+    "file": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/premium-rendering-audit.bundle.json.gz",
+    "originalSHA256": "e72a28e9dadfc9591a779cc91615837bdb0309643c5f103ebbf1ab0aa2fae6c5",
+    "originalBytes": 187620167,
+    "exactReconstructedBytes": true,
+    "longStringReferences": 132,
+    "uniqueLongStrings": 5,
+    "restorationTool": "art-source/anatomy2206-rin-lunar-gait-v364-evidence/restore-render-audit.cjs"
+  }
+}

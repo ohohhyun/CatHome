@@ -1721,6 +1721,57 @@
           ]
         },
         "scope": "Independent unused upright4 eye-to-actual-boot density; upright5 within1percent. No head/body fitting and no per-frame rescaling. Full anatomy/style/legcycle approval separate."
+      },
+      "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf": {
+        "reviewed": true,
+        "reference": 497.610911,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/rin-lunar-v329-1b88239f375f-4.png",
+          "sha256": "a8d3b068c60c08627896d1d95b86fcf4ce808d36a3807cadd9ef28b54d28eb32",
+          "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+          "rawIndex": 4,
+          "sourceCellPixelSha256": "1c63c04ed9c69e5e4fad3832181105641ea93fc5e1f8c3678f94decb7f933b44",
+          "sole": 516,
+          "eye": [
+            247.5263671875,
+            101.20637893676758
+          ]
+        },
+        "scope": "Independent unused upright guard selected by face detector confidence before head matching. Both guard eye-to-actual-boot spans within1percent; one native unit for all same-raw frames. Source/head/style/continuous gait approval separate."
+      },
+      "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7": {
+        "reviewed": true,
+        "reference": 496.742002,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/rin-lunar-v329-5c7dfaac1244-5.png",
+          "sha256": "47ab8a8e1b378e96541fdf50629c931503005f6da4685ec9e9eb1d4f38f5042f",
+          "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+          "rawIndex": 5,
+          "sourceCellPixelSha256": "2f4de8a49bbcbeb5eeb127ad8149fe56e27d8f295f71d4272e72a20273d28ec1",
+          "sole": 507,
+          "eye": [
+            247.81883239746094,
+            92.9306755065918
+          ]
+        },
+        "scope": "Independent unused upright guard selected by face detector confidence before head matching. Both guard eye-to-actual-boot spans within1percent; one native unit for all same-raw frames. Source/head/style/continuous gait approval separate."
+      },
+      "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6": {
+        "reviewed": true,
+        "reference": 497.307404,
+        "standingReferenceEvidence": {
+          "file": "art-source/anatomy2206-calibration-probes/rin-lunar-v341-094901c592e2-5.png",
+          "sha256": "717a654badd94c6379d13c71d3f6dd051701c102cd27f248d3e1de5fa92af34f",
+          "rawSha256": "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6",
+          "rawIndex": 5,
+          "sourceCellPixelSha256": "b21abd4d2feb36c0d94ff82faf57f5ee448aa035d51c973351532d441f7d447c",
+          "sole": 509,
+          "eye": [
+            248.96143341064453,
+            94.4593734741211
+          ]
+        },
+        "scope": "Independent unused upright guard selected by face confidence before skull matching; both unused upright spans within1percent. No per-frame source size fit."
       }
     }
   },

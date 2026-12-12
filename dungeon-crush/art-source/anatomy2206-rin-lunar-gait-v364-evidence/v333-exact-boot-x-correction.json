@@ -1,0 +1,69 @@
+{
+  "scope": "Fix QA landmark rectangle-center error using unchanged actual reviewed native boot segment algorithm. Source images, runtime bank bytes, body units and pivots unchanged. First failed alpha assertion retained.",
+  "frames": [
+    {
+      "frame": 0,
+      "previousX": 436.5,
+      "x": 426.5,
+      "sole": 463,
+      "sourceCellPixelSha256": "2c0c676479c3c82d1c6cf319c0c5d9f79a4bb466bba1a99ceaabbe6b3e141fa5",
+      "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+    },
+    {
+      "frame": 1,
+      "previousX": 288.5,
+      "x": 298.5,
+      "sole": 462,
+      "sourceCellPixelSha256": "7bd2922b3533447ba314b23b9c9bab942a471a14158b42cb878a33feac1b1c1e",
+      "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+    },
+    {
+      "frame": 2,
+      "previousX": 95.5,
+      "x": 97.5,
+      "sole": 473,
+      "sourceCellPixelSha256": "67a1a67345393b943b16f83f1bddf8013fe0b06d21faf2de2fbcef253b21cc89",
+      "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+    },
+    {
+      "frame": 3,
+      "previousX": 411.5,
+      "x": 412.0,
+      "sole": 476,
+      "sourceCellPixelSha256": "a6cf034ff3b56e40f48447587251eadac1c73eb46cb2e1c7a809da315f2e4830",
+      "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+    },
+    {
+      "frame": 4,
+      "previousX": 437.0,
+      "x": 424.0,
+      "sole": 469,
+      "sourceCellPixelSha256": "469edb0bb34f0923068dcc706edd2414678ac95f1468e4f14dd32b2a001b1845",
+      "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+    },
+    {
+      "frame": 5,
+      "previousX": 284.0,
+      "x": 295.0,
+      "sole": 465,
+      "sourceCellPixelSha256": "286e763080eb012080b7dbf5f7d7fadf6a096fed209ae5ba59c1ac7596e00016",
+      "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+    },
+    {
+      "frame": 6,
+      "previousX": 86.0,
+      "x": 86.5,
+      "sole": 480,
+      "sourceCellPixelSha256": "26faca63ca327ae9c0e2d29a55a1121fcd30eb56cb5c1b7d09600abecc660568",
+      "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+    },
+    {
+      "frame": 7,
+      "previousX": 397.5,
+      "x": 399.0,
+      "sole": 465,
+      "sourceCellPixelSha256": "cdf3ad4bd1a7ae4ad7668a6cc92c808899815b74a73616774f909880699ee40d",
+      "method": "Source-bound, visually reviewed boot regions; deepest opaque boot segment, including narrow forward heels"
+    }
+  ]
+}

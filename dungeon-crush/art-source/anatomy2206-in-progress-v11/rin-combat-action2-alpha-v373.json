@@ -1,0 +1,44 @@
+{
+  "id": "rin-combat-action2-alpha-v373",
+  "kind": "combat-part",
+  "basic": true,
+  "columns": 4,
+  "rows": 2,
+  "preferred": 2373,
+  "targetAsset": "rin-combat",
+  "offset": 16,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "standingProbeIndices": [
+    0,
+    7
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "rin",
+  "bank": "combo2",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-206d9b00-dc09-40eb-9f77-1cc91e300f1c.png",
+  "approved": false,
+  "rejected": true,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-d580e42a-3e00-4054-9a3d-7b1d8722bda4.png",
+      "sha256": "a8ad22bc2bc754b5bf3a8cef584a477d60d98008ea08fbb18928c226e4af246e"
+    }
+  ],
+  "generationInputs": "Exactly one actual original native8pose sheet listed byhash. Transparent background requested with unchanged adult body, costume, weapon, chronological horizontal thrust poses and upright guards.",
+  "repairReason": "Previously unapproved native prototypes have opaque gradient backgrounds; requested clean RGBA redraw. Raw generator alpha is soft throughout, so existing color-aware-v2 native extraction and full figure/interior alpha/edge/head/boot validation are required. Do not package this candidate on visual thumbnail alone.",
+  "notPacked": true,
+  "packedButUnreviewed": false,
+  "rawSha256": "9a8b320e2d8a81ba25b6c266b4bb52d2be0f330584efb43d0ee1f5b115a5ec2c",
+  "rawBytes": 2973872,
+  "rejectionReason": "Actual straight-alpha compositing of all8 native extracted figures shows broad pale gray fringes around hair, spear, cloth and boots. Eroded interior alpha>=250 fraction0.9089..0.9296, lower than already qualified sources; not accepted or integrated. Retain exact generator source and extraction evidence."
+}

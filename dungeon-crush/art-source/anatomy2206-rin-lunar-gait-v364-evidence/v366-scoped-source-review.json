@@ -1,0 +1,192 @@
+{
+  "passedSelectedNumericChecks": true,
+  "approvedWholeLook": false,
+  "releaseApproved": false,
+  "sourceSha256": "f713635da37df48691e1a5039c2a7d114284c2ff01c4424b54ed458ff9b0c14b",
+  "independentNativeCells": 8,
+  "unchangedPolicy": true,
+  "manualHeadFlags": [
+    {
+      "bank": "run",
+      "frame": 0,
+      "score": 0.6774,
+      "scale": 1.1,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 497.610911,
+      "match": [
+        255,
+        95,
+        50,
+        61
+      ],
+      "anchorErrorWorld": 3.1512,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "run",
+      "frame": 1,
+      "score": 0.68,
+      "scale": 0.925,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 497.610911,
+      "match": [
+        256,
+        100,
+        43,
+        52
+      ],
+      "anchorErrorWorld": 1.0076,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "run",
+      "frame": 2,
+      "score": 0.6698,
+      "scale": 1.025,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 497.610911,
+      "match": [
+        250,
+        99,
+        47,
+        57
+      ],
+      "anchorErrorWorld": 1.9184,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "run",
+      "frame": 3,
+      "score": 0.6714,
+      "scale": 1.05,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 497.610911,
+      "match": [
+        256,
+        100,
+        48,
+        59
+      ],
+      "anchorErrorWorld": 2.2802,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "run",
+      "frame": 4,
+      "score": 0.742,
+      "scale": 1.1,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 497.307404,
+      "match": [
+        273,
+        97,
+        50,
+        61
+      ],
+      "anchorErrorWorld": 2.9378,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "run",
+      "frame": 5,
+      "score": 0.7451,
+      "scale": 1.1,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 496.742002,
+      "match": [
+        264,
+        94,
+        50,
+        61
+      ],
+      "anchorErrorWorld": 2.769,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "run",
+      "frame": 6,
+      "score": 0.7386,
+      "scale": 1.075,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 496.742002,
+      "match": [
+        257,
+        99,
+        48,
+        59
+      ],
+      "anchorErrorWorld": 2.9287,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "run",
+      "frame": 7,
+      "score": 0.7416,
+      "scale": 1.125,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 496.742002,
+      "match": [
+        255,
+        97,
+        51,
+        62
+      ],
+      "anchorErrorWorld": 2.9429,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    }
+  ],
+  "faceDiagnostics": [
+    {
+      "rawSha256": "1b88239f375f0aab6c26eda64fea666ad1dad9df937558f1fdba9100769c28cf",
+      "samples": 4,
+      "values": [
+        0.95,
+        0.95,
+        0.95,
+        1
+      ],
+      "automaticMedianGateApplied": true,
+      "median": 0.95,
+      "needsExplicitSinglePoseManualReview": false
+    },
+    {
+      "rawSha256": "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6",
+      "samples": 1,
+      "values": [
+        0.85
+      ],
+      "automaticMedianGateApplied": false,
+      "median": 0.85,
+      "needsExplicitSinglePoseManualReview": true
+    },
+    {
+      "rawSha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7",
+      "samples": 3,
+      "values": [
+        0.95,
+        1,
+        0.9
+      ],
+      "automaticMedianGateApplied": true,
+      "median": 0.95,
+      "needsExplicitSinglePoseManualReview": false
+    }
+  ],
+  "scope": "Only current native8run and oldwalk registration. Eight low-confidence skull flags and single-pose face0.85 remain explicitly manual/inconclusive; no automatic anatomy pass is substituted. Original combat failures and whole-roster blocking tests unchanged."
+}

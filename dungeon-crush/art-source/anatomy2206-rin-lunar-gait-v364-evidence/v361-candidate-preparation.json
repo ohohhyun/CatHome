@@ -1,0 +1,9 @@
+{
+  "approvedWholeLook": false,
+  "selectedSourceOnly": true,
+  "headUncertaintyRetained": 33,
+  "combatGuardFlagsRetained": 7,
+  "newSemanticLegControls": 8,
+  "existingControlsUnchanged": true,
+  "sourceUnitIndependent": true
+}

@@ -1,0 +1,10 @@
+{
+  "candidate": "rin-lunar-run-head-single-v334",
+  "bodyReference": 778.3856138149797,
+  "sourceProjectedContactHeadY": -178.05849402422288,
+  "oppositeContactHeadY": -188.77393853427705,
+  "difference": 10.71544451005417,
+  "maximumAllowed": 6,
+  "passed": false,
+  "scope": "Direct source-pixel projection of unused upright guard and genuine running-contact boots. This is the same world physical head quantity used by paired gait continuity, not a fresh Canvas/joystick render. No scaling adjustment or threshold relaxation."
+}

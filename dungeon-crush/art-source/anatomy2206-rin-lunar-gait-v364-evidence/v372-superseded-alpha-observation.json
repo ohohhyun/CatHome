@@ -1,0 +1,24 @@
+{
+  "approved": false,
+  "releaseApproved": false,
+  "productionChanged": false,
+  "scope": "Two previously unapproved basicRin locomotion prototypes restored exact and directly viewed. This newly observed native-alpha failure is separate from unchanged shipped basicRin head/combo failure. No runtime source integrated.",
+  "rejectedSources": [
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-locomotion-walk-v14-edge.json",
+      "rawSha256": "ab4b697c66a67718d2ebca6afe8ab7bcc401409a591c1a1b9cb519f8436af8e2",
+      "reason": "Original walk PNG has a fully opaque gradient rectangle behind all9figures. Native restored source and independent guard viewed; reject this original for runtime packaging, never hide with crop/scale."
+    },
+    {
+      "metadata": "art-source/anatomy2206-in-progress-v11/rin-locomotion-run-v14-edge.json",
+      "rawSha256": "f8e664e6345ba74900aad096a870366ec6af7fc93ba2b4cd338b087d0867ec6f",
+      "reason": "Original run PNG has colored red/cyan/blue/white edge contamination and missing fine pixels around hair/weapon/legs. Full original, native compiled16board and own guard viewed. Reject this original for runtime packaging; body source needs clean transparent redraw."
+    }
+  ],
+  "additionalUnapprovedCombatObservation": "Viewed original native combo0guards0/7 and combo2guards0/7: opaque gradient backgrounds also present. Their full source rework is pending; not silently accepted.",
+  "nativeModelSourceSha256": [
+    "f2e207c698a605dce9d42a8a01f82b3bf0fcf37b0b72cbc9b6416759679139e5",
+    "eabb3aaecab589c310da6fdd2df008c7259c29ba42510e64ea157c2693ff7355",
+    "8540804ebf5cebb19f6192cb7f7eb6ad4fde51da80e362e11393b89aafe70801"
+  ]
+}

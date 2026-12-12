@@ -1,0 +1,102 @@
+{
+  "approvedWholeLook": false,
+  "observations": [
+    {
+      "bank": "walk",
+      "index": 0,
+      "solidInteriorFraction": 0.9895180522433586,
+      "rgbaSha256": "d420c1b69996811b8050d3dd0b63657739137443ebd0e003557569e8d6e7e0e0"
+    },
+    {
+      "bank": "walk",
+      "index": 1,
+      "solidInteriorFraction": 0.99148430537677,
+      "rgbaSha256": "0ceb7ed8e921ebfcffc6f0d390d5ad37381e5a6def64fb790a7beec05371f74f"
+    },
+    {
+      "bank": "walk",
+      "index": 2,
+      "solidInteriorFraction": 0.9890829694323144,
+      "rgbaSha256": "da927ad8debffe46249ff107e3085f14304880eba422e834135d3dd978e03b5f"
+    },
+    {
+      "bank": "walk",
+      "index": 3,
+      "solidInteriorFraction": 0.9911962828749916,
+      "rgbaSha256": "5e048a4d8e8d16d2182fc406de17b2ea103e77f7cd24ce0816143ed726f9cb88"
+    },
+    {
+      "bank": "walk",
+      "index": 4,
+      "solidInteriorFraction": 0.9883912060817752,
+      "rgbaSha256": "4fca8cce884e1333eee5bccc588645a8a2d63525670317e848167cc0a88275c4"
+    },
+    {
+      "bank": "walk",
+      "index": 5,
+      "solidInteriorFraction": 0.9925130208333334,
+      "rgbaSha256": "f93063c8e533a9b07b40d7476c7e10f39869098205d633c562e5f457da443206"
+    },
+    {
+      "bank": "walk",
+      "index": 6,
+      "solidInteriorFraction": 0.9885806465306816,
+      "rgbaSha256": "dc4e471ac1a7acf5b3130a565eeaec08d9eb6dd9bab94923f48f2ad73d9eeb5a"
+    },
+    {
+      "bank": "walk",
+      "index": 7,
+      "solidInteriorFraction": 0.9890514683311163,
+      "rgbaSha256": "0ffd98a154b3f4386d203e3db349d41f00c14611cdf502dae463254e2b25f401"
+    },
+    {
+      "bank": "run",
+      "index": 0,
+      "solidInteriorFraction": 0.9911178898259465,
+      "rgbaSha256": "8ed1f45b244e606069bb282cb3117cb63406869f95403ab59a19d036fe97ebc3"
+    },
+    {
+      "bank": "run",
+      "index": 1,
+      "solidInteriorFraction": 0.9898198644852091,
+      "rgbaSha256": "1e4488cf802016a18b8a746bb6111ec0c7e7597e39598d5accc1a8c66b5bfbd0"
+    },
+    {
+      "bank": "run",
+      "index": 2,
+      "solidInteriorFraction": 0.9881049761417859,
+      "rgbaSha256": "5554a05ee07bbafa68f13531d28c0751d0f44babcfceb2a4ae131815cc2b99ea"
+    },
+    {
+      "bank": "run",
+      "index": 3,
+      "solidInteriorFraction": 0.989183507391835,
+      "rgbaSha256": "ca3df73fd89759c855f338a114bcbefbf4eff2e71eb3c70b23881227284ae760"
+    },
+    {
+      "bank": "run",
+      "index": 4,
+      "solidInteriorFraction": 0.9870602770011054,
+      "rgbaSha256": "058ec5394e76b84ee233f6bfd31f011efaaaad7717773b97d14eec62edc4bc4b"
+    },
+    {
+      "bank": "run",
+      "index": 5,
+      "solidInteriorFraction": 0.9854498282027908,
+      "rgbaSha256": "eae7a70dbc930ed7533fbef072ddd2f399ec19fb4f1b62476a9019235b6627be"
+    },
+    {
+      "bank": "run",
+      "index": 6,
+      "solidInteriorFraction": 0.990119740888569,
+      "rgbaSha256": "08f7720823ec84c23d09c3694487c9a874652264c029abab1f84c20e05619a24"
+    },
+    {
+      "bank": "run",
+      "index": 7,
+      "solidInteriorFraction": 0.9842552915205818,
+      "rgbaSha256": "315709db503fec34c109826dfe72160c226809d23a13e470699652226dfdf82e"
+    }
+  ],
+  "scope": "Actual straight-alpha compositing, not RGB values hidden behind zero-alpha pixels; allnative16manual review pending."
+}

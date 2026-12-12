@@ -7,12 +7,19 @@ const read=p=>JSON.parse(fs.readFileSync(p)),sha=p=>crypto.createHash('sha256').
 const M=read('generated-art-sources.json'),V=read('art-source/anatomy2206-review.json'),C=read('art-source/anatomy2206-head-calibration.json'),N=read('art-source/anatomy2206-head-pixels.json'),entries=new Map(M.assets.map(q=>[q.file,q])),head=new Map(N.map(q=>[q.id,q]));
 assert.deepEqual(Object.values(V.heightCm),[185,170,200,165,160,190]);assert.equal(Object.keys(V.looks).length,36);assert.equal(C.looks.length,36);assert.equal(N.length,36);
 // A source explicitly rejected during visual identity review must never be packaged.
-const sourceReviewDir='art-source/anatomy2206-in-progress-v11',rejectedSources=new Map();
-if(fs.existsSync(sourceReviewDir))for(const file of fs.readdirSync(sourceReviewDir).filter(q=>q.endsWith('.json'))){const q=read(sourceReviewDir+'/'+file);if(q.rejected){assert(q.rawSha256&&q.path&&q.rejectionReason);assert.equal(sha(q.path),q.rawSha256,'rejected source record is bound to the actual wrong-weapon PNG');rejectedSources.set(q.rawSha256,q);}}
+const sourceReviewDir='art-source/anatomy2206-in-progress-v11',rejectedSources=new Map(),excludedSourceCells=new Map();
+if(fs.existsSync(sourceReviewDir))for(const file of fs.readdirSync(sourceReviewDir).filter(q=>q.endsWith('.json'))){const q=read(sourceReviewDir+'/'+file);if(q.rejected){assert(q.rawSha256&&q.path&&q.rejectionReason);assert.equal(sha(q.path),q.rawSha256,'rejected source record is bound to the actual wrong-weapon PNG');rejectedSources.set(q.rawSha256,q);}if(q.excludedSourceFrameIndices?.length){assert(q.excludedSourceFrameReason&&q.rawSha256&&q.path);assert.equal(sha(q.path),q.rawSha256,'excluded source-cell policy binds the actual generator PNG');const cells=excludedSourceCells.get(q.rawSha256)||new Set();for(const index of q.excludedSourceFrameIndices){assert(Number.isInteger(index)&&index>=0);cells.add(index);}excludedSourceCells.set(q.rawSha256,cells);}}
 function requireUnrejectedSource(entry){for(const raw of entry.rawGeneratorSources||[])assert(!rejectedSources.has(raw.sha256),entry.id+' must not package an explicitly rejected source: '+raw.sha256);}
 for(const entry of M.assets)requireUnrejectedSource(entry);
 for(const[rawSha,q]of rejectedSources)assert.throws(()=>requireUnrejectedSource({id:q.id,rawGeneratorSources:[{sha256:rawSha}]}),/explicitly rejected/);
 console.log('PASS: '+rejectedSources.size+' exact rejected source PNGs are excluded from packaged artwork.');
+// A source sheet can contain three accepted run cells and one rejected head.
+// Keep that real superseded cell excluded without banning its valid siblings.
+function requireAllowedSourceCell(point){assert(!excludedSourceCells.get(point.rawSha256)?.has(point.rawIndex),'excluded native source cell must not return to an active animation');}
+for(const look of Object.values(V.looks))for(const points of Object.values(look.banks))for(const point of points)requireAllowedSourceCell(point);
+for(const[rawSha256,cells]of excludedSourceCells)for(const rawIndex of cells)assert.throws(()=>requireAllowedSourceCell({rawSha256,rawIndex}),/excluded native source cell/);
+console.log('PASS: source-bound excluded native cells stay out of every active bank while valid sibling cells remain usable.');
+
 // Actual narrow heel pixels sit below the other foot in these two source poses.
 // The old global minimum-width rule missed them; reviewed boot regions must not.
 const heelControls=read('tests/fixtures/anatomy2206/forward-heel-controls.json');

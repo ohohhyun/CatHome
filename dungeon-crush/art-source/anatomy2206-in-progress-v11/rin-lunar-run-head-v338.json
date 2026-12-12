@@ -1,0 +1,40 @@
+{
+  "id": "rin-lunar-run-head-v338",
+  "kind": "locomotion-part",
+  "basic": false,
+  "columns": 3,
+  "rows": 2,
+  "preferred": 2338,
+  "targetAsset": "rin-lunar-locomotion",
+  "offset": 12,
+  "includeIndices": [
+    0
+  ],
+  "standingProbeIndices": [
+    4,
+    5
+  ],
+  "packingScale": 1,
+  "mattePolicy": "color-aware-v2",
+  "role": "rin",
+  "bank": "run",
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-37950033-73cb-4f51-8eb1-d1c9fb243cf9.png",
+  "approved": false,
+  "rejected": false,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-124f8c88-e147-4a6a-8b56-0a2cc9bb0dde.png",
+      "sha256": "5c7dfaac1244448245d26ccba092211c1333564ffaad4cc0dd9e30d40adddef7"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/rin-lunar-neutral-head-reference-v317.png",
+      "sha256": "18929f5f76137ca8561a6aff6ead51a2b5aec1fca46b8779e1d0269194ff3463"
+    }
+  ],
+  "generationInputs": "Exactly previous half-sheet and actual canonical neutral cutout listed byhash.",
+  "repairReason": "V330 confirmed opposite-contact skull1.125/confidence0.7588. Requested tiny5percent outer cranial/hair-only repair to original6sheet top-left figure while all body/other5figures/guard sizes/layout stay unchanged. Fresh exact native head/body/guard/boot/continuity checks required; no runtime per-frame scaling.",
+  "notPacked": true,
+  "packedButUnreviewed": false,
+  "rawSha256": "094901c592e2708d76407977050b8519ab6c276f34fd6b073058df23f3a355d6",
+  "rawBytes": 2380776
+}
