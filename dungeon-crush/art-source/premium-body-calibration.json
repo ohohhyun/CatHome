@@ -531,129 +531,129 @@
       "banks": {
         "walk": {
           "src": "art/locomotion2203/aria.webp",
-          "sha256": "6c86bbb638e793cfc5176822a504409f6fc53fc0f725f5a519c93191793a528d",
+          "sha256": "348fe6f1d5ee960909e8faf98b1d715bcd0807e123f96d2517fd39091a37eaef",
           "frame": 0,
           "rect": [
             0,
             0,
-            273,
-            411
+            290,
+            473
           ],
-          "eyeY": 63.603477478027344,
-          "soleY": 400,
-          "reference": 398.368225
+          "eyeY": 61.97257995605469,
+          "soleY": 461,
+          "reference": 478.725421
         },
         "run": {
           "src": "art/locomotion2203/aria.webp",
-          "sha256": "6c86bbb638e793cfc5176822a504409f6fc53fc0f725f5a519c93191793a528d",
+          "sha256": "348fe6f1d5ee960909e8faf98b1d715bcd0807e123f96d2517fd39091a37eaef",
           "frame": 0,
           "rect": [
             0,
-            822,
-            271,
-            363
+            1570,
+            332,
+            462
           ],
-          "eyeY": 59.284358978271484,
-          "soleY": 351,
-          "reference": 338.911926
+          "eyeY": 71.59024810791016,
+          "soleY": 450,
+          "reference": 511.842868
         },
         "reaction": {
           "src": "art/anatomy2206/aria-movement.webp",
-          "sha256": "f3aeea150c1cdc2a0fbe919f75d6cb898a7f7cf560438f0f1d50f217c7e8a6b6",
+          "sha256": "a849942389cacc7d4b724e4f8126f496c1c9e5c78dce9a8c963adeb5dcd615fc",
           "frame": 0,
           "rect": [
             0,
-            466,
-            164,
-            231
+            990,
+            312,
+            495
           ],
-          "eyeY": 39.02578989664714,
-          "soleY": 220,
-          "reference": 217.107345
+          "eyeY": 65.7450942993164,
+          "soleY": 482,
+          "reference": 499.363955
         },
         "jump": {
           "src": "art/anatomy2206/aria-movement.webp",
-          "sha256": "f3aeea150c1cdc2a0fbe919f75d6cb898a7f7cf560438f0f1d50f217c7e8a6b6",
+          "sha256": "a849942389cacc7d4b724e4f8126f496c1c9e5c78dce9a8c963adeb5dcd615fc",
           "frame": 0,
           "rect": [
             0,
-            932,
-            185,
-            184
+            1980,
+            317,
+            368
           ],
-          "eyeY": 43.71621449788411,
-          "soleY": 173,
-          "reference": 195.396611
+          "eyeY": 71.08769226074219,
+          "soleY": 356,
+          "reference": 494.011316
         },
         "dash": {
           "src": "art/anatomy2206/aria-movement.webp",
-          "sha256": "f3aeea150c1cdc2a0fbe919f75d6cb898a7f7cf560438f0f1d50f217c7e8a6b6",
+          "sha256": "a849942389cacc7d4b724e4f8126f496c1c9e5c78dce9a8c963adeb5dcd615fc",
           "frame": 0,
           "rect": [
             0,
-            1398,
-            192,
-            217
+            2970,
+            348,
+            353
           ],
-          "eyeY": 49.53688303629558,
-          "soleY": 205,
-          "reference": 206.251978
+          "eyeY": 71.94341659545898,
+          "soleY": 342,
+          "reference": 505.271748
         },
         "combo0": {
           "src": "art/anatomy2206/aria-combat.webp",
-          "sha256": "42e8bd3afcfb98fb8030d7f6a9d4970e8d92d5281dca105dfa60da2cf6d34ef1",
+          "sha256": "09c429c6b580d2768aee1593d7ab3383159df70ddc8e75b408f08830fdd14d51",
           "frame": 7,
           "rect": [
-            690,
-            238,
-            168,
-            231
+            1242,
+            493,
+            265,
+            457
           ],
-          "eyeY": 41.41673151652018,
-          "soleY": 220,
-          "reference": 213.415856
+          "eyeY": 59.73555374145508,
+          "soleY": 446,
+          "reference": 461.696778
         },
         "combo1": {
           "src": "art/anatomy2206/aria-combat.webp",
-          "sha256": "42e8bd3afcfb98fb8030d7f6a9d4970e8d92d5281dca105dfa60da2cf6d34ef1",
+          "sha256": "09c429c6b580d2768aee1593d7ab3383159df70ddc8e75b408f08830fdd14d51",
           "frame": 7,
           "rect": [
-            690,
-            714,
-            169,
-            232
+            1242,
+            1479,
+            244,
+            441
           ],
-          "eyeY": 41.96208953857422,
-          "soleY": 220,
-          "reference": 213.421643
+          "eyeY": 58.106353759765625,
+          "soleY": 429,
+          "reference": 445.613245
         },
         "combo2": {
           "src": "art/anatomy2206/aria-combat.webp",
-          "sha256": "42e8bd3afcfb98fb8030d7f6a9d4970e8d92d5281dca105dfa60da2cf6d34ef1",
+          "sha256": "09c429c6b580d2768aee1593d7ab3383159df70ddc8e75b408f08830fdd14d51",
           "frame": 7,
           "rect": [
-            690,
-            1190,
-            168,
-            231
+            1242,
+            2465,
+            260,
+            493
           ],
-          "eyeY": 42.655452728271484,
-          "soleY": 219,
-          "reference": 212.375473
+          "eyeY": 73.07536315917969,
+          "soleY": 482,
+          "reference": 484.671559
         },
         "cast": {
           "src": "art/anatomy2206/aria-combat.webp",
-          "sha256": "42e8bd3afcfb98fb8030d7f6a9d4970e8d92d5281dca105dfa60da2cf6d34ef1",
+          "sha256": "09c429c6b580d2768aee1593d7ab3383159df70ddc8e75b408f08830fdd14d51",
           "frame": 7,
           "rect": [
-            690,
-            1666,
-            168,
-            231
+            1242,
+            3451,
+            292,
+            492
           ],
-          "eyeY": 46.9046376546224,
-          "soleY": 220,
-          "reference": 210.221368
+          "eyeY": 64.69889831542969,
+          "soleY": 481,
+          "reference": 499.142211
         }
       }
     },

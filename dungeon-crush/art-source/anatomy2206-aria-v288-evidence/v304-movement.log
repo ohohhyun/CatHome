@@ -1,0 +1,28 @@
+PASS: all six classes at three analog strengths have equal left/right distance, phase and frame; height-adjusted cadence, stable cycle contacts and no backward sliding through turns, with attack direction preserved.
+node:assert:152
+  throw new AssertionError(obj);
+  ^
+
+AssertionError [ERR_ASSERTION]: measured source image preserved
++ actual - expected
+
++ '348fe6f1d5ee960909e8faf98b1d715bcd0807e123f96d2517fd39091a37eaef'
+- '6c86bbb638e793cfc5176822a504409f6fc53fc0f725f5a519c93191793a528d'
+
+    at Object.<anonymous> (/dev/shm/dungeon-crush-2206/previews/aria-dash-v292/tests/movement-parity.test.cjs:29:67)
+    at Module._compile (node:internal/modules/cjs/loader:1929:14)
+    at Object..js (node:internal/modules/cjs/loader:2060:10)
+    at Module.load (node:internal/modules/cjs/loader:1651:32)
+    at Module._load (node:internal/modules/cjs/loader:1443:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '348fe6f1d5ee960909e8faf98b1d715bcd0807e123f96d2517fd39091a37eaef',
+  expected: '6c86bbb638e793cfc5176822a504409f6fc53fc0f725f5a519c93191793a528d',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.1

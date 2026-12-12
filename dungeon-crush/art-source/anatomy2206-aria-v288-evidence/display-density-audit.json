@@ -1,0 +1,973 @@
+{
+  "passed": true,
+  "physicalHardware": false,
+  "results": [
+    {
+      "screen": {
+        "width": 1920,
+        "height": 960,
+        "dpr": 2
+      },
+      "oldContrast": 16.985355648535563,
+      "contrast": 99.5,
+      "profile": {
+        "width": 1920,
+        "height": 960,
+        "dpr": 2,
+        "density": 2.4,
+        "backingWidth": 3840,
+        "backingHeight": 1920,
+        "tier": 2,
+        "heroLimit": 768,
+        "enemyLimit": 768,
+        "petLimit": 320,
+        "effectLimit": 512,
+        "actorBudget": 335544320,
+        "premiumBudget": 201326592
+      },
+      "backing": [
+        3840,
+        1920
+      ],
+      "viewport": {
+        "x": 0,
+        "y": 0,
+        "scale": 1.2,
+        "width": 1920,
+        "height": 960,
+        "clip": []
+      },
+      "patch": {
+        "x": 1920,
+        "y": 960,
+        "width": 256,
+        "height": 128
+      }
+    },
+    {
+      "screen": {
+        "width": 1280,
+        "height": 800,
+        "dpr": 2
+      },
+      "oldContrast": 0,
+      "contrast": 127.5,
+      "profile": {
+        "width": 1280,
+        "height": 800,
+        "dpr": 2,
+        "density": 2,
+        "backingWidth": 3200,
+        "backingHeight": 1600,
+        "tier": 2,
+        "heroLimit": 768,
+        "enemyLimit": 768,
+        "petLimit": 320,
+        "effectLimit": 512,
+        "actorBudget": 335544320,
+        "premiumBudget": 201326592
+      },
+      "backing": [
+        3200,
+        1600
+      ],
+      "viewport": {
+        "x": -160,
+        "y": 0,
+        "scale": 1,
+        "width": 1280,
+        "height": 800,
+        "clip": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 160,
+            "h": 800
+          },
+          {
+            "x": 1440,
+            "y": 0,
+            "w": 160,
+            "h": 800
+          }
+        ]
+      },
+      "patch": {
+        "x": 1280,
+        "y": 800,
+        "width": 256,
+        "height": 128
+      }
+    },
+    {
+      "screen": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1
+      },
+      "oldContrast": 12.49581589958159,
+      "contrast": 127.5,
+      "profile": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1,
+        "density": 1.8,
+        "backingWidth": 2880,
+        "backingHeight": 1440,
+        "tier": 2,
+        "heroLimit": 768,
+        "enemyLimit": 768,
+        "petLimit": 320,
+        "effectLimit": 512,
+        "actorBudget": 335544320,
+        "premiumBudget": 201326592
+      },
+      "backing": [
+        2880,
+        1440
+      ],
+      "viewport": {
+        "x": -160,
+        "y": 0,
+        "scale": 1.8,
+        "width": 2560,
+        "height": 1440,
+        "clip": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 88.88888888888889,
+            "h": 800
+          },
+          {
+            "x": 1511.111111111111,
+            "y": 0,
+            "w": 88.88888888888891,
+            "h": 800
+          }
+        ]
+      },
+      "patch": {
+        "x": 1280,
+        "y": 720,
+        "width": 256,
+        "height": 128
+      }
+    },
+    {
+      "screen": {
+        "width": 640,
+        "height": 296,
+        "dpr": 2
+      },
+      "oldContrast": 59.39748953974895,
+      "contrast": 127.5,
+      "profile": {
+        "width": 640,
+        "height": 296,
+        "dpr": 2,
+        "density": 0.8,
+        "backingWidth": 1280,
+        "backingHeight": 640,
+        "tier": 0,
+        "heroLimit": 320,
+        "enemyLimit": 440,
+        "petLimit": 144,
+        "effectLimit": 256,
+        "actorBudget": 167772160,
+        "premiumBudget": 100663296
+      },
+      "backing": [
+        1280,
+        640
+      ],
+      "viewport": {
+        "x": 0,
+        "y": -12,
+        "scale": 0.4,
+        "width": 640,
+        "height": 296,
+        "clip": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 1600,
+            "h": 30
+          },
+          {
+            "x": 0,
+            "y": 770,
+            "w": 1600,
+            "h": 30
+          }
+        ]
+      },
+      "patch": {
+        "x": 640,
+        "y": 296,
+        "width": 256,
+        "height": 128
+      }
+    },
+    {
+      "screen": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1
+      },
+      "oldContrast": 46.42677824267783,
+      "contrast": 127.5,
+      "profile": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1,
+        "density": 0.96,
+        "backingWidth": 1536,
+        "backingHeight": 768,
+        "tier": 0,
+        "heroLimit": 320,
+        "enemyLimit": 440,
+        "petLimit": 144,
+        "effectLimit": 256,
+        "actorBudget": 167772160,
+        "premiumBudget": 100663296
+      },
+      "backing": [
+        1536,
+        768
+      ],
+      "viewport": {
+        "x": -256,
+        "y": 0,
+        "scale": 0.96,
+        "width": 1024,
+        "height": 768,
+        "clip": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 266.6666666666667,
+            "h": 800
+          },
+          {
+            "x": 1333.3333333333335,
+            "y": 0,
+            "w": 266.6666666666665,
+            "h": 800
+          }
+        ]
+      },
+      "patch": {
+        "x": 512,
+        "y": 384,
+        "width": 256,
+        "height": 128
+      }
+    }
+  ],
+  "atomicUpgrade": {
+    "before": {
+      "actors": 6,
+      "idles": 6,
+      "actorFrames": 408,
+      "enemyFrames": 1984,
+      "draws": 0,
+      "enemyDraws": 0,
+      "poseDraws": {},
+      "poseMisses": {},
+      "lastPose": {},
+      "activeClasses": [
+        0
+      ],
+      "criticalReady": true,
+      "cachedBytes": 55433432,
+      "cacheBudget": 83886080,
+      "textureLimit": 320,
+      "cacheQuality": [
+        {
+          "src": "art/anatomy2206/rin-movement.webp",
+          "limit": 320,
+          "fullResolution": true,
+          "nativeRetained": false,
+          "bytes": 3100608
+        },
+        {
+          "src": "art/anatomy2206/kael-movement.webp",
+          "limit": 320,
+          "fullResolution": true,
+          "nativeRetained": true,
+          "bytes": 10841924
+        },
+        {
+          "src": "art/anatomy2206/bane-movement.webp",
+          "limit": 320,
+          "fullResolution": true,
+          "nativeRetained": false,
+          "bytes": 2504808
+        },
+        {
+          "src": "art/anatomy2206/sera-movement.webp",
+          "limit": 320,
+          "fullResolution": true,
+          "nativeRetained": false,
+          "bytes": 2893656
+        },
+        {
+          "src": "art/anatomy2206/aria-movement.webp",
+          "limit": 320,
+          "fullResolution": true,
+          "nativeRetained": true,
+          "bytes": 11095360
+        },
+        {
+          "src": "art/anatomy2206/elian-movement.webp",
+          "limit": 320,
+          "fullResolution": true,
+          "nativeRetained": false,
+          "bytes": 2767760
+        },
+        {
+          "src": "art/locomotion2203/kael.webp",
+          "limit": 320,
+          "fullResolution": true,
+          "nativeRetained": true,
+          "bytes": 14049928
+        },
+        {
+          "src": "art/anatomy2206/kael-combat.webp",
+          "limit": 320,
+          "fullResolution": false,
+          "nativeRetained": false,
+          "bytes": 8179388
+        }
+      ],
+      "preloadMode": false,
+      "pending": 0,
+      "failures": []
+    },
+    "upgraded": {
+      "actors": 6,
+      "idles": 6,
+      "actorFrames": 408,
+      "enemyFrames": 1984,
+      "draws": 1,
+      "enemyDraws": 0,
+      "poseDraws": {
+        "attack": 1
+      },
+      "poseMisses": {},
+      "lastPose": {
+        "991": {
+          "cls": 0,
+          "bank": "combo0",
+          "index": 3,
+          "source": "art/anatomy2206/kael-combat.webp",
+          "fullBody": true,
+          "bodyScale": 1
+        }
+      },
+      "activeClasses": [
+        0
+      ],
+      "criticalReady": true,
+      "cachedBytes": 68731368,
+      "cacheBudget": 83886080,
+      "textureLimit": 768,
+      "cacheQuality": [
+        {
+          "src": "art/anatomy2206/rin-movement.webp",
+          "limit": 320,
+          "fullResolution": true,
+          "nativeRetained": false,
+          "bytes": 3100608
+        },
+        {
+          "src": "art/anatomy2206/kael-movement.webp",
+          "limit": 320,
+          "fullResolution": true,
+          "nativeRetained": true,
+          "bytes": 10841924
+        },
+        {
+          "src": "art/anatomy2206/bane-movement.webp",
+          "limit": 320,
+          "fullResolution": true,
+          "nativeRetained": false,
+          "bytes": 2504808
+        },
+        {
+          "src": "art/anatomy2206/sera-movement.webp",
+          "limit": 320,
+          "fullResolution": true,
+          "nativeRetained": false,
+          "bytes": 2893656
+        },
+        {
+          "src": "art/anatomy2206/aria-movement.webp",
+          "limit": 320,
+          "fullResolution": true,
+          "nativeRetained": true,
+          "bytes": 11095360
+        },
+        {
+          "src": "art/anatomy2206/elian-movement.webp",
+          "limit": 320,
+          "fullResolution": true,
+          "nativeRetained": false,
+          "bytes": 2767760
+        },
+        {
+          "src": "art/locomotion2203/kael.webp",
+          "limit": 320,
+          "fullResolution": true,
+          "nativeRetained": true,
+          "bytes": 14049928
+        },
+        {
+          "src": "art/anatomy2206/kael-combat.webp",
+          "limit": 768,
+          "fullResolution": true,
+          "nativeRetained": false,
+          "bytes": 21477324
+        }
+      ],
+      "preloadMode": false,
+      "pending": 0,
+      "failures": []
+    }
+  },
+  "lowMemory": {
+    "profile": {
+      "width": 2560,
+      "height": 1440,
+      "dpr": 2,
+      "density": 1.75,
+      "backingWidth": 2800,
+      "backingHeight": 1400,
+      "tier": 1,
+      "heroLimit": 384,
+      "enemyLimit": 512,
+      "petLimit": 224,
+      "effectLimit": 384,
+      "actorBudget": 201326592,
+      "premiumBudget": 134217728
+    },
+    "width": 2800,
+    "height": 1400
+  },
+  "effects": {
+    "high": {
+      "calls": [
+        {
+          "source": [
+            384,
+            384
+          ],
+          "dest": [
+            -234,
+            -189,
+            468,
+            378
+          ]
+        },
+        {
+          "source": [
+            384,
+            384
+          ],
+          "dest": [
+            -216,
+            -99.00000000000001,
+            432,
+            198.00000000000003
+          ]
+        },
+        {
+          "source": [
+            384,
+            384
+          ],
+          "dest": [
+            -189,
+            -76.5,
+            378,
+            153
+          ]
+        }
+      ],
+      "unchanged": true,
+      "stats": {
+        "warningDraws": 0,
+        "impactDraws": 1,
+        "projectileDraws": 0,
+        "windupDraws": 0,
+        "bossDraws": 1,
+        "bossProjectileDraws": 0,
+        "styles": [
+          "sentinel"
+        ],
+        "cachedTextures": 2,
+        "cacheBytes": 1179648,
+        "detailUsed": 14,
+        "peakDetail": 14,
+        "detailLimit": 96
+      }
+    },
+    "low": {
+      "calls": [
+        {
+          "source": [
+            192,
+            192
+          ],
+          "dest": [
+            -234,
+            -189,
+            468,
+            378
+          ]
+        },
+        {
+          "source": [
+            192,
+            192
+          ],
+          "dest": [
+            -216,
+            -99.00000000000001,
+            432,
+            198.00000000000003
+          ]
+        },
+        {
+          "source": [
+            192,
+            192
+          ],
+          "dest": [
+            -189,
+            -76.5,
+            378,
+            153
+          ]
+        }
+      ],
+      "unchanged": true,
+      "stats": {
+        "warningDraws": 0,
+        "impactDraws": 2,
+        "projectileDraws": 0,
+        "windupDraws": 0,
+        "bossDraws": 2,
+        "bossProjectileDraws": 0,
+        "styles": [
+          "sentinel"
+        ],
+        "cachedTextures": 4,
+        "cacheBytes": 1474560,
+        "detailUsed": 14,
+        "peakDetail": 14,
+        "detailLimit": 96
+      }
+    }
+  },
+  "paintings": [
+    {
+      "id": "kael",
+      "source": "art/selection/kael.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.60436161328125,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "rin",
+      "source": "art/selection/rin.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.603428375,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "bane",
+      "source": "art/selection/bane.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.6366243125000001,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "sera",
+      "source": "art/selection/sera.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.555789501953125,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "aria",
+      "source": "art/selection/aria.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.536806767578125,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "elian",
+      "source": "art/key-art/elian.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.5777969140625,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "kael-noel",
+      "source": "art/selection/kael-noel.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.6620824804687501,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "kael-ember",
+      "source": "art/selection/kael-ember.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.6900740644531249,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "kael-lunar",
+      "source": "art/key-art/kael-lunar.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.70846776171875,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "kael-aurora",
+      "source": "art/key-art/kael-aurora.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.670763822265625,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "kael-abyss",
+      "source": "art/key-art/kael-abyss.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.607179611328125,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "rin-noel",
+      "source": "art/selection/rin-noel.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.608154185546875,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "rin-ember",
+      "source": "art/key-art/rin-ember.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.6169070703125,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "rin-lunar",
+      "source": "art/selection/rin-lunar.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.6245629628906251,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "rin-aurora",
+      "source": "art/key-art/rin-aurora.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.591012490234375,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "rin-abyss",
+      "source": "art/key-art/rin-abyss.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.6255049453125,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "bane-noel",
+      "source": "art/key-art/bane-noel.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.6599997851562499,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "bane-ember",
+      "source": "art/key-art/bane-ember.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.6574321875,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "bane-lunar",
+      "source": "art/key-art/bane-lunar.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.647356552734375,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "bane-aurora",
+      "source": "art/key-art/bane-aurora.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.686829193359375,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "bane-abyss",
+      "source": "art/key-art/bane-abyss.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.686829193359375,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "sera-noel",
+      "source": "art/key-art/sera-noel.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.532030876953125,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "sera-ember",
+      "source": "art/key-art/sera-ember.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.546635181640625,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "sera-lunar",
+      "source": "art/key-art/sera-lunar.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.532030876953125,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "sera-aurora",
+      "source": "art/selection/sera-aurora.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.54652309765625,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "sera-abyss",
+      "source": "art/key-art/sera-abyss.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.5575677421875,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "aria-noel",
+      "source": "art/key-art/aria-noel.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.5108390546875,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "aria-ember",
+      "source": "art/key-art/aria-ember.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.55854549609375,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "aria-lunar",
+      "source": "art/key-art/aria-lunar.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.5902533398437501,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "aria-aurora",
+      "source": "art/key-art/aria-aurora.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.536380689453125,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "aria-abyss",
+      "source": "art/key-art/aria-abyss.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.55624658203125,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "elian-noel",
+      "source": "art/key-art/elian-noel.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.631936658203125,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "elian-ember",
+      "source": "art/key-art/elian-ember.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.631936658203125,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "elian-lunar",
+      "source": "art/selection/elian-lunar.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.6355591171875,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "elian-aurora",
+      "source": "art/key-art/elian-aurora.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.663272478515625,
+      "requiresSourceReview": false,
+      "uniform": true
+    },
+    {
+      "id": "elian-abyss",
+      "source": "art/key-art/elian-abyss.webp",
+      "natural": [
+        1024,
+        1536
+      ],
+      "physicalUpscale": 0.6498462480468751,
+      "requiresSourceReview": false,
+      "uniform": true
+    }
+  ],
+  "sourceQualityApproved": false
+}

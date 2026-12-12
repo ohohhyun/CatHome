@@ -1,0 +1,630 @@
+{
+  "approvedSelectedSources": true,
+  "productionIntegrated": true,
+  "releaseApproved": false,
+  "scope": "Selected Aria68 source approval and bounded shared cache tests only. Historical failed attempts retained; whole game remains blocked.",
+  "boards": [
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/current-head-pairs-0.webp",
+      "sha256": "31bd90fbcf320d29ed9b9913f67486b4e54a338fb1ba8fbf2e1a3a3dd9810a07",
+      "width": 1920,
+      "height": 810,
+      "rgbaSha256": "fb6496680ef305102464dd832867768bf407792326481032c08c8f6e07cc14b3",
+      "sourcePNG": "/dev/shm/dungeon-crush-2206/v299-aria-head-pairs/head-pairs-0.png",
+      "sourcePNGSha256": "978a124844e4ab274f62b25778e51bdee81fefc6d418dbd96e59d663d1f2a130",
+      "losslessNativePixels": true
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/current-head-pairs-1.webp",
+      "sha256": "88bb6970fb0e40236264530f4eee704655b915e4adf071b159564e766bc3bd4c",
+      "width": 1920,
+      "height": 810,
+      "rgbaSha256": "7cb9436a08d2223e33059cd49f3392f95f61d6c9137e24aa2b78c8c9d8283607",
+      "sourcePNG": "/dev/shm/dungeon-crush-2206/v299-aria-head-pairs/head-pairs-1.png",
+      "sourcePNGSha256": "1094c6b1cfa03e8eff1810671ec4f449ee6aa709340bd2a09f1a980d55bbf9a1",
+      "losslessNativePixels": true
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/current-head-pairs-2.webp",
+      "sha256": "2114ca074b6b9d0b76960a167c27f6c061c5d00ac3e7da7e6e6f161be1689a44",
+      "width": 1920,
+      "height": 810,
+      "rgbaSha256": "f312a8b623e9d929089e067e6f750f3fba77e9fd8acafedee1e9a4ca83632e47",
+      "sourcePNG": "/dev/shm/dungeon-crush-2206/v299-aria-head-pairs/head-pairs-2.png",
+      "sourcePNGSha256": "7463ca5df605791ff58aa0ae856f0e837ea83694b2e991d85cf140025904d191",
+      "losslessNativePixels": true
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/actual-action-crops-0.webp",
+      "sha256": "d58cf16065f702468b2b0d66b6ddddcb2f4246f3e260f80e2acb1fcbcdb183df",
+      "width": 1252,
+      "height": 1161,
+      "rgbaSha256": "4a510d8e5121252b9ed26d4bc854f5ead1f0a99ddf4f4bafea71a3f8d7ec0e7a",
+      "sourcePNG": "/dev/shm/dungeon-crush-2206/v306-aria-live-crops/board-0.png",
+      "sourcePNGSha256": "17565228b5547d5d149f88a13e8f731e90c88da899678917444910c7671e8c05",
+      "losslessNativePixels": true
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/actual-action-crops-1.webp",
+      "sha256": "a9d41ec3dc5e5dcb8c7c79705bbe92ea583c746e6bb5e6cc22658adae90a8f88",
+      "width": 1308,
+      "height": 1155,
+      "rgbaSha256": "413fe6cad9c5e83f0c029650d483498dee0a50da2a711540c76dc49ca2f41f78",
+      "sourcePNG": "/dev/shm/dungeon-crush-2206/v306-aria-live-crops/board-1.png",
+      "sourcePNGSha256": "97bab832af10ee66cb9894337592d42773c4fccb8b91c2972d50aad36437976a",
+      "losslessNativePixels": true
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/actual-action-crops-2.webp",
+      "sha256": "5a9cb61a2797914e0cf3fe46dd600930f97ff47bc335cecdf0dc2ed9bd252eba",
+      "width": 1216,
+      "height": 1233,
+      "rgbaSha256": "f4254649b5d3c1105ebe561eaac2c84f9293b533ee0d3ede716fc6ccff1ae155",
+      "sourcePNG": "/dev/shm/dungeon-crush-2206/v306-aria-live-crops/board-2.png",
+      "sourcePNGSha256": "f26d1c9b0d0d07a799207627d9f6134a9f110fac2df7c34fe563f5321d2f4b47",
+      "losslessNativePixels": true
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/actual-action-crops-3.webp",
+      "sha256": "b6fbfa298bd0a42d332f5f455376c9c532f5dccbb091b76a8dedfabd9103285f",
+      "width": 1100,
+      "height": 1188,
+      "rgbaSha256": "935d728a6dfa114540206f91fff27ed4072e6770b6d7fcb3b3c3ade51d885289",
+      "sourcePNG": "/dev/shm/dungeon-crush-2206/v306-aria-live-crops/board-3.png",
+      "sourcePNGSha256": "501eb4f5fc3277e321433367120667129ebf9670e1426ec8ee5c4dd9379e8274",
+      "losslessNativePixels": true
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/unclipped-dash-dpr2.webp",
+      "sha256": "37882b8251a449d691fc523f0158305eb08bfaa23f3a3fa14d1f3ea0f02489c4",
+      "width": 5920,
+      "height": 2200,
+      "rgbaSha256": "732a26215ba9b2145498af0500cbf698217ec0d118df4fd7ce9c0f0cf13ff7aa",
+      "sourcePNG": "/dev/shm/dungeon-crush-2206/v300-aria-dash-native/dash-desktop-dpr2.png",
+      "sourcePNGSha256": "64651779227087453ce6c14a269545038f390ddbc2559a464f8707ccbd58ae94",
+      "losslessNativePixels": true
+    }
+  ],
+  "evidence": [
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/actual-action-crops-0.webp",
+      "sha256": "d58cf16065f702468b2b0d66b6ddddcb2f4246f3e260f80e2acb1fcbcdb183df",
+      "bytes": 1141468
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/actual-action-crops-1.webp",
+      "sha256": "a9d41ec3dc5e5dcb8c7c79705bbe92ea583c746e6bb5e6cc22658adae90a8f88",
+      "bytes": 1218784
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/actual-action-crops-2.webp",
+      "sha256": "5a9cb61a2797914e0cf3fe46dd600930f97ff47bc335cecdf0dc2ed9bd252eba",
+      "bytes": 1177166
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/actual-action-crops-3.webp",
+      "sha256": "b6fbfa298bd0a42d332f5f455376c9c532f5dccbb091b76a8dedfabd9103285f",
+      "bytes": 856380
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/actual-actions-audit.json",
+      "sha256": "aff3eefb2308f7481e2ee40eb882c64b1b3bda07002c539eb8f61a179f1e653c",
+      "bytes": 364364
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/actual-actions.webm",
+      "sha256": "b65084e907df1a2e46dfcb163e7496a6fff4bbeb0fd1e2bcf64d71eed74b6054",
+      "bytes": 2101147
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/annotations-combat.json",
+      "sha256": "7b5678d2b55ef2a2c7c4d5a36d31484e84e0c73ef671713a29be7ea22b095e15",
+      "bytes": 170092
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/annotations-locomotion.json",
+      "sha256": "9d69e818b6aed5cf647446c852ee1b072eb3d4e974d4c6b9918b98a8c9dc1c4f",
+      "bytes": 92923
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/annotations-movement.json",
+      "sha256": "c2ae9a4f12e7229491b5ab1376c29d4dc1c0073a006c9c2b6415f6449c3b4461",
+      "bytes": 181899
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/changed-dash-32-audit.json",
+      "sha256": "6063b7f8786e543209d4064bd47a441cf31a5f762417bf6b9e9b12fdd7bd03ac",
+      "bytes": 29083
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/corrected-actions-audit.json",
+      "sha256": "21101b0a580961abaffc5329b39c42faad82aa3078464390dc6666ecdef3c383",
+      "bytes": 271035
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/corrected-actions.webm",
+      "sha256": "adb064513b51bf6358b242cced7581794dd06419822998dd68127ec66efdaf9e",
+      "bytes": 2255486
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/corrected-face-pixels.json",
+      "sha256": "f8f76ccaf262350553be4189ea8f30d8784872c0a85d76e59fe98c2fd9f6dc0b",
+      "bytes": 12925
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/corrected-head-core.json",
+      "sha256": "5b8a3c7c0ea43bf0704e7390332a7dd89d9f0ed87cfc3f4125dc4241faa1324e",
+      "bytes": 24707
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/current-head-pairs-0.webp",
+      "sha256": "31bd90fbcf320d29ed9b9913f67486b4e54a338fb1ba8fbf2e1a3a3dd9810a07",
+      "bytes": 687386
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/current-head-pairs-1.webp",
+      "sha256": "88bb6970fb0e40236264530f4eee704655b915e4adf071b159564e766bc3bd4c",
+      "bytes": 633094
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/current-head-pairs-2.webp",
+      "sha256": "2114ca074b6b9d0b76960a167c27f6c061c5d00ac3e7da7e6e6f161be1689a44",
+      "bytes": 197358
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/display-density-audit.json",
+      "sha256": "b8f4ec565e14f651900ccb6bbc9d1122ec3d34d6f76455f918b828d38e0ee2ba",
+      "bytes": 20941
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/face-pixels.json",
+      "sha256": "eebbb4f3fc54a23476a386fc44c6ead4430c997456992592c965db3944668f66",
+      "bytes": 12921
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/footwork-current-v311.cjs",
+      "sha256": "1a422c840e9a798a07e3dde9612906943623d97c39429703528ddbefa0d7409e",
+      "bytes": 686
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/head-core.json",
+      "sha256": "21b185332ac2607cb3b05a593d3569888d26d96d2dae9ee62721bfe524eff396",
+      "bytes": 24699
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/install-aria-head-proof-v287.py",
+      "sha256": "8c5ba30bbf48ad7f7c41cb55ffcd8ef0c368680ca6af1faeffa230f3eaad125f",
+      "bytes": 1071
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/live-aria-actions-v286.cjs",
+      "sha256": "c1e06f4f687a883078a6e280684fe83073aca1e012171f1260f9c7ebdf9beae4",
+      "bytes": 5301
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/live-aria-dodge-v297.cjs",
+      "sha256": "96c7fff0a23505c2f6edcb958eed80af28eae994c4b498d7e32bb9dcac14ffb1",
+      "bytes": 3253
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/manual-action-crop-index.json",
+      "sha256": "85ad3c8877feb1b18fade307288f58a82f36c9bd28cae3b00a6076019d134179",
+      "bytes": 377
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/manual-head-review-index.json",
+      "sha256": "ee68ea6ebe784832b2dbb34a8fb09e94b196208db64ffbed04d19e286b9c2e46",
+      "bytes": 9972
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/manual-video-review-index.json",
+      "sha256": "caef865c07d4b23e0a9dae528ddcee6e820b47900aaafc273c9dc707eca5e3fa",
+      "bytes": 1818
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/model-combat.json",
+      "sha256": "cad7b14e55f9828644c86ddf79b3b9318c299393b6687e5a0bbdd18d22f1d532",
+      "bytes": 25329
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/model-locomotion.json",
+      "sha256": "ecfff1413ef5c7d8e4178a9f2625ce0c5ce4ed8bfbb180e825097fcfa271fb66",
+      "bytes": 13601
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/model-movement.json",
+      "sha256": "9d825847540c21cb4cb04fe67aa0422761e5ec546afebc3d6295bf25c210e6cb",
+      "bytes": 25762
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/native-hero-cache-audit.json",
+      "sha256": "65692979c8f6c75bfa31d3eef652822a849c095ecab9b19b39121aeea9ce39ed",
+      "bytes": 759
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/native-render-544-audit.json",
+      "sha256": "e9979e85950028a20a016e684005230d3df8663fe3ce91538db66e51eaf54603",
+      "bytes": 320197
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/normal-dodge-audit.json",
+      "sha256": "1e6875272cab1aa694754391d45523184432fc8dad3aea6e12590ab6d38ab3a8",
+      "bytes": 79942
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/normal-dodge.webm",
+      "sha256": "2129f9cb0cc58f827f2e75a7a440ecd38f46f6b22fb9857b3e4b458caa3bc023",
+      "bytes": 1614563
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/patch-native-cache-v303.py",
+      "sha256": "a8ff85a6273fd3b1d39f654e954f29e9164966a5423e1041593d67b95ec6f0cd",
+      "bytes": 7594
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/prepare-aria-dash-preview-v292.py",
+      "sha256": "e1ce06537790ceaccf53445514a4af75772848cf69fa5661cc323ab925d99adc",
+      "bytes": 8765
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/prepare-aria-dash-v290.py",
+      "sha256": "12fcf741e9247bddcc2bc18d82b9e8c3f95773920775b0e367af1de8910e1dfc",
+      "bytes": 2111
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/prepare-aria-promotion-v301.py",
+      "sha256": "df6d8f26e066ab4ef20001512a61fb235a5c394ceafbabd1e4af1c681cbed3cc",
+      "bytes": 7622
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/prepare-aria-rebuild-v284.py",
+      "sha256": "42550a1b3316a12d9318b31e07a4584cd88e37852244250e2b0892450df15319",
+      "bytes": 1729
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/promote-aria-v310.py",
+      "sha256": "a01e6781eb6eb886a6929ee65c0118a0e96cf5f40e8bdca1fdb92106d97fec07",
+      "bytes": 3363
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/promotion-v310.json",
+      "sha256": "798216aa992bd7aab0a720457681f920d2839db4f5fdb5951a54972525326f2d",
+      "bytes": 6709
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/qualified-promotion-plan.json",
+      "sha256": "ef50e843313713687324a55bc83a4ccf95807315c00c2e1eca26bfc574de9f51",
+      "bytes": 6022
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/render-544-audit.json",
+      "sha256": "3ae31af0d2e26ee448113861b40e4ad89ebc433b2420ed902151f4f817bc74a4",
+      "bytes": 318849
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/restore-aria-candidates-v276.py",
+      "sha256": "4c468c57c1e045de8ee2362c8ab20294de468f72fb0bd915948e65414e7a4cc4",
+      "bytes": 1827
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/retain-aria-qualification-v309.py",
+      "sha256": "fac579c7e14b5342abb368eb1564a4b5d466b5002c4c84eacbdcbc33a90307fa",
+      "bytes": 8892
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/review-aria-heads-v299.py",
+      "sha256": "28eda70eb93540e94198239cc2b772e00476f4f0adab4942416d07cdd44398f7",
+      "bytes": 1935
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/review-aria-videos-v298.py",
+      "sha256": "78f82e92d8bebef4aaba9dcb23515d6b0699bcfeda543187418ed4127ec30f71",
+      "bytes": 2250
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/run-audit.json",
+      "sha256": "bf394c2e0a40957b9ce037056412d64e903ecfd7745b746e641179ce0dfb7686",
+      "bytes": 108079
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/run.webm",
+      "sha256": "4d23bdba6f70aa20576b7bc812c74a7b9243569b859ac825e90bf19148f4ef5b",
+      "bytes": 1834926
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/scoped-aria-anatomy-v287.cjs",
+      "sha256": "9bab0176ec4ef7eb3e64ab3844a8618f59ac2c41deb48eb81677d2795d25fa50",
+      "bytes": 22054
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/unclipped-dash-8-audit.json",
+      "sha256": "5b5338efba672b3aa7aece49f470b19ebec08f8902d2afd03c327d66517b5cca",
+      "bytes": 16653
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/unclipped-dash-dpr2.webp",
+      "sha256": "37882b8251a449d691fc523f0158305eb08bfaa23f3a3fa14d1f3ea0f02489c4",
+      "bytes": 799516
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v284-actions.log",
+      "sha256": "7a64e2928233db55ff5753c9c28a6f7e743af11c57ee676f1fecd95d8137dc5a",
+      "bytes": 65
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v284-head-core.log",
+      "sha256": "b3d11ce6db061cf0024247e8053746be16d45c2553a1031e5b89630598bf170f",
+      "bytes": 348
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v284-head-pixels.log",
+      "sha256": "bec4adc21583743a16d30640b2336d5ce4a3e8c4a21711ee7d7e363b63f9e1c6",
+      "bytes": 61
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v284-prepare.log",
+      "sha256": "1a0f199e956a3a62b04a00bca777cd8fd161dc70fd50614b33221333de433a12",
+      "bytes": 398
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v284-render.log",
+      "sha256": "b808adf5c5d9589917cfbcc1d44e764f4a18e0af53d65b7d992a93e8b00690be",
+      "bytes": 171
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v284-restore.log",
+      "sha256": "e8ea9a1da69a9b0a152da7b0ed90419ff0c3bb2763f66259bec65dcff7ec80f4",
+      "bytes": 84
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v286-actions.log",
+      "sha256": "668c0131784339e69665d0fc6ded7f6188511f7946ed8132682370054da1a466",
+      "bytes": 65
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v287-scoped-anatomy.log",
+      "sha256": "f1174258a2771bb0f0fd1cd4341d1b0653be42e3493d69c632bbdae621ac9903",
+      "bytes": 2589
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v289-footwork-audit.json",
+      "sha256": "d5f2148b1e532aed3d911e184665c4c00ebd56355a2d1c9a280b6b1dfb4ff372",
+      "bytes": 708333
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v289-footwork.log",
+      "sha256": "337207e06572e84185193fc58b46908528a3c2c39063f2aa575365fe57ca3ba5",
+      "bytes": 1206
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v290-annotate.log",
+      "sha256": "cc900b46f17d8465e3609c80e5ab78a4a8b18537586d622f95230e3d4bcbe1a8",
+      "bytes": 4406
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v290-prepare.log",
+      "sha256": "4a5688185c56d4ea644da9c69136245fdbc5e883719f893a6602d56e3aaa0de1",
+      "bytes": 148
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v291-aria-dash-source-proposals.json",
+      "sha256": "57b2b39631a4bca3e95e0c02748ce54355b50799dcf3a0a053c9648450f5bb05",
+      "bytes": 58693
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v292-aria-movement-annotations.json",
+      "sha256": "c9c98169778b5d425921dde019f3ab258b84f6cfdc5701a25c0d49e978e0159b",
+      "bytes": 180547
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v292-aria-movement-model.json",
+      "sha256": "d4ff13b30d1646cc8ba015984e302c372883b92167bb8af5277a86bd0b95a243",
+      "bytes": 25792
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v292-dash-replacement.json",
+      "sha256": "4ba033dba78caee202ffd6047dbafb9be10722716941d822fd2876b2c50ceabc",
+      "bytes": 37708
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v292-density.log",
+      "sha256": "df2893f64879f99a09d7561564ad1d4049414b75566b1fcbd98c0c673c0c2fa9",
+      "bytes": 64
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v292-head-core.log",
+      "sha256": "b3d11ce6db061cf0024247e8053746be16d45c2553a1031e5b89630598bf170f",
+      "bytes": 348
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v292-head-pixels.log",
+      "sha256": "bec4adc21583743a16d30640b2336d5ce4a3e8c4a21711ee7d7e363b63f9e1c6",
+      "bytes": 61
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v293-render.log",
+      "sha256": "1007c0a9ef2f8a12be28dacf8e185b40a372ee524fcfffb2d11829e7ccc80975",
+      "bytes": 168
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v294-scoped-anatomy.log",
+      "sha256": "b1dca0b5bb1bdc3a81893fbe13325efaf68ec6763ad6e5e0665de926c00a3f08",
+      "bytes": 1961
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v295-actions.log",
+      "sha256": "4be6587d2f0524f447cee7e66c3d3dc3c99cc6dd9fdc6db4f7c94e3a8185e317",
+      "bytes": 65
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v296-run.log",
+      "sha256": "53e72ad3b9df67989bb3b0fa7df1ea962d99b4d548365756cb836e59f61b3c66",
+      "bytes": 144
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v296-walk.log",
+      "sha256": "94a9b55df3b66bb4f1e88fdf53c43768d6c69a523207e83b8d6cf4f29aa8537c",
+      "bytes": 146
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v297-dodge.log",
+      "sha256": "454de54a7af23a36c727d84c63cf328fc8a0eda9f73d9becc2fe16898a2210a9",
+      "bytes": 67
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v300-render.log",
+      "sha256": "bb95b34dfafdee180e0e1ae2fd67ce63735cdc83dc88aaa16e7a0d8c73f3abbe",
+      "bytes": 179
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v303-cache-patch.json",
+      "sha256": "939c657fbfa1c579c5b2d32a05a55928816c70923f5b4ddc532912f605adbae2",
+      "bytes": 591
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v304-density.log",
+      "sha256": "df2893f64879f99a09d7561564ad1d4049414b75566b1fcbd98c0c673c0c2fa9",
+      "bytes": 64
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v304-display-quality-final.log",
+      "sha256": "09dd1accf06b39d6fb1d1133140a5479321fd4b6fb68951532d3390f2f9d4718",
+      "bytes": 935
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v304-display-quality.log",
+      "sha256": "cfc6e9a32f3e69767fd3a485dca6a235b28aa634ee26e7465b948c1835f94735",
+      "bytes": 958
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v304-generated.log",
+      "sha256": "90e515000edecee1339743e475ce5b7a202ed0c430a4262295400557cf4c2507",
+      "bytes": 251
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v304-movement.log",
+      "sha256": "6bf0d502df454c674587a48daae397485a2d9ef8c530c475ca94eab6c9b8bd66",
+      "bytes": 1339
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v304-native-cache.log",
+      "sha256": "b97c09a6f64a505423d9429c69ffda0a9cc5e09061f29df6b36e6942acb86da4",
+      "bytes": 110
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v304-premium-art.log",
+      "sha256": "21e42ed6e7c6358262b279b7463cad5654b10299679316c5e92f3ba5b48369f0",
+      "bytes": 451
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v304-premium-rendering.log",
+      "sha256": "89d451fd486a1b5a0492a57bde5318bc3ef1d2d607da0d63031ec946b894e7c2",
+      "bytes": 309
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v304-stability-final.log",
+      "sha256": "962b404d890180369f058850415086ec5e798c661f31ddd7a6188a944817f2da",
+      "bytes": 226
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v304-stability.log",
+      "sha256": "789810014bb3e961c6ba4b21cb7ba27be1058a4490c9431707be02e467fd452c",
+      "bytes": 1124
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v305-aria-native-render.log",
+      "sha256": "b8272949a4b9cbf53959e6c09f65f04ad803705f2b1b8c34265cafaf430f727a",
+      "bytes": 184
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v305-source-hash-verification.json",
+      "sha256": "3445897968b78054d3f6c5a4f49c7e16f5d0c55221aec10d4213890152b3c6fd",
+      "bytes": 75299
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v305-source-records.json",
+      "sha256": "7cd95c7227cd06e04e041f70abd877974f329d1d6e02ffabefefe56465634104",
+      "bytes": 107592
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v307-global-anatomy.log",
+      "sha256": "f4204d9db17189cbb0a7f95625f93929f023e6d7982388a32d3248cb77fc7578",
+      "bytes": 2673
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v308-display-quality-integrated.log",
+      "sha256": "2ea818a33d5486f06562de88810db1917cd0a7386e389988c5d5279295f07e0e",
+      "bytes": 1045
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v310-density.log",
+      "sha256": "df2893f64879f99a09d7561564ad1d4049414b75566b1fcbd98c0c673c0c2fa9",
+      "bytes": 64
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v310-generated-final.log",
+      "sha256": "90e515000edecee1339743e475ce5b7a202ed0c430a4262295400557cf4c2507",
+      "bytes": 251
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v310-generated.log",
+      "sha256": "01f249a1562e2b6f7b0e2e2a6dd568a3659f02202050c86e86fc226eae8dc375",
+      "bytes": 777
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v310-stability-final.log",
+      "sha256": "962b404d890180369f058850415086ec5e798c661f31ddd7a6188a944817f2da",
+      "bytes": 226
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v310-stability.log",
+      "sha256": "7bfc32140f4544abf83cf57c36a9f28505f3f209c47e40631643273f4037be3f",
+      "bytes": 788
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v311-footwork-audit.json",
+      "sha256": "d5f2148b1e532aed3d911e184665c4c00ebd56355a2d1c9a280b6b1dfb4ff372",
+      "bytes": 708333
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v311-footwork.log",
+      "sha256": "01641452877d0213e8d4d84e587af5924d629cdd2140677ecd09afc888c91bd6",
+      "bytes": 1192
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/v311-gait-head-continuity-raw.json",
+      "sha256": "870da7c9785beb6cdef36b1ea235492fbd16bf601f71cc77bb15bbc9f8b6efc3",
+      "bytes": 706661
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/verify-aria-allstates-v277.cjs",
+      "sha256": "da1146122c1db460e16428d44221b41a9ec8552d66dfce4ef88dd96225ff1ee4",
+      "bytes": 5177
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/verify-aria-dash-native-v300.cjs",
+      "sha256": "0048ce9c31d9513772cfebabca3794f680b0760ee5be837e1c997ed1a4a93f64",
+      "bytes": 4973
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/verify-aria-native-v305.cjs",
+      "sha256": "4be000aaa718b262c79d623b44198966bcac7b8bf410a69fe8fcb6fdc2907acb",
+      "bytes": 5050
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/verify-source-records-v305.py",
+      "sha256": "7933da4fc31fa949bb17e6dba37c0a967b49d351935e7f5b64639fe3e440d0d6",
+      "bytes": 1484
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/walk-audit.json",
+      "sha256": "cedc36b4fe6c526df1b8cabc1762edaa3befad203c116d61e0c997b37aac3afd",
+      "bytes": 114972
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/walk.webm",
+      "sha256": "81021975df64caa2885108fdec1874894e71e19a45a0cd73d2a645e43cf91cfc",
+      "bytes": 1848773
+    }
+  ]
+}

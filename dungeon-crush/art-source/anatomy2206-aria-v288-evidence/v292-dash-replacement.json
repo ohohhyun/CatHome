@@ -1,0 +1,1780 @@
+{
+  "productionIntegrated": false,
+  "releaseApproved": false,
+  "reference": 505.271748,
+  "changed": [
+    {
+      "bank": "dash",
+      "index": 0,
+      "rawIndex": 0,
+      "oldReference": 506.85625,
+      "newReference": 505.271748
+    },
+    {
+      "bank": "dash",
+      "index": 1,
+      "rawIndex": 2,
+      "oldReference": 506.85625,
+      "newReference": 505.271748
+    },
+    {
+      "bank": "dash",
+      "index": 2,
+      "rawIndex": 5,
+      "oldReference": 506.85625,
+      "newReference": 505.271748
+    },
+    {
+      "bank": "dash",
+      "index": 3,
+      "rawIndex": 7,
+      "oldReference": 506.85625,
+      "newReference": 505.271748
+    }
+  ],
+  "unchanged": [
+    {
+      "bank": "walk",
+      "index": 0,
+      "sourceFrame": 0,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "walk",
+      "index": 1,
+      "sourceFrame": 1,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "walk",
+      "index": 2,
+      "sourceFrame": 2,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "walk",
+      "index": 3,
+      "sourceFrame": 3,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "walk",
+      "index": 4,
+      "sourceFrame": 4,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "walk",
+      "index": 5,
+      "sourceFrame": 5,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "walk",
+      "index": 6,
+      "sourceFrame": 6,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "walk",
+      "index": 7,
+      "sourceFrame": 7,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "run",
+      "index": 0,
+      "sourceFrame": 8,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "run",
+      "index": 1,
+      "sourceFrame": 9,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "run",
+      "index": 2,
+      "sourceFrame": 10,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "run",
+      "index": 3,
+      "sourceFrame": 11,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "run",
+      "index": 4,
+      "sourceFrame": 12,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "run",
+      "index": 5,
+      "sourceFrame": 13,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "run",
+      "index": 6,
+      "sourceFrame": 14,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "run",
+      "index": 7,
+      "sourceFrame": 15,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "reaction",
+      "index": 0,
+      "sourceFrame": 8,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "reaction",
+      "index": 1,
+      "sourceFrame": 9,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "reaction",
+      "index": 2,
+      "sourceFrame": 10,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "reaction",
+      "index": 3,
+      "sourceFrame": 11,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "reaction",
+      "index": 4,
+      "sourceFrame": 12,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "reaction",
+      "index": 5,
+      "sourceFrame": 13,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "reaction",
+      "index": 6,
+      "sourceFrame": 14,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "reaction",
+      "index": 7,
+      "sourceFrame": 15,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "jump",
+      "index": 0,
+      "sourceFrame": 16,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "jump",
+      "index": 1,
+      "sourceFrame": 17,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "jump",
+      "index": 2,
+      "sourceFrame": 18,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "jump",
+      "index": 3,
+      "sourceFrame": 19,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "jump",
+      "index": 4,
+      "sourceFrame": 20,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "jump",
+      "index": 5,
+      "sourceFrame": 21,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "jump",
+      "index": 6,
+      "sourceFrame": 22,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "jump",
+      "index": 7,
+      "sourceFrame": 23,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo0",
+      "index": 0,
+      "sourceFrame": 0,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo0",
+      "index": 1,
+      "sourceFrame": 1,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo0",
+      "index": 2,
+      "sourceFrame": 2,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo0",
+      "index": 3,
+      "sourceFrame": 3,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo0",
+      "index": 4,
+      "sourceFrame": 4,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo0",
+      "index": 5,
+      "sourceFrame": 5,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo0",
+      "index": 6,
+      "sourceFrame": 6,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo0",
+      "index": 7,
+      "sourceFrame": 7,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo1",
+      "index": 0,
+      "sourceFrame": 8,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo1",
+      "index": 1,
+      "sourceFrame": 9,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo1",
+      "index": 2,
+      "sourceFrame": 10,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo1",
+      "index": 3,
+      "sourceFrame": 11,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo1",
+      "index": 4,
+      "sourceFrame": 12,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo1",
+      "index": 5,
+      "sourceFrame": 13,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo1",
+      "index": 6,
+      "sourceFrame": 14,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo1",
+      "index": 7,
+      "sourceFrame": 15,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo2",
+      "index": 0,
+      "sourceFrame": 16,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo2",
+      "index": 1,
+      "sourceFrame": 17,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo2",
+      "index": 2,
+      "sourceFrame": 18,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo2",
+      "index": 3,
+      "sourceFrame": 19,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo2",
+      "index": 4,
+      "sourceFrame": 20,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo2",
+      "index": 5,
+      "sourceFrame": 21,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo2",
+      "index": 6,
+      "sourceFrame": 22,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "combo2",
+      "index": 7,
+      "sourceFrame": 23,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "cast",
+      "index": 0,
+      "sourceFrame": 24,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "cast",
+      "index": 1,
+      "sourceFrame": 25,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "cast",
+      "index": 2,
+      "sourceFrame": 26,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "cast",
+      "index": 3,
+      "sourceFrame": 27,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "cast",
+      "index": 4,
+      "sourceFrame": 28,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "cast",
+      "index": 5,
+      "sourceFrame": 29,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "cast",
+      "index": 6,
+      "sourceFrame": 30,
+      "cropAndRootAndReferenceUnchanged": true
+    },
+    {
+      "bank": "cast",
+      "index": 7,
+      "sourceFrame": 31,
+      "cropAndRootAndReferenceUnchanged": true
+    }
+  ],
+  "sourceSha256": "9268e8ba2e3144e2e1623aaec3a74de71fde286d1d6fa80df6e5345307c10349",
+  "runtimeSha256": "a849942389cacc7d4b724e4f8126f496c1c9e5c78dce9a8c963adeb5dcd615fc",
+  "rawSha256": "9bf74dc3594edab2b002de4783b3327b930102a4987e214829d28d1957270faa",
+  "models": {
+    "algorithmVersion": 5,
+    "signature": "fbd60e80ab97e3589371dd144a1445ef384055529849eebcfa47eb598c8935a7",
+    "id": "qa-aria-movement-v291",
+    "kind": "movement",
+    "basic": true,
+    "columns": 4,
+    "rows": 8,
+    "rawPath": "/workspace/generated_images/exec-068832a7-153a-487f-b9f2-c33ef3628e6e.png",
+    "models": [
+      {
+        "rawSha256": "149c351fc1ca87408a32fce11a475396ab00b317f6ca47c6c90a41b4afddb758",
+        "rawPath": "/workspace/generated_images/exec-068832a7-153a-487f-b9f2-c33ef3628e6e.png",
+        "kind": "movement",
+        "basic": true,
+        "columns": 4,
+        "rows": 8,
+        "uniformResolutionScale": 1,
+        "mattePolicy": "legacy-alpha-85-230",
+        "standingProbeIndices": null,
+        "componentOwnership": "nearest-whole-figure",
+        "probes": [
+          {
+            "index": 8,
+            "path": "/workspace/work/polish2206/packed-v4/probes/149c351fc1ca-8.png",
+            "bbox": [
+              33,
+              451,
+              144,
+              211
+            ],
+            "padding": 10
+          },
+          {
+            "index": 9,
+            "path": "/workspace/work/polish2206/packed-v4/probes/149c351fc1ca-9.png",
+            "bbox": [
+              259,
+              451,
+              140,
+              211
+            ],
+            "padding": 10
+          },
+          {
+            "index": 10,
+            "path": "/workspace/work/polish2206/packed-v4/probes/149c351fc1ca-10.png",
+            "bbox": [
+              480,
+              451,
+              140,
+              211
+            ],
+            "padding": 10
+          },
+          {
+            "index": 11,
+            "path": "/workspace/work/polish2206/packed-v4/probes/149c351fc1ca-11.png",
+            "bbox": [
+              697,
+              452,
+              147,
+              210
+            ],
+            "padding": 10
+          }
+        ]
+      },
+      {
+        "rawSha256": "ad3df3646e517a081093692c5db61b5bece49b90a7b8533e37b9ad688bdf3b32",
+        "rawPath": "/workspace/generated_images/exec-b14b82ca-9173-4003-878c-263a707124ab.png",
+        "kind": "movement-part",
+        "basic": true,
+        "columns": 4,
+        "rows": 2,
+        "uniformResolutionScale": 1,
+        "mattePolicy": "color-aware-v2",
+        "standingProbeIndices": null,
+        "componentOwnership": "nearest-whole-figure",
+        "probes": [
+          {
+            "index": 0,
+            "path": "/workspace/work/polish2206/packed-v4/probes/ad3df3646e51-0-matte-v2.png",
+            "bbox": [
+              64,
+              9,
+              292,
+              475
+            ],
+            "padding": 10
+          },
+          {
+            "index": 1,
+            "path": "/workspace/work/polish2206/packed-v4/probes/ad3df3646e51-1-matte-v2.png",
+            "bbox": [
+              444,
+              9,
+              295,
+              475
+            ],
+            "padding": 10
+          },
+          {
+            "index": 2,
+            "path": "/workspace/work/polish2206/packed-v4/probes/ad3df3646e51-2-matte-v2.png",
+            "bbox": [
+              831,
+              11,
+              292,
+              472
+            ],
+            "padding": 10
+          },
+          {
+            "index": 3,
+            "path": "/workspace/work/polish2206/packed-v4/probes/ad3df3646e51-3-matte-v2.png",
+            "bbox": [
+              1220,
+              11,
+              287,
+              471
+            ],
+            "padding": 10
+          }
+        ]
+      },
+      {
+        "rawSha256": "151c39944d52cb64fcbb056065fa9274fa64d94a132780be5c16ce4a1bf9d979",
+        "rawPath": "/workspace/generated_images/exec-dc3bcb78-2c02-458d-9faa-8bc9068ada3e.png",
+        "kind": "movement-part",
+        "basic": true,
+        "columns": 3,
+        "rows": 3,
+        "uniformResolutionScale": 1,
+        "mattePolicy": "color-aware-v2",
+        "standingProbeIndices": [
+          8
+        ],
+        "componentOwnership": "nearest-whole-figure",
+        "probes": [
+          {
+            "index": 8,
+            "path": "/workspace/work/polish2206/packed-v4/probes/151c39944d52-8-matte-v2.png",
+            "bbox": [
+              746,
+              950,
+              279,
+              467
+            ],
+            "padding": 10
+          }
+        ]
+      },
+      {
+        "rawSha256": "9bf74dc3594edab2b002de4783b3327b930102a4987e214829d28d1957270faa",
+        "rawPath": "/workspace/generated_images/exec-2f78d03b-c664-4766-9b39-e2b5f6914d12.png",
+        "kind": "movement-part",
+        "basic": true,
+        "columns": 3,
+        "rows": 3,
+        "uniformResolutionScale": 1,
+        "mattePolicy": "color-aware-v2",
+        "standingProbeIndices": [
+          8
+        ],
+        "componentOwnership": "nearest-whole-figure",
+        "probes": [
+          {
+            "index": 8,
+            "path": "/workspace/work/polish2206/packed-v4/probes/9bf74dc3594e-8-matte-v2.png",
+            "bbox": [
+              696,
+              1035,
+              273,
+              484
+            ],
+            "padding": 10
+          }
+        ]
+      }
+    ],
+    "reports": {
+      "149c351fc1ca87408a32fce11a475396ab00b317f6ca47c6c90a41b4afddb758": {
+        "missing": [],
+        "suspicious": [],
+        "backgroundExtracted": false,
+        "mainCount": 32,
+        "rawWidth": 887,
+        "rawHeight": 1774,
+        "componentOwnership": "nearest-whole-figure",
+        "uniformResolutionScale": 1,
+        "mattePolicy": "legacy-alpha-85-230"
+      },
+      "ad3df3646e517a081093692c5db61b5bece49b90a7b8533e37b9ad688bdf3b32": {
+        "missing": [],
+        "suspicious": [],
+        "backgroundExtracted": false,
+        "mainCount": 8,
+        "rawWidth": 1536,
+        "rawHeight": 1024,
+        "componentOwnership": "nearest-whole-figure",
+        "uniformResolutionScale": 1,
+        "mattePolicy": "color-aware-v2"
+      },
+      "151c39944d52cb64fcbb056065fa9274fa64d94a132780be5c16ce4a1bf9d979": {
+        "missing": [],
+        "suspicious": [],
+        "backgroundExtracted": false,
+        "mainCount": 9,
+        "rawWidth": 1086,
+        "rawHeight": 1448,
+        "componentOwnership": "nearest-whole-figure",
+        "uniformResolutionScale": 1,
+        "mattePolicy": "color-aware-v2"
+      },
+      "bc2e36f947c905c2561c99b3194a53db412aed84ca3ab4c42df5bb4f33ae5338": {
+        "missing": [],
+        "suspicious": [],
+        "backgroundExtracted": false,
+        "mainCount": 9,
+        "rawWidth": 1024,
+        "rawHeight": 1536,
+        "componentOwnership": "nearest-whole-figure",
+        "uniformResolutionScale": 1,
+        "mattePolicy": "color-aware-v2"
+      }
+    },
+    "source": "/dev/shm/dungeon-crush-2206/previews/aria-dash-v292/art-source/anatomy2206/aria-movement.png",
+    "requiresReview": [],
+    "width": 1556,
+    "height": 3960,
+    "sha256": "9268e8ba2e3144e2e1623aaec3a74de71fde286d1d6fa80df6e5345307c10349",
+    "frames": [
+      {
+        "index": 0,
+        "rect": [
+          0,
+          0,
+          206,
+          233
+        ],
+        "bounds": [
+          11,
+          11,
+          195,
+          222
+        ],
+        "translation": [
+          -14,
+          3
+        ],
+        "rawSha256": "149c351fc1ca87408a32fce11a475396ab00b317f6ca47c6c90a41b4afddb758",
+        "rawIndex": 0,
+        "sourceJob": "aria-movement",
+        "nativeBBox": [
+          24,
+          7,
+          186,
+          213
+        ],
+        "nominalOrigin": [
+          0,
+          0
+        ],
+        "bodyEdge": false,
+        "component": 1,
+        "componentArea": 16364
+      },
+      {
+        "index": 1,
+        "rect": [
+          389,
+          0,
+          199,
+          231
+        ],
+        "bounds": [
+          15,
+          11,
+          188,
+          220
+        ],
+        "translation": [
+          120,
+          3
+        ],
+        "rawSha256": "149c351fc1ca87408a32fce11a475396ab00b317f6ca47c6c90a41b4afddb758",
+        "rawIndex": 1,
+        "sourceJob": "aria-movement",
+        "nativeBBox": [
+          249,
+          7,
+          179,
+          211
+        ],
+        "nominalOrigin": [
+          222,
+          0
+        ],
+        "bodyEdge": false,
+        "component": 2,
+        "componentArea": 14628
+      },
+      {
+        "index": 2,
+        "rect": [
+          778,
+          0,
+          199,
+          224
+        ],
+        "bounds": [
+          12,
+          11,
+          188,
+          213
+        ],
+        "translation": [
+          252,
+          2
+        ],
+        "rawSha256": "149c351fc1ca87408a32fce11a475396ab00b317f6ca47c6c90a41b4afddb758",
+        "rawIndex": 2,
+        "sourceJob": "aria-movement",
+        "nativeBBox": [
+          476,
+          8,
+          179,
+          204
+        ],
+        "nominalOrigin": [
+          444,
+          0
+        ],
+        "bodyEdge": false,
+        "component": 3,
+        "componentArea": 14249
+      },
+      {
+        "index": 3,
+        "rect": [
+          1167,
+          0,
+          197,
+          230
+        ],
+        "bounds": [
+          14,
+          10,
+          186,
+          219
+        ],
+        "translation": [
+          395,
+          0
+        ],
+        "rawSha256": "149c351fc1ca87408a32fce11a475396ab00b317f6ca47c6c90a41b4afddb758",
+        "rawIndex": 3,
+        "sourceJob": "aria-movement",
+        "nativeBBox": [
+          692,
+          10,
+          177,
+          210
+        ],
+        "nominalOrigin": [
+          665,
+          0
+        ],
+        "bodyEdge": false,
+        "component": 4,
+        "componentArea": 14115
+      },
+      {
+        "index": 4,
+        "rect": [
+          0,
+          495,
+          202,
+          230
+        ],
+        "bounds": [
+          13,
+          11,
+          192,
+          219
+        ],
+        "translation": [
+          -15,
+          276
+        ],
+        "rawSha256": "149c351fc1ca87408a32fce11a475396ab00b317f6ca47c6c90a41b4afddb758",
+        "rawIndex": 4,
+        "sourceJob": "aria-movement",
+        "nativeBBox": [
+          25,
+          229,
+          182,
+          210
+        ],
+        "nominalOrigin": [
+          0,
+          222
+        ],
+        "bodyEdge": false,
+        "component": 16,
+        "componentArea": 14064
+      },
+      {
+        "index": 5,
+        "rect": [
+          389,
+          495,
+          198,
+          229
+        ],
+        "bounds": [
+          13,
+          11,
+          187,
+          218
+        ],
+        "translation": [
+          118,
+          275
+        ],
+        "rawSha256": "149c351fc1ca87408a32fce11a475396ab00b317f6ca47c6c90a41b4afddb758",
+        "rawIndex": 5,
+        "sourceJob": "aria-movement",
+        "nativeBBox": [
+          251,
+          230,
+          178,
+          209
+        ],
+        "nominalOrigin": [
+          222,
+          222
+        ],
+        "bodyEdge": false,
+        "component": 17,
+        "componentArea": 13462
+      },
+      {
+        "index": 6,
+        "rect": [
+          778,
+          495,
+          199,
+          227
+        ],
+        "bounds": [
+          14,
+          11,
+          189,
+          216
+        ],
+        "translation": [
+          255,
+          274
+        ],
+        "rawSha256": "149c351fc1ca87408a32fce11a475396ab00b317f6ca47c6c90a41b4afddb758",
+        "rawIndex": 6,
+        "sourceJob": "aria-movement",
+        "nativeBBox": [
+          473,
+          231,
+          179,
+          207
+        ],
+        "nominalOrigin": [
+          444,
+          222
+        ],
+        "bodyEdge": false,
+        "component": 18,
+        "componentArea": 13326
+      },
+      {
+        "index": 7,
+        "rect": [
+          1167,
+          495,
+          201,
+          229
+        ],
+        "bounds": [
+          14,
+          10,
+          190,
+          218
+        ],
+        "translation": [
+          397,
+          275
+        ],
+        "rawSha256": "149c351fc1ca87408a32fce11a475396ab00b317f6ca47c6c90a41b4afddb758",
+        "rawIndex": 7,
+        "sourceJob": "aria-movement",
+        "nativeBBox": [
+          690,
+          230,
+          181,
+          209
+        ],
+        "nominalOrigin": [
+          665,
+          222
+        ],
+        "bodyEdge": false,
+        "component": 19,
+        "componentArea": 14189
+      },
+      {
+        "index": 8,
+        "rect": [
+          0,
+          990,
+          312,
+          495
+        ],
+        "bounds": [
+          11,
+          12,
+          298,
+          483
+        ],
+        "translation": [
+          -54,
+          991
+        ],
+        "rawSha256": "ad3df3646e517a081093692c5db61b5bece49b90a7b8533e37b9ad688bdf3b32",
+        "rawIndex": 0,
+        "sourceJob": "aria-reaction",
+        "nativeBBox": [
+          64,
+          9,
+          292,
+          475
+        ],
+        "nominalOrigin": [
+          0,
+          0
+        ],
+        "bodyEdge": false,
+        "component": 1,
+        "componentArea": 67816
+      },
+      {
+        "index": 9,
+        "rect": [
+          389,
+          990,
+          315,
+          495
+        ],
+        "bounds": [
+          12,
+          13,
+          302,
+          482
+        ],
+        "translation": [
+          -75,
+          991
+        ],
+        "rawSha256": "ad3df3646e517a081093692c5db61b5bece49b90a7b8533e37b9ad688bdf3b32",
+        "rawIndex": 1,
+        "sourceJob": "aria-reaction",
+        "nativeBBox": [
+          444,
+          9,
+          295,
+          475
+        ],
+        "nominalOrigin": [
+          384,
+          0
+        ],
+        "bodyEdge": false,
+        "component": 3,
+        "componentArea": 66917
+      },
+      {
+        "index": 10,
+        "rect": [
+          778,
+          990,
+          312,
+          492
+        ],
+        "bounds": [
+          11,
+          11,
+          300,
+          481
+        ],
+        "translation": [
+          -103,
+          989
+        ],
+        "rawSha256": "ad3df3646e517a081093692c5db61b5bece49b90a7b8533e37b9ad688bdf3b32",
+        "rawIndex": 2,
+        "sourceJob": "aria-reaction",
+        "nativeBBox": [
+          831,
+          11,
+          292,
+          472
+        ],
+        "nominalOrigin": [
+          768,
+          0
+        ],
+        "bodyEdge": false,
+        "component": 4,
+        "componentArea": 66868
+      },
+      {
+        "index": 11,
+        "rect": [
+          1167,
+          990,
+          307,
+          491
+        ],
+        "bounds": [
+          10,
+          11,
+          294,
+          480
+        ],
+        "translation": [
+          -133,
+          989
+        ],
+        "rawSha256": "ad3df3646e517a081093692c5db61b5bece49b90a7b8533e37b9ad688bdf3b32",
+        "rawIndex": 3,
+        "sourceJob": "aria-reaction",
+        "nativeBBox": [
+          1220,
+          11,
+          287,
+          471
+        ],
+        "nominalOrigin": [
+          1152,
+          0
+        ],
+        "bodyEdge": false,
+        "component": 2,
+        "componentArea": 65638
+      },
+      {
+        "index": 12,
+        "rect": [
+          0,
+          1485,
+          300,
+          477
+        ],
+        "bounds": [
+          12,
+          12,
+          288,
+          466
+        ],
+        "translation": [
+          -52,
+          967
+        ],
+        "rawSha256": "ad3df3646e517a081093692c5db61b5bece49b90a7b8533e37b9ad688bdf3b32",
+        "rawIndex": 4,
+        "sourceJob": "aria-reaction",
+        "nativeBBox": [
+          62,
+          528,
+          280,
+          457
+        ],
+        "nominalOrigin": [
+          0,
+          512
+        ],
+        "bodyEdge": false,
+        "component": 14,
+        "componentArea": 67169
+      },
+      {
+        "index": 13,
+        "rect": [
+          389,
+          1485,
+          301,
+          466
+        ],
+        "bounds": [
+          13,
+          12,
+          290,
+          454
+        ],
+        "translation": [
+          -49,
+          957
+        ],
+        "rawSha256": "ad3df3646e517a081093692c5db61b5bece49b90a7b8533e37b9ad688bdf3b32",
+        "rawIndex": 5,
+        "sourceJob": "aria-reaction",
+        "nativeBBox": [
+          418,
+          538,
+          281,
+          446
+        ],
+        "nominalOrigin": [
+          384,
+          512
+        ],
+        "bodyEdge": false,
+        "component": 15,
+        "componentArea": 72472
+      },
+      {
+        "index": 14,
+        "rect": [
+          778,
+          1485,
+          335,
+          431
+        ],
+        "bounds": [
+          11,
+          13,
+          323,
+          420
+        ],
+        "translation": [
+          -78,
+          927
+        ],
+        "rawSha256": "ad3df3646e517a081093692c5db61b5bece49b90a7b8533e37b9ad688bdf3b32",
+        "rawIndex": 6,
+        "sourceJob": "aria-reaction",
+        "nativeBBox": [
+          806,
+          568,
+          315,
+          411
+        ],
+        "nominalOrigin": [
+          768,
+          512
+        ],
+        "bodyEdge": false,
+        "component": 16,
+        "componentArea": 64989
+      },
+      {
+        "index": 15,
+        "rect": [
+          1167,
+          1485,
+          346,
+          321
+        ],
+        "bounds": [
+          15,
+          11,
+          331,
+          310
+        ],
+        "translation": [
+          -83,
+          835
+        ],
+        "rawSha256": "ad3df3646e517a081093692c5db61b5bece49b90a7b8533e37b9ad688bdf3b32",
+        "rawIndex": 7,
+        "sourceJob": "aria-reaction",
+        "nativeBBox": [
+          1170,
+          660,
+          326,
+          301
+        ],
+        "nominalOrigin": [
+          1152,
+          512
+        ],
+        "bodyEdge": false,
+        "component": 21,
+        "componentArea": 50269
+      },
+      {
+        "index": 16,
+        "rect": [
+          0,
+          1980,
+          317,
+          368
+        ],
+        "bounds": [
+          11,
+          10,
+          307,
+          357
+        ],
+        "translation": [
+          -31,
+          1885
+        ],
+        "rawSha256": "151c39944d52cb64fcbb056065fa9274fa64d94a132780be5c16ce4a1bf9d979",
+        "rawIndex": 0,
+        "sourceJob": "aria-movement-jump",
+        "nativeBBox": [
+          41,
+          105,
+          297,
+          348
+        ],
+        "nominalOrigin": [
+          0,
+          0
+        ],
+        "bodyEdge": false,
+        "component": 5,
+        "componentArea": 51634
+      },
+      {
+        "index": 17,
+        "rect": [
+          389,
+          1980,
+          316,
+          430
+        ],
+        "bounds": [
+          10,
+          11,
+          305,
+          420
+        ],
+        "translation": [
+          -24,
+          1948
+        ],
+        "rawSha256": "151c39944d52cb64fcbb056065fa9274fa64d94a132780be5c16ce4a1bf9d979",
+        "rawIndex": 1,
+        "sourceJob": "aria-movement-jump",
+        "nativeBBox": [
+          393,
+          42,
+          296,
+          410
+        ],
+        "nominalOrigin": [
+          362,
+          0
+        ],
+        "bodyEdge": false,
+        "component": 2,
+        "componentArea": 56061
+      },
+      {
+        "index": 18,
+        "rect": [
+          778,
+          1980,
+          312,
+          412
+        ],
+        "bounds": [
+          11,
+          12,
+          302,
+          401
+        ],
+        "translation": [
+          -25,
+          1969
+        ],
+        "rawSha256": "151c39944d52cb64fcbb056065fa9274fa64d94a132780be5c16ce4a1bf9d979",
+        "rawIndex": 2,
+        "sourceJob": "aria-movement-jump",
+        "nativeBBox": [
+          753,
+          21,
+          292,
+          392
+        ],
+        "nominalOrigin": [
+          724,
+          0
+        ],
+        "bodyEdge": false,
+        "component": 1,
+        "componentArea": 53275
+      },
+      {
+        "index": 19,
+        "rect": [
+          1167,
+          1980,
+          316,
+          326
+        ],
+        "bounds": [
+          11,
+          11,
+          306,
+          315
+        ],
+        "translation": [
+          1046,
+          1497
+        ],
+        "rawSha256": "151c39944d52cb64fcbb056065fa9274fa64d94a132780be5c16ce4a1bf9d979",
+        "rawIndex": 3,
+        "sourceJob": "aria-movement-jump",
+        "nativeBBox": [
+          41,
+          493,
+          296,
+          306
+        ],
+        "nominalOrigin": [
+          0,
+          483
+        ],
+        "bodyEdge": false,
+        "component": 9,
+        "componentArea": 42555
+      },
+      {
+        "index": 20,
+        "rect": [
+          0,
+          2475,
+          330,
+          409
+        ],
+        "bounds": [
+          12,
+          11,
+          319,
+          398
+        ],
+        "translation": [
+          -370,
+          1993
+        ],
+        "rawSha256": "151c39944d52cb64fcbb056065fa9274fa64d94a132780be5c16ce4a1bf9d979",
+        "rawIndex": 4,
+        "sourceJob": "aria-movement-jump",
+        "nativeBBox": [
+          380,
+          492,
+          310,
+          389
+        ],
+        "nominalOrigin": [
+          362,
+          483
+        ],
+        "bodyEdge": false,
+        "component": 8,
+        "componentArea": 51236
+      },
+      {
+        "index": 21,
+        "rect": [
+          389,
+          2475,
+          324,
+          453
+        ],
+        "bounds": [
+          10,
+          10,
+          314,
+          443
+        ],
+        "translation": [
+          -362,
+          1998
+        ],
+        "rawSha256": "151c39944d52cb64fcbb056065fa9274fa64d94a132780be5c16ce4a1bf9d979",
+        "rawIndex": 5,
+        "sourceJob": "aria-movement-jump",
+        "nativeBBox": [
+          731,
+          487,
+          304,
+          433
+        ],
+        "nominalOrigin": [
+          724,
+          483
+        ],
+        "bodyEdge": false,
+        "component": 7,
+        "componentArea": 57018
+      },
+      {
+        "index": 22,
+        "rect": [
+          778,
+          2475,
+          327,
+          429
+        ],
+        "bounds": [
+          10,
+          10,
+          316,
+          419
+        ],
+        "translation": [
+          709,
+          1503
+        ],
+        "rawSha256": "151c39944d52cb64fcbb056065fa9274fa64d94a132780be5c16ce4a1bf9d979",
+        "rawIndex": 6,
+        "sourceJob": "aria-movement-jump",
+        "nativeBBox": [
+          19,
+          982,
+          307,
+          409
+        ],
+        "nominalOrigin": [
+          0,
+          965
+        ],
+        "bodyEdge": false,
+        "component": 17,
+        "componentArea": 58863
+      },
+      {
+        "index": 23,
+        "rect": [
+          1167,
+          2475,
+          319,
+          453
+        ],
+        "bounds": [
+          11,
+          11,
+          308,
+          443
+        ],
+        "translation": [
+          716,
+          1517
+        ],
+        "rawSha256": "151c39944d52cb64fcbb056065fa9274fa64d94a132780be5c16ce4a1bf9d979",
+        "rawIndex": 7,
+        "sourceJob": "aria-movement-jump",
+        "nativeBBox": [
+          371,
+          968,
+          299,
+          433
+        ],
+        "nominalOrigin": [
+          362,
+          965
+        ],
+        "bodyEdge": false,
+        "component": 16,
+        "componentArea": 63078
+      },
+      {
+        "index": 24,
+        "rect": [
+          0,
+          2970,
+          348,
+          353
+        ],
+        "bounds": [
+          10,
+          12,
+          338,
+          343
+        ],
+        "translation": [
+          -5,
+          -112
+        ],
+        "rawSha256": "9bf74dc3594edab2b002de4783b3327b930102a4987e214829d28d1957270faa",
+        "rawIndex": 0,
+        "sourceJob": "qa-aria-dash-v290",
+        "nativeBBox": [
+          15,
+          122,
+          328,
+          333
+        ],
+        "nominalOrigin": [
+          0,
+          0
+        ],
+        "bodyEdge": false,
+        "component": 4,
+        "componentArea": 51874
+      },
+      {
+        "index": 25,
+        "rect": [
+          389,
+          2970,
+          347,
+          379
+        ],
+        "bounds": [
+          11,
+          11,
+          336,
+          369
+        ],
+        "translation": [
+          58,
+          -85
+        ],
+        "rawSha256": "9bf74dc3594edab2b002de4783b3327b930102a4987e214829d28d1957270faa",
+        "rawIndex": 1,
+        "sourceJob": "qa-aria-dash-v290",
+        "nativeBBox": [
+          341,
+          95,
+          327,
+          359
+        ],
+        "nominalOrigin": [
+          341,
+          0
+        ],
+        "bodyEdge": false,
+        "component": 3,
+        "componentArea": 50093
+      },
+      {
+        "index": 26,
+        "rect": [
+          778,
+          2970,
+          347,
+          403
+        ],
+        "bounds": [
+          10,
+          12,
+          336,
+          393
+        ],
+        "translation": [
+          115,
+          -61
+        ],
+        "rawSha256": "9bf74dc3594edab2b002de4783b3327b930102a4987e214829d28d1957270faa",
+        "rawIndex": 2,
+        "sourceJob": "qa-aria-dash-v290",
+        "nativeBBox": [
+          673,
+          71,
+          327,
+          383
+        ],
+        "nominalOrigin": [
+          683,
+          0
+        ],
+        "bodyEdge": false,
+        "component": 1,
+        "componentArea": 50414
+      },
+      {
+        "index": 27,
+        "rect": [
+          1167,
+          2970,
+          351,
+          402
+        ],
+        "bounds": [
+          10,
+          10,
+          341,
+          392
+        ],
+        "translation": [
+          -2,
+          -45
+        ],
+        "rawSha256": "9bf74dc3594edab2b002de4783b3327b930102a4987e214829d28d1957270faa",
+        "rawIndex": 3,
+        "sourceJob": "qa-aria-dash-v290",
+        "nativeBBox": [
+          12,
+          559,
+          331,
+          382
+        ],
+        "nominalOrigin": [
+          0,
+          512
+        ],
+        "bodyEdge": false,
+        "component": 14,
+        "componentArea": 50353
+      },
+      {
+        "index": 28,
+        "rect": [
+          0,
+          3465,
+          389,
+          392
+        ],
+        "bounds": [
+          10,
+          11,
+          378,
+          382
+        ],
+        "translation": [
+          67,
+          -56
+        ],
+        "rawSha256": "9bf74dc3594edab2b002de4783b3327b930102a4987e214829d28d1957270faa",
+        "rawIndex": 4,
+        "sourceJob": "qa-aria-dash-v290",
+        "nativeBBox": [
+          332,
+          570,
+          369,
+          372
+        ],
+        "nominalOrigin": [
+          341,
+          512
+        ],
+        "bodyEdge": false,
+        "component": 15,
+        "componentArea": 56828
+      },
+      {
+        "index": 29,
+        "rect": [
+          389,
+          3465,
+          358,
+          413
+        ],
+        "bounds": [
+          12,
+          10,
+          348,
+          403
+        ],
+        "translation": [
+          120,
+          -35
+        ],
+        "rawSha256": "9bf74dc3594edab2b002de4783b3327b930102a4987e214829d28d1957270faa",
+        "rawIndex": 5,
+        "sourceJob": "qa-aria-dash-v290",
+        "nativeBBox": [
+          668,
+          549,
+          338,
+          393
+        ],
+        "nominalOrigin": [
+          683,
+          512
+        ],
+        "bodyEdge": false,
+        "component": 13,
+        "componentArea": 59005
+      },
+      {
+        "index": 30,
+        "rect": [
+          778,
+          3465,
+          329,
+          482
+        ],
+        "bounds": [
+          10,
+          11,
+          319,
+          472
+        ],
+        "translation": [
+          -11,
+          -35
+        ],
+        "rawSha256": "9bf74dc3594edab2b002de4783b3327b930102a4987e214829d28d1957270faa",
+        "rawIndex": 6,
+        "sourceJob": "qa-aria-dash-v290",
+        "nativeBBox": [
+          21,
+          1053,
+          309,
+          462
+        ],
+        "nominalOrigin": [
+          0,
+          1024
+        ],
+        "bodyEdge": false,
+        "component": 26,
+        "componentArea": 62799
+      },
+      {
+        "index": 31,
+        "rect": [
+          1167,
+          3465,
+          325,
+          490
+        ],
+        "bounds": [
+          10,
+          12,
+          315,
+          479
+        ],
+        "translation": [
+          61,
+          -27
+        ],
+        "rawSha256": "9bf74dc3594edab2b002de4783b3327b930102a4987e214829d28d1957270faa",
+        "rawIndex": 7,
+        "sourceJob": "qa-aria-dash-v290",
+        "nativeBBox": [
+          338,
+          1045,
+          305,
+          470
+        ],
+        "nominalOrigin": [
+          341,
+          1024
+        ],
+        "bodyEdge": false,
+        "component": 25,
+        "componentArea": 69404
+      }
+    ]
+  },
+  "scope": "Only4active dash poses changed; all64other active poses exact pixel crops/root/fixed units. New source reviewed only for native boot support. Head and actualmotion acceptance pending."
+}

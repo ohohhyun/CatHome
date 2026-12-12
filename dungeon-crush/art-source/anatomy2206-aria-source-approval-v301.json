@@ -1,0 +1,1465 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-12T07:55:51.338104+00:00",
+  "approvedSelectedAriaSourceParts": true,
+  "productionIntegrated": true,
+  "releaseApproved": false,
+  "scope": "Only basicAria68 gameplay source poses and their independent upright source units are accepted. Actual original figures, fixed-physical head pairs, native boots/weapon support and continuous input reviewed. Shared bounded cache improvement is separately tested. Other33 whole-look source quality, selection art, full final suite/native/hardware/release remain unapproved.",
+  "heightCm": 160,
+  "sourceBindings": [
+    {
+      "id": "aria-locomotion",
+      "file": "art/locomotion2203/aria.webp",
+      "width": 3036,
+      "height": 3140,
+      "columns": 4,
+      "rows": 4,
+      "frames": 16,
+      "cells": [
+        [
+          0,
+          0,
+          290,
+          473
+        ],
+        [
+          759,
+          0,
+          271,
+          470
+        ],
+        [
+          1518,
+          0,
+          272,
+          470
+        ],
+        [
+          2277,
+          0,
+          273,
+          468
+        ],
+        [
+          0,
+          785,
+          308,
+          467
+        ],
+        [
+          759,
+          785,
+          293,
+          468
+        ],
+        [
+          1518,
+          785,
+          272,
+          469
+        ],
+        [
+          2277,
+          785,
+          266,
+          469
+        ],
+        [
+          0,
+          1570,
+          332,
+          462
+        ],
+        [
+          759,
+          1570,
+          287,
+          459
+        ],
+        [
+          1518,
+          1570,
+          300,
+          407
+        ],
+        [
+          2277,
+          1570,
+          295,
+          416
+        ],
+        [
+          0,
+          2355,
+          759,
+          785
+        ],
+        [
+          759,
+          2355,
+          303,
+          445
+        ],
+        [
+          1518,
+          2355,
+          300,
+          438
+        ],
+        [
+          2277,
+          2355,
+          309,
+          467
+        ]
+      ],
+      "sha256": "348fe6f1d5ee960909e8faf98b1d715bcd0807e123f96d2517fd39091a37eaef",
+      "originalFile": "art-source/anatomy2206/aria-locomotion.png",
+      "originalOutput": "aria-locomotion.png",
+      "originalSha256": "52334cc442f5730f7059370f73159573dbafd697b05c405809fe458f48608fd2",
+      "tool": "OpenAI image_gen",
+      "opaqueRgbPSNR": 99,
+      "encoding": "lossless WebP; exact approved authoring RGBA",
+      "packaged": true,
+      "rawGeneratorSources": [
+        {
+          "file": "exec-cd482a55-9722-40bb-8e57-23920545c10f.png",
+          "sha256": "40fde4fc3e2aefdf14def839d45536109a0916de67fe6ca2d0262c206e61e899",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-6a7ab272-02e6-4a86-a2a3-3fef44a79e6b.png",
+          "sha256": "b0d8f0fd72bc1b31118b00910c0ed58d713a3b46ab29649a6e4984e65a94d2ce",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-1bb8f643-1e86-41e9-8650-99956d023e22.png",
+          "sha256": "89feb40424a130d6497daa5b9717cea48a790b5dce16e3cff3c73897c6ae796e",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      ]
+    },
+    {
+      "id": "aria-movement",
+      "file": "art/anatomy2206/aria-movement.webp",
+      "width": 1556,
+      "height": 3960,
+      "columns": 4,
+      "rows": 8,
+      "frames": 32,
+      "cells": [
+        [
+          0,
+          0,
+          206,
+          233
+        ],
+        [
+          389,
+          0,
+          199,
+          231
+        ],
+        [
+          778,
+          0,
+          199,
+          224
+        ],
+        [
+          1167,
+          0,
+          197,
+          230
+        ],
+        [
+          0,
+          495,
+          202,
+          230
+        ],
+        [
+          389,
+          495,
+          198,
+          229
+        ],
+        [
+          778,
+          495,
+          199,
+          227
+        ],
+        [
+          1167,
+          495,
+          201,
+          229
+        ],
+        [
+          0,
+          990,
+          312,
+          495
+        ],
+        [
+          389,
+          990,
+          315,
+          495
+        ],
+        [
+          778,
+          990,
+          312,
+          492
+        ],
+        [
+          1167,
+          990,
+          307,
+          491
+        ],
+        [
+          0,
+          1485,
+          300,
+          477
+        ],
+        [
+          389,
+          1485,
+          301,
+          466
+        ],
+        [
+          778,
+          1485,
+          335,
+          431
+        ],
+        [
+          1167,
+          1485,
+          346,
+          321
+        ],
+        [
+          0,
+          1980,
+          317,
+          368
+        ],
+        [
+          389,
+          1980,
+          316,
+          430
+        ],
+        [
+          778,
+          1980,
+          312,
+          412
+        ],
+        [
+          1167,
+          1980,
+          316,
+          326
+        ],
+        [
+          0,
+          2475,
+          330,
+          409
+        ],
+        [
+          389,
+          2475,
+          324,
+          453
+        ],
+        [
+          778,
+          2475,
+          327,
+          429
+        ],
+        [
+          1167,
+          2475,
+          319,
+          453
+        ],
+        [
+          0,
+          2970,
+          348,
+          353
+        ],
+        [
+          389,
+          2970,
+          347,
+          379
+        ],
+        [
+          778,
+          2970,
+          347,
+          403
+        ],
+        [
+          1167,
+          2970,
+          351,
+          402
+        ],
+        [
+          0,
+          3465,
+          389,
+          392
+        ],
+        [
+          389,
+          3465,
+          358,
+          413
+        ],
+        [
+          778,
+          3465,
+          329,
+          482
+        ],
+        [
+          1167,
+          3465,
+          325,
+          490
+        ]
+      ],
+      "sha256": "a849942389cacc7d4b724e4f8126f496c1c9e5c78dce9a8c963adeb5dcd615fc",
+      "originalFile": "art-source/anatomy2206/aria-movement.png",
+      "originalOutput": "aria-movement.png",
+      "originalSha256": "9268e8ba2e3144e2e1623aaec3a74de71fde286d1d6fa80df6e5345307c10349",
+      "tool": "OpenAI image_gen",
+      "opaqueRgbPSNR": 99,
+      "encoding": "lossless WebP; exact approved authoring RGBA",
+      "packaged": true,
+      "rawGeneratorSources": [
+        {
+          "file": "exec-068832a7-153a-487f-b9f2-c33ef3628e6e.png",
+          "sha256": "149c351fc1ca87408a32fce11a475396ab00b317f6ca47c6c90a41b4afddb758",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "legacy-alpha-85-230"
+        },
+        {
+          "file": "exec-b14b82ca-9173-4003-878c-263a707124ab.png",
+          "sha256": "ad3df3646e517a081093692c5db61b5bece49b90a7b8533e37b9ad688bdf3b32",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-dc3bcb78-2c02-458d-9faa-8bc9068ada3e.png",
+          "sha256": "151c39944d52cb64fcbb056065fa9274fa64d94a132780be5c16ce4a1bf9d979",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-2f78d03b-c664-4766-9b39-e2b5f6914d12.png",
+          "sha256": "9bf74dc3594edab2b002de4783b3327b930102a4987e214829d28d1957270faa",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      ]
+    },
+    {
+      "id": "aria-combat",
+      "file": "art/anatomy2206/aria-combat.webp",
+      "width": 1656,
+      "height": 3944,
+      "columns": 4,
+      "rows": 8,
+      "frames": 32,
+      "cells": [
+        [
+          0,
+          0,
+          260,
+          455
+        ],
+        [
+          414,
+          0,
+          294,
+          447
+        ],
+        [
+          828,
+          0,
+          344,
+          439
+        ],
+        [
+          1242,
+          0,
+          404,
+          419
+        ],
+        [
+          0,
+          493,
+          411,
+          410
+        ],
+        [
+          414,
+          493,
+          355,
+          415
+        ],
+        [
+          828,
+          493,
+          294,
+          444
+        ],
+        [
+          1242,
+          493,
+          265,
+          457
+        ],
+        [
+          0,
+          986,
+          241,
+          440
+        ],
+        [
+          414,
+          986,
+          274,
+          432
+        ],
+        [
+          828,
+          986,
+          260,
+          471
+        ],
+        [
+          1242,
+          986,
+          278,
+          459
+        ],
+        [
+          0,
+          1479,
+          311,
+          471
+        ],
+        [
+          414,
+          1479,
+          368,
+          404
+        ],
+        [
+          828,
+          1479,
+          317,
+          424
+        ],
+        [
+          1242,
+          1479,
+          244,
+          441
+        ],
+        [
+          0,
+          1972,
+          258,
+          482
+        ],
+        [
+          414,
+          1972,
+          292,
+          477
+        ],
+        [
+          828,
+          1972,
+          330,
+          460
+        ],
+        [
+          1242,
+          1972,
+          414,
+          422
+        ],
+        [
+          0,
+          2465,
+          365,
+          439
+        ],
+        [
+          414,
+          2465,
+          323,
+          472
+        ],
+        [
+          828,
+          2465,
+          295,
+          488
+        ],
+        [
+          1242,
+          2465,
+          260,
+          493
+        ],
+        [
+          0,
+          2958,
+          290,
+          492
+        ],
+        [
+          414,
+          2958,
+          302,
+          476
+        ],
+        [
+          828,
+          2958,
+          340,
+          451
+        ],
+        [
+          1242,
+          2958,
+          360,
+          427
+        ],
+        [
+          0,
+          3451,
+          335,
+          435
+        ],
+        [
+          414,
+          3451,
+          313,
+          462
+        ],
+        [
+          828,
+          3451,
+          299,
+          481
+        ],
+        [
+          1242,
+          3451,
+          292,
+          492
+        ]
+      ],
+      "sha256": "09c429c6b580d2768aee1593d7ab3383159df70ddc8e75b408f08830fdd14d51",
+      "originalFile": "art-source/anatomy2206/aria-combat.png",
+      "originalOutput": "aria-combat.png",
+      "originalSha256": "423d82450e2f2370346c42ca17a92ae08ad3c2bf1159c5a5e87ad7db6b4b919d",
+      "tool": "OpenAI image_gen",
+      "opaqueRgbPSNR": 99,
+      "encoding": "lossless WebP; exact approved authoring RGBA",
+      "packaged": true,
+      "rawGeneratorSources": [
+        {
+          "file": "exec-8ff61235-ab0a-4b33-bd04-d11fcdd01002.png",
+          "sha256": "52c85d3436417e94c550eac2f4fd2b7e42797012ad5b3e6de765504768b9c876",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-c3918734-6d2b-4ce8-bd81-83c911be8d34.png",
+          "sha256": "1fb2539cdefe22fcf7dac0a9c50a31d624489228bb75ec5488ae682dcfd3d462",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-53c5cd10-9715-4065-99a7-4bbdd74eda45.png",
+          "sha256": "c7058fa25d04fe68cc616617a294e669ebd72f51525eb38606c3f4a5932eb1ad",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        },
+        {
+          "file": "exec-a27eac9d-8a36-4d4a-a44c-0cd5b45160c6.png",
+          "sha256": "2e4beffb7e9d57b1bd88b5b403d5a30af71b5a7712f5a083d352fb935424dd8a",
+          "uniformResolutionScale": 1,
+          "mattePolicy": "color-aware-v2"
+        }
+      ]
+    }
+  ],
+  "clipCalibration": [
+    {
+      "bank": "walk",
+      "rawSha256": "40fde4fc3e2aefdf14def839d45536109a0916de67fe6ca2d0262c206e61e899",
+      "originalReference": 478.725421,
+      "reference": 478.725421,
+      "factor": 1.0,
+      "retainedPhysicalReference": false,
+      "densityPolicy": "reviewed-standing-source-reference",
+      "sourceUniformResolutionScale": 1,
+      "facePixelScaleDiagnostic": null,
+      "standingPhysicalHeight": false,
+      "samples": 0,
+      "medianCorrelation": null,
+      "requiresVisualReview": true,
+      "method": "Physical source density is independent of appearance matching; no facial fitting or per-frame size changes."
+    },
+    {
+      "bank": "run",
+      "rawSha256": "b0d8f0fd72bc1b31118b00910c0ed58d713a3b46ab29649a6e4984e65a94d2ce",
+      "originalReference": 511.842868,
+      "reference": 511.842868,
+      "factor": 1.0,
+      "retainedPhysicalReference": false,
+      "densityPolicy": "reviewed-standing-source-reference",
+      "sourceUniformResolutionScale": 1,
+      "facePixelScaleDiagnostic": null,
+      "standingPhysicalHeight": false,
+      "samples": 0,
+      "medianCorrelation": null,
+      "requiresVisualReview": true,
+      "method": "Physical source density is independent of appearance matching; no facial fitting or per-frame size changes."
+    },
+    {
+      "bank": "run",
+      "rawSha256": "89feb40424a130d6497daa5b9717cea48a790b5dce16e3cff3c73897c6ae796e",
+      "originalReference": 891.597078,
+      "reference": 891.597078,
+      "factor": 1.0,
+      "retainedPhysicalReference": false,
+      "densityPolicy": "reviewed-standing-source-reference",
+      "sourceUniformResolutionScale": 1,
+      "facePixelScaleDiagnostic": null,
+      "standingPhysicalHeight": false,
+      "samples": 0,
+      "medianCorrelation": null,
+      "requiresVisualReview": true,
+      "method": "Physical source density is independent of appearance matching; no facial fitting or per-frame size changes."
+    },
+    {
+      "bank": "reaction",
+      "rawSha256": "ad3df3646e517a081093692c5db61b5bece49b90a7b8533e37b9ad688bdf3b32",
+      "originalReference": 498.339679,
+      "reference": 499.363955,
+      "factor": 1.0020553771717624,
+      "retainedPhysicalReference": false,
+      "densityPolicy": "upright-neutral-eye-to-boot",
+      "sourceUniformResolutionScale": 1,
+      "facePixelScaleDiagnostic": null,
+      "standingPhysicalHeight": false,
+      "samples": 0,
+      "medianCorrelation": null,
+      "requiresVisualReview": true,
+      "method": "Physical source density is independent of appearance matching; no facial fitting or per-frame size changes."
+    },
+    {
+      "bank": "jump",
+      "rawSha256": "151c39944d52cb64fcbb056065fa9274fa64d94a132780be5c16ce4a1bf9d979",
+      "originalReference": 494.011316,
+      "reference": 494.011316,
+      "factor": 1.0,
+      "retainedPhysicalReference": false,
+      "densityPolicy": "reviewed-standing-source-reference",
+      "sourceUniformResolutionScale": 1,
+      "facePixelScaleDiagnostic": null,
+      "standingPhysicalHeight": false,
+      "samples": 0,
+      "medianCorrelation": null,
+      "requiresVisualReview": true,
+      "method": "Physical source density is independent of appearance matching; no facial fitting or per-frame size changes."
+    },
+    {
+      "bank": "combo0",
+      "rawSha256": "52c85d3436417e94c550eac2f4fd2b7e42797012ad5b3e6de765504768b9c876",
+      "originalReference": 461.696778,
+      "reference": 461.696778,
+      "factor": 1.0,
+      "retainedPhysicalReference": false,
+      "densityPolicy": "upright-source-guard-eye-to-boot",
+      "sourceUniformResolutionScale": 1,
+      "facePixelScaleDiagnostic": null,
+      "standingPhysicalHeight": true,
+      "samples": 0,
+      "medianCorrelation": null,
+      "requiresVisualReview": true,
+      "method": "Physical source density is independent of appearance matching; no facial fitting or per-frame size changes."
+    },
+    {
+      "bank": "combo1",
+      "rawSha256": "1fb2539cdefe22fcf7dac0a9c50a31d624489228bb75ec5488ae682dcfd3d462",
+      "originalReference": 445.613245,
+      "reference": 445.613245,
+      "factor": 1.0,
+      "retainedPhysicalReference": false,
+      "densityPolicy": "upright-source-guard-eye-to-boot",
+      "sourceUniformResolutionScale": 1,
+      "facePixelScaleDiagnostic": null,
+      "standingPhysicalHeight": true,
+      "samples": 0,
+      "medianCorrelation": null,
+      "requiresVisualReview": true,
+      "method": "Physical source density is independent of appearance matching; no facial fitting or per-frame size changes."
+    },
+    {
+      "bank": "combo2",
+      "rawSha256": "c7058fa25d04fe68cc616617a294e669ebd72f51525eb38606c3f4a5932eb1ad",
+      "originalReference": 484.671559,
+      "reference": 484.671559,
+      "factor": 1.0,
+      "retainedPhysicalReference": false,
+      "densityPolicy": "upright-source-guard-eye-to-boot",
+      "sourceUniformResolutionScale": 1,
+      "facePixelScaleDiagnostic": null,
+      "standingPhysicalHeight": true,
+      "samples": 0,
+      "medianCorrelation": null,
+      "requiresVisualReview": true,
+      "method": "Physical source density is independent of appearance matching; no facial fitting or per-frame size changes."
+    },
+    {
+      "bank": "cast",
+      "rawSha256": "2e4beffb7e9d57b1bd88b5b403d5a30af71b5a7712f5a083d352fb935424dd8a",
+      "originalReference": 499.142211,
+      "reference": 499.142211,
+      "factor": 1.0,
+      "retainedPhysicalReference": false,
+      "densityPolicy": "upright-source-guard-eye-to-boot",
+      "sourceUniformResolutionScale": 1,
+      "facePixelScaleDiagnostic": null,
+      "standingPhysicalHeight": true,
+      "samples": 0,
+      "medianCorrelation": null,
+      "requiresVisualReview": true,
+      "method": "Physical source density is independent of appearance matching; no facial fitting or per-frame size changes."
+    },
+    {
+      "bank": "dash",
+      "rawSha256": "9bf74dc3594edab2b002de4783b3327b930102a4987e214829d28d1957270faa",
+      "originalReference": 505.271748,
+      "reference": 505.271748,
+      "factor": 1,
+      "retainedPhysicalReference": false,
+      "densityPolicy": "reviewed-standing-source-reference",
+      "sourceUniformResolutionScale": 1,
+      "facePixelScaleDiagnostic": null,
+      "standingPhysicalHeight": false,
+      "samples": 0,
+      "medianCorrelation": null,
+      "requiresVisualReview": true
+    }
+  ],
+  "manualHeadDispositions": [
+    {
+      "bank": "run",
+      "frame": 2,
+      "score": 0.7331,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 511.842868,
+      "match": [
+        179,
+        76,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.2422,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "run",
+      "frame": 3,
+      "score": 0.7433,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 511.842868,
+      "match": [
+        179,
+        75,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.7157,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "run",
+      "frame": 4,
+      "score": 0.6673,
+      "scale": 1.025,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 891.597078,
+      "match": [
+        246,
+        76,
+        58,
+        56
+      ],
+      "anchorErrorWorld": 1.5522,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "run",
+      "frame": 5,
+      "score": 0.7346,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 511.842868,
+      "match": [
+        184,
+        75,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.1657,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "run",
+      "frame": 6,
+      "score": 0.7429,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 511.842868,
+      "match": [
+        181,
+        75,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.9769,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "run",
+      "frame": 7,
+      "score": 0.738,
+      "scale": 0.925,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 511.842868,
+      "match": [
+        183,
+        80,
+        53,
+        51
+      ],
+      "anchorErrorWorld": 0.8707,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "reaction",
+      "frame": 6,
+      "score": 0.6721,
+      "scale": 1.025,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 499.363955,
+      "match": [
+        201,
+        84,
+        58,
+        63
+      ],
+      "anchorErrorWorld": 0.5427,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "reaction",
+      "frame": 7,
+      "score": 0.6637,
+      "scale": 1.025,
+      "angle": -45,
+      "estimatedAnchor": false,
+      "reference": 499.363955,
+      "match": [
+        226,
+        106,
+        57,
+        60
+      ],
+      "anchorErrorWorld": 2.7089,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "jump",
+      "frame": 0,
+      "score": 0.6566,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 494.011316,
+      "match": [
+        205,
+        80,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 0.3497,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "jump",
+      "frame": 2,
+      "score": 0.7318,
+      "scale": 0.925,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 494.011316,
+      "match": [
+        190,
+        74,
+        53,
+        51
+      ],
+      "anchorErrorWorld": 0.109,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "jump",
+      "frame": 4,
+      "score": 0.727,
+      "scale": 0.925,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 494.011316,
+      "match": [
+        198,
+        79,
+        53,
+        51
+      ],
+      "anchorErrorWorld": 0.5189,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "jump",
+      "frame": 5,
+      "score": 0.7289,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 494.011316,
+      "match": [
+        194,
+        81,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.6631,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "jump",
+      "frame": 7,
+      "score": 0.6784,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 494.011316,
+      "match": [
+        197,
+        75,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 0.1513,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "dash",
+      "frame": 0,
+      "score": 0.7111,
+      "scale": 0.95,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 505.271748,
+      "match": [
+        214,
+        75,
+        54,
+        58
+      ],
+      "anchorErrorWorld": 1.0689,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "dash",
+      "frame": 1,
+      "score": 0.692,
+      "scale": 0.9,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 505.271748,
+      "match": [
+        212,
+        72,
+        51,
+        55
+      ],
+      "anchorErrorWorld": 1.2409,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "dash",
+      "frame": 2,
+      "score": 0.707,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 505.271748,
+      "match": [
+        172,
+        87,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 0.2939,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "dash",
+      "frame": 3,
+      "score": 0.6833,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 505.271748,
+      "match": [
+        177,
+        78,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 0.7371,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "combo0",
+      "frame": 3,
+      "score": 0.7084,
+      "scale": 0.95,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 461.696778,
+      "match": [
+        200,
+        74,
+        54,
+        58
+      ],
+      "anchorErrorWorld": 1.0851,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "combo0",
+      "frame": 5,
+      "score": 0.717,
+      "scale": 0.975,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 461.696778,
+      "match": [
+        201,
+        75,
+        56,
+        59
+      ],
+      "anchorErrorWorld": 1.2411,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "combo1",
+      "frame": 5,
+      "score": 0.6977,
+      "scale": 0.95,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 445.613245,
+      "match": [
+        208,
+        83,
+        54,
+        58
+      ],
+      "anchorErrorWorld": 1.169,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "combo1",
+      "frame": 6,
+      "score": 0.735,
+      "scale": 0.9,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 445.613245,
+      "match": [
+        180,
+        82,
+        51,
+        50
+      ],
+      "anchorErrorWorld": 0.3515,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "combo2",
+      "frame": 2,
+      "score": 0.7464,
+      "scale": 1.025,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 484.671559,
+      "match": [
+        184,
+        83,
+        58,
+        56
+      ],
+      "anchorErrorWorld": 0.3241,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "combo2",
+      "frame": 3,
+      "score": 0.7155,
+      "scale": 1.025,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 484.671559,
+      "match": [
+        205,
+        77,
+        58,
+        63
+      ],
+      "anchorErrorWorld": 0.8786,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "combo2",
+      "frame": 4,
+      "score": 0.7387,
+      "scale": 1.025,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 484.671559,
+      "match": [
+        195,
+        79,
+        58,
+        63
+      ],
+      "anchorErrorWorld": 1.4743,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "combo2",
+      "frame": 5,
+      "score": 0.7353,
+      "scale": 1.025,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 484.671559,
+      "match": [
+        191,
+        81,
+        58,
+        63
+      ],
+      "anchorErrorWorld": 0.7679,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "cast",
+      "frame": 2,
+      "score": 0.6955,
+      "scale": 0.9,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 499.142211,
+      "match": [
+        191,
+        79,
+        51,
+        50
+      ],
+      "anchorErrorWorld": 0.7456,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    },
+    {
+      "bank": "cast",
+      "frame": 3,
+      "score": 0.7057,
+      "scale": 0.875,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 499.142211,
+      "match": [
+        204,
+        85,
+        50,
+        53
+      ],
+      "anchorErrorWorld": 0.6347,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true,
+      "manualDisposition": "Accepted for the selected source pose after native full figure and fixed physical head comparison. Low-correlation expression/angle/hair uncertainty retained; no replacement numeric score or automatic pass.",
+      "evidence": "manual-head-review-index.json"
+    }
+  ],
+  "sourceReview": {
+    "nativeFigures": 68,
+    "priorCompleteFiguresReviewRetained": true,
+    "currentChangedDash4PlusUnusedGuardsReviewed": true,
+    "authoredRootSemantics": "Source pose anchors are authored registration axes, not hidden internal pelvis measurements. Dash keeps prior raw-canvas X axes under exact relayout; independently reviewed actual boot Y and unused upright8 density.",
+    "strictScopedAnatomy": "v294-scoped-anatomy.log",
+    "originalFailurePreserved": "v287-scoped-anatomy.log",
+    "thresholdsUnchanged": true
+  },
+  "rendering": {
+    "currentExactNativeDraws": 544,
+    "profiles": 4,
+    "directions": 2,
+    "poses": 68,
+    "allNativeCacheTiles": true,
+    "oneBodyUniformPhysicalScaleImmutableActor": true,
+    "evidence": "native-render-544-audit.json",
+    "unclippedDashEvidence": "unclipped-dash-8-audit.json"
+  },
+  "normalInputs": {
+    "actualActionsSamples": 140,
+    "actualCapturedPoses": 45,
+    "allCapturedPosesViewed": true,
+    "walkSamples": 363,
+    "runSamples": 343,
+    "dodgeSamples": 307,
+    "dodgeAll4BothDirections": true,
+    "walkMeans": [
+      154.60559633489058,
+      153.30029710994933
+    ],
+    "runMeans": [
+      442.1792147787922,
+      442.27384004112184
+    ],
+    "nativeContinuousFramesReviewed": 172,
+    "videoReview": "manual-video-review-index.json",
+    "notes": "Actual UI and joystick/keyboard engine controls. Action skill scenario alone uses level100 and a far enemy fixture; no direct pose/progress injection. Walking feet sometimes hidden behind town foreground; native source/alpha tests provide independent support evidence. No audio/hardware claim."
+  },
+  "cache": {
+    "geometrySourceSaveTimingUnchanged": true,
+    "basicAndPaidHeroOnly": true,
+    "normalNativeAnd32MiBReductionRecovery": true,
+    "fourBasicAndFourPaidBudgetPass": true,
+    "existingDisplayQualityCIIncludesNewRegression": true,
+    "evidence": "native-hero-cache-audit.json",
+    "first64MiBFixtureFailurePreserved": "v304-display-quality.log",
+    "fixtureCorrection": "Constrained80MiB fits six pinned neutral sources plus high-quality active banks; still caps initial combat to exercise unchanged delayed/rapid atomic reload assertions. Product memory budgets and assertion thresholds unchanged."
+  },
+  "globalBlockers": {
+    "anatomy": "Unchanged Rin basic combo2/7 scale0.9 confidence0.7468 still fails original whole-roster assertion.",
+    "gaitFailedRows": 6,
+    "gaitScope": "RinLunar walk/run both directions; ElianAurora run both directions. This is a gait audit, not total game defect count.",
+    "otherWholeLookSources": 33,
+    "remainingPaidHDSelection": 24,
+    "nativeAndPhysicalHardwarePending": true,
+    "newAPK": false,
+    "currentGaitEvidence": "art-source/anatomy2206-aria-v288-evidence/v311-footwork-audit.json"
+  },
+  "boards": [
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/current-head-pairs-0.webp",
+      "sha256": "31bd90fbcf320d29ed9b9913f67486b4e54a338fb1ba8fbf2e1a3a3dd9810a07",
+      "width": 1920,
+      "height": 810,
+      "rgbaSha256": "fb6496680ef305102464dd832867768bf407792326481032c08c8f6e07cc14b3",
+      "sourcePNG": "/dev/shm/dungeon-crush-2206/v299-aria-head-pairs/head-pairs-0.png",
+      "sourcePNGSha256": "978a124844e4ab274f62b25778e51bdee81fefc6d418dbd96e59d663d1f2a130",
+      "losslessNativePixels": true
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/current-head-pairs-1.webp",
+      "sha256": "88bb6970fb0e40236264530f4eee704655b915e4adf071b159564e766bc3bd4c",
+      "width": 1920,
+      "height": 810,
+      "rgbaSha256": "7cb9436a08d2223e33059cd49f3392f95f61d6c9137e24aa2b78c8c9d8283607",
+      "sourcePNG": "/dev/shm/dungeon-crush-2206/v299-aria-head-pairs/head-pairs-1.png",
+      "sourcePNGSha256": "1094c6b1cfa03e8eff1810671ec4f449ee6aa709340bd2a09f1a980d55bbf9a1",
+      "losslessNativePixels": true
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/current-head-pairs-2.webp",
+      "sha256": "2114ca074b6b9d0b76960a167c27f6c061c5d00ac3e7da7e6e6f161be1689a44",
+      "width": 1920,
+      "height": 810,
+      "rgbaSha256": "f312a8b623e9d929089e067e6f750f3fba77e9fd8acafedee1e9a4ca83632e47",
+      "sourcePNG": "/dev/shm/dungeon-crush-2206/v299-aria-head-pairs/head-pairs-2.png",
+      "sourcePNGSha256": "7463ca5df605791ff58aa0ae856f0e837ea83694b2e991d85cf140025904d191",
+      "losslessNativePixels": true
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/actual-action-crops-0.webp",
+      "sha256": "d58cf16065f702468b2b0d66b6ddddcb2f4246f3e260f80e2acb1fcbcdb183df",
+      "width": 1252,
+      "height": 1161,
+      "rgbaSha256": "4a510d8e5121252b9ed26d4bc854f5ead1f0a99ddf4f4bafea71a3f8d7ec0e7a",
+      "sourcePNG": "/dev/shm/dungeon-crush-2206/v306-aria-live-crops/board-0.png",
+      "sourcePNGSha256": "17565228b5547d5d149f88a13e8f731e90c88da899678917444910c7671e8c05",
+      "losslessNativePixels": true
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/actual-action-crops-1.webp",
+      "sha256": "a9d41ec3dc5e5dcb8c7c79705bbe92ea583c746e6bb5e6cc22658adae90a8f88",
+      "width": 1308,
+      "height": 1155,
+      "rgbaSha256": "413fe6cad9c5e83f0c029650d483498dee0a50da2a711540c76dc49ca2f41f78",
+      "sourcePNG": "/dev/shm/dungeon-crush-2206/v306-aria-live-crops/board-1.png",
+      "sourcePNGSha256": "97bab832af10ee66cb9894337592d42773c4fccb8b91c2972d50aad36437976a",
+      "losslessNativePixels": true
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/actual-action-crops-2.webp",
+      "sha256": "5a9cb61a2797914e0cf3fe46dd600930f97ff47bc335cecdf0dc2ed9bd252eba",
+      "width": 1216,
+      "height": 1233,
+      "rgbaSha256": "f4254649b5d3c1105ebe561eaac2c84f9293b533ee0d3ede716fc6ccff1ae155",
+      "sourcePNG": "/dev/shm/dungeon-crush-2206/v306-aria-live-crops/board-2.png",
+      "sourcePNGSha256": "f26d1c9b0d0d07a799207627d9f6134a9f110fac2df7c34fe563f5321d2f4b47",
+      "losslessNativePixels": true
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/actual-action-crops-3.webp",
+      "sha256": "b6fbfa298bd0a42d332f5f455376c9c532f5dccbb091b76a8dedfabd9103285f",
+      "width": 1100,
+      "height": 1188,
+      "rgbaSha256": "935d728a6dfa114540206f91fff27ed4072e6770b6d7fcb3b3c3ade51d885289",
+      "sourcePNG": "/dev/shm/dungeon-crush-2206/v306-aria-live-crops/board-3.png",
+      "sourcePNGSha256": "501eb4f5fc3277e321433367120667129ebf9670e1426ec8ee5c4dd9379e8274",
+      "losslessNativePixels": true
+    },
+    {
+      "file": "art-source/anatomy2206-aria-v288-evidence/unclipped-dash-dpr2.webp",
+      "sha256": "37882b8251a449d691fc523f0158305eb08bfaa23f3a3fa14d1f3ea0f02489c4",
+      "width": 5920,
+      "height": 2200,
+      "rgbaSha256": "732a26215ba9b2145498af0500cbf698217ec0d118df4fd7ce9c0f0cf13ff7aa",
+      "sourcePNG": "/dev/shm/dungeon-crush-2206/v300-aria-dash-native/dash-desktop-dpr2.png",
+      "sourcePNGSha256": "64651779227087453ce6c14a269545038f390ddbc2559a464f8707ccbd58ae94",
+      "losslessNativePixels": true
+    }
+  ],
+  "integrationEvidence": "art-source/anatomy2206-aria-v288-evidence/promotion-v310.json"
+}

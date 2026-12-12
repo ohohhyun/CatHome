@@ -25,11 +25,16 @@ const url=process.env.DUNGEON_TEST_URL||'file://'+path.resolve('app/src/main/ass
   }
   // Delay actual decoded atlas installation. No missing model or size change is
   // allowed while a complete, higher-detail replacement is being prepared.
-  const p=await browser.newPage({viewport:{width:1280,height:640}});p.on('pageerror',e=>errors.push(e.message));await p.goto(url);await p.evaluate(()=>DungeonActors.warmCombat(0));await p.waitForFunction(()=>DungeonActors.combatReady(0));
+  const p=await browser.newPage({viewport:{width:1280,height:640}});p.on('pageerror',e=>errors.push(e.message));
+  // An80MiB fixture fits the full current pinned set while keeping the large
+  // combat atlas capped at the initial viewport. This exercises a real asynchronous
+  // resolution upgrade; an already-native source needs no reload.
+  await p.addInitScript(()=>Object.defineProperty(window,'DungeonDisplay',{configurable:true,set(value){const get=value.get;value.get=()=>({...get(),actorBudget:80*1024*1024});Object.defineProperty(window,'DungeonDisplay',{value,writable:true,configurable:true});}}));
+  await p.goto(url);await p.evaluate(()=>DungeonActors.warmCombat(0));await p.waitForFunction(()=>DungeonActors.combatReady(0));
   const before=await p.evaluate(()=>({body:JSON.stringify(DungeonActors.actors[0]),save:JSON.stringify(RiftApp.getSave()),cache:DungeonActors.status()}));
   await p.evaluate(()=>{const Native=window.Image;window.__nativeDisplayImage=Native;window.Image=function(...args){const image=new Native(...args);let handler=null;Object.defineProperty(image,'onload',{get:()=>handler,set:fn=>{handler=fn;if(fn)image.addEventListener('load',()=>{window.__displayLoads=(window.__displayLoads||[]);window.__displayLoads.push(()=>fn.call(image));},{once:true});},configurable:true});return image;};});
   await p.setViewportSize({width:2560,height:1440});await p.waitForFunction(()=>DungeonActors.status().textureLimit===768);await p.waitForFunction(()=>window.__displayLoads?.length>0);
-  const inFlight=await p.evaluate(()=>{const cv=document.createElement('canvas'),c=cv.getContext('2d'),p=Rift.player(991,'',0),calls=[],draw=c.drawImage.bind(c);c.drawImage=(...a)=>{calls.push({alpha:c.globalAlpha,matrix:c.getTransform().toJSON(),dest:a.slice(-4)});return draw(...a);};p.action='run';const drawn=DungeonActors.actor(c,0,800,600,260,1,p,5);return {ready:DungeonActors.combatReady(0),drawn,calls,body:JSON.stringify(DungeonActors.actors[0]),save:JSON.stringify(RiftApp.getSave())};});
+  const inFlight=await p.evaluate(()=>{const cv=document.createElement('canvas'),c=cv.getContext('2d'),p=Rift.player(991,'',0),calls=[],draw=c.drawImage.bind(c);c.drawImage=(...a)=>{calls.push({alpha:c.globalAlpha,matrix:c.getTransform().toJSON(),dest:a.slice(-4)});return draw(...a);};Object.assign(p,{action:'basic',at:.3,actionDuration:.4,impactTime:.13});const drawn=DungeonActors.actor(c,0,800,600,260,1,p,5);return {ready:DungeonActors.combatReady(0),drawn,calls,body:JSON.stringify(DungeonActors.actors[0]),save:JSON.stringify(RiftApp.getSave())};});
   assert(inFlight.ready&&inFlight.drawn);assert.equal(inFlight.calls.length,1);assert.equal(inFlight.calls[0].alpha,1);assert.equal(inFlight.body,before.body);assert.equal(inFlight.save,before.save);
   await p.setViewportSize({width:1280,height:640});assert(await p.evaluate(()=>DungeonActors.combatReady(0)));
   await p.evaluate(()=>{const release=()=>{for(const f of window.__displayLoads.splice(0))f();if(DungeonActors.status().pending)setTimeout(release,25);};release();});await p.waitForFunction(()=>!DungeonActors.status().pending,null,{timeout:90000});
@@ -57,4 +62,6 @@ const url=process.env.DUNGEON_TEST_URL||'file://'+path.resolve('app/src/main/ass
   assert.equal(paintings.length,36);await selectionContext.close();
   assert.deepEqual(errors,[]);fs.writeFileSync('build/previews/display-density-audit.json',JSON.stringify({passed:true,physicalHardware:false,results,atomicUpgrade:{before:before.cache,upgraded},lowMemory:limited,effects:{high:highEffects,low:lowEffects},paintings,sourceQualityApproved:false},null,2));console.log('PASS: five real desktop/tablet/phone pixel profiles, old fixed-buffer negative control, bounded backing store, unchanged geometry and atomic pose-cache upgrade.');
  }finally{await browser.close();}
+ // Keep native source retention and constrained-cache recovery in the existing CI display suite.
+ await require('./native-hero-cache.test.cjs')();
 })().catch(e=>{console.error(e);process.exit(1);});

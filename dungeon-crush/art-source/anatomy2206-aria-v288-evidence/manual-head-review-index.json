@@ -1,0 +1,499 @@
+{
+  "approved": false,
+  "sourceSha256": {
+    "movement": "9268e8ba2e3144e2e1623aaec3a74de71fde286d1d6fa80df6e5345307c10349",
+    "locomotion": "52334cc442f5730f7059370f73159573dbafd697b05c405809fe458f48608fd2",
+    "combat": "423d82450e2f2370346c42ca17a92ae08ad3c2bf1159c5a5e87ad7db6b4b919d"
+  },
+  "rows": [
+    {
+      "bank": "run",
+      "frame": 2,
+      "score": 0.7331,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 511.842868,
+      "match": [
+        179,
+        76,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.2422,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "run",
+      "frame": 3,
+      "score": 0.7433,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 511.842868,
+      "match": [
+        179,
+        75,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.7157,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "run",
+      "frame": 4,
+      "score": 0.6673,
+      "scale": 1.025,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 891.597078,
+      "match": [
+        246,
+        76,
+        58,
+        56
+      ],
+      "anchorErrorWorld": 1.5522,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "run",
+      "frame": 5,
+      "score": 0.7346,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 511.842868,
+      "match": [
+        184,
+        75,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.1657,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "run",
+      "frame": 6,
+      "score": 0.7429,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 511.842868,
+      "match": [
+        181,
+        75,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.9769,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "run",
+      "frame": 7,
+      "score": 0.738,
+      "scale": 0.925,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 511.842868,
+      "match": [
+        183,
+        80,
+        53,
+        51
+      ],
+      "anchorErrorWorld": 0.8707,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "reaction",
+      "frame": 6,
+      "score": 0.6721,
+      "scale": 1.025,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 499.363955,
+      "match": [
+        201,
+        84,
+        58,
+        63
+      ],
+      "anchorErrorWorld": 0.5427,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "reaction",
+      "frame": 7,
+      "score": 0.6637,
+      "scale": 1.025,
+      "angle": -45,
+      "estimatedAnchor": false,
+      "reference": 499.363955,
+      "match": [
+        226,
+        106,
+        57,
+        60
+      ],
+      "anchorErrorWorld": 2.7089,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "jump",
+      "frame": 0,
+      "score": 0.6566,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 494.011316,
+      "match": [
+        205,
+        80,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 0.3497,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "jump",
+      "frame": 2,
+      "score": 0.7318,
+      "scale": 0.925,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 494.011316,
+      "match": [
+        190,
+        74,
+        53,
+        51
+      ],
+      "anchorErrorWorld": 0.109,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "jump",
+      "frame": 4,
+      "score": 0.727,
+      "scale": 0.925,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 494.011316,
+      "match": [
+        198,
+        79,
+        53,
+        51
+      ],
+      "anchorErrorWorld": 0.5189,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "jump",
+      "frame": 5,
+      "score": 0.7289,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 494.011316,
+      "match": [
+        194,
+        81,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.6631,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "jump",
+      "frame": 7,
+      "score": 0.6784,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 494.011316,
+      "match": [
+        197,
+        75,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 0.1513,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "dash",
+      "frame": 0,
+      "score": 0.7111,
+      "scale": 0.95,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 505.271748,
+      "match": [
+        214,
+        75,
+        54,
+        58
+      ],
+      "anchorErrorWorld": 1.0689,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "dash",
+      "frame": 1,
+      "score": 0.692,
+      "scale": 0.9,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 505.271748,
+      "match": [
+        212,
+        72,
+        51,
+        55
+      ],
+      "anchorErrorWorld": 1.2409,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "dash",
+      "frame": 2,
+      "score": 0.707,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 505.271748,
+      "match": [
+        172,
+        87,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 0.2939,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "dash",
+      "frame": 3,
+      "score": 0.6833,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 505.271748,
+      "match": [
+        177,
+        78,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 0.7371,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "combo0",
+      "frame": 3,
+      "score": 0.7084,
+      "scale": 0.95,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 461.696778,
+      "match": [
+        200,
+        74,
+        54,
+        58
+      ],
+      "anchorErrorWorld": 1.0851,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "combo0",
+      "frame": 5,
+      "score": 0.717,
+      "scale": 0.975,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 461.696778,
+      "match": [
+        201,
+        75,
+        56,
+        59
+      ],
+      "anchorErrorWorld": 1.2411,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "combo1",
+      "frame": 5,
+      "score": 0.6977,
+      "scale": 0.95,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 445.613245,
+      "match": [
+        208,
+        83,
+        54,
+        58
+      ],
+      "anchorErrorWorld": 1.169,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "combo1",
+      "frame": 6,
+      "score": 0.735,
+      "scale": 0.9,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 445.613245,
+      "match": [
+        180,
+        82,
+        51,
+        50
+      ],
+      "anchorErrorWorld": 0.3515,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "combo2",
+      "frame": 2,
+      "score": 0.7464,
+      "scale": 1.025,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 484.671559,
+      "match": [
+        184,
+        83,
+        58,
+        56
+      ],
+      "anchorErrorWorld": 0.3241,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "combo2",
+      "frame": 3,
+      "score": 0.7155,
+      "scale": 1.025,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 484.671559,
+      "match": [
+        205,
+        77,
+        58,
+        63
+      ],
+      "anchorErrorWorld": 0.8786,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "combo2",
+      "frame": 4,
+      "score": 0.7387,
+      "scale": 1.025,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 484.671559,
+      "match": [
+        195,
+        79,
+        58,
+        63
+      ],
+      "anchorErrorWorld": 1.4743,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "combo2",
+      "frame": 5,
+      "score": 0.7353,
+      "scale": 1.025,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 484.671559,
+      "match": [
+        191,
+        81,
+        58,
+        63
+      ],
+      "anchorErrorWorld": 0.7679,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "cast",
+      "frame": 2,
+      "score": 0.6955,
+      "scale": 0.9,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 499.142211,
+      "match": [
+        191,
+        79,
+        51,
+        50
+      ],
+      "anchorErrorWorld": 0.7456,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "cast",
+      "frame": 3,
+      "score": 0.7057,
+      "scale": 0.875,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 499.142211,
+      "match": [
+        204,
+        85,
+        50,
+        53
+      ],
+      "anchorErrorWorld": 0.6347,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    }
+  ],
+  "scope": "All27head uncertainty pairs reviewed at identical fixed source-body unit, alongside full source figures. Automatic flags retained; angle/expression/hair differences accepted only for current Aria source parts, not a numeric whole-roster pass.",
+  "allThreePagesViewed": true,
+  "manualReviewCompleted": true
+}

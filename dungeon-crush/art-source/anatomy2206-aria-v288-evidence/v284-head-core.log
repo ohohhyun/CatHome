@@ -1,0 +1,2 @@
+aria review 27 of 68 guards [('combo0', 0, 0.975, 0.799), ('combo0', 7, 1.0, 0.8344), ('combo1', 0, 0.95, 0.8554), ('combo1', 7, 0.95, 0.8507), ('combo2', 0, 1.05, 0.7698), ('combo2', 7, 1.075, 0.7781), ('cast', 0, 0.95, 0.8217), ('cast', 7, 0.95, 0.8476)]
+Diagnostic only: 27 poses need source-pixel/manual review; this is not a release approval.

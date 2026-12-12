@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "party": {
+    "bytes": 126241248,
+    "budget": 167772160
+  },
+  "paidParty": {
+    "bytes": 89352312,
+    "budget": 100663296
+  },
+  "native": {
+    "source": [
+      759,
+      785
+    ],
+    "tile": [
+      759,
+      785
+    ],
+    "bytes": 75594532,
+    "budget": 167772160
+  },
+  "capped": {
+    "tile": [
+      273,
+      282
+    ],
+    "bytes": 31824548,
+    "budget": 33554432
+  },
+  "restored": {
+    "tile": [
+      759,
+      785
+    ],
+    "bytes": 61544604,
+    "budget": 167772160
+  },
+  "scope": "Real oversized Aria run4 source at normal quality; constrained32MiB cache, atomic still-drawn body and budget recovery. Source/anatomy/placement/save data remain unchanged. Not a whole-roster or physical-device approval."
+}

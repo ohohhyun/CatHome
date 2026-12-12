@@ -1,0 +1,17 @@
+{"s":{"width":1920,"height":960,"dpr":2},"bad":16.985355648535563,"good":99.5,"oldBacking":[1600,800],"backing":[3840,1920]}
+{"s":{"width":1280,"height":800,"dpr":2},"bad":0,"good":127.5,"oldBacking":[1600,800],"backing":[3200,1600]}
+{"s":{"width":2560,"height":1440,"dpr":1},"bad":12.49581589958159,"good":127.5,"oldBacking":[1600,800],"backing":[2880,1440]}
+{"s":{"width":640,"height":296,"dpr":2},"bad":59.39748953974895,"good":127.5,"oldBacking":[1600,800],"backing":[1280,640]}
+{"s":{"width":1024,"height":768,"dpr":1},"bad":46.42677824267783,"good":127.5,"oldBacking":[1600,800],"backing":[1536,768]}
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(upgraded.cachedBytes<=upgraded.cacheBudget)
+
+    at /dev/shm/dungeon-crush-2206/previews/aria-dash-v292/tests/display-quality.test.cjs:44:63 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

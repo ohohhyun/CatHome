@@ -1,0 +1,142 @@
+{
+  "productionIntegrated": true,
+  "releaseApproved": false,
+  "baseCommit": "fe363bf760fd9d3a0c36bddd71d34bfe311dfa43",
+  "files": [
+    {
+      "file": "app/src/main/assets/actors.js",
+      "sha256": "122bc39a366c928fc38bd9e78679ce5f9612809aca525283bcdc9de76d7e5e5f",
+      "previousSha256": "a45e589dcf6c7152f6412189e1701a9c5af87097be8cc9d2c603ee228880f674"
+    },
+    {
+      "file": "art-source/anatomy2206-review.json",
+      "sha256": "d0e32b158c354c96cefa868fa992f7b7797df3a3b936294d24812b3665d09e38",
+      "previousSha256": "0c2db9886f166497edd97a18c4cb7fe747a135dd52487229c45c2e10f9c514f0"
+    },
+    {
+      "file": "generated-art-sources.json",
+      "sha256": "0773ba496a44e7321f57aa2ef71bf6be0441f033a755428385b275f93a845d21",
+      "previousSha256": "016fbb629bd6041e10088e9e22e81d8c19281e8beb18d9d35eb631ea9fc11972"
+    },
+    {
+      "file": "art-source/anatomy2206/atlas-provenance.json",
+      "sha256": "c59478ec19e2262c76db45d3c7271559adae49165b3b0b684f3d40f3c244eb8e",
+      "previousSha256": "e01c785730ce37d456107e86b16573150d96f75ea8c16a3b5de164f6225983f3"
+    },
+    {
+      "file": "art-source/anatomy2206-head-calibration.json",
+      "sha256": "2d506af847d709b899f8689a100d331058cd143f166d1d0badf312b71cf745a8",
+      "previousSha256": "3f41cf7e04cf50296ec8b0e9a80ccdb30b009dd6878a558ff849830364db5bb6"
+    },
+    {
+      "file": "art-source/anatomy2206-head-pixels.json",
+      "sha256": "1ac2d444f86fea5c6470e6009587d42d217024a6092da9125cfae4e0e871bedc",
+      "previousSha256": "2704bb9acd4f8f64217214f10d2b96a1db12bca5d2fd5b820603c62b84a8e080"
+    },
+    {
+      "file": "art-source/anatomy2206-head-core-diagnostic.json",
+      "sha256": "1e60f53ff3f1268906573cd619383ed44eab3aa76d0b6e11d16a470c19ab1760",
+      "previousSha256": "af618fc5b849b947e03febffd7c2441ad799d4d0087ec32caad9bbfb4fe84ffd"
+    },
+    {
+      "file": "art-source/anatomy2206-density-overrides.json",
+      "sha256": "74e513107599d3eaf54bcdd61b123f2188026e07a0504d5d1da1d75b834cd6c9",
+      "previousSha256": "fce2899d5865cc7102bd225e17a9807c4b24ca3d7c387e6deb008f6a099af65f"
+    },
+    {
+      "file": "art-source/anatomy2206-boot-regions.json",
+      "sha256": "da5649d5e4c5000d35343b17dd339b8183f576e0027159513669cf3658d16236",
+      "previousSha256": "d45b6cd8f4f88022648f8ec6f61e39a29c3dba3fa3f4d00a1f1545a286743aeb"
+    },
+    {
+      "file": "locomotion-review.json",
+      "sha256": "65cfc3625aa86d34934380c9f133109c85eae12eec954e6aa6569efb1d45a362",
+      "previousSha256": "6b473df31d5ee631d10b95dba01e4ac4aac68eb2cb63324db0848ac2050e8e53"
+    },
+    {
+      "file": "art-source/premium-body-calibration.json",
+      "sha256": "dff2abd75e117dadedae5baed5c3bda25a8a2d34bcd07704f133bc4b2012a0e8",
+      "previousSha256": "a2ed9b3ed3e326402d34b2d949feef867849f9a74fb58220c500f9e35ba4b410"
+    },
+    {
+      "file": "art-source/anatomy2206-root-registration.json",
+      "sha256": "98079698848aba6802bfb01ef1cd352a56226b3a5866e754f954547bd086a2f3",
+      "previousSha256": "0ef21150d6725d612ecc20f80983c8b520dde250c1bca79dde823e72d5527122"
+    },
+    {
+      "file": "art-source/run-timing-review.json",
+      "sha256": "d31d734bf84e6acd724d95a79d36cc7b9782cd19fa1907b8bda1b9c2f2d04aa3",
+      "previousSha256": "7b4378dbd9718d8cd042c24fdfe898ec264d0b6a3da9534e6e8e7c05d3b2834d"
+    },
+    {
+      "file": "art-source/locomotion-stability-review.json",
+      "sha256": "4935d0cd92c0ad72b645b15d2bc8156dc0717477c5975240d33a73f5a4de16cd",
+      "previousSha256": "4e7f0436a37677591b52e12f4addf0632291a224c3443b2a2fae92fe8145a03b"
+    },
+    {
+      "file": "app/src/main/assets/premium-art.js",
+      "sha256": "d5a4d5064b3f163c2ce9405c982cfbc2073efdbf2400e23a055bb91d0a332918",
+      "previousSha256": "e1e2d813cc3d90c5b7569a4df8cf7f65db2154fa32480ca66211df02562bd2e2"
+    },
+    {
+      "file": "tests/native-hero-cache.test.cjs",
+      "sha256": "af753eedf1be80cce49ca834dd17c67b6f94fd1aad444acc431ba898977fc7e5",
+      "previousSha256": null
+    },
+    {
+      "file": "tests/display-quality.test.cjs",
+      "sha256": "204f374396bc8266451f46a757e5bf08a7112e0428d233d596a7b5334966d87b",
+      "previousSha256": "00113fbc5ae7a3a06c550f117ccc02bf9f8b0217695519f6c94b83ca86572015"
+    },
+    {
+      "file": "art-source/anatomy2206/aria-locomotion.png",
+      "sha256": "52334cc442f5730f7059370f73159573dbafd697b05c405809fe458f48608fd2",
+      "bytes": 3955180,
+      "previousSha256": "3d5fa36b9256563e08976f51ba246ecbea1fcb4d339bfdfb0d2f38921b3c12f1"
+    },
+    {
+      "file": "app/src/main/assets/art/locomotion2203/aria.webp",
+      "sha256": "348fe6f1d5ee960909e8faf98b1d715bcd0807e123f96d2517fd39091a37eaef",
+      "bytes": 2662808,
+      "previousSha256": "6c86bbb638e793cfc5176822a504409f6fc53fc0f725f5a519c93191793a528d"
+    },
+    {
+      "file": "art-source/anatomy2206/aria-movement.png",
+      "sha256": "9268e8ba2e3144e2e1623aaec3a74de71fde286d1d6fa80df6e5345307c10349",
+      "bytes": 5645935,
+      "previousSha256": "c6142e5220247cbc63070c8ae531154efbddc4d5c7dd5ea738b6a8755cd0bf59"
+    },
+    {
+      "file": "app/src/main/assets/art/anatomy2206/aria-movement.webp",
+      "sha256": "a849942389cacc7d4b724e4f8126f496c1c9e5c78dce9a8c963adeb5dcd615fc",
+      "bytes": 4012510,
+      "previousSha256": "f3aeea150c1cdc2a0fbe919f75d6cb898a7f7cf560438f0f1d50f217c7e8a6b6"
+    },
+    {
+      "file": "art-source/anatomy2206/aria-combat.png",
+      "sha256": "423d82450e2f2370346c42ca17a92ae08ad3c2bf1159c5a5e87ad7db6b4b919d",
+      "bytes": 7304536,
+      "previousSha256": "ce22fb2bfff5b467093ecdd4122c17f4eba9a4718f64ea5c36a93cc993b88ab7"
+    },
+    {
+      "file": "app/src/main/assets/art/anatomy2206/aria-combat.webp",
+      "sha256": "09c429c6b580d2768aee1593d7ab3383159df70ddc8e75b408f08830fdd14d51",
+      "bytes": 4984770,
+      "previousSha256": "42e8bd3afcfb98fb8030d7f6a9d4970e8d92d5281dca105dfa60da2cf6d34ef1"
+    },
+    {
+      "file": "art-source/anatomy2206-calibration-probes/aria-v292-9bf74dc3594e-8.png",
+      "sha256": "60b059ffbcc358f2115e7871831b18a1a778a9d6a62b3c2582a59dcdff69063c",
+      "bytes": 237172,
+      "previousSha256": null
+    }
+  ],
+  "other35RuntimeBankDataAndReviewUnchanged": true,
+  "unchangedFiles": {
+    "app/src/main/assets/premium-art-data.js": "1d46f9ba2066acd8dfde65d9dd11d1423772408aa35b724b96415e76c49367ad",
+    "app/src/main/assets/engine.js": "eea3a9f04d3c713b3d0336c1739ea8baecf7d66af3f1c19e942441648768b79d",
+    "app/src/main/assets/motion.js": "430aa93bbc018901ae0d0d75398a8be9a39eb6d01cb0759e5958ed171b11365f"
+  },
+  "scope": "Only reviewed basicAria source parts/data and shared hero resolution cache. Whole-game anatomy and remaining gait failures still block release.",
+  "protectedRootOriginal30FilesUnchanged": true
+}

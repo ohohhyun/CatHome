@@ -1,0 +1,22 @@
+........
+----------------------------------------------------------------------
+Ran 8 tests in 3.857s
+
+OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.102s
+
+OK
+PASS: actual new groundslam reaches the boot floor using its own upright density; actual old forwardpunch, stale pixel proof and wrong contact index are rejected. Source semantics only, not whole-art approval.
+PASS: 77 exact rejected source PNGs are excluded from packaged artwork.
+PASS: two actual forward-heel source controls and stale-source rejection.
+PASS: actual robe/ankle false positives and weapon-as-ground corrected using native toe and grounded-hand pixels.
+PASS: real opaque hair/skirt-as-pelvis false positives and stale/unreviewed source-root rejection.
+PASS: actual armor/knee/weapon-as-face false positives rejected; occluded eyes remain unknown and upright guard occlusion is rejected.
+PASS: actual next-row19-pixel contamination and private corrected native component-isolation controls; no whole-artwork approval inferred.
+PASS: actual walking/running repeated-leg failures and corrected opposite-leg contact controls, independent upright density, and stale/unreviewed/wrong-index/overlapping-limb rejection; leg identity only, no whole-gait or stride approval.
+PASS: all8 native walking/running limb identities, actual wrong loaded support legs, opposite-half swing misassignment, missing and reordered phase controls; no anatomy or whole-animation approval.
+PASS: actual old/corrected Kael source pixels and real Canvas coordinates reject the jump and verify its posture correction.
+PASS: same head/stature policy on seven actual source-pixel controls, including complete heads near crop edges.
+SCOPED ARIA PASS: 68 active body poses, same strict anatomy/head/height policies, 66 facial pixel samples; all2640source cells, all36gait root assertions and unchanged semantic/negative controls. This is NOT a full-roster anatomy pass.

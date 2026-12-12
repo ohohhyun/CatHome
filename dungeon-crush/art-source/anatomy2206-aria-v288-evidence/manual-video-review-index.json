@@ -1,0 +1,49 @@
+[
+  {
+    "kind": "walk",
+    "videoSha256": "81021975df64caa2885108fdec1874894e71e19a45a0cd73d2a645e43cf91cfc",
+    "duration": 12.92,
+    "start": 5.72,
+    "frames": 72,
+    "fps": 10,
+    "crop": [
+      410,
+      200,
+      430,
+      280
+    ],
+    "viewed": true,
+    "scope": "Actual native walk72/run72/dodge28 video frames viewed in full, both direction gait sequence, direction changes, stop and corrected dodge recovery. Some walking feet are occluded by foreground props; source-native foot inspection and source-alpha tests supply independent evidence. Not audio/hardware/full-roster approval."
+  },
+  {
+    "kind": "run",
+    "videoSha256": "4d23bdba6f70aa20576b7bc812c74a7b9243569b859ac825e90bf19148f4ef5b",
+    "duration": 11.84,
+    "start": 4.64,
+    "frames": 72,
+    "fps": 10,
+    "crop": [
+      410,
+      200,
+      430,
+      280
+    ],
+    "viewed": true,
+    "scope": "Actual native walk72/run72/dodge28 video frames viewed in full, both direction gait sequence, direction changes, stop and corrected dodge recovery. Some walking feet are occluded by foreground props; source-native foot inspection and source-alpha tests supply independent evidence. Not audio/hardware/full-roster approval."
+  },
+  {
+    "kind": "dodge",
+    "videoSha256": "2129f9cb0cc58f827f2e75a7a440ecd38f46f6b22fb9857b3e4b458caa3bc023",
+    "start": 7.6,
+    "frames": 28,
+    "fps": 25,
+    "crop": [
+      370,
+      145,
+      680,
+      350
+    ],
+    "viewed": true,
+    "scope": "Actual native walk72/run72/dodge28 video frames viewed in full, both direction gait sequence, direction changes, stop and corrected dodge recovery. Some walking feet are occluded by foreground props; source-native foot inspection and source-alpha tests supply independent evidence. Not audio/hardware/full-roster approval."
+  }
+]

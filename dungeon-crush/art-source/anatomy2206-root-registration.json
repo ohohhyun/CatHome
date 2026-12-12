@@ -1,6 +1,7 @@
 {
   "version": 3,
   "reviewedNonLocomotionLooks": [
+    "aria",
     "kael",
     "kael-aurora"
   ],
@@ -2467,118 +2468,6 @@
           "eyeX": 8.038394436066241,
           "eyeY": -197.8181529328601,
           "supportY": -28.51547630019593
-        }
-      ]
-    },
-    {
-      "id": "aria",
-      "bank": "walk",
-      "contactHeightDifference": 0.7107461815339033,
-      "eyeVerticalRange": 3.3959779128928744,
-      "points": [
-        {
-          "frame": 0,
-          "eyeX": 22.136131925421754,
-          "eyeY": -219.55339398796903,
-          "supportY": 0.0
-        },
-        {
-          "frame": 1,
-          "eyeX": 22.136137892758285,
-          "eyeY": -217.66683627564947,
-          "supportY": 0.0
-        },
-        {
-          "frame": 2,
-          "eyeX": 22.13613528752591,
-          "eyeY": -218.0880466309539,
-          "supportY": 0.0
-        },
-        {
-          "frame": 3,
-          "eyeX": 22.13617384815189,
-          "eyeY": -218.66558586700737,
-          "supportY": 0.0
-        },
-        {
-          "frame": 4,
-          "eyeX": 22.1361345625224,
-          "eyeY": -220.26414016950292,
-          "supportY": 0.0
-        },
-        {
-          "frame": 5,
-          "eyeX": 22.136165458825623,
-          "eyeY": -221.06281418854235,
-          "supportY": 0.0
-        },
-        {
-          "frame": 6,
-          "eyeX": 22.13613308861418,
-          "eyeY": -220.88017280936688,
-          "supportY": 0.0
-        },
-        {
-          "frame": 7,
-          "eyeX": 22.13613284960203,
-          "eyeY": -218.64123152536877,
-          "supportY": 0.0
-        }
-      ]
-    },
-    {
-      "id": "aria",
-      "bank": "run",
-      "contactHeightDifference": 10.22475577254527,
-      "eyeVerticalRange": 11.067410465598442,
-      "points": [
-        {
-          "frame": 0,
-          "eyeX": 22.1361580968783,
-          "eyeY": -223.79285249952937,
-          "supportY": 0.0
-        },
-        {
-          "frame": 1,
-          "eyeX": 22.136160007288883,
-          "eyeY": -228.7060010151696,
-          "supportY": 0.0
-        },
-        {
-          "frame": 2,
-          "eyeX": 22.136131703869037,
-          "eyeY": -233.58522437500824,
-          "supportY": -27.123129328886485
-        },
-        {
-          "frame": 3,
-          "eyeX": 22.136197878369707,
-          "eyeY": -234.86026296512782,
-          "supportY": -10.209147966070699
-        },
-        {
-          "frame": 4,
-          "eyeX": 22.136136773324623,
-          "eyeY": -234.01760827207463,
-          "supportY": 0.0
-        },
-        {
-          "frame": 5,
-          "eyeX": 22.136152515482607,
-          "eyeY": -234.86026139418968,
-          "supportY": -3.3758918238834883
-        },
-        {
-          "frame": 6,
-          "eyeX": 22.136142092507104,
-          "eyeY": -233.58523548785416,
-          "supportY": -40.04480503291582
-        },
-        {
-          "frame": 7,
-          "eyeX": 22.13619216586741,
-          "eyeY": -234.08881262321387,
-          "supportY": 0.0
         }
       ]
     },
@@ -6068,9 +5957,257 @@
           "approved": false
         }
       ]
+    },
+    {
+      "id": "aria",
+      "bank": "walk",
+      "contactHeightDifference": 2.547719337407275,
+      "eyeVerticalRange": 2.6964421588859864,
+      "points": [
+        {
+          "frame": 0,
+          "eyeX": 29.028531572479157,
+          "eyeY": -216.7153124952305,
+          "supportY": 0.0
+        },
+        {
+          "frame": 1,
+          "eyeX": 29.02853036586531,
+          "eyeY": -216.86403531670922,
+          "supportY": 0.0
+        },
+        {
+          "frame": 2,
+          "eyeX": 29.028559278189263,
+          "eyeY": -216.35663182140937,
+          "supportY": 0.0
+        },
+        {
+          "frame": 3,
+          "eyeX": 29.02853180452028,
+          "eyeY": -214.8308920314624,
+          "supportY": 0.0
+        },
+        {
+          "frame": 4,
+          "eyeX": 29.0285272764035,
+          "eyeY": -214.16759315782323,
+          "supportY": 0.0
+        },
+        {
+          "frame": 5,
+          "eyeX": 29.028551892651794,
+          "eyeY": -215.44191846262,
+          "supportY": 0.0
+        },
+        {
+          "frame": 6,
+          "eyeX": 29.02853209622912,
+          "eyeY": -214.87466596780817,
+          "supportY": 0.0
+        },
+        {
+          "frame": 7,
+          "eyeX": 29.028569647112594,
+          "eyeY": -215.53828182619597,
+          "supportY": 0.0
+        }
+      ]
+    },
+    {
+      "id": "aria",
+      "bank": "run",
+      "contactHeightDifference": 1.5796082546238344,
+      "eyeVerticalRange": 5.469799642264576,
+      "points": [
+        {
+          "frame": 0,
+          "eyeX": 29.028537465363666,
+          "eyeY": -192.22019420996085,
+          "supportY": 0.0
+        },
+        {
+          "frame": 1,
+          "eyeX": 29.028549674711424,
+          "eyeY": -194.3288706165143,
+          "supportY": -3.016570311965339
+        },
+        {
+          "frame": 2,
+          "eyeX": 29.028548062507056,
+          "eyeY": -196.1103855976016,
+          "supportY": -30.401146470600036
+        },
+        {
+          "frame": 3,
+          "eyeX": 29.028524611134138,
+          "eyeY": -193.2119204053184,
+          "supportY": -22.830334719052864
+        },
+        {
+          "frame": 4,
+          "eyeX": 29.02853978945275,
+          "eyeY": -190.64058595533703,
+          "supportY": 0.0
+        },
+        {
+          "frame": 5,
+          "eyeX": 29.028528418416784,
+          "eyeY": -193.21190636363835,
+          "supportY": -7.227780694601755
+        },
+        {
+          "frame": 6,
+          "eyeX": 29.0285537362263,
+          "eyeY": -196.11036810208373,
+          "supportY": -15.244537899861886
+        },
+        {
+          "frame": 7,
+          "eyeX": 29.028570441143973,
+          "eyeY": -194.32886179589613,
+          "supportY": -0.5488598504805049
+        }
+      ]
+    },
+    {
+      "id": "aria",
+      "bank": "reaction",
+      "method": "One upright-guard translation per native source; semantic pelvis for every frame; upright leg span for jumps.",
+      "sourceHorizontalOffsets": {
+        "ad3df3646e517a081093692c5db61b5bece49b90a7b8533e37b9ad688bdf3b32": 0.0
+      },
+      "sourceStandingLegSpans": {
+        "ad3df3646e517a081093692c5db61b5bece49b90a7b8533e37b9ad688bdf3b32": 231.83862336724997
+      }
+    },
+    {
+      "id": "aria",
+      "bank": "jump",
+      "method": "One upright-guard translation per native source; semantic pelvis for every frame; upright leg span for jumps.",
+      "sourceHorizontalOffsets": {
+        "151c39944d52cb64fcbb056065fa9274fa64d94a132780be5c16ce4a1bf9d979": -5.855936827375274
+      },
+      "sourceStandingLegSpans": {
+        "151c39944d52cb64fcbb056065fa9274fa64d94a132780be5c16ce4a1bf9d979": 239.747475117445
+      }
+    },
+    {
+      "id": "aria",
+      "bank": "combo0",
+      "method": "One upright-guard translation per native source; semantic pelvis for every frame; upright leg span for jumps.",
+      "sourceHorizontalOffsets": {
+        "52c85d3436417e94c550eac2f4fd2b7e42797012ad5b3e6de765504768b9c876": -9.193062547982464
+      },
+      "sourceStandingLegSpans": {
+        "52c85d3436417e94c550eac2f4fd2b7e42797012ad5b3e6de765504768b9c876": 228.52521950751543
+      }
+    },
+    {
+      "id": "aria",
+      "bank": "combo1",
+      "method": "One upright-guard translation per native source; semantic pelvis for every frame; upright leg span for jumps.",
+      "sourceHorizontalOffsets": {
+        "1fb2539cdefe22fcf7dac0a9c50a31d624489228bb75ec5488ae682dcfd3d462": -21.905509308934597
+      },
+      "sourceStandingLegSpans": {
+        "1fb2539cdefe22fcf7dac0a9c50a31d624489228bb75ec5488ae682dcfd3d462": 224.56035596132278
+      }
+    },
+    {
+      "id": "aria",
+      "bank": "combo2",
+      "method": "One upright-guard translation per native source; semantic pelvis for every frame; upright leg span for jumps.",
+      "sourceHorizontalOffsets": {
+        "c7058fa25d04fe68cc616617a294e669ebd72f51525eb38606c3f4a5932eb1ad": -27.664876426928515
+      },
+      "sourceStandingLegSpans": {
+        "c7058fa25d04fe68cc616617a294e669ebd72f51525eb38606c3f4a5932eb1ad": 243.58201599121094
+      }
+    },
+    {
+      "id": "aria",
+      "bank": "cast",
+      "method": "One upright-guard translation per native source; semantic pelvis for every frame; upright leg span for jumps.",
+      "sourceHorizontalOffsets": {
+        "2e4beffb7e9d57b1bd88b5b403d5a30af71b5a7712f5a083d352fb935424dd8a": -7.940501340651281
+      },
+      "sourceStandingLegSpans": {
+        "2e4beffb7e9d57b1bd88b5b403d5a30af71b5a7712f5a083d352fb935424dd8a": 251.2943314909935
+      }
+    },
+    {
+      "id": "aria",
+      "bank": "dash",
+      "method": "Previously authored horizontal raw-canvas axes preserved under exact native bbox relayout; fresh actual boot contacts and one unused upright8 density. Authored axes are not internal pelvis measurements.",
+      "rawSha256": "9bf74dc3594edab2b002de4783b3327b930102a4987e214829d28d1957270faa",
+      "frames": [
+        {
+          "index": 0,
+          "rawIndex": 0,
+          "eye": [
+            253.0477294921875,
+            71.94341659545898
+          ],
+          "sole": 342,
+          "reference": 505.271748,
+          "root": [
+            115.929,
+            342
+          ]
+        },
+        {
+          "index": 1,
+          "rawIndex": 2,
+          "eye": [
+            246.43424224853516,
+            66.27766418457031
+          ],
+          "sole": 392,
+          "reference": 505.271748,
+          "root": [
+            163.1857,
+            392
+          ]
+        },
+        {
+          "index": 2,
+          "rawIndex": 5,
+          "eye": [
+            201.7399139404297,
+            81.59748840332031
+          ],
+          "sole": 402,
+          "reference": 505.271748,
+          "root": [
+            166.7781,
+            402
+          ]
+        },
+        {
+          "index": 3,
+          "rawIndex": 7,
+          "eye": [
+            208.2654266357422,
+            71.0644645690918
+          ],
+          "sole": 478,
+          "reference": 505.271748,
+          "root": [
+            156.5486,
+            478
+          ]
+        }
+      ]
     }
   ],
   "lookMethods": {
-    "kael-aurora": "Authored source-front waist-surface axis plus one clip translation; three occluded authored horizontal-axis estimates are explicitly NOT measured pelvis landmarks. Eyes/waist stay unknown in prone7; actualboot169 and horizontalbboxcentre retained. Fixed per-raw source unit, no body/face fitting."
+    "kael-aurora": "Authored source-front waist-surface axis plus one clip translation; three occluded authored horizontal-axis estimates are explicitly NOT measured pelvis landmarks. Eyes/waist stay unknown in prone7; actualboot169 and horizontalbboxcentre retained. Fixed per-raw source unit, no body/face fitting.",
+    "aria": {
+      "scope": "Current68 source figures and continuous normal-input rendering reviewed. Source pose landmarks are authored registration anchors, not measured hidden joints.",
+      "walkRun": "Existing constant face-to-neutral-axis offset, real source-bound boots and smooth two-step flight; no per-frame scaling.",
+      "reactionJumpCombat": "One source-guard clip translation applied to authored pose anchors; jump uses own upright leg span. Full figures and actual transitions reviewed.",
+      "dash": "Old authored raw-canvas X axes retained through relayout; actual source-boot Y and one upright8 unit; no pose-model re-registration."
+    }
   }
 }

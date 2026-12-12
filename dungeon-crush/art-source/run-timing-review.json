@@ -127,19 +127,27 @@
         0.75,
         0.875
       ],
-      "lowerBodyPoseDistances": [
-        0.17171397554146545,
-        0.14402680071233873,
-        0.1448298110129519,
-        0.12622186175761027,
-        0.11399571400838755,
-        0.10444604379560814,
-        0.1709883425912942,
-        0.06490711467027806
-      ],
       "sourceSha256": {
-        "art/locomotion2203/aria.webp": "6c86bbb638e793cfc5176822a504409f6fc53fc0f725f5a519c93191793a528d"
-      }
+        "art/locomotion2203/aria.webp": "348fe6f1d5ee960909e8faf98b1d715bcd0807e123f96d2517fd39091a37eaef"
+      },
+      "previousLowerBodyPoseDistanceEvidence": {
+        "sourceSha256": {
+          "art/locomotion2203/aria.webp": "6c86bbb638e793cfc5176822a504409f6fc53fc0f725f5a519c93191793a528d"
+        },
+        "values": [
+          0.17171397554146545,
+          0.14402680071233873,
+          0.1448298110129519,
+          0.12622186175761027,
+          0.11399571400838755,
+          0.10444604379560814,
+          0.1709883425912942,
+          0.06490711467027806
+        ],
+        "scope": "Historical F9 source measurements, not relabelled as new art."
+      },
+      "nativeReview": "art-source/anatomy2206-aria-source-approval-v301.json",
+      "phaseTimingEvidence": "Eight complete native poses, unchanged equal eighth-cycle dwell and opposite contacts0/4; actual continuous joystick review. No timing fit to facial/body pixels."
     },
     {
       "id": "elian",

@@ -1,0 +1,14 @@
+[
+  {
+    "file": "app/src/main/assets/actors.js",
+    "before": "c4d1c76536f61511239225c7374ba3162941a948e790a072495e38d0a7003562",
+    "after": "122bc39a366c928fc38bd9e78679ce5f9612809aca525283bcdc9de76d7e5e5f",
+    "backup": "/workspace/work/polish2206/actors-before-native-v303.js"
+  },
+  {
+    "file": "app/src/main/assets/premium-art.js",
+    "before": "e1e2d813cc3d90c5b7569a4df8cf7f65db2154fa32480ca66211df02562bd2e2",
+    "after": "d5a4d5064b3f163c2ce9405c982cfbc2073efdbf2400e23a055bb91d0a332918",
+    "backup": "/workspace/work/polish2206/premium-art-before-native-v303.js"
+  }
+]

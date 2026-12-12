@@ -1,0 +1,44 @@
+{
+  "id": "aria-dash-native-v290",
+  "kind": "movement-part",
+  "basic": true,
+  "role": "aria",
+  "bank": "dash",
+  "columns": 3,
+  "rows": 3,
+  "standingProbeIndices": [
+    8
+  ],
+  "targetAsset": "aria-movement",
+  "offset": 24,
+  "includeIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "mattePolicy": "color-aware-v2",
+  "packingScale": 1,
+  "path": "art-source/anatomy2206/incomplete-action-sources/exec-2f78d03b-c664-4766-9b39-e2b5f6914d12.png",
+  "preferred": 1290,
+  "approved": false,
+  "rejected": false,
+  "notPacked": true,
+  "rawSha256": "9bf74dc3594edab2b002de4783b3327b930102a4987e214829d28d1957270faa",
+  "rawBytes": 2439429,
+  "actualImageInputs": [
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/exec-305b7981-3650-4553-9626-b2642a6789af.png",
+      "sha256": "bc2e36f947c905c2561c99b3194a53db412aed84ca3ab4c42df5bb4f33ae5338"
+    },
+    {
+      "path": "art-source/anatomy2206/incomplete-action-sources/aria-neutral-head-reference-v290.png",
+      "sha256": "a5c152f2446aad2d22f61670f04d49e6c0ef4130c6610618af2e71587f2514c9"
+    }
+  ],
+  "repairReason": "V287 unchanged strict scoped anatomy test failed dash face-size .9 vs canonical. Requested localized 8-9percent anatomical head correction at unchanged eye centers and fixed adult body/limb geometry. Request did not automatically approve alpha, geometry, head or motion; all fresh measurements and actual transition review required."
+}

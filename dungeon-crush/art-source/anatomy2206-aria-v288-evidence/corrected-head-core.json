@@ -1,0 +1,1281 @@
+{
+  "id": "aria",
+  "version": 3,
+  "mode": "all",
+  "normalizedPaddingWorld": 32,
+  "fingerprint": "69bc63e86f31d71b24987f6f0eb9bceeba89fd1be29e876263145c4ade7621e2",
+  "sourceSha256": {
+    "movement": "9268e8ba2e3144e2e1623aaec3a74de71fde286d1d6fa80df6e5345307c10349",
+    "locomotion": "52334cc442f5730f7059370f73159573dbafd697b05c405809fe458f48608fd2",
+    "combat": "423d82450e2f2370346c42ca17a92ae08ad3c2bf1159c5a5e87ad7db6b4b919d"
+  },
+  "headCorePolygonWorld": [
+    [
+      -18,
+      -18
+    ],
+    [
+      -4,
+      -18
+    ],
+    [
+      8,
+      -12
+    ],
+    [
+      12,
+      -2
+    ],
+    [
+      9,
+      9
+    ],
+    [
+      1,
+      17
+    ],
+    [
+      -9,
+      18
+    ],
+    [
+      -20,
+      11
+    ],
+    [
+      -25,
+      0
+    ],
+    [
+      -24,
+      -10
+    ]
+  ],
+  "method": "Physical body stature held fixed; masked opaque head-core pixel comparison including close hair/helmet and face, excluding floating ornaments, 24 available rotations and 29 sizes; matching eye anchors must agree within four physical world pixels; estimated anchors require manual review. Eye-to-mouth distance is not a skull-size metric.",
+  "rows": [
+    {
+      "bank": "walk",
+      "frame": 0,
+      "score": 0.87,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 478.725421,
+      "match": [
+        158,
+        73,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.6306,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "walk",
+      "frame": 1,
+      "score": 0.8276,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 478.725421,
+      "match": [
+        156,
+        72,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.6967,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "walk",
+      "frame": 2,
+      "score": 0.888,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 478.725421,
+      "match": [
+        155,
+        72,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.4254,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "walk",
+      "frame": 3,
+      "score": 0.8682,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 478.725421,
+      "match": [
+        157,
+        72,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.3695,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "walk",
+      "frame": 4,
+      "score": 0.875,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 478.725421,
+      "match": [
+        158,
+        73,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 0.3691,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "walk",
+      "frame": 5,
+      "score": 0.8675,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 478.725421,
+      "match": [
+        159,
+        72,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 0.3987,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "walk",
+      "frame": 6,
+      "score": 0.8803,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 478.725421,
+      "match": [
+        156,
+        72,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.8936,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "walk",
+      "frame": 7,
+      "score": 0.853,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 478.725421,
+      "match": [
+        152,
+        72,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.9239,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "run",
+      "frame": 0,
+      "score": 0.7513,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 511.842868,
+      "match": [
+        185,
+        77,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.6268,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "run",
+      "frame": 1,
+      "score": 0.7595,
+      "scale": 0.925,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 511.842868,
+      "match": [
+        173,
+        78,
+        53,
+        51
+      ],
+      "anchorErrorWorld": 0.8036,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "run",
+      "frame": 2,
+      "score": 0.7331,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 511.842868,
+      "match": [
+        179,
+        76,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.2422,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "run",
+      "frame": 3,
+      "score": 0.7433,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 511.842868,
+      "match": [
+        179,
+        75,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.7157,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "run",
+      "frame": 4,
+      "score": 0.6673,
+      "scale": 1.025,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 891.597078,
+      "match": [
+        246,
+        76,
+        58,
+        56
+      ],
+      "anchorErrorWorld": 1.5522,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "run",
+      "frame": 5,
+      "score": 0.7346,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 511.842868,
+      "match": [
+        184,
+        75,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.1657,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "run",
+      "frame": 6,
+      "score": 0.7429,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 511.842868,
+      "match": [
+        181,
+        75,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.9769,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "run",
+      "frame": 7,
+      "score": 0.738,
+      "scale": 0.925,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 511.842868,
+      "match": [
+        183,
+        80,
+        53,
+        51
+      ],
+      "anchorErrorWorld": 0.8707,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "reaction",
+      "frame": 0,
+      "score": 1.0,
+      "scale": 1.0,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 499.363955,
+      "match": [
+        173,
+        74,
+        57,
+        55
+      ],
+      "anchorErrorWorld": 0.0,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "reaction",
+      "frame": 1,
+      "score": 0.9617,
+      "scale": 1.0,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 499.363955,
+      "match": [
+        176,
+        74,
+        57,
+        55
+      ],
+      "anchorErrorWorld": 0.4765,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "reaction",
+      "frame": 2,
+      "score": 0.9278,
+      "scale": 1.0,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 499.363955,
+      "match": [
+        174,
+        72,
+        57,
+        55
+      ],
+      "anchorErrorWorld": 1.7883,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "reaction",
+      "frame": 3,
+      "score": 0.9348,
+      "scale": 1.0,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 499.363955,
+      "match": [
+        170,
+        72,
+        57,
+        55
+      ],
+      "anchorErrorWorld": 0.2646,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "reaction",
+      "frame": 4,
+      "score": 0.7611,
+      "scale": 1.025,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 499.363955,
+      "match": [
+        150,
+        68,
+        58,
+        56
+      ],
+      "anchorErrorWorld": 1.6054,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "reaction",
+      "frame": 5,
+      "score": 0.7998,
+      "scale": 1.025,
+      "angle": 15,
+      "estimatedAnchor": false,
+      "reference": 499.363955,
+      "match": [
+        144,
+        72,
+        59,
+        54
+      ],
+      "anchorErrorWorld": 2.1259,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "reaction",
+      "frame": 6,
+      "score": 0.6721,
+      "scale": 1.025,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 499.363955,
+      "match": [
+        201,
+        84,
+        58,
+        63
+      ],
+      "anchorErrorWorld": 0.5427,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "reaction",
+      "frame": 7,
+      "score": 0.6637,
+      "scale": 1.025,
+      "angle": -45,
+      "estimatedAnchor": false,
+      "reference": 499.363955,
+      "match": [
+        226,
+        106,
+        57,
+        60
+      ],
+      "anchorErrorWorld": 2.7089,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "jump",
+      "frame": 0,
+      "score": 0.6566,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 494.011316,
+      "match": [
+        205,
+        80,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 0.3497,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "jump",
+      "frame": 1,
+      "score": 0.7829,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 494.011316,
+      "match": [
+        197,
+        71,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 0.4314,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "jump",
+      "frame": 2,
+      "score": 0.7318,
+      "scale": 0.925,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 494.011316,
+      "match": [
+        190,
+        74,
+        53,
+        51
+      ],
+      "anchorErrorWorld": 0.109,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "jump",
+      "frame": 3,
+      "score": 0.7673,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 494.011316,
+      "match": [
+        188,
+        73,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 1.4562,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "jump",
+      "frame": 4,
+      "score": 0.727,
+      "scale": 0.925,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 494.011316,
+      "match": [
+        198,
+        79,
+        53,
+        51
+      ],
+      "anchorErrorWorld": 0.5189,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "jump",
+      "frame": 5,
+      "score": 0.7289,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 494.011316,
+      "match": [
+        194,
+        81,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.6631,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "jump",
+      "frame": 6,
+      "score": 0.7522,
+      "scale": 1.025,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 494.011316,
+      "match": [
+        201,
+        77,
+        58,
+        56
+      ],
+      "anchorErrorWorld": 1.0206,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "jump",
+      "frame": 7,
+      "score": 0.6784,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 494.011316,
+      "match": [
+        197,
+        75,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 0.1513,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "dash",
+      "frame": 0,
+      "score": 0.7111,
+      "scale": 0.95,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 505.271748,
+      "match": [
+        214,
+        75,
+        54,
+        58
+      ],
+      "anchorErrorWorld": 1.0689,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "dash",
+      "frame": 1,
+      "score": 0.692,
+      "scale": 0.9,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 505.271748,
+      "match": [
+        212,
+        72,
+        51,
+        55
+      ],
+      "anchorErrorWorld": 1.2409,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "dash",
+      "frame": 2,
+      "score": 0.707,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 505.271748,
+      "match": [
+        172,
+        87,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 0.2939,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "dash",
+      "frame": 3,
+      "score": 0.6833,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 505.271748,
+      "match": [
+        177,
+        78,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 0.7371,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "combo0",
+      "frame": 0,
+      "score": 0.799,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 461.696778,
+      "match": [
+        162,
+        73,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.66,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "combo0",
+      "frame": 1,
+      "score": 0.7614,
+      "scale": 0.975,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 461.696778,
+      "match": [
+        166,
+        76,
+        56,
+        54
+      ],
+      "anchorErrorWorld": 0.1653,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "combo0",
+      "frame": 2,
+      "score": 0.8099,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 461.696778,
+      "match": [
+        166,
+        73,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 1.135,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "combo0",
+      "frame": 3,
+      "score": 0.7084,
+      "scale": 0.95,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 461.696778,
+      "match": [
+        200,
+        74,
+        54,
+        58
+      ],
+      "anchorErrorWorld": 1.0851,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "combo0",
+      "frame": 4,
+      "score": 0.7966,
+      "scale": 0.95,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 461.696778,
+      "match": [
+        219,
+        77,
+        54,
+        58
+      ],
+      "anchorErrorWorld": 0.4378,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "combo0",
+      "frame": 5,
+      "score": 0.717,
+      "scale": 0.975,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 461.696778,
+      "match": [
+        201,
+        75,
+        56,
+        59
+      ],
+      "anchorErrorWorld": 1.2411,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "combo0",
+      "frame": 6,
+      "score": 0.7688,
+      "scale": 1.05,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 461.696778,
+      "match": [
+        164,
+        74,
+        60,
+        58
+      ],
+      "anchorErrorWorld": 0.8262,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "combo0",
+      "frame": 7,
+      "score": 0.8344,
+      "scale": 1.0,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 461.696778,
+      "match": [
+        163,
+        73,
+        57,
+        55
+      ],
+      "anchorErrorWorld": 0.1035,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "combo1",
+      "frame": 0,
+      "score": 0.8554,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 445.613245,
+      "match": [
+        158,
+        73,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 0.0966,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "combo1",
+      "frame": 1,
+      "score": 0.8448,
+      "scale": 0.9,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 445.613245,
+      "match": [
+        159,
+        77,
+        51,
+        50
+      ],
+      "anchorErrorWorld": 0.2791,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "combo1",
+      "frame": 2,
+      "score": 0.7699,
+      "scale": 0.925,
+      "angle": 15,
+      "estimatedAnchor": false,
+      "reference": 445.613245,
+      "match": [
+        143,
+        117,
+        54,
+        49
+      ],
+      "anchorErrorWorld": 2.4177,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "combo1",
+      "frame": 3,
+      "score": 0.8032,
+      "scale": 0.925,
+      "angle": 15,
+      "estimatedAnchor": false,
+      "reference": 445.613245,
+      "match": [
+        148,
+        117,
+        54,
+        49
+      ],
+      "anchorErrorWorld": 2.3065,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "combo1",
+      "frame": 4,
+      "score": 0.7598,
+      "scale": 0.95,
+      "angle": 15,
+      "estimatedAnchor": false,
+      "reference": 445.613245,
+      "match": [
+        171,
+        138,
+        55,
+        50
+      ],
+      "anchorErrorWorld": 1.4443,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "combo1",
+      "frame": 5,
+      "score": 0.6977,
+      "scale": 0.95,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 445.613245,
+      "match": [
+        208,
+        83,
+        54,
+        58
+      ],
+      "anchorErrorWorld": 1.169,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "combo1",
+      "frame": 6,
+      "score": 0.735,
+      "scale": 0.9,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 445.613245,
+      "match": [
+        180,
+        82,
+        51,
+        50
+      ],
+      "anchorErrorWorld": 0.3515,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "combo1",
+      "frame": 7,
+      "score": 0.8507,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 445.613245,
+      "match": [
+        161,
+        74,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 0.7517,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "combo2",
+      "frame": 0,
+      "score": 0.7698,
+      "scale": 1.05,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 484.671559,
+      "match": [
+        153,
+        77,
+        60,
+        58
+      ],
+      "anchorErrorWorld": 1.2004,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "combo2",
+      "frame": 1,
+      "score": 0.7673,
+      "scale": 1.025,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 484.671559,
+      "match": [
+        172,
+        81,
+        58,
+        56
+      ],
+      "anchorErrorWorld": 0.9007,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "combo2",
+      "frame": 2,
+      "score": 0.7464,
+      "scale": 1.025,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 484.671559,
+      "match": [
+        184,
+        83,
+        58,
+        56
+      ],
+      "anchorErrorWorld": 0.3241,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "combo2",
+      "frame": 3,
+      "score": 0.7155,
+      "scale": 1.025,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 484.671559,
+      "match": [
+        205,
+        77,
+        58,
+        63
+      ],
+      "anchorErrorWorld": 0.8786,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "combo2",
+      "frame": 4,
+      "score": 0.7387,
+      "scale": 1.025,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 484.671559,
+      "match": [
+        195,
+        79,
+        58,
+        63
+      ],
+      "anchorErrorWorld": 1.4743,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "combo2",
+      "frame": 5,
+      "score": 0.7353,
+      "scale": 1.025,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 484.671559,
+      "match": [
+        191,
+        81,
+        58,
+        63
+      ],
+      "anchorErrorWorld": 0.7679,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "combo2",
+      "frame": 6,
+      "score": 0.7529,
+      "scale": 1.05,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 484.671559,
+      "match": [
+        166,
+        81,
+        60,
+        58
+      ],
+      "anchorErrorWorld": 0.6194,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "combo2",
+      "frame": 7,
+      "score": 0.7781,
+      "scale": 1.075,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 484.671559,
+      "match": [
+        155,
+        79,
+        61,
+        59
+      ],
+      "anchorErrorWorld": 0.6882,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "cast",
+      "frame": 0,
+      "score": 0.8217,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 499.142211,
+      "match": [
+        165,
+        74,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 0.4563,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "cast",
+      "frame": 1,
+      "score": 0.7701,
+      "scale": 0.925,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 499.142211,
+      "match": [
+        173,
+        77,
+        53,
+        51
+      ],
+      "anchorErrorWorld": 0.6829,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "cast",
+      "frame": 2,
+      "score": 0.6955,
+      "scale": 0.9,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 499.142211,
+      "match": [
+        191,
+        79,
+        51,
+        50
+      ],
+      "anchorErrorWorld": 0.7456,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "cast",
+      "frame": 3,
+      "score": 0.7057,
+      "scale": 0.875,
+      "angle": -15,
+      "estimatedAnchor": false,
+      "reference": 499.142211,
+      "match": [
+        204,
+        85,
+        50,
+        53
+      ],
+      "anchorErrorWorld": 0.6347,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": true
+    },
+    {
+      "bank": "cast",
+      "frame": 4,
+      "score": 0.7528,
+      "scale": 0.9,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 499.142211,
+      "match": [
+        181,
+        77,
+        51,
+        50
+      ],
+      "anchorErrorWorld": 0.3556,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "cast",
+      "frame": 5,
+      "score": 0.8016,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 499.142211,
+      "match": [
+        179,
+        76,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 0.1415,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "cast",
+      "frame": 6,
+      "score": 0.8299,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 499.142211,
+      "match": [
+        174,
+        76,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 0.3665,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    },
+    {
+      "bank": "cast",
+      "frame": 7,
+      "score": 0.8476,
+      "scale": 0.95,
+      "angle": 0,
+      "estimatedAnchor": false,
+      "reference": 499.142211,
+      "match": [
+        163,
+        74,
+        54,
+        52
+      ],
+      "anchorErrorWorld": 0.7371,
+      "maxAnchorErrorWorld": 4,
+      "needsReview": false
+    }
+  ]
+}

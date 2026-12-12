@@ -26382,6 +26382,165 @@
           "sole": 461
         }
       }
+    },
+    "9bf74dc3594edab2b002de4783b3327b930102a4987e214829d28d1957270faa": {
+      "id": "aria",
+      "bank": "dash",
+      "frames": {
+        "0": {
+          "reviewed": true,
+          "width": 348,
+          "height": 353,
+          "sourceCellPixelSha256": "96fec6a7ea64c244f97c807562ff92e1bb1e25aaab79cb9ff4af6c1699ebecea",
+          "rawIndex": 0,
+          "bootRegions": [
+            [
+              0,
+              278,
+              348,
+              353
+            ]
+          ],
+          "sole": 342,
+          "scope": "All9current native source figures/boot boxes viewed, boots below robe/staff, source-bound deepest actual boot segment. Ground evidence only, no head/motion acceptance."
+        },
+        "1": {
+          "reviewed": true,
+          "width": 347,
+          "height": 379,
+          "sourceCellPixelSha256": "f7f606b376f3e268e03a4a60e0fa98282a8db360c322ce7e025dd51b68b769b9",
+          "rawIndex": 1,
+          "bootRegions": [
+            [
+              0,
+              304,
+              347,
+              379
+            ]
+          ],
+          "sole": 368,
+          "scope": "All9current native source figures/boot boxes viewed, boots below robe/staff, source-bound deepest actual boot segment. Ground evidence only, no head/motion acceptance."
+        },
+        "2": {
+          "reviewed": true,
+          "width": 347,
+          "height": 403,
+          "sourceCellPixelSha256": "a8c60b76a54ab5965f1a9d9e61dbe9332ec7e5059ef584ddc2e4a9acab618bf4",
+          "rawIndex": 2,
+          "bootRegions": [
+            [
+              0,
+              328,
+              347,
+              403
+            ]
+          ],
+          "sole": 392,
+          "scope": "All9current native source figures/boot boxes viewed, boots below robe/staff, source-bound deepest actual boot segment. Ground evidence only, no head/motion acceptance."
+        },
+        "3": {
+          "reviewed": true,
+          "width": 351,
+          "height": 402,
+          "sourceCellPixelSha256": "fbc7e7f0447c53f130dc9386dc3109ba13aa34b0cdd2bb1113d22b3187734977",
+          "rawIndex": 3,
+          "bootRegions": [
+            [
+              0,
+              327,
+              351,
+              402
+            ]
+          ],
+          "sole": 391,
+          "scope": "All9current native source figures/boot boxes viewed, boots below robe/staff, source-bound deepest actual boot segment. Ground evidence only, no head/motion acceptance."
+        },
+        "4": {
+          "reviewed": true,
+          "width": 389,
+          "height": 392,
+          "sourceCellPixelSha256": "9d583d2dfd51bed445d754b285b7f5b7369b2b6b72fad739ebbb785f11d6c0eb",
+          "rawIndex": 4,
+          "bootRegions": [
+            [
+              0,
+              317,
+              389,
+              392
+            ]
+          ],
+          "sole": 381,
+          "scope": "All9current native source figures/boot boxes viewed, boots below robe/staff, source-bound deepest actual boot segment. Ground evidence only, no head/motion acceptance."
+        },
+        "5": {
+          "reviewed": true,
+          "width": 358,
+          "height": 413,
+          "sourceCellPixelSha256": "c9acd7e9b1c45e0fd20109a61edbfcd5d81f154ae860962296f1ebe741c3c722",
+          "rawIndex": 5,
+          "bootRegions": [
+            [
+              0,
+              338,
+              358,
+              413
+            ]
+          ],
+          "sole": 402,
+          "scope": "All9current native source figures/boot boxes viewed, boots below robe/staff, source-bound deepest actual boot segment. Ground evidence only, no head/motion acceptance."
+        },
+        "6": {
+          "reviewed": true,
+          "width": 329,
+          "height": 482,
+          "sourceCellPixelSha256": "5e82ebf4386bb03cb53d23c53fa37116e707f6c744e39d3f79129106145b24b9",
+          "rawIndex": 6,
+          "bootRegions": [
+            [
+              0,
+              407,
+              329,
+              482
+            ]
+          ],
+          "sole": 471,
+          "scope": "All9current native source figures/boot boxes viewed, boots below robe/staff, source-bound deepest actual boot segment. Ground evidence only, no head/motion acceptance."
+        },
+        "7": {
+          "reviewed": true,
+          "width": 325,
+          "height": 490,
+          "sourceCellPixelSha256": "03357ccf3a3bf41bfc513810036f1ed4b0e4676943669e058a8f4f664ef90626",
+          "rawIndex": 7,
+          "bootRegions": [
+            [
+              0,
+              415,
+              325,
+              490
+            ]
+          ],
+          "sole": 478,
+          "scope": "All9current native source figures/boot boxes viewed, boots below robe/staff, source-bound deepest actual boot segment. Ground evidence only, no head/motion acceptance."
+        },
+        "8": {
+          "reviewed": true,
+          "width": 293,
+          "height": 504,
+          "sourceCellPixelSha256": "6752334a8c0c6563b8607beb7eb598552d35f58d4248f469b8945c315fa1f219",
+          "rawIndex": 8,
+          "bootRegions": [
+            [
+              0,
+              429,
+              293,
+              504
+            ]
+          ],
+          "sole": 492,
+          "scope": "All9current native source figures/boot boxes viewed, boots below robe/staff, source-bound deepest actual boot segment. Ground evidence only, no head/motion acceptance."
+        }
+      }
     }
   },
   "reviewNote": "All108 marked contacts viewed,20 narrow toe/heel corrections additionally checked at2x. Both new Rin gait edge corrections were rechecked in complete18-pose and boot matrices.",

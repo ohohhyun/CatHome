@@ -1,0 +1,1131 @@
+{
+  "passed": true,
+  "scope": "Changed Aria4dash poses in both directions at4phone/tablet/desktop DPR profiles. Actual state routing/no fallback, one whole source, exact independent physical-density scale, uniform matrices and immutable actor. Does not approve other35look sources, source anatomy or skill-specific uniqueness.",
+  "renders": 32,
+  "results": [
+    {
+      "size": {
+        "width": 1280,
+        "height": 591,
+        "dpr": 2
+      },
+      "renders": [
+        {
+          "bank": "dash",
+          "index": 0,
+          "dir": 1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            348,
+            353
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 1,
+          "dir": 1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            347,
+            403
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 2,
+          "dir": 1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            358,
+            413
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 3,
+          "dir": 1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            325,
+            490
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 0,
+          "dir": -1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            348,
+            353
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 1,
+          "dir": -1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            347,
+            403
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 2,
+          "dir": -1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            358,
+            413
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 3,
+          "dir": -1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            325,
+            490
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        }
+      ],
+      "quality": {
+        "width": 1280,
+        "height": 591,
+        "dpr": 2,
+        "density": 1.6,
+        "backingWidth": 2560,
+        "backingHeight": 1280,
+        "tier": 1,
+        "heroLimit": 512,
+        "enemyLimit": 640,
+        "petLimit": 224,
+        "effectLimit": 384,
+        "actorBudget": 268435456,
+        "premiumBudget": 167772160
+      },
+      "status": {
+        "actors": 6,
+        "idles": 6,
+        "actorFrames": 408,
+        "enemyFrames": 1984,
+        "draws": 8,
+        "enemyDraws": 0,
+        "poseDraws": {
+          "dash": 8
+        },
+        "poseMisses": {},
+        "lastPose": {
+          "100000": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 0,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100001": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 1,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100002": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 2,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100003": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 3,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100004": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 0,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100005": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 1,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100006": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 2,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100007": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 3,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          }
+        },
+        "activeClasses": [
+          4
+        ],
+        "criticalReady": true,
+        "cachedBytes": 69694564,
+        "cacheBudget": 268435456,
+        "textureLimit": 512,
+        "cacheQuality": [
+          {
+            "src": "art/anatomy2206/rin-movement.webp",
+            "limit": 512,
+            "fullResolution": true,
+            "bytes": 3100608
+          },
+          {
+            "src": "art/anatomy2206/kael-movement.webp",
+            "limit": 512,
+            "fullResolution": false,
+            "bytes": 10273316
+          },
+          {
+            "src": "art/anatomy2206/bane-movement.webp",
+            "limit": 512,
+            "fullResolution": true,
+            "bytes": 2504808
+          },
+          {
+            "src": "art/anatomy2206/sera-movement.webp",
+            "limit": 512,
+            "fullResolution": true,
+            "bytes": 2893656
+          },
+          {
+            "src": "art/anatomy2206/aria-movement.webp",
+            "limit": 512,
+            "fullResolution": true,
+            "bytes": 11095360
+          },
+          {
+            "src": "art/anatomy2206/elian-movement.webp",
+            "limit": 512,
+            "fullResolution": true,
+            "bytes": 2767760
+          },
+          {
+            "src": "art/locomotion2203/kael.webp",
+            "limit": 512,
+            "fullResolution": false,
+            "bytes": 10315284
+          },
+          {
+            "src": "art/locomotion2203/aria.webp",
+            "limit": 512,
+            "fullResolution": false,
+            "bytes": 8762148
+          },
+          {
+            "src": "art/anatomy2206/aria-combat.webp",
+            "limit": 512,
+            "fullResolution": true,
+            "bytes": 17981624
+          }
+        ],
+        "preloadMode": false,
+        "pending": 0,
+        "failures": []
+      },
+      "errors": []
+    },
+    {
+      "size": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 2
+      },
+      "renders": [
+        {
+          "bank": "dash",
+          "index": 0,
+          "dir": 1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            348,
+            353
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 1,
+          "dir": 1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            347,
+            403
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 2,
+          "dir": 1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            358,
+            413
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 3,
+          "dir": 1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            325,
+            490
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 0,
+          "dir": -1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            348,
+            353
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 1,
+          "dir": -1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            347,
+            403
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 2,
+          "dir": -1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            358,
+            413
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 3,
+          "dir": -1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            325,
+            490
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        }
+      ],
+      "quality": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 2,
+        "density": 1.92,
+        "backingWidth": 3072,
+        "backingHeight": 1536,
+        "tier": 2,
+        "heroLimit": 768,
+        "enemyLimit": 768,
+        "petLimit": 320,
+        "effectLimit": 512,
+        "actorBudget": 335544320,
+        "premiumBudget": 201326592
+      },
+      "status": {
+        "actors": 6,
+        "idles": 6,
+        "actorFrames": 408,
+        "enemyFrames": 1984,
+        "draws": 8,
+        "enemyDraws": 0,
+        "poseDraws": {
+          "dash": 8
+        },
+        "poseMisses": {},
+        "lastPose": {
+          "100000": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 0,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100001": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 1,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100002": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 2,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100003": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 3,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100004": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 0,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100005": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 1,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100006": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 2,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100007": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 3,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          }
+        },
+        "activeClasses": [
+          4
+        ],
+        "criticalReady": true,
+        "cachedBytes": 73767372,
+        "cacheBudget": 335544320,
+        "textureLimit": 768,
+        "cacheQuality": [
+          {
+            "src": "art/anatomy2206/rin-movement.webp",
+            "limit": 768,
+            "fullResolution": true,
+            "bytes": 3100608
+          },
+          {
+            "src": "art/anatomy2206/kael-movement.webp",
+            "limit": 768,
+            "fullResolution": true,
+            "bytes": 10841924
+          },
+          {
+            "src": "art/anatomy2206/bane-movement.webp",
+            "limit": 768,
+            "fullResolution": true,
+            "bytes": 2504808
+          },
+          {
+            "src": "art/anatomy2206/sera-movement.webp",
+            "limit": 768,
+            "fullResolution": true,
+            "bytes": 2893656
+          },
+          {
+            "src": "art/anatomy2206/aria-movement.webp",
+            "limit": 768,
+            "fullResolution": true,
+            "bytes": 11095360
+          },
+          {
+            "src": "art/anatomy2206/elian-movement.webp",
+            "limit": 768,
+            "fullResolution": true,
+            "bytes": 2767760
+          },
+          {
+            "src": "art/locomotion2203/kael.webp",
+            "limit": 768,
+            "fullResolution": false,
+            "bytes": 12834996
+          },
+          {
+            "src": "art/locomotion2203/aria.webp",
+            "limit": 768,
+            "fullResolution": false,
+            "bytes": 9746636
+          },
+          {
+            "src": "art/anatomy2206/aria-combat.webp",
+            "limit": 768,
+            "fullResolution": true,
+            "bytes": 17981624
+          }
+        ],
+        "preloadMode": false,
+        "pending": 0,
+        "failures": []
+      },
+      "errors": []
+    },
+    {
+      "size": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1
+      },
+      "renders": [
+        {
+          "bank": "dash",
+          "index": 0,
+          "dir": 1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            348,
+            353
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 1,
+          "dir": 1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            347,
+            403
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 2,
+          "dir": 1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            358,
+            413
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 3,
+          "dir": 1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            325,
+            490
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 0,
+          "dir": -1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            348,
+            353
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 1,
+          "dir": -1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            347,
+            403
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 2,
+          "dir": -1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            358,
+            413
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 3,
+          "dir": -1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            325,
+            490
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        }
+      ],
+      "quality": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1,
+        "density": 1.35,
+        "backingWidth": 2160,
+        "backingHeight": 1080,
+        "tier": 1,
+        "heroLimit": 512,
+        "enemyLimit": 640,
+        "petLimit": 224,
+        "effectLimit": 384,
+        "actorBudget": 268435456,
+        "premiumBudget": 167772160
+      },
+      "status": {
+        "actors": 6,
+        "idles": 6,
+        "actorFrames": 408,
+        "enemyFrames": 1984,
+        "draws": 8,
+        "enemyDraws": 0,
+        "poseDraws": {
+          "dash": 8
+        },
+        "poseMisses": {},
+        "lastPose": {
+          "100000": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 0,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100001": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 1,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100002": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 2,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100003": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 3,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100004": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 0,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100005": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 1,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100006": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 2,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100007": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 3,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          }
+        },
+        "activeClasses": [
+          4
+        ],
+        "criticalReady": true,
+        "cachedBytes": 69694564,
+        "cacheBudget": 268435456,
+        "textureLimit": 512,
+        "cacheQuality": [
+          {
+            "src": "art/anatomy2206/rin-movement.webp",
+            "limit": 512,
+            "fullResolution": true,
+            "bytes": 3100608
+          },
+          {
+            "src": "art/anatomy2206/kael-movement.webp",
+            "limit": 512,
+            "fullResolution": false,
+            "bytes": 10273316
+          },
+          {
+            "src": "art/anatomy2206/bane-movement.webp",
+            "limit": 512,
+            "fullResolution": true,
+            "bytes": 2504808
+          },
+          {
+            "src": "art/anatomy2206/sera-movement.webp",
+            "limit": 512,
+            "fullResolution": true,
+            "bytes": 2893656
+          },
+          {
+            "src": "art/anatomy2206/aria-movement.webp",
+            "limit": 512,
+            "fullResolution": true,
+            "bytes": 11095360
+          },
+          {
+            "src": "art/anatomy2206/elian-movement.webp",
+            "limit": 512,
+            "fullResolution": true,
+            "bytes": 2767760
+          },
+          {
+            "src": "art/locomotion2203/kael.webp",
+            "limit": 512,
+            "fullResolution": false,
+            "bytes": 10315284
+          },
+          {
+            "src": "art/locomotion2203/aria.webp",
+            "limit": 512,
+            "fullResolution": false,
+            "bytes": 8762148
+          },
+          {
+            "src": "art/anatomy2206/aria-combat.webp",
+            "limit": 512,
+            "fullResolution": true,
+            "bytes": 17981624
+          }
+        ],
+        "preloadMode": false,
+        "pending": 0,
+        "failures": []
+      },
+      "errors": []
+    },
+    {
+      "size": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 2
+      },
+      "renders": [
+        {
+          "bank": "dash",
+          "index": 0,
+          "dir": 1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            348,
+            353
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 1,
+          "dir": 1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            347,
+            403
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 2,
+          "dir": 1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            358,
+            413
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 3,
+          "dir": 1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            325,
+            490
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 0,
+          "dir": -1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            348,
+            353
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 1,
+          "dir": -1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            347,
+            403
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 2,
+          "dir": -1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            358,
+            413
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        },
+        {
+          "bank": "dash",
+          "index": 3,
+          "dir": -1,
+          "reference": 505.271748,
+          "scale": 0.5145745849221715,
+          "tile": [
+            325,
+            490
+          ],
+          "alpha": 1,
+          "uniformMatrix": true,
+          "source": "art/anatomy2206/aria-movement.webp"
+        }
+      ],
+      "quality": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 2,
+        "density": 2.56,
+        "backingWidth": 4096,
+        "backingHeight": 2048,
+        "tier": 2,
+        "heroLimit": 768,
+        "enemyLimit": 768,
+        "petLimit": 320,
+        "effectLimit": 512,
+        "actorBudget": 335544320,
+        "premiumBudget": 201326592
+      },
+      "status": {
+        "actors": 6,
+        "idles": 6,
+        "actorFrames": 408,
+        "enemyFrames": 1984,
+        "draws": 8,
+        "enemyDraws": 0,
+        "poseDraws": {
+          "dash": 8
+        },
+        "poseMisses": {},
+        "lastPose": {
+          "100000": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 0,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100001": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 1,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100002": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 2,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100003": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 3,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100004": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 0,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100005": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 1,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100006": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 2,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          },
+          "100007": {
+            "cls": 4,
+            "bank": "dash",
+            "index": 3,
+            "source": "art/anatomy2206/aria-movement.webp",
+            "fullBody": true,
+            "bodyScale": 1
+          }
+        },
+        "activeClasses": [
+          4
+        ],
+        "criticalReady": true,
+        "cachedBytes": 73767372,
+        "cacheBudget": 335544320,
+        "textureLimit": 768,
+        "cacheQuality": [
+          {
+            "src": "art/anatomy2206/rin-movement.webp",
+            "limit": 768,
+            "fullResolution": true,
+            "bytes": 3100608
+          },
+          {
+            "src": "art/anatomy2206/kael-movement.webp",
+            "limit": 768,
+            "fullResolution": true,
+            "bytes": 10841924
+          },
+          {
+            "src": "art/anatomy2206/bane-movement.webp",
+            "limit": 768,
+            "fullResolution": true,
+            "bytes": 2504808
+          },
+          {
+            "src": "art/anatomy2206/sera-movement.webp",
+            "limit": 768,
+            "fullResolution": true,
+            "bytes": 2893656
+          },
+          {
+            "src": "art/anatomy2206/aria-movement.webp",
+            "limit": 768,
+            "fullResolution": true,
+            "bytes": 11095360
+          },
+          {
+            "src": "art/anatomy2206/elian-movement.webp",
+            "limit": 768,
+            "fullResolution": true,
+            "bytes": 2767760
+          },
+          {
+            "src": "art/locomotion2203/kael.webp",
+            "limit": 768,
+            "fullResolution": false,
+            "bytes": 12834996
+          },
+          {
+            "src": "art/locomotion2203/aria.webp",
+            "limit": 768,
+            "fullResolution": false,
+            "bytes": 9746636
+          },
+          {
+            "src": "art/anatomy2206/aria-combat.webp",
+            "limit": 768,
+            "fullResolution": true,
+            "bytes": 17981624
+          }
+        ],
+        "preloadMode": false,
+        "pending": 0,
+        "failures": []
+      },
+      "errors": []
+    }
+  ]
+}

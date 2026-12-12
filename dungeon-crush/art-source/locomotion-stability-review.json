@@ -1535,25 +1535,25 @@
     {
       "id": "aria/walk",
       "frames": 8,
-      "method": "actual pixel hip and foot landmarks; constant source-model anatomy",
+      "method": "Reviewed native full source, actual opaque boot support, fixed own-source units and authored registration; unchanged gait/physics timing.",
       "sourceSha256": {
-        "art/locomotion2203/aria.webp": "6c86bbb638e793cfc5176822a504409f6fc53fc0f725f5a519c93191793a528d"
+        "art/locomotion2203/aria.webp": "348fe6f1d5ee960909e8faf98b1d715bcd0807e123f96d2517fd39091a37eaef"
       }
     },
     {
       "id": "aria/run",
       "frames": 8,
-      "method": "actual pixel hip and foot landmarks; constant source-model anatomy",
+      "method": "Reviewed native full source, actual opaque boot support, fixed own-source units and authored registration; unchanged gait/physics timing.",
       "sourceSha256": {
-        "art/locomotion2203/aria.webp": "6c86bbb638e793cfc5176822a504409f6fc53fc0f725f5a519c93191793a528d"
+        "art/locomotion2203/aria.webp": "348fe6f1d5ee960909e8faf98b1d715bcd0807e123f96d2517fd39091a37eaef"
       }
     },
     {
       "id": "aria/reaction",
       "frames": 4,
-      "method": "actual pixel hip and foot landmarks; constant source-model anatomy",
+      "method": "Reviewed native full source, actual opaque boot support, fixed own-source units and authored registration; unchanged gait/physics timing.",
       "sourceSha256": {
-        "art/anatomy2206/aria-movement.webp": "f3aeea150c1cdc2a0fbe919f75d6cb898a7f7cf560438f0f1d50f217c7e8a6b6"
+        "art/anatomy2206/aria-movement.webp": "a849942389cacc7d4b724e4f8126f496c1c9e5c78dce9a8c963adeb5dcd615fc"
       }
     },
     {

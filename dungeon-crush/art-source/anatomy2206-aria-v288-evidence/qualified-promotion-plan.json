@@ -1,0 +1,145 @@
+{
+  "approvedForProduction": true,
+  "releaseApproved": false,
+  "preparedFiles": [
+    {
+      "file": "app/src/main/assets/actors.js",
+      "sha256": "122bc39a366c928fc38bd9e78679ce5f9612809aca525283bcdc9de76d7e5e5f"
+    },
+    {
+      "file": "art-source/anatomy2206-review.json",
+      "sha256": "d0e32b158c354c96cefa868fa992f7b7797df3a3b936294d24812b3665d09e38"
+    },
+    {
+      "file": "generated-art-sources.json",
+      "sha256": "0773ba496a44e7321f57aa2ef71bf6be0441f033a755428385b275f93a845d21"
+    },
+    {
+      "file": "art-source/anatomy2206/atlas-provenance.json",
+      "sha256": "c59478ec19e2262c76db45d3c7271559adae49165b3b0b684f3d40f3c244eb8e"
+    },
+    {
+      "file": "art-source/anatomy2206-head-calibration.json",
+      "sha256": "2d506af847d709b899f8689a100d331058cd143f166d1d0badf312b71cf745a8"
+    },
+    {
+      "file": "art-source/anatomy2206-head-pixels.json",
+      "sha256": "1ac2d444f86fea5c6470e6009587d42d217024a6092da9125cfae4e0e871bedc"
+    },
+    {
+      "file": "art-source/anatomy2206-head-core-diagnostic.json",
+      "sha256": "1e60f53ff3f1268906573cd619383ed44eab3aa76d0b6e11d16a470c19ab1760"
+    },
+    {
+      "file": "art-source/anatomy2206-density-overrides.json",
+      "sha256": "74e513107599d3eaf54bcdd61b123f2188026e07a0504d5d1da1d75b834cd6c9"
+    },
+    {
+      "file": "art-source/anatomy2206-boot-regions.json",
+      "sha256": "da5649d5e4c5000d35343b17dd339b8183f576e0027159513669cf3658d16236"
+    },
+    {
+      "file": "locomotion-review.json",
+      "sha256": "65cfc3625aa86d34934380c9f133109c85eae12eec954e6aa6569efb1d45a362"
+    },
+    {
+      "file": "art-source/premium-body-calibration.json",
+      "sha256": "dff2abd75e117dadedae5baed5c3bda25a8a2d34bcd07704f133bc4b2012a0e8"
+    },
+    {
+      "file": "art-source/anatomy2206-root-registration.json",
+      "sha256": "98079698848aba6802bfb01ef1cd352a56226b3a5866e754f954547bd086a2f3"
+    },
+    {
+      "file": "art-source/run-timing-review.json",
+      "sha256": "d31d734bf84e6acd724d95a79d36cc7b9782cd19fa1907b8bda1b9c2f2d04aa3"
+    },
+    {
+      "file": "art-source/locomotion-stability-review.json",
+      "sha256": "4935d0cd92c0ad72b645b15d2bc8156dc0717477c5975240d33a73f5a4de16cd"
+    },
+    {
+      "file": "app/src/main/assets/premium-art.js",
+      "sha256": "d5a4d5064b3f163c2ce9405c982cfbc2073efdbf2400e23a055bb91d0a332918"
+    },
+    {
+      "file": "tests/native-hero-cache.test.cjs",
+      "sha256": "af753eedf1be80cce49ca834dd17c67b6f94fd1aad444acc431ba898977fc7e5"
+    },
+    {
+      "file": "tests/display-quality.test.cjs",
+      "sha256": "204f374396bc8266451f46a757e5bf08a7112e0428d233d596a7b5334966d87b"
+    }
+  ],
+  "assets": [
+    {
+      "file": "art-source/anatomy2206/aria-locomotion.png",
+      "sha256": "52334cc442f5730f7059370f73159573dbafd697b05c405809fe458f48608fd2",
+      "bytes": 3955180
+    },
+    {
+      "file": "app/src/main/assets/art/locomotion2203/aria.webp",
+      "sha256": "348fe6f1d5ee960909e8faf98b1d715bcd0807e123f96d2517fd39091a37eaef",
+      "bytes": 2662808
+    },
+    {
+      "file": "art-source/anatomy2206/aria-movement.png",
+      "sha256": "9268e8ba2e3144e2e1623aaec3a74de71fde286d1d6fa80df6e5345307c10349",
+      "bytes": 5645935
+    },
+    {
+      "file": "app/src/main/assets/art/anatomy2206/aria-movement.webp",
+      "sha256": "a849942389cacc7d4b724e4f8126f496c1c9e5c78dce9a8c963adeb5dcd615fc",
+      "bytes": 4012510
+    },
+    {
+      "file": "art-source/anatomy2206/aria-combat.png",
+      "sha256": "423d82450e2f2370346c42ca17a92ae08ad3c2bf1159c5a5e87ad7db6b4b919d",
+      "bytes": 7304536
+    },
+    {
+      "file": "app/src/main/assets/art/anatomy2206/aria-combat.webp",
+      "sha256": "09c429c6b580d2768aee1593d7ab3383159df70ddc8e75b408f08830fdd14d51",
+      "bytes": 4984770
+    }
+  ],
+  "probes": [
+    {
+      "file": "art-source/anatomy2206-calibration-probes/aria-v292-9bf74dc3594e-8.png",
+      "sha256": "60b059ffbcc358f2115e7871831b18a1a778a9d6a62b3c2582a59dcdff69063c",
+      "bytes": 237172
+    }
+  ],
+  "raws": [
+    "149c351fc1ca87408a32fce11a475396ab00b317f6ca47c6c90a41b4afddb758",
+    "151c39944d52cb64fcbb056065fa9274fa64d94a132780be5c16ce4a1bf9d979",
+    "1fb2539cdefe22fcf7dac0a9c50a31d624489228bb75ec5488ae682dcfd3d462",
+    "2e4beffb7e9d57b1bd88b5b403d5a30af71b5a7712f5a083d352fb935424dd8a",
+    "40fde4fc3e2aefdf14def839d45536109a0916de67fe6ca2d0262c206e61e899",
+    "52c85d3436417e94c550eac2f4fd2b7e42797012ad5b3e6de765504768b9c876",
+    "89feb40424a130d6497daa5b9717cea48a790b5dce16e3cff3c73897c6ae796e",
+    "9bf74dc3594edab2b002de4783b3327b930102a4987e214829d28d1957270faa",
+    "ad3df3646e517a081093692c5db61b5bece49b90a7b8533e37b9ad688bdf3b32",
+    "b0d8f0fd72bc1b31118b00910c0ed58d713a3b46ab29649a6e4984e65a94d2ce",
+    "c7058fa25d04fe68cc616617a294e669ebd72f51525eb38606c3f4a5932eb1ad"
+  ],
+  "scope": "Qualified scoped patch only: basicAria68 native gameplay poses plus bounded basic/paid hero pixel cache. Other35 runtime bank data unchanged; other33 whole-look source quality and final release remain unapproved.",
+  "sharedCachePolicy": {
+    "scope": "Basic and paid hero crops prefer original pixels when an atlas fits one quarter of its existing cache budget and the other active sources retain their normal quality reservation. Pet/enemy/effect sampling unchanged. No body/source-data/animation-timing changes.",
+    "files": [
+      {
+        "file": "app/src/main/assets/actors.js",
+        "before": "c4d1c76536f61511239225c7374ba3162941a948e790a072495e38d0a7003562",
+        "after": "122bc39a366c928fc38bd9e78679ce5f9612809aca525283bcdc9de76d7e5e5f",
+        "backup": "/workspace/work/polish2206/actors-before-native-v303.js"
+      },
+      {
+        "file": "app/src/main/assets/premium-art.js",
+        "before": "e1e2d813cc3d90c5b7569a4df8cf7f65db2154fa32480ca66211df02562bd2e2",
+        "after": "d5a4d5064b3f163c2ce9405c982cfbc2073efdbf2400e23a055bb91d0a332918",
+        "backup": "/workspace/work/polish2206/premium-art-before-native-v303.js"
+      }
+    ],
+    "validated": true
+  }
+}

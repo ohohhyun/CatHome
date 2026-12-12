@@ -272,22 +272,22 @@
       }
     },
     "dash": {
-      "bc2e36f947c905c2561c99b3194a53db412aed84ca3ab4c42df5bb4f33ae5338": {
+      "9bf74dc3594edab2b002de4783b3327b930102a4987e214829d28d1957270faa": {
         "reviewed": true,
-        "reference": 506.85625,
+        "reference": 505.271748,
         "standingReferenceEvidence": {
-          "file": "art-source/anatomy2206-calibration-probes/bc2e36f947c905c2561c99b3194a53db412aed84ca3ab4c42df5bb4f33ae5338-standing8.png",
-          "sha256": "84170658d1de957ceff875a7d75501212f2c80c578d54b7a70f7c105c2350741",
-          "rawSha256": "bc2e36f947c905c2561c99b3194a53db412aed84ca3ab4c42df5bb4f33ae5338",
+          "file": "art-source/anatomy2206-calibration-probes/aria-v292-9bf74dc3594e-8.png",
+          "sha256": "60b059ffbcc358f2115e7871831b18a1a778a9d6a62b3c2582a59dcdff69063c",
+          "rawSha256": "9bf74dc3594edab2b002de4783b3327b930102a4987e214829d28d1957270faa",
           "rawIndex": 8,
-          "sourceCellPixelSha256": "9a2ce82c36755dd8d36125cb662938916c86e45ae1dc0eaf84e4304005bdec5c",
-          "sole": 492,
+          "sourceCellPixelSha256": "6752334a8c0c6563b8607beb7eb598552d35f58d4248f469b8945c315fa1f219",
           "eye": [
-            186.46370697021484,
-            69.49974060058594
-          ]
+            184.09730529785156,
+            70.8205337524414
+          ],
+          "sole": 492
         },
-        "scope": "Native physical density from unused upright source pose; no head fitting or per-frame scaling. Anatomy/animation approval is separate."
+        "reason": "Single explicit unused actual upright8 before any head diagnostics. No body or per-frame fitting; strict head gate and actual motion remain independent."
       }
     }
   },

@@ -2,8 +2,8 @@
   "version": 3,
   "releaseApproved": false,
   "poses": 2328,
-  "needsReview": 915,
-  "guardNeedsReview": 146,
+  "needsReview": 934,
+  "guardNeedsReview": 145,
   "tool": "tools/audit-head-core.py",
   "controls": "tests/fixtures/anatomy2206/head-core-controls.json",
   "maskedCanonicalTemplates": "36 canonical face/close-hair/helmet masks visually inspected; excludes floating ornaments and weapons; no runtime scale fitted to this diagnostic",
@@ -3803,158 +3803,158 @@
     {
       "id": "aria",
       "sourceSha256": {
-        "movement": "c6142e5220247cbc63070c8ae531154efbddc4d5c7dd5ea738b6a8755cd0bf59",
-        "locomotion": "3d5fa36b9256563e08976f51ba246ecbea1fcb4d339bfdfb0d2f38921b3c12f1",
-        "combat": "ce22fb2bfff5b467093ecdd4122c17f4eba9a4718f64ea5c36a93cc993b88ab7"
+        "movement": "9268e8ba2e3144e2e1623aaec3a74de71fde286d1d6fa80df6e5345307c10349",
+        "locomotion": "52334cc442f5730f7059370f73159573dbafd697b05c405809fe458f48608fd2",
+        "combat": "423d82450e2f2370346c42ca17a92ae08ad3c2bf1159c5a5e87ad7db6b4b919d"
       },
-      "fingerprint": "b6cddb6d501989cc7542332c1691e5d835f18e8e68f54893acd02e417b097ae5",
+      "fingerprint": "69bc63e86f31d71b24987f6f0eb9bceeba89fd1be29e876263145c4ade7621e2",
       "poses": 68,
-      "review": 8,
-      "guardReview": 1,
+      "review": 27,
+      "guardReview": 0,
       "guards": [
         {
           "bank": "combo0",
           "frame": 0,
-          "score": 0.8194,
+          "score": 0.799,
           "scale": 0.975,
           "angle": 0,
           "estimatedAnchor": false,
-          "reference": 213.415856,
+          "reference": 461.696778,
           "match": [
-            216,
-            104,
+            162,
+            73,
             56,
             54
           ],
-          "anchorErrorWorld": 0.9378,
+          "anchorErrorWorld": 0.66,
           "maxAnchorErrorWorld": 4,
           "needsReview": false
         },
         {
           "bank": "combo0",
           "frame": 7,
-          "score": 0.8899,
-          "scale": 0.975,
+          "score": 0.8344,
+          "scale": 1.0,
           "angle": 0,
           "estimatedAnchor": false,
-          "reference": 213.415856,
+          "reference": 461.696778,
           "match": [
-            206,
-            99,
-            56,
-            54
+            163,
+            73,
+            57,
+            55
           ],
-          "anchorErrorWorld": 1.255,
+          "anchorErrorWorld": 0.1035,
           "maxAnchorErrorWorld": 4,
           "needsReview": false
         },
         {
           "bank": "combo1",
           "frame": 0,
-          "score": 0.874,
-          "scale": 1.025,
+          "score": 0.8554,
+          "scale": 0.95,
           "angle": 0,
           "estimatedAnchor": false,
-          "reference": 213.421643,
+          "reference": 445.613245,
           "match": [
-            213,
-            101,
-            58,
-            56
+            158,
+            73,
+            54,
+            52
           ],
-          "anchorErrorWorld": 0.5057,
+          "anchorErrorWorld": 0.0966,
           "maxAnchorErrorWorld": 4,
           "needsReview": false
         },
         {
           "bank": "combo1",
           "frame": 7,
-          "score": 0.8391,
-          "scale": 1.025,
+          "score": 0.8507,
+          "scale": 0.95,
           "angle": 0,
           "estimatedAnchor": false,
-          "reference": 213.421643,
+          "reference": 445.613245,
           "match": [
-            210,
-            100,
-            58,
-            56
+            161,
+            74,
+            54,
+            52
           ],
-          "anchorErrorWorld": 0.5686,
+          "anchorErrorWorld": 0.7517,
           "maxAnchorErrorWorld": 4,
           "needsReview": false
         },
         {
           "bank": "combo2",
           "frame": 0,
-          "score": 0.8436,
-          "scale": 1.025,
+          "score": 0.7698,
+          "scale": 1.05,
           "angle": 0,
           "estimatedAnchor": false,
-          "reference": 212.375473,
+          "reference": 484.671559,
           "match": [
-            212,
-            102,
-            58,
-            56
+            153,
+            77,
+            60,
+            58
           ],
-          "anchorErrorWorld": 0.8039,
+          "anchorErrorWorld": 1.2004,
           "maxAnchorErrorWorld": 4,
           "needsReview": false
         },
         {
           "bank": "combo2",
           "frame": 7,
-          "score": 0.8415,
-          "scale": 1.025,
+          "score": 0.7781,
+          "scale": 1.075,
           "angle": 0,
           "estimatedAnchor": false,
-          "reference": 212.375473,
+          "reference": 484.671559,
           "match": [
-            207,
-            100,
-            58,
-            56
+            155,
+            79,
+            61,
+            59
           ],
-          "anchorErrorWorld": 0.6703,
+          "anchorErrorWorld": 0.6882,
           "maxAnchorErrorWorld": 4,
           "needsReview": false
         },
         {
           "bank": "cast",
           "frame": 0,
-          "score": 0.8605,
-          "scale": 1.025,
+          "score": 0.8217,
+          "scale": 0.95,
           "angle": 0,
           "estimatedAnchor": false,
-          "reference": 210.221368,
+          "reference": 499.142211,
           "match": [
-            215,
-            99,
-            58,
-            56
+            165,
+            74,
+            54,
+            52
           ],
-          "anchorErrorWorld": 0.6769,
+          "anchorErrorWorld": 0.4563,
           "maxAnchorErrorWorld": 4,
           "needsReview": false
         },
         {
           "bank": "cast",
           "frame": 7,
-          "score": 0.5748,
-          "scale": 0.85,
-          "angle": 15,
+          "score": 0.8476,
+          "scale": 0.95,
+          "angle": 0,
           "estimatedAnchor": false,
-          "reference": 210.221368,
+          "reference": 499.142211,
           "match": [
-            203,
-            111,
-            49,
-            47
+            163,
+            74,
+            54,
+            52
           ],
-          "anchorErrorWorld": 3.9875,
+          "anchorErrorWorld": 0.7371,
           "maxAnchorErrorWorld": 4,
-          "needsReview": true
+          "needsReview": false
         }
       ]
     },

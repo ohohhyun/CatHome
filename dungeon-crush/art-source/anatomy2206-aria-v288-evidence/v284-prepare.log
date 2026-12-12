@@ -1,0 +1,6 @@
+Candidate preview only 3 atlases; 408 basic poses; 1920 paid poses
+Applied 8 reference changes; 36 looks; no head fitting
+Registered 2 gaits and 7 reviewed source clips
+Worst contact differences [(2.55, 'aria', 'walk'), (1.58, 'aria', 'run')]
+Worst head ranges [(5.47, 'aria', 'run'), (2.7, 'aria', 'walk')]
+Built fullAria68 diagnostic candidate /dev/shm/dungeon-crush-2206/previews/aria-full-v276
