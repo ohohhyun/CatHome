@@ -1,63 +1,72 @@
-# 스킨 결제 연결
+# 결제 연결 (Google Play Billing) · v1.0
 
-현재 APK는 `SKIN_CHECKOUT_MODE='preview'`입니다. 9종을 각각 1,100원으로 표시하되 실제 결제·코인 차감 없이 해금합니다. 체험 구매는 이 기기 앱 데이터에 저장됩니다. 결제수단 정보는 수집하지 않습니다.
+앱은 Google Play 결제로 **스킨 12종(비소모성)** 과 **유료 이어하기 1종(소모성)** 을 판매합니다. 모든 상품 가격은 KRW 1,100입니다. 게임은 무료이며 광고·계정·자체 서버가 없습니다.
 
-## 비소모성 상품
+## 상품 (총 13종)
 
-| 종류 | 상품 ID | 표시 가격 |
+| 종류 | 상품 ID | 이름 | 유형 |
+|---|---|---|---|
+| 의상 | cathome.hero.starlight | 별빛 마법사 | 비소모성 |
+| 의상 | cathome.hero.courier | 심야 배달원 | 비소모성 |
+| 의상 | cathome.hero.duck | 오리 우비 | 비소모성 |
+| 의상 | cathome.hero.santa | 산타의 퇴근길 | 비소모성 |
+| 고양이 | cathome.cats.royal | 왕실 냥냥단 | 비소모성 |
+| 고양이 | cathome.cats.cosmic | 우주 탐사냥 | 비소모성 |
+| 고양이 | cathome.cats.bakery | 갓 구운 냥이 | 비소모성 |
+| 고양이 | cathome.cats.rudolph | 루돌프냥 | 비소모성 |
+| 맵 | cathome.map.sakura | 벚꽃 밤산책 | 비소모성 |
+| 맵 | cathome.map.neon | 네온 야시장 | 비소모성 |
+| 맵 | cathome.map.snow | 첫눈 온 마을 | 비소모성 |
+| 맵 | cathome.map.christmas | 크리스마스 선물 골목 | 비소모성 |
+| 이어하기 | cathome.continue.once | 유료 이어하기 (한 판 1회) | 소모성 |
+
+상품 ID 목록은 `index.html`의 `SKIN_CATALOG`와 `PurchaseRules.java`에 각각 있고, `tests/billing.test.cjs`가 둘이 같은지 검사합니다.
+
+## 실행 모드
+
+| 실행 환경 | 결제 모드 | 단계·모드 잠금 |
 |---|---|---|
-| 별빛 마법사 | cathome.hero.starlight | KRW 1,100 |
-| 심야 배달원 | cathome.hero.courier | KRW 1,100 |
-| 오리 우비 | cathome.hero.duck | KRW 1,100 |
-| 왕실 냥냥단 | cathome.cats.royal | KRW 1,100 |
-| 우주 탐사냥 | cathome.cats.cosmic | KRW 1,100 |
-| 갓 구운 냥이 | cathome.cats.bakery | KRW 1,100 |
-| 벚꽃 밤산책 | cathome.map.sakura | KRW 1,100 |
-| 네온 야시장 | cathome.map.neon | KRW 1,100 |
-| 첫눈 온 마을 | cathome.map.snow | KRW 1,100 |
+| **릴리즈 빌드** (Play 배포) | `store` 고정 (Play 결제) | 잠금 적용 (무한 모드는 10단계 후, 크레이지는 무한 50탄 후) |
+| **디버그 빌드** (Actions의 `app-debug.apk`) | 기본 `preview` (결제 없이 스킨 체험) | 기본 전체 해금 |
+| 브라우저로 `index.html` 직접 열기 | `preview` | 전체 해금 |
 
-## 준비된 어댑터 경계
+- 디버그 빌드의 **⚙ 설정** 화면 아래쪽에 *DEBUG 빌드 전용* 버튼이 나타납니다: 결제 모드 전환, 전체 해금 전환, 스킨 소유 초기화. 모드 전환은 앱을 완전히 종료한 뒤 다시 열면 적용됩니다. 릴리즈 빌드에는 이 버튼도, 자바 쪽 설정 변경도 동작하지 않습니다.
+- 앱 껍데기가 모드 정보를 주지 않거나 읽을 수 없으면 게임은 **잠금 + 실제 결제 모드**로 동작합니다(열어 주는 쪽으로 실패하지 않음).
+- 사이드로드한 디버그 APK에서는 Play가 결제를 허용하지 않으므로, 실제 결제 검증은 Play Console 내부 테스트 트랙에 올린 서명된 AAB로만 할 수 있습니다.
 
-`window.CatHomeStore`는 product catalog, purchase(id), restore(), registerBillingAdapter(adapter)를 제공합니다. 게임의 상점·저장·장착·렌더링은 이미 구현되어 있습니다. Google Play Billing SDK, Android↔WebView 브리지, 구매 토큰 서버 검증은 아직 연결하지 않았습니다. 실제 결제 출시에는 이 구현과 Play Console 상품 등록이 필요합니다.
+## 구조
 
-```js
-window.CatHomeStore.registerBillingAdapter({
-  // Play ProductDetails의 localized formattedPrice. 실제 결제 표시에는 플랫폼 가격 사용.
-  prices: {'cathome.hero.starlight': '₩1,100'},
-  async purchase(productId) {
-    // Android BillingClient → PURCHASED 확인 → 서버에서 purchaseToken 검증
-    // → 영구 권한 기록 + acknowledge. 성공한 경우에만 아래 형태 반환.
-    return {status:'purchased', productId, entitlementVerified:true};
-    // 취소: {status:'cancelled'} / 승인 대기: {status:'pending'}
-    // 네트워크·검증 실패: throw Error(...)
-  },
-  async restore() {
-    // queryPurchasesAsync + 서버의 유효한 비소모성 소유권 조회.
-    return [{status:'purchased', productId:'cathome.hero.starlight', entitlementVerified:true}];
-  }
-});
+```
+index.html ── window.CatHomeStore (구매·복원·reconcile)
+   └ window.CatHomeNative (자바 브리지)  ── BillingBridge ── BillingManager ── Play BillingClient
+                                                └ PurchaseRules (상품 목록·판정·메시지·서명 검사)
 ```
 
-이 예시의 반환값을 그대로 사용하면 안 됩니다. 실제 Android 결제/서버 검증 결과를 반환해야 합니다. 브리지는 신뢰할 수 있는 로컬 게임 페이지에만 노출하고 외부 URL에서는 사용할 수 없게 해야 합니다.
+- 자바 → 게임: `CatHomeNativeResult(요청번호, JSON)` / `CatHomeNativeEvent(이름, JSON)`
+- 게임 → 자바(`CatHomeNative`): `getConfig`, `purchase`, `purchaseConsumable`, `restore`, `reconcile`, `prices` (+ 디버그 전용 `debugSetMode`, `debugSetUnlockAll`)
+- WebView는 앱에 포함된 `file:///android_asset/` 외 모든 이동을 막아, 외부 페이지가 브리지에 접근할 수 없습니다.
+- 게임에 넘기는 결과: `{status:'purchased',productId,entitlementVerified:true}` / `{status:'cancelled'}` / `{status:'pending'}` / 오류 `{error:'코드'}`. 이어하기는 `consumed:true`, `transactionId`가 추가됩니다.
 
-`index.html`의 `SKIN_CHECKOUT_MODE`를 `store`로 전환하면 무료 해금 경로가 꺼지고 어댑터 없이는 구매가 거부됩니다. 체험 권한(`preview`)은 실제 유료 소유권(`store`)과 구분되며, 유료 모드에서는 체험 권한으로 장착할 수 없습니다. 기존 게임 기록·코인·아이템은 유지됩니다. 취소/승인 대기/검증 실패에는 지급하지 않으며 같은 구매 중 중복 요청을 막습니다.
+## 지급 규칙
 
-출시 전 실제 라이선스 테스터로 구매·취소·승인 대기·앱 재시작·구매 복원·미승인 거래 처리를 검증하고 서명된 배포 버전에서 최종 확인합니다. 로컬 저장만으로 결제 권한을 신뢰하는 용도로 사용하지 않습니다.
+비소모성 스킨
+1. Play가 `PURCHASED`로 알린 구매만 인정합니다. 보류(`PENDING`)는 지급하지 않고 나중에 승인되면 자동 복원합니다.
+2. `acknowledgePurchase`가 성공한 뒤에만 게임에 `purchased`를 돌려줍니다. 앱 시작·재개 때마다 미승인 구매를 다시 승인합니다(3일 안에 승인하지 않으면 Play가 환불).
+3. 이미 가진 상품을 다시 구매하려 하면 결제창 없이 기존 구매를 확인해 지급합니다(이중 청구 방지).
 
-## v0.14 소모성 이어하기 (연결 대기)
+소모성 이어하기
+1. 결제 전에 아직 소모하지 않은 구매가 있으면 결제창 없이 소모(`consumeAsync`)하고 지급합니다(결제 후 앱이 꺼진 경우의 복구).
+2. 소모에 성공해야 `consumed:true`와 주문번호(`transactionId`)를 돌려줍니다. 실패하면 지급하지 않고 구매는 남겨 둡니다.
+3. 한 판 1회, 크레이지 모드 금지는 게임 규칙(`paidUsed`)이 담당합니다.
 
-상품 ID `cathome.continue.once`, 표시 가격 1,100원. 일반·무한에서만 재고가 0일 때 한 판 1회 구매할 수 있습니다. 크레이지는 모든 이어하기를 차단합니다. 유료 이어하기는 코인 아이템의 사용 횟수와 별도이며 스테이지를 다시 시작하면 새 판입니다.
+복구·환불
+- 앱 시작 시 한 번 `restore`(보유 스킨 확인·지급)와 `reconcile`(환불 반영)을 실행하고, **구매 복원** 버튼으로도 실행할 수 있습니다. 앱 삭제 시 저장이 지워지므로(`allowBackup=false`) 재설치 후 복원은 Play 조회로 이뤄집니다.
+- `reconcile`은 Play가 **완전한 목록**을 돌려줬을 때만 소유 표시를 거둡니다. 오류·불완전·형식 오류, 또는 조회 중에 새 구매가 들어온 경우에는 아무것도 거두지 않습니다.
 
-현재 Android Billing SDK/서버 연결은 여전히 미구현입니다. 버튼은 연결 없을 때 결제 준비 중 안내만 표시하며 무료 부활을 지급하지 않습니다. 실제 출시 시 `registerBillingAdapter`에 `purchaseConsumable(productId)`를 추가하고 Play 상품 조회 가격을 표시해야 합니다. 서버에서 토큰·상품·앱·구매 상태를 검증하고 중복 거래를 차단한 뒤 consume 및 영수증 처리 결과를 `{status:'purchased',productId,entitlementVerified:true,consumed:true,transactionId}`로 반환해야 합니다. 취소·승인 대기·검증 실패 시 지급하지 않습니다. 이 인터페이스만으로 실제 결제가 작동하지 않습니다.
+## 검증 수준과 한계
 
-실제 연결 시 서버에 미지급 거래/재시도 원장을 두어 앱 종료·네트워크 끊김·다른 판 시작 시 결제 후 미지급이 발생하지 않게 해야 합니다. 현재 APK는 실제 결제를 시작하지 않습니다.
+서버가 없습니다. 인정 근거는 ① Play 구매 상태 `PURCHASED` ② 승인/소모 성공 ③ 상품 ID 일치 ④ (선택) 영수증 서명입니다. ④는 Play Console의 라이선스 공개키를 빌드 설정 `PLAY_LICENSE_KEY`(GitHub Secret 또는 환경변수)로 넣었을 때만 검사합니다. 키 형식이 잘못되면 모든 구매를 거부합니다. 루팅·변조된 기기에서는 우회될 수 있으며, 1,100원 상품 기준으로 수용한 위험입니다. 서버 영수증 검증과 거래 원장은 구현하지 않았습니다.
 
-## v0.17 크리스마스 컬렉션 (비소모성, 각 1,100원)
+## 출시 전 확인
 
-| 상품 | 상품 ID | 유형 |
-|---|---|---|
-| 산타의 퇴근길 | cathome.hero.santa | 캐릭터 의상 |
-| 루돌프냥 | cathome.cats.rudolph | 전 품종 고양이 스킨 |
-| 크리스마스 선물 골목 | cathome.map.christmas | 맵 외형 |
-
-기존 구매·복원 어댑터에 같은 방식으로 등록됩니다. 상점은 크리스마스 상품을 먼저 선택하며 총 12종, 종류별 4종입니다. 신규 상품은 실제 Play Console 등록·영수증 검증·라이선스 테스터 검사를 거쳐야 유료 출시할 수 있습니다. 현재 APK는 전체 해금 체험판으로 실제 청구하지 않습니다. 날짜에 따른 판매 중단이나 자동 배포는 설정하지 않았습니다.
+`RELEASE_GUIDE.md`의 체크리스트를 따릅니다: 라이선스 테스터로 구매·취소·보류·앱 재시작·재설치 후 복원·이어하기 도중 강제 종료 후 재시도를 서명된 내부 테스트 빌드에서 확인합니다. 로컬 저장만으로 결제 권한을 신뢰하지 않으며, 앱 시작마다 Play 보유 내역과 맞춥니다.
