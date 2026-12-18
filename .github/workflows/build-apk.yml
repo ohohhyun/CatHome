@@ -2,7 +2,7 @@ name: Build installable APK
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, 'work/**']
 permissions:
   contents: read
 jobs:
@@ -54,7 +54,7 @@ jobs:
           packages: platform-tools
           log-accepted-android-sdk-licenses: false
       - name: Install Android SDK
-        run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
+        run: sdkmanager "platforms;android-36" "build-tools;35.0.0"
       - uses: gradle/actions/setup-gradle@v4
       - name: Verify Gradle Wrapper
         run: echo '498495120a03b9a6ab5d155f5de3c8f0d986a449153702fb80fc80e134484f17  gradle/wrapper/gradle-wrapper.jar' | sha256sum --check

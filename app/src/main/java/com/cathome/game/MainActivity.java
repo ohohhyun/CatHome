@@ -1,12 +1,15 @@
 package com.cathome.game;
 
 import android.app.Activity;
+import android.os.Build;
 import android.os.Bundle;
 import android.view.View;
 import android.view.Window;
 import android.webkit.WebView;
 import android.webkit.WebSettings;
 import android.webkit.WebViewClient;
+import android.window.OnBackInvokedCallback;
+import android.window.OnBackInvokedDispatcher;
 
 public class MainActivity extends Activity {
     private WebView game;
@@ -28,6 +31,16 @@ public class MainActivity extends Activity {
         game.setWebViewClient(new WebViewClient());
         setContentView(game);
         game.loadUrl("file:///android_asset/index.html");
+        // targetSdk 36: Android 13+ no longer calls onBackPressed(), so register a back callback instead.
+        if (Build.VERSION.SDK_INT >= 33) {
+            getOnBackInvokedDispatcher().registerOnBackInvokedCallback(
+                OnBackInvokedDispatcher.PRIORITY_DEFAULT,
+                new OnBackInvokedCallback() { @Override public void onBackInvoked() { handleBack(); } });
+        }
+    }
+    private void handleBack() {
+        if (game == null) return;
+        game.evaluateJavascript("if(closeTopPanel()){}else if(state==='play'){panel('pause')}else if(state==='pause'){resume()}else{goHome()}", null);
     }
     @Override protected void onPause() {
         game.evaluateJavascript("if(state==='play')panel('pause');pauseMusic();flushSave();", null);
@@ -35,8 +48,6 @@ public class MainActivity extends Activity {
         super.onPause();
     }
     @Override protected void onResume() { super.onResume(); if(game != null) game.onResume(); }
-    @Override public void onBackPressed() {
-        game.evaluateJavascript("if(closeTopPanel()){}else if(state==='play'){panel('pause')}else if(state==='pause'){resume()}else{goHome()}", null);
-    }
+    @Override public void onBackPressed() { handleBack(); }
     @Override protected void onDestroy() { game.destroy(); super.onDestroy(); }
 }

@@ -1,11 +1,11 @@
 plugins { id 'com.android.application' }
 android {
     namespace 'com.cathome.game'
-    compileSdk 35
+    compileSdk 36
     defaultConfig {
         applicationId 'com.cathome.game'
         minSdk 23
-        targetSdk 35
+        targetSdk 36
         versionCode 19
         versionName '0.19-butler-gallery'
     }
