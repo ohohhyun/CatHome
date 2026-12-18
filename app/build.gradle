@@ -46,6 +46,8 @@ android {
 }
 
 dependencies {
+    // Aligns the Kotlin runtime versions that the Billing library's dependencies bring in (avoids duplicate-class errors).
+    implementation platform('org.jetbrains.kotlin:kotlin-bom:1.8.22')
     implementation 'com.android.billingclient:billing:9.1.0'
     testImplementation 'junit:junit:4.13.2'
     testImplementation 'org.json:json:20240303'
