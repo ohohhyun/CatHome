@@ -8,7 +8,9 @@ permissions:
 jobs:
   apk:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
+    env:
+      HAS_UPLOAD_KEY: ${{ secrets.UPLOAD_KEYSTORE_BASE64 != '' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -23,6 +25,7 @@ jobs:
           node tests/crazy.test.cjs
           node tests/prototype.test.cjs
           node tests/gallery.test.cjs
+          node tests/billing.test.cjs
       - name: Install Korean preview fonts
         run: |
           sudo apt-get update -qq
@@ -69,10 +72,34 @@ jobs:
           if [ ! -f .signing/debug.keystore ]; then
             keytool -genkeypair -keystore .signing/debug.keystore -alias androiddebugkey -storepass android -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
           fi
+      - name: Android unit tests
+        run: bash gradlew testDebugUnitTest --no-daemon
       - name: Build APK
         run: bash gradlew assembleDebug --no-daemon
         env:
           CATHOME_DEBUG_KEYSTORE: ${{ github.workspace }}/.signing/debug.keystore
+      - name: Show permissions the APK really requests
+        run: '"$ANDROID_HOME/build-tools/35.0.0/aapt2" dump permissions app/build/outputs/apk/debug/app-debug.apk'
+      - name: Restore upload key (only when the secret exists)
+        if: env.HAS_UPLOAD_KEY == 'true'
+        run: echo "$UPLOAD_KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/upload.jks"
+        env:
+          UPLOAD_KEYSTORE_BASE64: ${{ secrets.UPLOAD_KEYSTORE_BASE64 }}
+      - name: Build release bundle (signed when the upload key exists)
+        run: bash gradlew bundleRelease --no-daemon
+        env:
+          CATHOME_UPLOAD_KEYSTORE: ${{ env.HAS_UPLOAD_KEY == 'true' && format('{0}/upload.jks', runner.temp) || '' }}
+          CATHOME_UPLOAD_STORE_PASSWORD: ${{ secrets.UPLOAD_STORE_PASSWORD }}
+          CATHOME_UPLOAD_KEY_ALIAS: ${{ secrets.UPLOAD_KEY_ALIAS }}
+          CATHOME_UPLOAD_KEY_PASSWORD: ${{ secrets.UPLOAD_KEY_PASSWORD }}
+          PLAY_LICENSE_KEY: ${{ secrets.PLAY_LICENSE_KEY }}
+      - uses: actions/upload-artifact@v4
+        if: env.HAS_UPLOAD_KEY == 'true'
+        with:
+          name: CatHome-AAB
+          path: app/build/outputs/bundle/release/app-release.aab
+          if-no-files-found: error
+          retention-days: 30
       - name: Verify installable APK and signer
         run: '"$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --print-certs app/build/outputs/apk/debug/app-debug.apk'
 

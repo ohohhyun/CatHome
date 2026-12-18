@@ -1,13 +1,21 @@
 plugins { id 'com.android.application' }
+
+// Release signing comes from the environment (CI secrets or a local shell); nothing secret is stored in the repository.
+def uploadKeystore = System.getenv('CATHOME_UPLOAD_KEYSTORE')
+// Optional: Play Console > Monetization setup > Licensing public key. Empty = skip the receipt signature check.
+def playLicenseKey = (project.findProperty('PLAY_LICENSE_KEY') ?: System.getenv('PLAY_LICENSE_KEY') ?: '').toString().replace('"', '').trim()
+
 android {
     namespace 'com.cathome.game'
     compileSdk 36
+    buildFeatures { buildConfig true }
     defaultConfig {
         applicationId 'com.cathome.game'
         minSdk 23
         targetSdk 36
-        versionCode 19
-        versionName '0.19-butler-gallery'
+        versionCode 20
+        versionName '1.0.0'
+        buildConfigField 'String', 'PLAY_LICENSE_KEY', '"' + playLicenseKey + '"'
     }
     signingConfigs {
         debug {
@@ -19,6 +27,26 @@ android {
                 keyPassword 'android'
             }
         }
+        release {
+            if (uploadKeystore) {
+                storeFile file(uploadKeystore)
+                storePassword System.getenv('CATHOME_UPLOAD_STORE_PASSWORD')
+                keyAlias System.getenv('CATHOME_UPLOAD_KEY_ALIAS')
+                keyPassword System.getenv('CATHOME_UPLOAD_KEY_PASSWORD')
+            }
+        }
     }
-    buildTypes { release { minifyEnabled false } }
+    buildTypes {
+        release {
+            // Kept off: the WebView bridge methods must keep their names.
+            minifyEnabled false
+            if (uploadKeystore) signingConfig signingConfigs.release
+        }
+    }
+}
+
+dependencies {
+    implementation 'com.android.billingclient:billing:9.1.0'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20240303'
 }
